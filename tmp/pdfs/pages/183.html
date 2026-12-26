@@ -1,0 +1,78 @@
+<div data-bbox="21 10 78 29" data-label="Page-Header">3.12</div>
+<div data-bbox="221 10 764 31" data-label="Page-Header">Exchange forces and induced representations</div>
+<div data-bbox="918 10 967 28" data-label="Page-Header">169</div>
+<div data-bbox="21 48 71 64" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="316 67 677 86" data-label="Equation-Block">
+<math display="block">x - y = \chi_2(e)t(e) + \chi_2((12))t((12)).</math>
+</div>
+<div data-bbox="25 99 970 159" data-label="Text">
+<p>This section is devoted to deriving a generalization of these facts to the general case of induced representations. The formulation and proofs presented here are due to Mackey.</p>
+</div>
+<div data-bbox="25 161 970 223" data-label="Text">
+<p>We begin with some generalities which could have been placed in the middle of Chapter 2. Let <math>(\rho, N)</math> be a representation of a (finite) group <math>G</math> whose irreducible characters are <math>\chi_1, \dots, \chi_s</math>. Let</p>
+</div>
+<div data-bbox="389 229 600 248" data-label="Equation-Block">
+<math display="block">W = W_1 \oplus \dots \oplus W_s</math>
+</div>
+<div data-bbox="23 254 966 295" data-label="Text">
+<p>be the canonical decomposition of <math>W</math> where each <math>W_i</math> is a direct sum of <math>m_i</math> copies of the <math>i</math>th irreducible representation of <math>G</math>. Let <math>P_i</math> denote projection onto <math>W_i</math>.</p>
+</div>
+<div data-bbox="50 296 817 315" data-label="Text">
+<p>Suppose that <math>T \in \text{Hom}_G(W, W)</math>. Then <math>T</math> carries each <math>W_i</math> into itself so</p>
+</div>
+<div data-bbox="419 327 564 346" data-label="Equation-Block">
+<math display="block">TP_i = P_i T P_i</math>
+</div>
+<div data-bbox="21 357 964 396" data-label="Text">
+<p>and we wish to compute the eigenvalues of <math>TP_i</math>. If these eigenvalues were <math>\lambda_1, \dots, \lambda_{m_i}</math> then</p>
+</div>
+<div data-bbox="25 410 97 428" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="290 399 574 420" data-label="Equation-Block">
+<math display="block">\text{tr } TP_i = d_i(\lambda_1 + \dots + \lambda_{m_i}),</math>
+</div>
+<div data-bbox="336 428 966 447" data-label="Equation-Block">
+<math display="block">d_i = \chi_i(e) = \dim \text{ of } i\text{th irreducible} \quad (12.1)</math>
+</div>
+<div data-bbox="23 454 175 473" data-label="Text">
+<p>and similarly</p>
+</div>
+<div data-bbox="347 478 639 500" data-label="Equation-Block">
+<math display="block">\text{tr } T^2 P_i = d_i(\lambda_1^2 + \dots + \lambda_{m_i}^2)</math>
+</div>
+<div data-bbox="23 509 968 633" data-label="Text">
+<p>etc. So knowing all the <math>\text{tr } T^k P_i</math> will determine the sums of the powers of the <math>\lambda</math>'s. From these sums of powers we can compute the <math>\lambda</math>'s themselves. (We get the elementary symmetric functions which give the coefficients of the polynomial satisfied by the <math>\lambda</math>'s and hence by solving a polynomial equation we get the <math>\lambda</math>'s. For example, knowing <math>\lambda_1 + \lambda_2</math> and <math>\lambda_1^2 + \lambda_2^2</math> gives <math>\lambda_1 + \lambda_2</math> and <math>\lambda_1 \lambda_2 = \frac{1}{2}[(\lambda_1 + \lambda_2)^2 - \lambda_1^2 - \lambda_2^2]</math> from which we can determine <math>\lambda_1</math> and <math>\lambda_2</math>.)</p>
+</div>
+<div data-bbox="52 633 837 652" data-label="Text">
+<p>Thus we would like a convenient group theoretical way of computing</p>
+</div>
+<div data-bbox="442 661 547 701" data-label="Equation-Block">
+<math display="block">\frac{1}{d_i} \text{tr } TP_i,</math>
+</div>
+<div data-bbox="25 711 752 731" data-label="Text">
+<p>without necessarily knowing the <math>P_i</math> explicitly. By Schur's lemma,</p>
+</div>
+<div data-bbox="393 742 596 761" data-label="Equation-Block">
+<math display="block">\text{tr } T\rho(a)P_i = c\chi_i(a)</math>
+</div>
+<div data-bbox="25 772 968 813" data-label="Text">
+<p>since the diagonal component of <math>T</math> lying in any irreducible is a constant times the identity matrix. Taking <math>a = e</math> gives</p>
+</div>
+<div data-bbox="428 825 561 844" data-label="Equation-Block">
+<math display="block">\text{tr } TP_i = cd_i</math>
+</div>
+<div data-bbox="25 849 57 863" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="333 865 655 907" data-label="Equation-Block">
+<math display="block">\text{tr } T\rho(a)P_i = \left( \frac{1}{d_i} \text{tr } TP_i \right) \chi_i(a)</math>
+</div>
+<div data-bbox="25 914 320 934" data-label="Text">
+<p>and summing over <math>i</math> gives</p>
+</div>
+<div data-bbox="359 936 634 978" data-label="Equation-Block">
+<math display="block">\text{tr } T\rho = \sum_i \left( \frac{1}{d_i} \text{tr } TP_i \right) \chi_i.</math>
+</div>

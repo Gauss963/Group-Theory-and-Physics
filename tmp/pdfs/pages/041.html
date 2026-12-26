@@ -1,0 +1,66 @@
+<div data-bbox="21 9 63 28" data-label="Page-Header">1.8</div>
+<div data-bbox="234 9 750 30" data-label="Page-Header">Classification of finite subgroups of <math>SO(3)</math></div>
+<div data-bbox="928 9 963 27" data-label="Page-Header">27</div>
+<div data-bbox="21 45 894 64" data-label="Text">
+<p>number of elements of <math>Y</math> in two ways. Using the fibration over <math>G</math> we see that</p>
+</div>
+<div data-bbox="398 80 598 112" data-label="Equation-Block">
+<math display="block">\#Y = \sum_{a \neq e} \#FP(a).</math>
+</div>
+<div data-bbox="21 125 963 166" data-label="Text">
+<p>On the other hand, let <math>P</math> denote the subset of <math>M</math> consisting of those <math>m \in M</math> which are left fixed by some <math>a \neq e</math> in <math>G</math>. Then using the fibration over <math>M</math>, we see that</p>
+</div>
+<div data-bbox="386 178 608 208" data-label="Equation-Block">
+<math display="block">\#Y = \sum_{m \in P} (\#G_m - 1).</math>
+</div>
+<div data-bbox="21 217 963 257" data-label="Text">
+<p>(The <math>-1</math> occurs because we removed <math>e</math>.) We can simplify this last expression as follows: suppose <math>m \in P</math> and <math>a \in G</math>. Since</p>
+</div>
+<div data-bbox="408 270 576 289" data-label="Equation-Block">
+<math display="block">G_{am} = aG_m a^{-1},</math>
+</div>
+<div data-bbox="21 300 397 318" data-label="Text">
+<p>we conclude that <math>am \in P</math> and that</p>
+</div>
+<div data-bbox="417 331 565 351" data-label="Equation-Block">
+<math display="block">\#G_{am} = \#G_m.</math>
+</div>
+<div data-bbox="21 362 560 382" data-label="Text">
+<p>Thus we can decompose <math>P</math> into orbits under <math>G</math>:</p>
+</div>
+<div data-bbox="397 394 587 412" data-label="Equation-Block">
+<math display="block">P = P_1 \cup \dots \cup P_r.</math>
+</div>
+<div data-bbox="21 424 963 465" data-label="Text">
+<p>On each orbit the value <math>\#G_m</math> is constant. The number of elements in each orbit is <math>\#G/\#G_m</math>, so</p>
+</div>
+<div data-bbox="349 477 633 518" data-label="Equation-Block">
+<math display="block">\#Y = \sum_{\text{orbits}} \frac{\#G}{\#G_m} (\#G_m - 1).</math>
+</div>
+<div data-bbox="21 530 90 549" data-label="Text">
+<p>Thus,</p>
+</div>
+<div data-bbox="305 561 674 603" data-label="Equation-Block">
+<math display="block">\sum_{a \neq e} \#FP(a) = \sum_{\text{orbits}} \frac{\#G}{\#G_m} (\#G_m - 1).</math>
+</div>
+<div data-bbox="136 663 856 686" data-label="Section-Header">
+<h2>1.8 The classification of the finite subgroups of <math>SO(3)</math></h2>
+</div>
+<div data-bbox="25 707 965 747" data-label="Text">
+<p>The determination of the possible symmetry groups of crystals and of molecules depends on the classification of the finite subgroups of <math>SO(3)</math>.</p>
+</div>
+<div data-bbox="25 748 967 830" data-label="Text">
+<p>We begin with another theorem of Euler which asserts that every <math>a \neq e</math> in <math>SO(3)</math> is a rotation about some axis. We must prove that there is some vector <math>\mathbf{v}</math> in <math>\mathbb{R}^3</math> such that <math>a\mathbf{v} = \mathbf{v}</math>. Then <math>a</math> will carry the plane perpendicular to <math>\mathbf{v}</math> into itself and, since <math>\det a = 1</math>, we see that <math>a</math> is a rotation in this plane, i.e. <math>a</math> is a rotation about the axis through <math>\mathbf{v}</math>.</p>
+</div>
+<div data-bbox="25 830 963 870" data-label="Text">
+<p>To prove the existence of such a <math>\mathbf{v}</math>, we must prove that <math>a - I</math> has a non-trivial kernel, i.e. that</p>
+</div>
+<div data-bbox="412 872 574 891" data-label="Equation-Block">
+<math display="block">\det(a - I) = 0.</math>
+</div>
+<div data-bbox="25 903 230 922" data-label="Text">
+<p>We first note that</p>
+</div>
+<div data-bbox="335 934 654 953" data-label="Equation-Block">
+<math display="block">a - I = a(I - a^{-1}) = a(I - a^\dagger)</math>
+</div>

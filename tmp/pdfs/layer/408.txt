@@ -1,0 +1,45 @@
+394 Appendix F
+elements. However, over the next few years, it became apparent that various elements,
+such as oxygen and nitrogen, also exhibit both band and line spectra. By 1875, the view
+began to be accepted that band spectra were associated with molecules and line spectra
+with atoms. Thus, the French chemist, Salet, writes
+‘As for the theory of double spectra, it is easy to imagine one. As heat
+has ordinarily the effect of simplifying chemical compounds and
+reducing them to their elements; as, on the other hand, elementary
+channelled spectra are observed at the lowest temperatures and are
+very similar to those of compound bodies, one can suppose that they
+are produced by aggregations of homogenous atoms. This assump-
+tion will appear natural above all to chemists, for whom for a long
+time chlorine has been the chloride of chlorine (Cl,), sulphur the
+sulphide of sulphur (S,) etc. But these molecules are themselves
+capable of being resolved into atoms. It is to this allotropy of elevated
+temperatures that the variation of spectra seems due.’
+The trouble was that certain substances exhibited not merely a band spectrum anda
+line spectrum, but several spectra: different line spectra and sometimes continuous
+spectra as well. The key explanation for this fact, although not accepted by most of his
+contemporaries, was suggested by the astronomer, Sir Norman Lockyer. Apparently
+influenced by the current evolutionary theory in biology, he outlined a theory of
+evolution of the elements. According to him, the various observed spectra of one and
+the same substance were due to the decomposition of the substance (due to high
+temperature or electrical tension) into its constituent parts. (This is not far from the
+current view which associates the continuous spectra to disassociation of molecules
+into atoms or atoms into ions and electrons, and the various differing line spectra of a
+given element to ions.) Although the details of Lockyer’s theory were not substantiated,
+the psychological groundwork was laid for the consideration of the possible existence
+of subatomic particles.
+In the meanwhile, the search for numerical regularities in the spectrum of a given
+element, and the relationship between the spectra of similar elements, was begun. In
+1871, Stoney suggested that it would be useful to plot the spectra in terms of wave
+numbers, ie. reciprocal wavelengths, in order to find simple numerical relations
+between them. He was, of course influenced by the string analogy of Stokes, and
+thought that he had found ‘harmonic’ relationships in various spectra, i.e. that various
+lines in a spectrum have wave numbers which are small integer multiples of a
+‘fundamental’ wave number, much as the frequencies of a vibrating string are whole
+number multiples of the fundamental. And, during the 1870s, a number of papers
+appeared on ‘spectral harmonics’, listing such kinds of relationships. In 1881, this whole
+line of activity was demolished by a careful study done by Arthur Schuster, who showed
+that, in the main, all the relationships that were exhibited were not more than could be
+expected from purely random data on the basis of pure chance. In 1882, Schuster wrote
+that, instead of looking for such whole integer relationships, one should hope to analyse
+the spectrum in order to be able to understand the mechanism that produces the lines;
+that the main role of the spectra in the future would not be to identify the presence or

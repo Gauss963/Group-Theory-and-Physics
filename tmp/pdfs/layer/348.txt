@@ -1,0 +1,35 @@
+334 Appendix C
+since 1 and 4 belong to the second subset and 2 and 3 to the first. We can write such
+a function by writing the value g(i) over the integer i, so
+21 12
+123 4
+or, since the numbers in the second row are always in increasing order, we do not
+need to write them at all. So the above tabloid can be written simply as
+2 1 1 2.
+It is clear that any tabloid corresponding to the partition (2,2) can be written as a
+sequence of two 1’s and two 2’s. Thus, for example, the sequence 1122 is the same as
+1 + p
+the tabloid {' i} More generally, a sequence of integers of length n will be called
+a yl sequence if it contains pl, 1’s, 1, 2’s, 3 3’s, etc. From the above discussion it is
+clear that the set of 1 sequences is the same as the set of 1 tabloids. Thus, for example,
+the sequence 3 1 2 2 4 1 1 2 corresponds to the tabloid
+67
+4 8
+Aa wn
+We now describe a procedure for assigning a tableau to each y sequence. We call a
+number occurring in a given pz sequence ‘good’ or ‘bad’ according to the following rules:
+(i) All 1’s are good.
+(ii) An i + 1 is ‘good’ if the number of preceding good ’’s is greater than the number
+of preceding good (i+ 1)’s. Thus listing the quality of each element below it in the
+sequence listed above we get
+312244112
+beg bbegeg.
+Now move along the sequence and put each good entry as far to the left and each
+bad entry as far to the right as possible in the appropriate row. Thus
+67
+8 4
+Ue wn
+Notice that there are three good 1’s and two good 2’s, no good 3’s or 4’s. By ‘as far
+as possible’ we mean without disturbing the assignments already made. So the number
+6, in the above example, which is the entry of the second good 1, goes to the right if
+the 2 on the first row.

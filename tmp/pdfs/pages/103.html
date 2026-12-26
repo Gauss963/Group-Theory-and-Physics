@@ -1,0 +1,66 @@
+<div data-bbox="25 9 66 28" data-label="Page-Header">2.8</div>
+<div data-bbox="231 9 760 31" data-label="Page-Header">The representations of the symmetric group</div>
+<div data-bbox="933 9 970 28" data-label="Page-Header">89</div>
+<div data-bbox="25 47 970 108" data-label="Text">
+<p>Of course, the other representations which we constructed from earlier Young diagrams also occur on the 12-dimensional space which we are now considering: the one- and two-dimensional ones once, and the three-dimensional one twice.</p>
+</div>
+<div data-bbox="51 110 364 129" data-label="Text">
+<p>The final Young diagram is</p>
+</div>
+<div data-bbox="377 146 592 205" data-label="Equation-Block">
+<math display="block">(1, 1, 1, 1) \text{ or } \begin{array}{c} \square \\ \square \\ \square \end{array}.</math>
+</div>
+<div data-bbox="23 223 967 304" data-label="Text">
+<p>Corresponding to this diagram are 24 tabloids, and the representation on the space <math>\mathcal{F}_{(1,1,1,1)}</math> is the regular representation. The new representation is the one-dimensional sign representation; each of the other representations also occurs, with a multiplicity equal to its dimension.</p>
+</div>
+<div data-bbox="23 305 967 429" data-label="Text">
+<p>This example shows that it is useful to know the dimension of the new irreducible representation of <math>S_n</math> associated with a given Young diagram, so that we will know when we have found enough independent elements <math>e_i</math> to span the representation space. It would also be useful to be able to calculate characters without having to choose a basis explicitly. We now state without proof two useful computational recipes which achieve these goals. Proofs will be given in Appendix C.</p>
+</div>
+<div data-bbox="23 451 394 469" data-label="Section-Header">
+<h3>The hook formula for dimensions</h3>
+</div>
+<div data-bbox="23 472 967 533" data-label="Text">
+<p>At any position in a Young diagram, we define its <i>hook length</i> to be the sum of the number of positions to its right plus the number of positions below it plus one. For example, we have placed the hook length in the corresponding position below:</p>
+</div>
+<div data-bbox="428 547 552 640" data-label="Table">
+<table border="1">
+<tr>
+<td>6</td>
+<td>4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</div>
+<div data-bbox="25 645 94 664" data-label="Text">
+<p>Then,</p>
+</div>
+<div data-bbox="322 663 722 704" data-label="Equation-Block">
+<math display="block">\dim F^\lambda = \frac{n!}{\prod (\text{all hook lengths in } \lambda)}.</math>
+</div>
+<div data-bbox="23 717 967 758" data-label="Text">
+<p>For example, we may compute the dimensions of the representations of <math>S_4</math> as follows (the number in each box is the hook length):</p>
+</div>
+<div data-bbox="323 775 690 814" data-label="Equation-Block">
+<math display="block">\begin{array}{cccc} 4 &amp; 3 &amp; 2 &amp; 1 \end{array} \quad \dim F_{(4)} = \frac{4!}{4!} = 1</math>
+</div>
+<div data-bbox="337 829 740 884" data-label="Equation-Block">
+<math display="block">\begin{array}{ccc} 4 &amp; 2 &amp; 1 \\ \hline 1 &amp; &amp; \end{array} \quad \dim F_{(3,1)} = \frac{4!}{4 \cdot 2 \cdot 1 \cdot 1} = 3</math>
+</div>
+<div data-bbox="372 896 723 952" data-label="Equation-Block">
+<math display="block">\begin{array}{ccc} 3 &amp; 2 &amp; \\ \hline 2 &amp; 1 &amp; \end{array} \quad \dim F_{(2,2)} = \frac{4!}{3 \cdot 2 \cdot 2} = 2</math>
+</div>

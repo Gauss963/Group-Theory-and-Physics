@@ -1,0 +1,42 @@
+13 The action of a group on a set 13
+typical point
+(six-element orbit)
+exceptional point
+(three-element orbit)
+Fig. 1.3
+transformations of M. Examples from the preceding section include the action of
+SL(2, C) (a group) on Minkowski space (a set) and the action of the permutation group
+S3 on the set of vertices of the equilateral triangle.
+Let G act on M and let m bea point of M. We can consider the subset of M consisting
+ofall points of the form am as a ranges over all elements of G. This subset of M is called
+the orbit of the point m under the action of G on M and is denoted by G-m. Thus,
+G-m = {am|aeG}. Thus, for example, in Fig. 1.3 we have marked some orbits of various
+points in the triangle under the action of S;. Notice in this example that a ‘typical’ point
+x has six points in its orbit, but there exist certain exceptional points @ and x with
+three-element orbits and one point © whose orbit consists of itself alone.
+As another example, we can consider the group SO(3), whose elements act as
+rotations in three-dimensional Euclidean space. The orbit of any point which is not the
+origin is the sphere centered at the origin and passing through that point, but the orbit
+of the origin is just one point, the origin itself.
+Given any point m in M we can consider the subset of G consisting of those a in G
+which satisfy am = m. It is clear that if am =m, then a~ ‘m= m. Furthermore, if am = m
+and bm =m, then (ab)m = m. Thus, the set of such a forms a subgroup of G, which is
+called the isotropy group of m and is denoted by G,,. Thus, for example, in the case of
+SO(3) acting on three-dimensional space, the isotropy group of any point m 40 will
+consist of those rotations which preserve the point in question, that is the subgroup of
+rotations about the axis passing through the point. Thus for each non-zero point m the
+group G,, is isomorphic to SO(2) and consists of rotations in the plane perpendicular to
+m. Notice that any two such isotropy subgroups G,,, are isomorphic as abstract groups,
+but are different subgroups of SO(3). The isotropy group of the origin is the entire group
+S0(3).
+In the case of $3 acting on the triangle, the isotropy group of a typical point x will
+consist of the identity alone. The isotropy group ofa point @ with a three-element orbit
+will consist of the identity and one reflection. Finally, the isotropy group of the center
+point © is the entire group S3. Notice that in all cases the product of the number of
+elements in the orbit by the number of elements in the isotropy subgroup is six, which is
+the number of elements in S;.
+This fact is true in general. Suppose that G is a finite group, and let #G denote the
+number of elements in G. Let m be a point of M, and consider the orbit of m under G,
+which contains #(G-m) elements. If n is an element of this orbit, then n = am for some a
+in G. Ifn = bmas well, then a~ ‘b must lie in G,,,. This means that to each element n there
+are exactly #G,, group elements which map m into n. Therefore, since every element of G

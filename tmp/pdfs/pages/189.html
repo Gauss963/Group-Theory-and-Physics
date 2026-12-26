@@ -1,0 +1,84 @@
+<div data-bbox="27 11 67 30" data-label="Page-Header">4.1</div>
+<div data-bbox="407 11 583 30" data-label="Page-Header">Haar measure</div>
+<div data-bbox="920 11 970 30" data-label="Page-Header">175</div>
+<div data-bbox="27 48 400 67" data-label="Text">
+<p>for all <math>b \in G</math> and <math>i = 1, \dots, n</math>. Then</p>
+</div>
+<div data-bbox="394 80 594 99" data-label="Equation-Block">
+<math display="block">\Omega = \omega_1 \wedge \dots \wedge \omega_n</math>
+</div>
+<div data-bbox="27 109 947 130" data-label="Text">
+<p>is an invariant <math>n</math>-form, and if it does not vanish, it gives us our invariant integral.</p>
+</div>
+<div data-bbox="27 130 970 193" data-label="Text">
+<p>Let us illustrate the method first for the multiplicative group <math>G = \mathbb{R}^+</math>. A point of the group is given by a positive real number <math>x</math>, and the most general linear differential form is given as <math>k(x) dx</math>. Then <math>L_b x = b^{-1} x</math> and</p>
+</div>
+<div data-bbox="238 202 751 223" data-label="Equation-Block">
+<math display="block">L_b^*(k(x) dx) = k(b^{-1} x) db^{-1} x = k(b^{-1} x) b^{-1} dx.</math>
+</div>
+<div data-bbox="27 233 913 254" data-label="Text">
+<p>We wish to choose <math>k</math> so that <math>k(b^{-1} x) b^{-1} = k(x)</math> and the solution is clear. Take</p>
+</div>
+<div data-bbox="429 265 558 284" data-label="Equation-Block">
+<math display="block">k(x) = x^{-1}.</math>
+</div>
+<div data-bbox="27 287 88 304" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="453 307 634 324" data-label="Equation-Block">
+<math display="block">\omega = \Omega = x^{-1} dx</math>
+</div>
+<div data-bbox="27 337 690 357" data-label="Text">
+<p>is the left invariant form, and the Haar integral is given by</p>
+</div>
+<div data-bbox="362 367 625 412" data-label="Equation-Block">
+<math display="block">\int_G f = \int_{\mathbb{R}^+} f(x) x^{-1} dx.</math>
+</div>
+<div data-bbox="27 422 970 463" data-label="Text">
+<p>The method generalizes as follows. Suppose we are given a representation of our group on <math>\mathbb{R}^k</math> or <math>\mathbb{C}^k</math>. Thus we are given a matrix valued function, <math>A</math>, on the group <math>G</math>. Then</p>
+</div>
+<div data-bbox="474 475 513 492" data-label="Equation-Block">
+<math display="block">dA</math>
+</div>
+<div data-bbox="27 505 537 524" data-label="Text">
+<p>is a <math>k \times k</math> matrix of differential forms on <math>G</math>: if</p>
+</div>
+<div data-bbox="330 537 657 557" data-label="Equation-Block">
+<math display="block">A = (A_{ij}) \quad \text{then} \quad dA = (dA_{ij})</math>
+</div>
+<div data-bbox="27 567 237 587" data-label="Text">
+<p>by definition. Also</p>
+</div>
+<div data-bbox="448 598 538 616" data-label="Equation-Block">
+<math display="block">A^{-1} dA</math>
+</div>
+<div data-bbox="27 629 968 669" data-label="Text">
+<p>is a <math>k \times k</math> matrix of linear differential forms. I claim that each of the entries of <math>A^{-1} dA</math> is a left invariant differential form! Indeed,</p>
+</div>
+<div data-bbox="407 682 578 701" data-label="Equation-Block">
+<math display="block">L_b^*(A) = B^{-1} A,</math>
+</div>
+<div data-bbox="27 713 626 733" data-label="Text">
+<p>where <math>B</math> is the (constant) matrix representing <math>b</math>. Then</p>
+</div>
+<div data-bbox="337 743 648 763" data-label="Equation-Block">
+<math display="block">L_b^* dA = d(B^{-1} A) = B^{-1} dA</math>
+</div>
+<div data-bbox="27 776 453 796" data-label="Text">
+<p>since <math>B</math> is a fixed constant matrix and</p>
+</div>
+<div data-bbox="373 805 693 826" data-label="Equation-Block">
+<math display="block">L_b^* A^{-1} = (B^{-1} A)^{-1} = A^{-1} B</math>
+</div>
+<div data-bbox="27 832 58 848" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="322 846 757 867" data-label="Equation-Block">
+<math display="block">L_b^*(A^{-1} dA) = A^{-1} B B^{-1} dA = A^{-1} dA.</math>
+</div>
+<div data-bbox="27 877 970 920" data-label="Text">
+<p>If <math>A</math> is a complex matrix, then each of the real and imaginary parts of the matrix entries will be invariant.</p>
+</div>
+<div data-bbox="55 918 970 940" data-label="Text">
+<p>Let us illustrate the method for the group <math>SU(2)</math>. We can write each element of <math>SU(2)</math></p>
+</div>

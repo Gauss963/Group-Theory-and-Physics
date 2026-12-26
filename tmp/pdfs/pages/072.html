@@ -1,0 +1,68 @@
+<div data-bbox="31 11 65 30" data-label="Page-Header">58</div>
+<div data-bbox="270 12 730 33" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="29 49 973 109" data-label="Text">
+<p>You can check that the identity and sign representations are orthogonal to the entries in each position of the <math>2 \times 2</math> matrices, and that these matrix entries are orthogonal to one another.</p>
+</div>
+<div data-bbox="161 159 829 181" data-label="Section-Header">
+<h2>2.4 Characters and their orthogonality relations</h2>
+</div>
+<div data-bbox="26 202 970 264" data-label="Text">
+<p>Let <math>r</math> be a representation of the group <math>G</math> on the vector space <math>V</math>. The dimension of <math>V</math> is called the <i>degree</i> of the representation, <math>r</math>. The <i>character</i> of the representation <math>r</math> is the function <math>\chi^r</math> defined on <math>G</math> by the formula</p>
+</div>
+<div data-bbox="363 273 970 303" data-label="Equation-Block">
+<math display="block">\chi^r(a) = \text{tr } r(a) = \sum_i r_{ii}(a). \quad (4.1)</math>
+</div>
+<div data-bbox="26 315 970 336" data-label="Text">
+<p>If we take <math>a = e</math>, so that <math>r(e)</math> is the identity operator, whose trace is <math>\dim V</math>, we see that</p>
+</div>
+<div data-bbox="416 347 970 366" data-label="Equation-Block">
+<math display="block">\chi^r(e) = \dim V. \quad (4.2)</math>
+</div>
+<div data-bbox="26 377 970 417" data-label="Text">
+<p>For any two linear transformations we have <math>\text{tr } AB = \text{tr } BA</math>; so, if <math>B</math> is non-singular, <math>\text{tr } BAB^{-1} = \text{tr } A</math>. Thus,</p>
+</div>
+<div data-bbox="405 418 970 438" data-label="Equation-Block">
+<math display="block">\chi(bab^{-1}) = \chi(a) \quad (4.3)</math>
+</div>
+<div data-bbox="26 448 970 489" data-label="Text">
+<p>if <math>\chi</math> is the character of any representation. In other words, <math>\chi</math> is a function which is constant on conjugacy classes. Such a function is called a <i>central</i> function.</p>
+</div>
+<div data-bbox="26 490 970 552" data-label="Text">
+<p>For any representation <math>r</math>, we can introduce a Hermitian scalar product which is invariant under <math>r(a)</math> for all <math>a \in G</math>. This means that if we take adjoints with respect to this scalar product, we have <math>r(a)^* = r(a^{-1})</math>. But <math>\text{tr } r(a)^*</math> is the complex conjugate of <math>\text{tr } r(a)</math>, so</p>
+</div>
+<div data-bbox="416 564 970 586" data-label="Equation-Block">
+<math display="block">\chi(a^{-1}) = \overline{\chi(a)}. \quad (4.4)</math>
+</div>
+<div data-bbox="26 596 970 635" data-label="Text">
+<p>Let <math>r^1</math> and <math>r^2</math> be representations of <math>G</math>. Then it follows from the matrix form of <math>r^1 \oplus r^2</math> that</p>
+</div>
+<div data-bbox="398 644 970 669" data-label="Equation-Block">
+<math display="block">\chi^{r^1 \oplus r^2} = \chi^{r^1} + \chi^{r^2}. \quad (4.5)</math>
+</div>
+<div data-bbox="26 679 616 701" data-label="Text">
+<p>The character <math>\chi^1</math> of the representation <math>r^1</math> is given by</p>
+</div>
+<div data-bbox="437 710 550 740" data-label="Equation-Block">
+<math display="block">\chi^1 = \sum_i r_{ii}^1</math>
+</div>
+<div data-bbox="26 751 918 773" data-label="Text">
+<p>and similarly for the character <math>\chi^2</math> of <math>r^2</math>. It now follows from (3.3) and (3.2) that</p>
+</div>
+<div data-bbox="336 782 970 804" data-label="Equation-Block">
+<math display="block">\text{if } r^1 \not\sim r^2, \text{ then } (\chi^1, \chi^2) = 0, \quad (4.6)</math>
+</div>
+<div data-bbox="26 805 74 822" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="148 825 970 845" data-label="Equation-Block">
+<math display="block">(\chi, \chi) = 1, \text{ if } \chi \text{ is the character of an irreducible representation.} \quad (4.7)</math>
+</div>
+<div data-bbox="26 855 970 895" data-label="Text">
+<p>Now let <math>r</math> be a representation of <math>G</math> on a vector space, <math>V</math>, which is not necessarily irreducible, and let</p>
+</div>
+<div data-bbox="406 906 580 926" data-label="Equation-Block">
+<math display="block">r = r^1 \oplus \dots \oplus r^k</math>
+</div>
+<div data-bbox="26 937 970 959" data-label="Text">
+<p>be a decomposition of <math>r</math> into irreducible representations. Let <math>\phi</math> be the character of <math>r</math>, and</p>
+</div>

@@ -1,0 +1,50 @@
+<div data-bbox="25 9 62 27" data-label="Page-Header">62</div>
+<div data-bbox="268 9 727 30" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="25 45 970 152" data-label="Text">
+<p>Similarly, the reflection about the principal diagonal carries <math>f_1</math> into <math>f_2, f_2</math> into <math>f_1</math>, and is represented by <math>\begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}</math>. Thus, we obtain the two-dimensional representation of <math>D_4</math>. Thus the four-dimensional space of functions in the vertices of the square breaks up into two one-dimensional and one two-dimensional representations.</p>
+</div>
+<div data-bbox="25 153 970 317" data-label="Text">
+<p>There are two one-dimensional representations of <math>D_4</math> which are <i>not</i> obtained by this procedure. One is the representation in which <math>+1</math> is assigned to the four elements in the <math>C_4</math> subgroup, <math>-1</math> to the other four elements. The last is a representation in which <math>+1</math> is assigned to the elements of the <math>D_2</math> subgroup: the identity, and the <math>180^\circ</math> rotations about the <math>x, y</math> and <math>z</math> axes, while <math>-1</math> is assigned to the <math>90^\circ</math> and <math>270^\circ</math> rotations and the <math>180^\circ</math> rotations about the diagonals. In the next section we shall see that when we let a group act on functions on the group itself, the resulting representation contains <i>all</i> irreducible representations in its decomposition.</p>
+</div>
+<div data-bbox="54 319 763 339" data-label="Text">
+<p>Suppose that <math>M</math> decomposes into orbits under the action of <math>G</math>:</p>
+</div>
+<div data-bbox="388 352 604 370" data-label="Equation-Block">
+<math display="block">M = M_1 \cup \dots \cup M_k.</math>
+</div>
+<div data-bbox="27 382 548 401" data-label="Text">
+<p>Then we have a corresponding decomposition</p>
+</div>
+<div data-bbox="382 411 609 430" data-label="Equation-Block">
+<math display="block">r^M = r^{M_1} \oplus \dots \oplus r^{M_k}.</math>
+</div>
+<div data-bbox="23 442 970 547" data-label="Text">
+<p>Indeed, we can identify <math>r^{M_i}</math> with the subrepresentation of <math>r^M</math> given by the action of <math>G</math> on functions which vanish outside of <math>M_i</math>. Any function on <math>M</math> can be written uniquely as <math>f = f_1 + \dots + f_k</math>, where each <math>f_j</math> vanishes outside of <math>M_i</math>. Let us compute the character of the representation <math>r^M</math>. For this purpose we introduce a convenient basis into the space <math>\mathbb{C}^M</math>: Let <math>\delta_x</math> be the function on <math>M</math> defined by</p>
+</div>
+<div data-bbox="379 559 613 599" data-label="Equation-Block">
+<math display="block">\delta_x(y) = \begin{cases} 1 &amp; \text{if } y = x \\ 0 &amp; \text{if } y \neq x \end{cases}.</math>
+</div>
+<div data-bbox="27 602 90 619" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="226 621 767 663" data-label="Equation-Block">
+<math display="block">(a\delta_x)(y) = \delta_x(a^{-1}y) = \begin{cases} 1 &amp; \text{if } a^{-1}y = x, \text{ i.e. } y = ax \\ 0 &amp; \text{if } a^{-1}y \neq x, \text{ i.e. } y \neq ax \end{cases}</math>
+</div>
+<div data-bbox="27 666 112 683" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="440 687 550 705" data-label="Equation-Block">
+<math display="block">a\delta_x = \delta_{ax}.</math>
+</div>
+<div data-bbox="25 716 970 777" data-label="Text">
+<p>The functions <math>\delta_x</math> are clearly independent and they span <math>\mathcal{F}(M)</math> since any function, <math>f</math>, can be written as <math>f = \sum_{x \in M} f(x)\delta_x</math>. For this basis, the diagonal elements of <math>r^M(a)</math> will be one or zero according as <math>ax = x</math> or <math>ax \neq x</math>. Thus</p>
+</div>
+<div data-bbox="292 785 968 845" data-label="Equation-Block">
+<math display="block">\begin{aligned} \chi^M(a) &amp;= \sum_{ax=x} 1 = \#(\text{fixed points of } a) \\ &amp;= \#FP(a). \end{aligned} \tag{5.1}</math>
+</div>
+<div data-bbox="25 856 970 918" data-label="Text">
+<p>This formula is the prototype of all character formulas. In fact, all the character formulas that we shall present will, in a sense, be generalizations of (5.1) in one form or another. We shall return to this point later.</p>
+</div>
+<div data-bbox="54 919 970 939" data-label="Text">
+<p>Suppose that <math>G</math> acts on the two finite sets <math>M</math> and <math>N</math>. We wish to study the space</p>
+</div>

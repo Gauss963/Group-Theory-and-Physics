@@ -1,0 +1,27 @@
+3.2 Molecular displacements and vector bundles 99
+(a) ()
+Fig. 3.4
+Let E bea vector bundle over M. A section of E is a function f, which assigns a vector
+f(x)eE, to each xeM. Thus, f is a map from M to E with the property that
+no f = identity.
+In the example of Section 3.1, we introduced a vector
+UN
+q= | 4
+q3
+to describe the complete displacement of the three-atom molecule. In keeping with the
+previous discussion, we should think of q as the function which assigns the
+displacement q, in space E, to atom 1, the displacement q, in the space E, to atom 2,
+and the displacement q, in the space E, to atom 3. When we draw a ‘picture’ of q, e.g.
+oS
+1 2 3
+we are representing the function q by its value on the set on which it acts.
+More generally, let f, and f, be sections. Since f,(x) and f(x) lie in the same vector
+space, E,, it makes sense to add them. We can thus define the sum of two sections by
+(fit FQ) = fil) + fa).
+Similarly, if c is any complex number and f is any section, we define cf by
+(A(x) = f(x).
+In this way, the space of all sections becomes a vector space. We denote this vector space
+by I'(E). So T(E) has the same dimension as the direct sum of the spaces E,, but it
+is not to be thought of as the same space. The distinction will become crucial when
+we consider vector bundles over sets which are not discrete.
+Suppose that the group G acts on M and that E is a vector bundle over M. We say

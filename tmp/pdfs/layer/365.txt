@@ -1,0 +1,38 @@
+Integral geometry and symmetric group 351
+removed from the first row. Suppose that r= 2, — 4, + pandr <A, +k, where k is the
+number of rows in the diagram. The first column entries of the resulting matrix will now
+be [A, —r], [42]---[4,][4p+1]---[4,]. These are not in decreasing order, but can be
+made into decreasing order by moving the first row past the pth. This has the effect of
+multiplying the determinants by (— 1)?~*. On the diagrammatic level, this is precisely
+the effect of removing an r hook from the first row (and multiplying by the appropriate
+sign):
+XXX
+XXX
+XXX
+XXXX
+xX r=9.
+From here we can proceed inductively if there are more rows. That is, subtracting a
+larger value of r can be done in stages; if r =r, +r, first subtract off r, and then r, if
+ry =A, —A, + p;ifA, +k <rthen the top row will have all zeros, and no skew hook can
+be removed. In all cases we have verified that the removal of r skew hooks from the ith
+row (and multiplying by (— 1)!**!«"8*") is equivalent to subtracting r from the ith row of
+the determinant. This proves the Murnaghan—Nakayama rule.
+C.7 Characters of GI(V)
+In Chapter 5 we saw how to associate an irreducible representation, U,, of GI(V) to
+each Young diagram / (whose number of rows does not exceed dim V). We also proved
+the following fact: regard S,, x S,,as a subgroup of S,, ,, and decompose the irreducible
+representation F, of S,,,,, when restricted to S,, x S, into irreducibles:
+Filsmx Sn = UF, @ Fy (C.22)
+hy’
+then
+U,@U,=YaiU,. (C.23)
+Now by the Frobenius reciprocity theorem, (C.22) says that
+(Fi @Fy)tsnen= Fx (C.24)
+We can therefore interpret (C.23) and (C.24) as follows. Make R(GI(V)) into a ring by
+using the product induced from tensor products of representations. (Recall that
+R(GI(V)) is the space of equivalence classes of representations of G/(V) made into an
+additive group by including the ‘negative’ or ‘virtual’ representations.) The assignment
+F,—U, defines a map of the generators, and hence of E into R(G). (We map diagrams
+with more than dim V rows into zero.) Then (C.23) and (C.24) say that this map is a ring
+homomorphism. We know from Chapter 5 that this map is onto the ring R(U(V)). In
+some sense, we should regard E as the ring R(U(0o)) — the representation ring of the

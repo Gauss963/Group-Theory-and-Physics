@@ -1,0 +1,35 @@
+1.10 The icosahedral group and the fullerenes 47
+to be the four diagonals passing through the center (and a pair of opposite vertices)
+of the cube. We shall now show that the group J is isomorphic to As, the group of
+even permutations of five objects. So our first task is to find five objects which are
+permuted by the elements of J. Let us go back to the plane passing through two
+opposite double bonds. Among all planes perpendicular to this plane and passing
+through the center of the buckyball, there will be two which also pass through pairs
+of double bonds, and these planes will be perpendicular to each other. In other words,
+we have a configuration of six double bonds consisting of three opposite pairs spanning
+three mutually perpendicular planes. The collection of 30 double bonds breaks up
+into five such configurations. These five configurations must be permuted amongst
+themselves by any element of J. A direct check, best visualized by actually performing
+rotations on a model, will show that only the identity element can fix all configurations.
+So we have identified J as a subgroup of the group S; of all permutations of five
+objects. But the only subgroup of S; containing 60 elements is the alternating group
+As. Under our identification of J with A., the elements of order five correspond to
+five cycles, permutations of the form a>b—>c—+d—e-a, as these are the only
+elements of order five in S,. Similarly, the elements of order three correspond to three
+cycles, a>b—c-—a, with d and e left fixed. The elements of order two correspond
+to permutations of the form a>b-—a, c>d-c, with e left fixed.
+For applications to spectroscopy, as we shall explain in Chapter 3, we must consider
+not only rotational symmetries of the buckyball but also allow reflections. The chemists
+call this larger group J,. From the mathematical point of view, we can obtain this
+larger group by adjoining the inversion operator, P, where, in terms of a Cartesian
+coordinate system based at the center of the buckyball, P(x, y,z)=(— x, — y, —2).
+The physicists call P the parity operator. Notice that P? =e and that Pg=gP for all
+elements, g, of J. The group J, thus contains 120 elements. (But it is not isomorphic
+to the group S;. Under the identification given in the preceding paragraph, the parity
+operator, P, preserves all configurations.) Suppose we concentrate on some definite
+vertex, X, of the buckyball. Since there are 120 elements in J,, and only 60 vertices,
+there must be some element of I, besides the identity which keeps X fixed. It is easy
+to see what this element is. Consider the double bond emanating from X, the opposite
+double bond, and the plane passing through them. Reflection in this plane is a
+symmetry of the buckyball and keeps X fixed, since X lies in the plane. For future
+reference, we will denote this reflection by ry.

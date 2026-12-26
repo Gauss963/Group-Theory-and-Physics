@@ -1,0 +1,35 @@
+8 Basic definitions and examples
+and we denote the corresponding action on the vector x by (A)x. Notice that
+(AxA*)* = A**x*A* = AxA*, so that AxA* is again self-adjoint. Notice also that
+det (Ax A*) =|det A|? det x.
+Therefore, if A is in SL(2,C), then
+(Ax |? = x17,
+so that, if A is in SL(2,C), f(A) represents a Lorentz transformation. Notice also that
+ABx(AB)* = ABxB* A* = A(BxB*)A*
+so that
+$(AB)x = $(A)9(B)x.
+Thus, ¢(AB) = $(A)¢(B), so that ¢ is a homomorphism. Notice, however, that
+¢(— A) = 9(A) so that ¢ is not one-to-one. The matrices A and — A correspond to thé
+same Lorentz transformation.
+Suppose now that A belongs to the subgroup SU(2) of SL(2, C). This means that A isa
+unitary matrix, satisfying
+AA*=I; ie. AIA* =I.
+Therefore, if eg denotes the vector
+1
+0
+0
+0
+which is represented by the 2 x 2 identity matrix J, then
+#(A}eo = eo.
+If a Lorentz transformation C satisfies Ceyp =e, then C also carries the three-
+dimensional space 5, consisting of vectors
+0
+x1
+X2
+x3
+into itself and C is an orthogonal transformation on that three-dimensional space. Put
+another way, we can regard O(3) as the subgroup of L consisting precisely of those
+Lorentz transformations which satisfy Cey = €y. Thus, the mapping ¢, when restricted
+to SU(2), maps SU(2) into O(3).
+For example, let us consider the diagonal matrix
+ee” 0

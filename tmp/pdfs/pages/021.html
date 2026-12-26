@@ -1,0 +1,54 @@
+<div data-bbox="31 9 72 28" data-label="Page-Header">1.2</div>
+<div data-bbox="398 9 603 29" data-label="Page-Header">Homomorphisms</div>
+<div data-bbox="955 11 971 27" data-label="Page-Header">7</div>
+<div data-bbox="31 46 971 107" data-label="Text">
+<p>Thus, <math>M</math> is the ordinary Minkowski space of special relativity, where we have chosen units in which the speed of light is unity. A Lorentz transformation, <math>B</math>, is a linear transformation of <math>M</math> into itself which preserves the Lorentz metric, i.e. which satisfies</p>
+</div>
+<div data-bbox="323 118 678 138" data-label="Equation-Block">
+<math display="block">\|B\mathbf{x}\|^2 = \|\mathbf{x}\|^2, \quad \text{for all } \mathbf{x} \text{ in } M.</math>
+</div>
+<div data-bbox="31 150 970 170" data-label="Text">
+<p>We let <math>L</math> denote the group of all Lorentz transformations; <math>L</math> is called the Lorentz group.</p>
+</div>
+<div data-bbox="31 171 970 230" data-label="Text">
+<p>We now describe a homomorphism from the group <math>SL(2, \mathbb{C})</math> to the group <math>L</math>. For this purpose we shall identify every point <math>\mathbf{x}</math> in <math>M</math> with a two-by-two self-adjoint matrix, as follows:</p>
+</div>
+<div data-bbox="217 250 782 337" data-label="Equation-Block">
+<math display="block">x = \begin{pmatrix} x_0 + x_3 &amp; x_1 - ix_2 \\ x_1 + ix_2 &amp; x_0 - x_3 \end{pmatrix} \quad \text{represents } \mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 343 163 360" data-label="Text">
+<p>Notice that</p>
+</div>
+<div data-bbox="427 371 564 392" data-label="Equation-Block">
+<math display="block">x^* = \overline{x^t} = x,</math>
+</div>
+<div data-bbox="31 406 128 423" data-label="Text">
+<p>and that</p>
+</div>
+<div data-bbox="309 435 683 456" data-label="Equation-Block">
+<math display="block">\det x = \|\mathbf{x}\|^2 = x_0^2 - x_1^2 - x_2^2 - x_3^2.</math>
+</div>
+<div data-bbox="31 467 969 654" data-label="Text">
+<p>Indeed, the most general self-adjoint <math>2 \times 2</math> matrix can be written in this form: if <math>x = x^*</math> is a self-adjoint matrix, then its diagonal entries must be real. We can let <math>x_0 = \frac{1}{2} \operatorname{tr} x = \frac{1}{2}</math> (the sum of the diagonal entries of <math>x</math>) and similarly <math>x_3 = \frac{1}{2}</math> (the difference of the diagonal entries of <math>x</math>). Also, we can write the entry in the lower left-hand corner of <math>x</math> as <math>x_1 + ix_2</math>. Then the entry in the upper right-hand corner will be <math>x_1 - ix_2</math>. In effect, what we have done is to note that the collection of <math>2 \times 2</math> self-adjoint matrices is a four-dimensional real vector space, for which a convenient basis consists of the identity matrix <math>I = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}</math> and the three so-called 'Pauli matrices'</p>
+</div>
+<div data-bbox="225 662 772 707" data-label="Equation-Block">
+<math display="block">\sigma_1 = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix} \quad \sigma_2 = \begin{pmatrix} 0 &amp; -i \\ i &amp; 0 \end{pmatrix} \quad \sigma_3 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 720 364 737" data-label="Text">
+<p>We have identified the vector</p>
+</div>
+<div data-bbox="431 752 556 832" data-label="Equation-Block">
+<math display="block">\mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}</math>
+</div>
+<div data-bbox="31 844 210 862" data-label="Text">
+<p>with the matrix</p>
+</div>
+<div data-bbox="330 877 669 895" data-label="Equation-Block">
+<math display="block">x = x_0 e + x_1 \sigma_1 + x_2 \sigma_2 + x_3 \sigma_3.</math>
+</div>
+<div data-bbox="31 905 970 946" data-label="Text">
+<p>Now let <math>A</math> be any <math>2 \times 2</math> matrix. We define the action of the matrix <math>A</math> on the self-adjoint matrix <math>x</math> by</p>
+</div>
+<div data-bbox="442 958 557 976" data-label="Equation-Block">
+<math display="block">x \rightarrow AxA^*</math>
+</div>

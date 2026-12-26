@@ -1,0 +1,27 @@
+284 The irreducible representations of SU(n)
+5.10 The eight-fold way
+Towards the end of the 1950s, with several major particle accelerators in action, many
+new particles were discovered. Most of them decayed by the strong interaction, and so
+had a lifetime of about 10~?*s. At the time, there was some reluctance to call them
+particles because of their ephemeral existence. At the time they were called
+‘resonances’. Since they were short lived, they could not be detected in the bubble
+chamber or on any photographic emulsion. There were two principal means of
+detection:
+(i) Resonances in scattering experiments
+We have already briefly described this method in our discussion of the A resonance in
+pion—nucleon scattering. A blip in the (total) scattering cross section as a function of
+energy (Fig. 5.10) indicates the formations of an intermediate particle at this energy
+which subsequently decays. Thus, we interpreted the blip at 180 MeV in the z* p>2* p
+scattering as being caused by the formation of a short lived A* * which subsequently
+decays back into a 2* and a proton, as shown in Fig. 5.11. The protons were targets,
+ie. at rest. At 180 MeV for the pion, we find that its (total) momentum P, is given by
+P,, = 288 MeV/c, so at collision we have the total energy (in GeV) as
+E=0.14+ 0.94 + 0.18
+where 0.14 is the rest mass of the pion and 0.94 is the rest mass of the proton. Thus the
+Cross section
+n 1 n L
+100 200 300 400
+Energy, MeV
+Fig. 5.10
+Att
+Fig. 5.11

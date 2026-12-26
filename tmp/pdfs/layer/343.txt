@@ -1,0 +1,38 @@
+Integral geometry and symmetric group — 329
+Declare the elements
+ab
+Rf <c and {° Ai
+c
+d
+to be incident. In other words, x and y are incident if their top rows define the same
+subset of {1,2,3,4}. Thus
+(eet ote
+Applied to 6 functions (remember we are writing x for 6,) we have
+ete a
+so the map R is surjective. Thus ker R is an invariant six-dimensional subspace of
+F(Mq4,1)). The elements
+ab ab
+© pad
+d c
+clearly lie in ker R and are linearly independent for the various choices of the subset
+a,b. There are six such choices so these elements span ker R. Now take
+Y'=Mo,1y
+and declare the elements
+ab abe
+c of Mai) and \‘ \ of Mo
+d
+to be incident. In other words, x and y’ are incident if they have the same last rows.
+Let R’ denote the corresponding Radon transform. Then
+ab a b
+R'\¢c — (4d -{‘ b “}-f2 | eneFass
+d c a
+d c
+Thus R’(ker R) = F,3,:, and hence ker Roker R’ is an invariant three-dimensional
+subspace of F(M,, , ,)). It is easy to check directly from the definitions that the
+elements e,, where t¢M_, , , lie in the intersection of the two kernels and hence that
+F =ker Raker R’.
+(21,1)
+One of the main results of James’s analysis is that the irreducible subspaces
+F,c F(M,) can be characterized as the intersection of kernels of Radon transforms —
+this for the general symmetric group S,,. In all of what follows we will be following
+James (1977) very closely, except for minor rearrangements and changes in notation.

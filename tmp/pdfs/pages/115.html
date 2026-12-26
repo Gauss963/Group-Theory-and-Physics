@@ -1,0 +1,46 @@
+<div data-bbox="25 9 67 28" data-label="Page-Header">3.2</div>
+<div data-bbox="228 9 763 29" data-label="Page-Header">Molecular displacements and vector bundles</div>
+<div data-bbox="918 9 967 26" data-label="Page-Header">101</div>
+<div data-bbox="25 45 970 169" data-label="Text">
+<p>act on the <math>z</math> component at all. In this case, a section <math>f</math> is a function of the form <math>f(x) = (x, g(x))</math>, where <math>g</math> is an ordinary complex-valued function on <math>M</math>. We may simply identify <math>f</math> with <math>g</math>, so that (2.1) becomes <math>r(a)f(x) = f(a^{-1}x)</math>. This is the representation of <math>G</math> on <math>F(M)</math> that we studied in detail in Chapter 2. Our immediate task is to generalize many of the theorems we proved about the representation of <math>G</math> on <math>F(M)</math> to the more general case of the representation of <math>G</math> on <math>\Gamma(E)</math>.</p>
+</div>
+<div data-bbox="25 170 968 253" data-label="Text">
+<p>We shall denote the representation of <math>G</math> on <math>\Gamma(E)</math> by <math>r_E</math> and its character by <math>\chi_E</math>. In order to evaluate <math>\chi_E</math> we introduce a convenient basis of <math>\Gamma(E)</math>, generalizing the <math>\delta</math> function basis we used for <math>F(M)</math>. For each vector space, <math>E_x</math>, we introduce a basis <math>v_{x1}, \dots, v_{xk_x}</math>, where <math>k_x = \dim E_x</math>. For any <math>v \in E_x</math> we define the section <math>f_v</math> by</p>
+</div>
+<div data-bbox="383 264 596 304" data-label="Equation-Block">
+<math display="block">f_v(y) = \begin{cases} v &amp; \text{if } y = x \\ 0 &amp; \text{if } y \neq x \end{cases}.</math>
+</div>
+<div data-bbox="25 315 520 335" data-label="Text">
+<p>It now follows, as for the case of <math>F(M)</math>, that</p>
+</div>
+<div data-bbox="413 348 964 368" data-label="Equation-Block">
+<math display="block">r_E(a)f_v = f_{av}. \quad (2.2)</math>
+</div>
+<div data-bbox="25 378 964 419" data-label="Text">
+<p>For example, if <math>M</math> is a triangular molecule and <math>a</math> is a <math>120^\circ</math> counter-clockwise rotation, typical diagrams representing <math>f_v</math> and <math>r(a)f_v</math> are as in Fig. 3.6.</p>
+</div>
+<div data-bbox="25 419 964 523" data-label="Text">
+<p>As <math>x</math> ranges over all of <math>M</math> and the <math>v_{xi}</math> over a basis of each <math>E_x</math>, the sections <math>f_{v_{xi}}</math> form a basis of <math>\Gamma(E)</math>: they simply assign independent displacements to each ‘atom’ in turn. If we use this basis, it is clear from (2.2) that the only non-zero entries on the diagonal of the matrix representing <math>r_E(a)</math> can come from those <math>v_{xi}</math> for which <math>ax = x</math>. For each <math>x</math> with <math>ax = x</math>, the element <math>a</math> maps <math>E_x</math> into itself, and</p>
+</div>
+<div data-bbox="424 533 554 556" data-label="Equation-Block">
+<math display="block">af_{v_{xi}} = f_{av_{xi}}.</math>
+</div>
+<div data-bbox="25 563 947 585" data-label="Text">
+<p>Now if <math>(A_{xij})</math> is the matrix of the map <math>a: E_x \rightarrow E_x</math> with respect to the basis <math>v_{xi}</math>, then</p>
+</div>
+<div data-bbox="400 594 578 624" data-label="Equation-Block">
+<math display="block">av_{xj} = \sum_i A_{xij}v_{xi}</math>
+</div>
+<div data-bbox="25 625 140 643" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="395 644 589 674" data-label="Equation-Block">
+<math display="block">af_{v_{xj}} = \sum_i A_{xij}f_{v_{xi}}.</math>
+</div>
+<div data-bbox="25 686 963 748" data-label="Text">
+<p>Thus, for each fixed <math>x</math> the sum of the diagonal elements of the linear transformation <math>f \rightsquigarrow af</math> coming from the <math>v_{xi}</math> is <math>\sum_i A_{xii}</math>, which is just the trace of the linear transformation <math>a: E_x \rightarrow E_x</math>. Summing over all the fixed points, <math>x</math>, of <math>M</math>, we obtain the celebrated</p>
+</div>
+<div data-bbox="245 788 732 924" data-label="Diagram"><img/></div>
+<div data-bbox="446 937 525 956" data-label="Caption">
+<p>Fig. 3.6</p>
+</div>

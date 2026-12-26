@@ -1,0 +1,38 @@
+218 Compact groups and Lie groups
+7 @p =(4)*13'4> — (4) 14,4
+n* @n=(3)13,4) + (G)143
+n° @n = (3)*|3,4> + (4), -4>
+nm @n=|3,-})
+and, inverting this matrix, we get
+Re
+3,3) =2* @p
+13> =G)'2* @n+ Bx @p
+—4) =@)'n° @n + ($)'x” @p
+13,-} =" @n
+and
+1b, +4> =()#a* @n—(4)'x°@p
+It, -4) = ()'2° @n— 3)?” @p.
+Before proceeding to the mathematical discussion of the general method of
+calculating the Clebsch—Gordan coefficients, let us turn to the physical application
+of the special case worked out above.
+It was observed in the early 1930s, soon after the discovery of the neutron, that in
+most properties the proton and the neutron were remarkably similar. The only
+difference between them consists in their electric charge. It was therefore suggested
+by Heisenberg that they be considered as different aspects of the ‘same’ particle. More
+specifically, it was suggested that if we could somehow ‘turn off’ or ‘ignore’ the
+electromagnetic interactions, then there should be a single particle — the nucleon —
+which is associated with the V, representation of the group SU(2). The electromagnetic
+forces ‘break’ this symmetry and in fact give rise to the operator o4(j 4) acting
+on this space and the proton corresponds to the eigenvector p=|3,4) while the
+neutron corresponds to the eigenvector n =|4, —4). In the late 1940s various new
+elementary particles were discovered, among them the charged pions x* and x7 with
+masses 139.6 MeV/c? and the neutral pion x° with mass 135.0 MeV/c”. Again, it was
+suggested that the observed mass difference be attributed to electromagnetic effects
+and that the pions ‘would be’ really all the same particles if we could ‘turn off the
+electromagnetic forces. This time, since there are three of them, the pions correspond
+to the V, representation SU(2), with labeling as indicated above. Now all of this seems
+contrived and formal until we take into account scattering experiments between pions
+and nucleons. When a x” pion is scattered off a proton, the end result can be (among
+others) another px~ pair or a nz° pair. Similarly, px* + pz* is a possible scattering
+process. The amplitudes of these various processes depend, of course, on the initial
+relative momenta and energies. For fixed such values, we want to compute the

@@ -1,0 +1,38 @@
+344 Appendix C
+C4 The ring of virtual representation of all the S,,
+In the preceding section we introduced the space E,, of virtual representations of the
+group S,. We recall its definition. For any group G we can introduce the semigroup
+R(G) where elements of R(G) are equivalence classes of representations of G, and if
+037, srr, 30
+is an exact sequence of representations (in other words r, is a representation on an
+invariant subspace of r and r, is the corresponding quotient representation) we identify
+the equivalence class
+(r) with (r,)+(r2).
+It is routine to check that this does indeed define an addition on the space of
+equivalence classes of representations. (In the case that all representations of G are
+completely reducible, for example if G is finite, such an exact sequence is the same as
+asserting that r is equivalent to the direct sum of r, and r. Thus, in the case of finite
+groups, the addition in R(G) is just the transcription to equivalence classes of the notion
+of the direct sum of two representations.) Addition is commutative and associative,
+with the zero being the equivalence class of the zero-dimensional representation. From
+the semigroup R(G) we construct the corresponding group E(G) in the usual way by
+introducing negative elements. Thus E(G) is the group (or Z module) of ‘virtual
+representations’ of G. In the preceding section we defined E, as E(S,). Now for any
+group we could make E(G) into a ring by using the tensor product to define a
+multiplication on E(G). This is not what we are going to do, however. Instead, we are
+going to introduce a multiplication on the direct sum
+E=QE,.
+H
+The multiplication is the one that we studied in the preceding section: given a
+representation r, of S,, and r, of S, we form the representation r, @r, of S,, x S, which
+we then induce up to get a representation of S,,,.,. Passing to equivalence classes, this
+defines a map of R(S,,) x R(S,)— R(Sm4+n) Which is associative relative to sums, and
+hence extends to a multiplication E,, x E, > E+. It is routine to check that this makes
+E into a graded commutative ring. Let 4 be a proper partition of m. We shall let [4]
+denote the element of E,, corresponding to the irreducible representation F ,. Thus the
+[4] form a basis of E,,. The Littlewood—Richardson rule can thus be regarded as
+providing the multiplication table of E,, x E, > E+, relative to the bases given by the
+proper partitions.
+Let / be a proper partition of m. Then [A,] is the element of E,, corresponding to the
+trivial representation of S,, and similarly for all the A; occurring in A. Thus
+(A) nd

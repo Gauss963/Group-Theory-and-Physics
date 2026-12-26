@@ -1,0 +1,33 @@
+5.6 Representations of GI(V ) and SI(V) on U, 261
+so the conditions that (AC),, = 0 and (AC), = 0 are a pair of linear equations for x,
+and x23 which can be solved since A,(A) #0. Proceeding this way it is clear that the
+conditions that the entries in the kth column of AC above the diagonal all vanish is a
+system of linear equations for x,,,...,X,—1,, which can be solved since A, (A) #0.
+Thus AC is a lower triangular matrix. Also, det(AC) = det A = A,(A) #0, so that none
+of the diagonal entries of AC can vanish. Thus we can write
+AC=C_6 C_eN_,6ef.
+Letting C, = C~! we get the desired decomposition.
+Notice that each of the conditions A,(A)=0 defines a lower-dimensional set in
+SUs, C) or Gd, C). Thus, given any matrix A, we can always find a matrix A? arbitrarily
+close to A and for which the conditions A,(A') £0 are all satisfied. In particular, a
+continuous function on Si(d, C) or Gi(d, C) is completely determined by its values on all
+matrices of the form C_5C,.
+We let B (or B,.) denote the subgroup of all matrices of the form 5C ,, i.e. of all non-
+singular upper triangular matrices. If A, and A, are two elements of B, then A, A, and
+A,A, have the same diagonal elements. Thus A,A,A;'Az‘eEN,.IfC, and C, are two
+elements of N,, then the entries in C,C, along the diagonal immediately above
+the main diagonal (ie. at all the positions i, i+ 1) are obtained by adding the
+corresponding entries in C, and C,. Thus C,C, and C,C, have the same entries in that
+diagonal, and C,C,C;'Cz* has zero there. Let N’, denote the group of all such
+matrices, i.e. all matrices of the form
+IfD, and D, are two matrices in N’,, then the same argument shows that D,D,D; Dz!
+has all zeros in the two diagonals above the main diagonal. That is, D,D,D;'Dz*
+belong to the subgroup N’, of all matrices of the form
+100-----
+Jo. - eee
+0
+Continuing this eventually gets us to the trivial, identity subgroup. We claim that
+this fact implies that
+0
+0
+1

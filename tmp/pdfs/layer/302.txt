@@ -1,0 +1,34 @@
+288 The irreducible representations of SU(n)
+Y
+a- a° At att 1236
+1
+=~ Deo met 1385
+I,
+-3 i -1 1 3 3
+zo oT oy 7 lo og
+= -1 =o 1530
+-2)|Q-
+Fig. 5.17
+strangeness would be into an S = — 2 particle and an S = — | particle. The lightest such
+known combination would be into =~ + K°. For this to be energetically possible, the
+mass of the missing particle would have to be at least the sum of the masses of © and K,
+ie. 1321 + 497 = 1818. As this is more than 1680, the missing particle could not decay
+via the strong interaction. Thus, we contrast to the other members of the decouplet
+which are resonances, the missing particle would be observable via its tracks.
+Furthermore, as |AS| < 1 in the weak interaction, this particle would have to decay in
+three stages. This particle was named the Q”, and its possible decay modes were
+predicted by Gell-Mann and Ne’eman at a conference at CERN in 1962. In fact, two
+years later the Q~ was discovered in the bubble chamber with the decay mode
+QF E+ 07
+Lacan
+pt+z.
+This was justly regarded as a triumph of the SU(3) theory. Indeed, many baryon and
+meson resonances fit into either the octets, decouplets or singlets. It thus appeared that
+SU(3) was an approximate symmetry of nature.
+5.11 Quarks
+What was puzzling in the SU(3) classification scheme was that the only observed
+multiplets were singlets, octets and decouplets. No other representations of SU(3)
+seemed to enter. The most obvious representation would be the basic representation on
+C%. The three basic vectors (relative to which I, and Y are diagonal) were called
+‘quarks’ by Gell-Mann. Assume that such particles exist and call them u, d and s. We
+wish to regard the baryons and the mesons as composite particles, built up out of the

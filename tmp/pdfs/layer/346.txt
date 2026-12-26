@@ -1,0 +1,41 @@
+332 Appendix C
+It is clear that the end results of the sequence of r and a operations when applied to
+any (1’, 4) gives a set of (y’,u) with p> A.
+Let (1’, 4) be a partition pair and let t be a / tableau. The group C?'? is the subgroup
+of S,, consisting of those permutations which do not move the numbers of t which
+lie outside of the positions corresponding to 2’ and permute the numbers lying in the
+same column of 1’. Thus if
+t= and 7’ =(3,1)
+12 3
+45 6
+then
+CP = Sy = {2,(14)}
+while if 2’ = (3,2) then
+CP =Si.4) X Sins = {25 (14),(25), (14)(25)}.
+We let e?"*e ¥(M,) be defined by
+= ¥ (sgnojet.
+ec?
+It is easy to check that ne? = e2/ for any n= S,. We let F,,, ¢ F(M,) denote the
+space spanned by the e?’ as t ranges over all tableaux. When 2’ = 0 then F, , = F(M)).
+When 2’ = 4 (so that the A; are non-increasing: we say that A is a proper partition
+or diagram) then the space F,, is just the space F, that gives the irreducible
+representations of S,. So the spaces F,,, are intermediate between F(M,) and F,.
+If <p" (for all i) then it is easy to see that C#’"< CH" and hence that ef” is
+a linear combination of some ef’. Thus Fy. ¢ Fy
+Let (u',u) be a partition pair and (u’,v) =r(4’,u) so that v differs from only in
+the (c—1)st and cth rows. We can therefore form the Radon transform R= R,,:
+F(M,)>F(M,). Recall that F,,, is a subspace of F(M,), that F, cF,,, and
+a(n’)
+that F,,,,,,) is a subspace of F(M,). We claim that
+RE ya) = Fru
+and
+RF ayy) = 9-
+Proof Lett be any p tableau and let E, be the element of the group algebra defined by
+E,= Y (sgno)o
+ech"
+so that
+Et= et.
+Now
+Rt=Ys
+where the sum extends over various tabloids obtained by leaving a subset of the cth
+row of size 4, on the cth row and moving the rest up to the (c— 1)st row. One of

@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P $Q/c$1.py
+$P tools/chapter.py $1 >$Q/log$1 2>&1 || { tail -25 $Q/log$1; exit 1; }
+grep -iE 'warning|error' $Q/log$1 | head -25 || true
+$P -c "import fitz;print(len(fitz.open('build/part-$1.pdf')),'pages')"

@@ -1,0 +1,43 @@
+1.2 Homomorphisms 9
+The $(U,)x may be computed by matrix multiplication as follows:
+UxU_.= ei O\/xo+x3 xX,—ix,\/e® 0
+we PN 0 el xy tix, xo—x3/\0 e7®
+-( Xo tx3 e771, )
+e7%(x, + ix) Xo —X3
+Thus, $(U,) leaves xo and x3 unchanged and hence is a rotation about the x, axis. Since
+it sends x, + ix, into e7*(x, + ix), we see that it is a rotation through angle 20 in the
+X,,X, plane. We have thus shown that
+(U,) is rotation through angle 20 about the x; axis.
+Notice that as @ ranges from 0 to x the corresponding rotation goes from 0 to 2z,
+making a complete circuit. As @ ranges from 0 to 2z, the corresponding rotation goes
+through two complete circuits. This is a reflection of the fact that ¢(— A) = $(A).
+Similarly, consider the action of the unitary matrix
+V,=
+(oe —sina
+A
+: ) for which V¥=V_,.
+sina cos &
+We calculate $(V,)x by matrix multiplication as follows:
+Vixv cosa —sina\/Xo+x3 X,—ix, cosa sing
+XV_g=| : + .
+oo" \ sina cosa/\x,+ix, Xo—x3/\—sinz cosa
+We can easily determine the action of ¢(V,) on the vector
+0
+0
+e=1)
+0,
+by taking x9 =x, = x3 =0, so that
+0 -i
+x=a2=|; o}:
+We find that #(V,)e, =e , so that ¢(V,) must be a rotation about the x, axis.
+We now determine the action of $(V,) on the basis vector
+0
+0
+B=] 9
+1
+/
+1 0
+0 -I
+VoV..= cosa —sina\/1 0 cosa sina \  (cos2a sin 2a
+230-9 \ sing cosa)/\0 —1/\—sina cosa) \sin2xe —cos2a
+by taking x =03= ( ) We find

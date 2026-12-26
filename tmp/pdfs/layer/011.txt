@@ -1,0 +1,46 @@
+Preface xi
+I had what I can only describe as a feeling of outrage at the turn
+which the subject had taken...
+As soon as this [Slater's] paper became known, it was obvious
+that a great many other physicists were as disgusted as I had been
+with the group-theoretical approach to the problem. As I heard later,
+there were remarks made such as “Slater has slain the ‘Gruppenpest’”.
+I believe that no other piece of work I have done was so universally
+popular.
+Outrage, disgust, the characterization of group theory as a plague or as a dragon
+to be slain-this is not an atypical physicist’s reaction in the 1930s—50s to the
+use of group theory in physics. It is, however, amazing to consider that this auto-
+biography was published in 1975, after the major triumphs of group theory in
+elementary particle physics.
+When I was a student in the early 1950s, the basic facts of abstract group
+theory were part of the algebra course, but the theory of group representations
+was not included in the standard mathematics curriculum. My introduction to rep-
+resentation theory and its physical applications was at the hands of Prof. George
+W. Mackey. He gave a wonderful and justly famous course of lectures at the University
+of Chicago in the summer of 1955, where I visited as a special summer student. From
+the time that I joined the Harvard faculty in 1959, George has given me access to
+his voluminous handwritten notes on mathematical physics, and has, on occasion,
+written me long letters explaining various points. Much of his influence can be felt
+in the first half of this book.
+In 1962, I was invited by Prof. Yuval Ne’eman to give a series of lectures on
+the topology of Lie groups at his seminar, then held at Nahal Soreq. This was
+after the prediction of the existence of the Q~ particle (by Gell-Mann and by Ne’eman
+on the basis of SU(3) symmetry in 1961), but before its momentous discovery at
+Brookhaven National Laboratory in 1964. This series of lectures developed into a
+lifelong collaboration. Much of my own work in physics has been in collaboration
+with Prof. Ne’eman, or an outgrowth of the seminars we have held together over the
+past 32 years.
+Let me now describe the contents. The key idea in Chapter 1 is an action of a
+group on a set, with the concomitant notions of fixed point sets and stabilizer
+subgroups. We use these notions to clarify the notion of form and habit in a crystal,
+and to classify the finite subgroups of 0(3). Along the way we show that SI(2,C) is
+the double cover of the connected component of the Lorentz group, and hence that
+SU(2) is a double cover of the three-dimensional rotation group, facts that are central
+to the understanding of the concept of spin. We conclude with a discussion of
+icosahedral symmetry in conjunction with the newly discovered carbon molecules,
+the buckyballs.
+Chapter 2 presents the basic facts in the representation theory of finite groups.
+The central unifying theme is that of character formulas as fixed point formulas,
+both in this chapter and the next. Of course, we present these formulas in the purely
+finite context. But they represent the finite prototypes of the more powerful
+fixed point formulas in modern analysis, such as the Atiyah—Bott theorem. A partial

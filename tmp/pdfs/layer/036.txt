@@ -1,0 +1,31 @@
+22 Basic definitions and examples
+(a) (b) (c)
+Fig. 1.9
+That is, Rn = Bn with B = Rj, Rj. But this means that R = CB, where C is in SO(3)g,, 80
+C=BDB™, where D is in SO(3),. Thus, D is a rotation about the z axis, ie. D = Ry
+for some angle w. Thus,
+R=BDB™'B
+= BD = R3RYR;,
+proving Euler’s theorem.
+We have shown that the mapping ¢ from SU(2) to SO(3) is surjective and in fact two-
+to-one. From this fact, we shall deduce an interesting topological property of the
+rotation group SO(3). Recall that every element of SU(2) can be written as
+ab 2 2
+5 a) where |a|*+|b|?=1.
+Let us write a= y, —iy, and b= y; —iy,. Then the parameters y,,y2,)3,¥4 describe
+the points of SU(2) and are subject to the constraint
+i++ V+ ye= 1.
+In other words, relative to this parametrization, the group SU(2) looks like a three-
+dimensional unit sphere in the four-dimensional y space. The identity element e
+corresponds to the point (1,0,0,0) and —e corresponds to the antipodal point
+(—1,0,0,0). Now the sphere in any positive dimension has the property that any
+closed curve can be shrunk to a point. In more detail: let (t) be a continuous curve with
+¥(0) = (1) =e. By moving » a little we may assume that » does not pass through the
+point (— 1,0,0, 0) for any value of t. We can then continuously deform » to the constant
+map by pushing each point »(t) along the great circle from the ‘south pole’ (— 1,0, 0,0) to
+the ‘north pole’ (1,0,0,0). We say that SU(2) is simply connected.
+Now let us examine the situation for SO(3). Consider a rotation through angle t about
+the z axis in SO(3). As t ranges from zero to 2z, the rotation Rj describes a closed curve
+in SO(3). We will prove that this closed curve cannot be continuously deformed to the
+constant curve in SO(3). We can consider the pre-image of this curve in SU(2). That is,
+we can consider the curve C(t) in SU(2) with the property that C(0)=e, that C is

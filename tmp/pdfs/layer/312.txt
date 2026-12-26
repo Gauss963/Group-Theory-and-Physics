@@ -1,0 +1,38 @@
+298 The irreducible representations of SU(n)
+per centimeter of track by a particle of charge q is proportional to q?. Thus a particle of
+charge 3 should produce a track whose droplet density is $, and a particle of charge $
+should produce a track whose droplet density is $ of the density of a normal particle.
+Despite intensive searches in cloud and bubble chambers, no such tracks were found.
+Similarly, accelerator experiments, which should detect quarks by the radius of their
+circular orbit in a uniform magnetic field, gave negative results. Only one experiment,
+the modern analog of the Millikan oil drop experiment using supercooled mobium
+pellets instead of oil drops, gave any indications of the existence of particles of
+fractional charge. This experiment, performed by Fairbank at Stanford from 1964-77
+has not been reproduced elsewhere, and its status remains unclear.
+From a theoretical point of view the following questions arose: Why are only the ten-
+dimensional
+and the eight-dimensional
+representations observed as baryon multiplets; why are only the eight-dimensional
+representations consisting of quark—anti-quark pairs and the corresponding singlet
+observed for the mesons? Our discussion of the spin of the decouplets and the magnetic
+moments of the baryons showed that quarks enter symmetrically: the correct tensor
+space was the third symmetric power S3(C? @ C’). (Furthermore the magnetic moment
+computation posited no orbital contribution, so the quarks were all in the same
+symmetrical ground state.) But the quarks are spin } particles, so the Pauli exclusion
+principle should apply, forbidding formation of such symmetric states. It was therefore
+suggested (Greenberg, Gell-Mann) that the quarks possess an additional internal
+degree of freedom which is three dimensional. Thus a quark (at rest) lies in a space of the
+form
+VEC’ QW
+where V(=C*) is spanned by u, d, s, where C? = V; gives the spin and the three-
+dimensional space W describes the additional degree of freedom which, unfortunately,
+is called color. Thus, if we call a basis of W ‘red’, ‘blue’ and ‘green’, the u quark can exist
+in a linear combination of these three color states. This introduces an entirely new
+group, the group SU(W) ~ SU(3) which is called SU(3),o1,. Assume that only color
+singlets, i.e. the trivial representation of SU(3), ojo, can arise. If we combine this with the
+Pauli exclusion principle, we see that the baryon states are the totally anti-symmetric
+states given by
+S(V@C7@A(W).
+The meson states would then be given by [V@C?@ W]@[V@C’?@W]*.
+At the time, this appeared as a rather outrageous ad hoc assumption made in order to
+reconcile the Pauli exclusion principle with the quark model. However, it has gained a

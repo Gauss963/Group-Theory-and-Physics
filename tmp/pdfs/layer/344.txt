@@ -1,0 +1,41 @@
+330 Appendix C
+C.1 Partition pairs
+In analyzing the various Radon transforms we will be considering various
+intermediate spaces between F, and F(M,). For this purpose it will be convenient to
+make a change in notation. By a partition, /, of n we mean a sequence of non-negative
+integers, 2,,...,4, which add up to n:/, + ---+4, =n. We drop the requirement that
+A, >), > ++: >4,. We shall sometimes write a partition A as before as a Young diagram
+consisting of rows of boxes. Thus the Young diagram corresponding to the partition
+(2,5,3) of 10 would be written as
+OL
+DOOCo.
+7
+A Young tableau corresponding to a given diagram consists of placing the numbers
+from | to n in the corresponding positions. Thus
+52
+39164
+107
+is a Young tableau corresponding to the above diagram. If t is a Young tableau, the
+corresponding tabloid {t} is the partition of 1,...,n into subsets given by the entries
+of the rows of t. The space of all tabloids for a given diagram 4 will be denoted by
+M,, All of this is as in Chapter 2 except that we have dropped the non-increasing
+requirement on /. In order to avoid having to draw large parentheses we shall also
+denote the tabloid corresponding to a given tableau by underlining the rows in the
+tableau. Thus
+S jus jn
+Mo he
+in
+a
+1
+denotes the partition of 1,...,10 into three subsets {5,2} {3,9, 1,6,4} and {10,7}. We
+shall use this same symbol to denote the associated delta function in ¥(M,). Let
+and v be partitions which agree at all positions except the ith and (i + 1)st and suppose
+that v;>m; so that v;,;<f;4,- Let xeM, so that x is a partition of {1,...,} into
+subsets x, U---Ux, of sizes ft;,...,), and let yeM,,. In particular, x;,, is a subset
+of size yi; , and y;,, is a subset of size v;, ;. We will now define the ‘incidence relation’
+ie. the subset Z,,,< M, x M, by
+(x,y)eZ,, ifand only if x;=y; for j#i or i+] and y,.y oxy.
+We let R,,,: F(M,) > F(M,) denote the corresponding Radon transform. These will
+be the Radon transforms which we shall be using. In order to analyze the structure
+of these Radon transforms it is convenient to introduce the notion of a partition
+pair. By this we mean a pair (7’, A), where / is a partition of n (with 7, #0) and 7’ is

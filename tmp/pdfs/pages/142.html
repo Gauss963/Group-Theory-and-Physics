@@ -1,0 +1,62 @@
+<div data-bbox="31 8 80 26" data-label="Page-Header">128</div>
+<div data-bbox="257 8 747 27" data-label="Page-Header"><i>Molecular vibrations and vector bundles</i></div>
+<div data-bbox="27 43 972 126" data-label="Text">
+<p>representation, <math>\mathbf{1}_+</math>, and the 'sign' representation, <math>\mathbf{1}_-</math>, which assigns the value <math>-1</math> to <math>r_x</math>. Thus the three-dimensional representation <math>\mathbf{3}^- \downarrow</math> of <math>H</math> must decompose into a sum of these one-dimensional representations. To see what this decomposition is, choose coordinates so that <math>r_x</math> is reflection in the <math>y, z</math> plane. Then the matrix representing <math>r_x</math> is</p>
+</div>
+<div data-bbox="401 135 579 197" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix},</math>
+</div>
+<div data-bbox="25 210 613 229" data-label="Text">
+<p>which shows that we have the block decomposition</p>
+</div>
+<div data-bbox="379 238 968 259" data-label="Equation-Block">
+<math display="block">\mathbf{3}^- \downarrow = \mathbf{1}_- \oplus \mathbf{1}_+ \oplus \mathbf{1}_+. \quad (6.8)</math>
+</div>
+<div data-bbox="25 270 968 373" data-label="Text">
+<p>But now Frobenius reciprocity says that <math>\mathbf{3}^-</math> occurs once in the representation induced from <math>\mathbf{1}_-</math> and twice in the representation induced from <math>\mathbf{1}_+</math>. Hence it follows from (6.8) that <math>\dim \text{Hom}(\mathbf{3}^-, \Gamma(E)) = 5</math>. Subtracting one copy of <math>\mathbf{3}^-</math> corresponding to overall translations shows that there are exactly four vibrational lines in the infra-red. This proves statement (2) above.</p>
+</div>
+<div data-bbox="25 374 968 436" data-label="Text">
+<p>We can use Frobenius reciprocity together with Table 16 to compute the multiplicities of all the irreducibles in the induced representations. Indeed, the reflection, <math>r_x</math>, is the product of the inversion <math>-Id</math> with a rotation <math>\rho_x</math> through <math>180^\circ</math> lying in <math>I</math>:</p>
+</div>
+<div data-bbox="434 449 556 466" data-label="Equation-Block">
+<math display="block">r_x = -\rho_x.</math>
+</div>
+<div data-bbox="25 476 968 518" data-label="Text">
+<p>Let <math>K = \{e, \rho_x\}</math> be the corresponding two element subgroup of <math>I</math>, and <math>\mathbf{1}_{K\pm}</math> its one-dimensional representations. Then for any <math>+</math> representation of <math>I_h</math> we have</p>
+</div>
+<div data-bbox="242 526 750 548" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_H(\mathbf{1}_\pm, \mathbf{k}^+ \downarrow) = \dim \text{Hom}_K(\mathbf{1}_{K\pm}, \mathbf{k}^+ \downarrow),</math>
+</div>
+<div data-bbox="25 558 673 578" data-label="Text">
+<p>whereas for the <math>-</math> representations the signs are reversed:</p>
+</div>
+<div data-bbox="251 588 742 609" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_H(\mathbf{1}_\pm, \mathbf{k}^- \downarrow) = \dim \text{Hom}_K(\mathbf{1}_{K\mp}, \mathbf{k} \downarrow).</math>
+</div>
+<div data-bbox="25 618 213 638" data-label="Text">
+<p>So, for example,</p>
+</div>
+<div data-bbox="41 652 948 675" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_{I_h}(\mathbf{5}^+, \mathbf{1}_+ \uparrow) = \dim \text{Hom}_H(\mathbf{1}_+, \mathbf{5}^+ \downarrow) = \dim \text{Hom}_K(\mathbf{1}_{K+}, \mathbf{k}^+ \downarrow) = \frac{1}{2}(5+1) = 3.</math>
+</div>
+<div data-bbox="52 685 683 704" data-label="Text">
+<p>Proceeding in this way we compute the decompositions</p>
+</div>
+<div data-bbox="41 722 968 743" data-label="Equation-Block">
+<math display="block">\mathbf{1}_+ \uparrow = \mathbf{1}^+ \oplus 2 \times \mathbf{3}^- \oplus \mathbf{3}^+ \oplus 2 \times \mathbf{3}'^- \oplus \mathbf{3}'^+ \oplus 2 \times \mathbf{4}^+ \oplus 2 \times \mathbf{4}^- \oplus 3 \times \mathbf{5}^+ \oplus 2 \times \mathbf{5}^- \quad (6.9)</math>
+</div>
+<div data-bbox="25 755 76 772" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="31 788 968 809" data-label="Equation-Block">
+<math display="block">\mathbf{1}_- \uparrow = \mathbf{1}^- \oplus 2 \times \mathbf{3}^+ \oplus \mathbf{3}^- \oplus 2 \times \mathbf{3}'^+ \oplus \mathbf{3}'^- \oplus 2 \times \mathbf{4}^+ \oplus 2 \times \mathbf{4}^- \oplus 3 \times \mathbf{5}^- \oplus 2 \times \mathbf{5}^+. \quad (6.10)</math>
+</div>
+<div data-bbox="25 819 968 880" data-label="Text">
+<p>We can use (6.9) and (6.10) to determine the number of lines in the Raman spectrum. In the Raman experiment the operator, <math>A</math>, transforms like an element of <math>S^2(\mathbb{R}^3)^+</math>. Using the characters of <math>I</math>, a direct computation shows that</p>
+</div>
+<div data-bbox="395 896 593 915" data-label="Equation-Block">
+<math display="block">\mathbf{3} \otimes \mathbf{3} = \mathbf{3} \oplus \mathbf{1} \oplus \mathbf{5}.</math>
+</div>
+<div data-bbox="25 933 966 953" data-label="Text">
+<p>The first summand on the left is just the space of anti-symmetric tensors. So we see</p>
+</div>

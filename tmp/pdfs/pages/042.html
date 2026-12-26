@@ -1,0 +1,65 @@
+<div data-bbox="31 13 66 32" data-label="Page-Header">28</div>
+<div data-bbox="314 13 687 34" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="31 51 240 69" data-label="Text">
+<p>since <math>aa^t = I</math>. Also,</p>
+</div>
+<div data-bbox="295 71 700 90" data-label="Equation-Block">
+<math display="block">\det(I - a^t) = \det(I - a)^t = \det(I - a).</math>
+</div>
+<div data-bbox="31 103 523 122" data-label="Text">
+<p>Furthermore, <math>\det a = 1</math> by hypothesis. Thus,</p>
+</div>
+<div data-bbox="254 135 741 153" data-label="Equation-Block">
+<math display="block">\det(a - I) = \det(I - a) = \det(-I) \det(a - I).</math>
+</div>
+<div data-bbox="31 165 973 246" data-label="Text">
+<p>But <math>\det(-I) = -1</math>, so <math>\det(a - I) = -\det(a - I)</math> or <math>\det(a - I) = 0</math>. In <math>n</math> dimensions we have <math>\det(-I) = (-1)^n</math> so the above proof works whenever <math>n</math> is odd: any <math>a</math> in <math>SO(n)</math> with <math>n</math> odd leaves invariant at least one non-zero vector. (Rotations in the plane show that this is not true when <math>n</math> is even.)</p>
+</div>
+<div data-bbox="31 248 973 310" data-label="Text">
+<p>Now let <math>G</math> be a finite subgroup of <math>SO(3)</math>. Each <math>a \neq e</math> in <math>G</math> leaves precisely one line of vectors pointwise fixed, and hence has precisely two fixed points on the unit sphere, <math>M</math>. Thus, the formula <math>\#Y = \sum_{a \neq e} \#FP(a)</math> simplifies to <math>\#Y = 2(\#G - 1)</math>.</p>
+</div>
+<div data-bbox="58 310 102 327" data-label="Text">
+<p>Let</p>
+</div>
+<div data-bbox="352 340 437 357" data-label="Equation-Block">
+<math display="block">n = \#G</math>
+</div>
+<div data-bbox="354 371 618 390" data-label="Equation-Block">
+<math display="block">r = \#(\text{orbits of } G \text{ on } P)</math>
+</div>
+<div data-bbox="347 401 675 421" data-label="Equation-Block">
+<math display="block">n_i = \#G_m, \text{ where } m \in \text{ith orbit.}</math>
+</div>
+<div data-bbox="31 424 96 441" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="368 456 626 494" data-label="Equation-Block">
+<math display="block">2(n - 1) = \sum_{i=1}^r \frac{n}{n_i} (n_i - 1)</math>
+</div>
+<div data-bbox="28 508 223 526" data-label="Text">
+<p>or, dividing by <math>n</math>,</p>
+</div>
+<div data-bbox="398 539 588 578" data-label="Equation-Block">
+<math display="block">2 - \frac{2}{n} = r - \sum_{i=1}^r \frac{1}{n_i}.</math>
+</div>
+<div data-bbox="28 592 850 611" data-label="Text">
+<p>We shall see that this equation imposes severe restrictions on <math>r</math>, <math>n</math> and <math>n_i</math>.</p>
+</div>
+<div data-bbox="28 612 973 716" data-label="Text">
+<p>Since <math>P</math> consists of points which are held fixed by at least one element of <math>G</math> apart from the identity, we can be sure that <math>G_m \neq \{e\}</math> for <math>m \in P</math>; hence <math>\#G_m \geq 2</math>. Thus all the <math>n_i</math> are <math>\geq 2</math>, and the right-hand side of the above expression is not less than <math>r - (r/2)</math>. It follows that <math>r/2 &lt; 2</math>, and so <math>r &lt; 4</math>. There are at most three orbits. But <math>r = 1</math> is also excluded since <math>n_i \leq n</math> and thus</p>
+</div>
+<div data-bbox="411 728 578 767" data-label="Equation-Block">
+<math display="block">2 - \frac{2}{n} = 1 - \frac{1}{n_1}</math>
+</div>
+<div data-bbox="28 780 827 800" data-label="Text">
+<p>is impossible; thus <math>r = 2</math> or <math>r = 3</math>. We consider the two cases separately.</p>
+</div>
+<div data-bbox="54 802 337 820" data-label="Text">
+<p>Suppose that <math>r = 2</math>. Then</p>
+</div>
+<div data-bbox="421 826 564 866" data-label="Equation-Block">
+<math display="block">\frac{2}{n} = \frac{1}{n_1} + \frac{1}{n_2}.</math>
+</div>
+<div data-bbox="28 878 973 960" data-label="Text">
+<p>Since <math>n_i \leq n</math>, this can only happen if <math>n = n_1 = n_2</math>. This implies that <math>G_m = G</math> for each pole. Thus all rotations are about a fixed axis. The group <math>G</math> thus consists of all rotations through angles <math>2\pi/n</math> about fixed axis. As an abstract group, it is the cyclic group of order <math>n</math>. There are two systems of notation in use to describe the various finite subgroups of</p>
+</div>

@@ -1,0 +1,41 @@
+178 Compact groups and Lie groups
+this definition is unambiguous. In case V is an infinite topological vector space, the
+topology on Hom (V, V) must be specified. The weakest notion of continuity we would
+want to consider is the following:
+for each xe V and each continuous linear function / on V, the function
+f5(a) = <p(a)*x, 1) (2.1)
+is continuous.
+The cases of most interest to us will be where V is a Hilbert space and p a unitary
+representation. In that case, standard theorems in Hilbert space theory guarantee that
+the various definitions of continuity coincide. We will not press this point here.
+If F(G) denotes the space of continuous functions on G, we have, as before, the
+regular representation, r, of G on F(G):
+(r(b) f(a) = f(b *a).
+The above definition of (weak) continuity implies that any /eV* defines a G morphism
+o:V>F(G)
+2.2)
+$10) = Sis 2)
+as in the case of finite groups.
+We say that V is topologically irreducible if the only closed invariant subspaces of V
+are V itself and {0}. Thus, if V is finite dimensional, it is topologically irreducible if and
+only if it is irreducible in the old fashioned sense.
+Now ker ¢, is clearly a closed invariant subspace of V. So if V is topologically
+irreducible, then $, must be injective. Thus $,(V) < A(G) is equivalent to V.
+If V is finite dimensional and irreducible, then G x G acts irreducibly on V@ V*.(We
+proved this theorem using characters in Chapter 2. See Appendix E for a more general
+proof.) Herice
+$¢:V@V*>F(G)
+bx@i= ft
+is injective. Thus each finite-dimensional irreducible representation of G occurs as a
+subrepresentation of the regular representation of G on A(G), with a multiplicity at
+least equal to its dimension.
+Suppose we pick some function fed, (V). Then r(a)fed(V) and the linear
+combinations of all the r(a)f span an invariant subspace of ¢,(V). If V is finite
+dimensional, then this is some finite-dimensional subspace of $,(V). If V is irreducible
+(and f 40), then this will be all of $,(V).
+If we pick some f €F (G), there is no reason to expect that set of all r(a)f should lie in
+a finite-dimensional space. If they do, then f is called a representative function.
+So far we have managed without the technique of averaging over the group. If we
+want to apply this technique, we must assume that the total volume of this group, ie.
+if
+(23)

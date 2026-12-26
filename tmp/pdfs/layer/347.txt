@@ -1,0 +1,38 @@
+Integral geometry and symmetric group 333
+these tabloids comes from leaving the first 4, elements on the cth row. Let z denote
+the v tableau obtained by moving the last ,—, numbers up to the (c — 1)st row,
+so that z is the above described tabloid. None of the permutations in C?’” affect any
+of the numbers we have moved so that
+E@=et"
+For each of the other s that arise in the sum for Rt we have moved at least one
+number x lying among the first ;. Let y be the number immediately above x in t.
+Then the transposition (xy) lies in C/" and (xy)s=s since x and y lie in the same
+row of s. But (1 —(xy)) is a factor of E, and hence
+E,s=0.
+Thus, since R commutes with the action of S,, RE,t = E,Rt = E,(z) so
+Rel = el’,
+As t ranges over all tableaux of yu, the tableau z ranges over all v tableaux, proving that
+RF y= F, =F yy
+r(u’su)
+Now a(u', 4) has one more node enclosed on the cth row. Hence if t’ is any tableau
+and E%“’") = E’ is the corresponding group algebra element, we have E’s = 0 for alls
+occurring in the expression for Rt for any t since we must have moved at least one
+element x up to the (c — 1)st row where x was enclosed in t’. This shows that
+RF.
+atu’)
+0.
+We shall, in fact, prove that the sequence
+0-F Fy Fry 9 (C.1)
+is exact. We shall do so by constructing a basis for each of these spaces and counting
+dimensions. In fact, we shall construct the basis of F,,., and prove that (C.1) is exact
+at the same time, by an induction procedure starting from the fact that Fo,, = 4(M,)
+and that the e?“ = {t} form a basis of (M,,) provided that we have chosen one
+tableau t for each tabloid {t}. So we must devise a convenient procedure (for our
+proof) for selecting one tableau for each tabloid. For this purpose it will be convenient
+to have a slightly different description of the tabloids. Recall that a tabloid is a
+partition of the set {1,...,n} into subsets of size 1y,...,,. Thus a tabloid can be
+thought of as a function from 1,...,n to the labels of the subsets telling to which subset
+a particular number corresponds. Thus the function
+g1)=2, g(2)=1, gB)=1, gA)=2
+tr a}
+is the same as the tabloid

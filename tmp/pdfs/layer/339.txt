@@ -1,0 +1,37 @@
+Tensor product 325
+For fixed v’ and w’,f is bilinear in v and w, hence defines a linear function |... on
+V @ W satisfing
+Leer wy(0@ W) = (0, V0, Www
+For fixed v and w, this expression is (anti) bilinear in v’ and w’. Since every c€eV @ Wisa
+finite sum of elements of the form v@ w, we conclude that
+Loe wel)
+is (anti) bilinear in v' and w’, for any fixed « in V@ W. Thus there is an (anti) linear
+function [7 on V@ W such that
+Plo! @W) = byl).
+Then
+PB)
+is linear in and (anti) linear in f. It is easy to check that
+( Bvew = M(B)
+defines a scalar product on V@ W. To summarize:
+there is a unique scalar product (,),,y defined on V @ W which has
+the property that
+(LOW, V' @w)yaw =(% VW, Ww.
+Here is one further identification involving tensor products which is very useful. Let
+V and W be vector spaces. For each veV and ye W*, consider the rank 1 linear
+transformation T4:W — V defined by
+Ty) = (Hw) 0.
+Here <1, w> denotes the value of the linear function weW* on the vector we W. The
+map T¥ clearly depends linearly on v for fixed py and linearly on p for fixed v. Thus we
+have a unique linear map
+i:V @W*—Hom(W, V)
+determined by
+i(v® pw =< uw.
+It is easy to check that the map i is an injection. It maps V @ W* onto the subspace of
+Hom(W, V) consisting ot those linear transformations of finite rank. If W of V is finite
+dimensional, this is all of Hom(W, V). If V and W are both infinite dimensional, this is a
+proper subspace.
+There are a number of extensions and modifications of the notion of tensor product
+which we now briefly describe. Suppose that instead of just two vector spaces V and W
+we had k vector spaces V;,..., V,. We can then define a k-linear (or multilinear) map
+S:V, x +++ x VU to be a map which is linear in any one of the variables when all the
+others are held fixed. Then there is a ‘universal’ space V, ® --- @ V, and multilinear map

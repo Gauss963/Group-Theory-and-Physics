@@ -1,0 +1,40 @@
+270 The irreducible representations of SU(n)
+from m by increasing the ith entry by one and decreasing the jth entry by one. Thus
+m’>m.
+In particular, if we choose v to be a weight vector whose weight is highest among all
+weights of the representation, we must have
+P(E,jv=0 for alli<j
+or
+p(C)v=0 for all Cen,.
+This implies that p(exp C)v = », i.e. that v is a maximal weight vector in the sense of
+the preceding paragraph.
+Finally, we come to the punch line: if m is the highest weight, then
+m,>m,>--->my-1 >m. (8.6)
+Indeed, given any weight m we can apply a permutation ¢ to its entries so that the
+new weight om has the same entries as m, but in decreasing order. But then om>m
+by the lexicographical ordering. Thus if m is the highest weight, its entries must be
+in decreasing order.
+Now we are done! We know that any irreducible representation of G = Sl(d, C) has
+a unique highest weight vector and is determined up to equivalence by the
+corresponding highest weight. We have just shown that these highest weights must all
+satisfy (8.2). But a set of integers satisfying (8.2) (with m, = 0) is just a Young diagram
+with d—1 rows, and the maximal weight of the corresponding representation is given
+by m. Thus the representation of Si(d, C) constructed from the Young diagrams give all
+the irreducible finite-dimensional representations.
+In particular, we obtain all the irreducible representations of SU(d). Now we claim
+that two distinct Young diagrams with at most d — 1 rows give rise to two inequivalent
+representations of SU(d). In fact, if two representations of SU(d) are equivalent, then so
+are the corresponding representations of the Lie algebra su(d). But any representation
+of su(d) extends to a representation of its complexification, su(d)® C which is sl(d, C).
+Equivalent representations of su(d) give equivalent representations of sl(d,C). The
+representations of si(d,C) that we would get would be the ones given by the Young
+diagrams. But we know that two distinct Young diagrams with at most d — 1 rows have
+different highest weight vectors and so are inequivalent.
+For SU(2) we have only the representations 0, 00, 0010, etc. We know that these
+correspond to the symmetric power S*(C7). This gives still another proof of the
+classification of the irreducible representations for SU(2).
+Let us graph some of the weight diagrams for the low-dimensional representations of
+SU(3). We first must choose a basis for subalgebra h. Let
+4 00
+I;=|0 -4 0
+0 00

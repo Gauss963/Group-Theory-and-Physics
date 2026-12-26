@@ -1,0 +1,31 @@
+<div data-bbox="28 14 64 32" data-label="Page-Header">22</div>
+<div data-bbox="313 16 686 37" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="37 57 969 272" data-label="Image"><img/></div>
+<div data-bbox="447 285 526 303" data-label="Caption">Fig. 1.9</div>
+<div data-bbox="26 320 970 385" data-label="Text">
+<p>That is, <math>R_n = B_n</math> with <math>B = R_\phi^z R_\theta^y</math>. But this means that <math>R = CB</math>, where <math>C</math> is in <math>SO(3)_{B_n}</math>, so <math>C = BDB^{-1}</math>, where <math>D</math> is in <math>SO(3)_n</math>. Thus, <math>D</math> is a rotation about the <math>z</math> axis, i.e. <math>D = R_\psi^z</math> for some angle <math>\psi</math>. Thus,</p>
+</div>
+<div data-bbox="341 392 551 440" data-label="Equation-Block">
+<math display="block">\begin{aligned} R &amp;= BDB^{-1}B \\ &amp;= BD = R_\phi^z R_\theta^y R_\psi^z \end{aligned}</math>
+</div>
+<div data-bbox="33 447 314 466" data-label="Text">
+<p>proving Euler's theorem.</p>
+</div>
+<div data-bbox="26 468 970 529" data-label="Text">
+<p>We have shown that the mapping <math>\phi</math> from <math>SU(2)</math> to <math>SO(3)</math> is surjective and in fact two-to-one. From this fact, we shall deduce an interesting topological property of the rotation group <math>SO(3)</math>. Recall that every element of <math>SU(2)</math> can be written as</p>
+</div>
+<div data-bbox="293 537 700 581" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} a &amp; b \\ -\bar{b} &amp; \bar{a} \end{pmatrix}, \quad \text{where } |a|^2 + |b|^2 = 1.</math>
+</div>
+<div data-bbox="26 594 970 634" data-label="Text">
+<p>Let us write <math>a = y_1 - iy_2</math> and <math>b = y_3 - iy_4</math>. Then the parameters <math>y_1, y_2, y_3, y_4</math> describe the points of <math>SU(2)</math> and are subject to the constraint</p>
+</div>
+<div data-bbox="373 645 614 666" data-label="Equation-Block">
+<math display="block">y_1^2 + y_2^2 + y_3^2 + y_4^2 = 1.</math>
+</div>
+<div data-bbox="26 677 972 862" data-label="Text">
+<p>In other words, relative to this parametrization, the group <math>SU(2)</math> looks like a three-dimensional unit sphere in the four-dimensional <math>y</math> space. The identity element <math>e</math> corresponds to the point <math>(1, 0, 0, 0)</math> and <math>-e</math> corresponds to the antipodal point <math>(-1, 0, 0, 0)</math>. Now the sphere in any positive dimension has the property that any closed curve can be shrunk to a point. In more detail: let <math>\gamma(t)</math> be a continuous curve with <math>\gamma(0) = \gamma(1) = e</math>. By moving <math>\gamma</math> a little we may assume that <math>\gamma</math> does not pass through the point <math>(-1, 0, 0, 0)</math> for any value of <math>t</math>. We can then continuously deform <math>\gamma</math> to the constant map by pushing each point <math>\gamma(t)</math> along the great circle from the 'south pole' <math>(-1, 0, 0, 0)</math> to the 'north pole' <math>(1, 0, 0, 0)</math>. We say that <math>SU(2)</math> is <i>simply connected</i>.</p>
+</div>
+<div data-bbox="26 862 972 964" data-label="Text">
+<p>Now let us examine the situation for <math>SO(3)</math>. Consider a rotation through angle <math>t</math> about the <math>z</math> axis in <math>SO(3)</math>. As <math>t</math> ranges from zero to <math>2\pi</math>, the rotation <math>R_t^z</math> describes a closed curve in <math>SO(3)</math>. We will prove that this closed curve cannot be continuously deformed to the constant curve in <math>SO(3)</math>. We can consider the pre-image of this curve in <math>SU(2)</math>. That is, we can consider the curve <math>C(t)</math> in <math>SU(2)</math> with the property that <math>C(0) = e</math>, that <math>C</math> is</p>
+</div>

@@ -1,0 +1,33 @@
+<div data-bbox="33 17 73 36" data-label="Page-Header">2.1</div>
+<div data-bbox="287 17 714 38" data-label="Page-Header">Definitions, examples, irreducibility</div>
+<div data-bbox="940 17 973 35" data-label="Page-Header">51</div>
+<div data-bbox="33 55 390 74" data-label="Text">
+<p>Thus there are two possibilities:</p>
+</div>
+<div data-bbox="240 85 753 126" data-label="Equation-Block">
+<math display="block">\kappa \equiv 1 \quad \text{or} \quad \kappa(a) = \text{sgn}(a) \stackrel{+1 \text{ for rotations}}{=} -1 \text{ for reflections.}</math>
+</div>
+<div data-bbox="33 139 972 180" data-label="Text">
+<p>(We shall see later that <math>\kappa \equiv 1</math> and <math>\kappa(a) = \text{sgn}(a)</math> are the only one-dimensional representations of <math>S_n</math> for any <math>n</math>.)</p>
+</div>
+<div data-bbox="33 181 973 531" data-label="Text">
+<p>The group <math>S_3</math> also has a natural two-dimensional representation. If we think of <math>S_3</math> as symmetries of the triangle, this determines an action of <math>S_3</math> on the plane <math>\mathbb{R}^2</math>, i.e. a homomorphism of <math>S_3</math> into <math>GL(2, \mathbb{R})</math>. We can think of <math>GL(2, \mathbb{R})</math> as a subgroup of <math>GL(2, \mathbb{C})</math> so the action of <math>S_3</math> as symmetries of the triangle gives rise to a two-dimensional representation of <math>S_3</math>. (More generally, the same argument shows that any representation of any group on a real vector space gives rise to a representation of a complex vector space: in terms of a basis, just think of the real matrices <math>(r_{ij}(a))</math> as being complex matrices.) The two-dimensional representation of <math>S_3</math> that we have just constructed is irreducible. Indeed, let <math>a</math> be rotation through <math>120^\circ</math>. As a complex matrix <math>r(a)</math> has two distinct eigenvalues, <math>\omega = \exp(2\pi i/3)</math> and <math>\bar{\omega} = \exp(-2\pi i/3)</math> with corresponding eigenvectors <math>\mathbf{v}</math> and <math>\bar{\mathbf{v}}</math>. Since <math>\omega</math> and <math>\bar{\omega}</math> are distinct, the only lines in <math>\mathbb{C}^2</math> which are left invariant by <math>r(a)</math> are the lines through <math>\mathbf{v}</math> and through <math>\bar{\mathbf{v}}</math>. Any non-trivial invariant subspace of <math>\mathbb{C}^2</math> would have to be one dimensional and hence coincide with one of these lines. If <math>b</math> is a reflection, then <math>bab^{-1} = a^{-1}</math>, and hence <math>r(a)r(b^{-1})\mathbf{v} = r(b^{-1})r(a^{-1})\mathbf{v} = r(b^{-1})(\bar{\omega}\mathbf{v}) = \bar{\omega}r(b^{-1})\mathbf{v}</math>. In other words, <math>r(b)</math> or <math>r(b^{-1})</math> interchanges the lines through <math>\mathbf{v}</math> and through <math>\bar{\mathbf{v}}</math>. Hence, neither of these lines can be invariant under <math>S_3</math>.</p>
+</div>
+<div data-bbox="61 531 647 551" data-label="Text">
+<p>As we shall prove later, it follows from the equation</p>
+</div>
+<div data-bbox="381 561 622 581" data-label="Equation-Block">
+<math display="block">1^2 + 1^2 + 2^2 = 6 = \#S_3</math>
+</div>
+<div data-bbox="329 586 569 619" data-label="Text">
+<p>(the sum of the squares of the dimensions)</p>
+</div>
+<div data-bbox="33 630 972 671" data-label="Text">
+<p>that the three representations, the two one-dimensional ones and the two-dimensional one, are, up to equivalence, the only irreducible representations of <math>S_3</math>.</p>
+</div>
+<div data-bbox="33 673 972 816" data-label="Text">
+<p>In the preceding chapter we described two inequivalent real representations of <math>S_4</math>, both three dimensional – the representation <math>r_T</math> of <math>S_4</math> as all symmetries of the tetrahedron, and the representation <math>r_O</math> of <math>S_4</math> as all rotational symmetries of the cube. Each of these gives rise to a complex three-dimensional representation, and the proof given in Chapter 1 still works to prove that these two representations are not equivalent over the complex numbers. It is not hard to show directly, and will follow from machinery to be developed later, that these representations are both irreducible.</p>
+</div>
+<div data-bbox="33 815 972 960" data-label="Text">
+<p>To discover a two-dimensional representation of <math>S_4</math>, we note that there is a homomorphism from <math>S_4</math> to <math>S_3</math>. One way of defining it is as follows: think of <math>S_4</math> as the rotational symmetries of the cube. There are three lines which pass through the centers of opposite faces; if the cube is the one with the vertices <math>(\pm 1, \pm 1, \pm 1)</math>, then these lines are the coordinate axes. Any symmetry of the cube must permute these three lines. This gives a homomorphism <math>\phi</math> from <math>S_4</math> to <math>S_3</math>. We have already constructed a two-dimensional representation, <math>r</math>, of <math>S_3</math>. Then <math>r \circ \phi</math>, sending each <math>a</math> in <math>S_4</math> to <math>r(\phi(a))</math>, is an</p>
+</div>

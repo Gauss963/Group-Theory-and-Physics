@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth]
+\coordinate (A) at (0,2.12);
+\coordinate (B) at (-1.14,-2.02);
+\coordinate (C) at (-1.82,-.04);
+\coordinate (D) at (1.52,-.82);
+\coordinate (M) at ($(C)!.5!(D)$);
+\draw[profile] (A)--(C)--(B)--(D)--cycle;
+\path[fill=FieldTeal!16] (A)--(B)--(M)--cycle;
+\path[pattern=north east lines,pattern color=FieldTeal] (A)--(B)--(M)--cycle;
+\draw[FieldTeal,semithick] (A)--(M)--(B);
+\draw[profile] (A)--(B) (C)--(D);
+\foreach \v in {A,B,C,D}\fill[BodyBlue] (\v) circle (2.6pt);
+\draw[<-] (-.24,.74)--(1.68,.74) node[right,align=center]{Reflection\\plane};
+\end{tikzpicture}

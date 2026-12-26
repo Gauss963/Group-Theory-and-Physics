@@ -1,0 +1,59 @@
+<div data-bbox="25 11 75 30" data-label="Page-Header">110</div>
+<div data-bbox="252 11 741 31" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 48 973 109" data-label="Text">
+<p>We can thus think of the induced representation either way. The section point of view is geometrical and convenient for certain computations. The function point of view is useful for certain proofs.</p>
+</div>
+<div data-bbox="25 131 410 151" data-label="Section-Header">
+<h3>The Frobenius reciprocity theorem</h3>
+</div>
+<div data-bbox="25 150 496 173" data-label="Text">
+<p>Let <math>u</math> be an element of <math>F</math>. Define <math>c_u \in \hat{\Gamma}</math> by</p>
+</div>
+<div data-bbox="317 187 613 227" data-label="Equation-Block">
+<math display="block">c_u(a) = \begin{cases} 0 &amp; \text{if } a \notin H \\ s(a^{-1})u &amp; \text{if } a \in H \end{cases}</math>
+</div>
+<div data-bbox="25 237 936 259" data-label="Text">
+<p>The map sending <math>u</math> to <math>c_u</math> is a map from <math>F</math> to <math>\hat{\Gamma}</math> and, in fact, <math>c \in \text{Hom}_H(F, \hat{\Gamma})</math> since</p>
+</div>
+<div data-bbox="198 270 786 310" data-label="Equation-Block">
+<math display="block">c_{s(h)u}(a) = \begin{cases} 0 &amp; \text{if } a \notin H \\ s(a^{-1}h)u &amp; \text{if } a \in H \end{cases} = c_u(h^{-1}a) = (\hat{r}(h)c_u)(a).</math>
+</div>
+<div data-bbox="25 321 970 364" data-label="Text">
+<p>Now let <math>(t, W)</math> be any representation of <math>G</math>. Then, by restriction, we can think of <math>W</math> as a representation space of <math>H</math>. Let <math>S: F \rightarrow W</math> be an element of <math>\text{Hom}_H(F, W)</math>. Define</p>
+</div>
+<div data-bbox="435 378 550 400" data-label="Equation-Block">
+<math display="block">T_S: \hat{\Gamma} \rightarrow W</math>
+</div>
+<div data-bbox="25 402 55 422" data-label="Text">
+<p>by</p>
+</div>
+<div data-bbox="287 432 552 473" data-label="Equation-Block">
+<math display="block">T_S \hat{f} = \frac{1}{\#H} \sum_{a \in G} t(a) S \hat{f}(a)</math>
+</div>
+<div data-bbox="25 476 86 494" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="251 500 738 625" data-label="Equation-Block">
+<math display="block">\begin{aligned} t(b) T_S \hat{f} &amp;= \frac{1}{\#H} \sum_{a \in G} t(ba) S \hat{f}(a) \\ &amp;= \frac{1}{\#H} \sum_{c \in G} t(c) S \hat{f}(b^{-1}c) &amp; a = b^{-1}c \\ &amp;= T_S \hat{r}(b) \hat{f} \end{aligned}</math>
+</div>
+<div data-bbox="25 641 54 657" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="391 654 585 676" data-label="Equation-Block">
+<math display="block">T_S \in \text{Hom}_G(\hat{\Gamma}, W).</math>
+</div>
+<div data-bbox="20 689 74 707" data-label="Text">
+<p>Also</p>
+</div>
+<div data-bbox="308 711 678 803" data-label="Equation-Block">
+<math display="block">\begin{aligned} T_S \cdot c_u &amp;= \frac{1}{\#H} \sum_{a \in H} t(a) S s^{-1}(a) u \\ &amp;= \frac{1}{\#H} \sum_{a \in H} S s(a) s^{-1}(a) u = Su. \end{aligned}</math>
+</div>
+<div data-bbox="25 818 691 842" data-label="Text">
+<p>Given <math>S \in \text{Hom}_H(F, W)</math>, we thus get a <math>T_S \in \text{Hom}_G(\hat{\Gamma}, W)</math> with</p>
+</div>
+<div data-bbox="439 860 546 880" data-label="Equation-Block">
+<math display="block">T_S \circ c = S.</math>
+</div>
+<div data-bbox="20 894 966 936" data-label="Text">
+<p>This gives an injection of <math>\text{Hom}_H(F, W)</math> into <math>\text{Hom}_G(\hat{\Gamma}, W)</math> which is an isomorphism, since we already know that the dimensions are the same.</p>
+</div>

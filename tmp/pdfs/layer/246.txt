@@ -1,0 +1,31 @@
+232 Compact groups and Lie groups
+To see what this amounts to, let us pick our usual representative point on Mj
+20
+Po= 00 =e + e3.
+Then (9.27) becomes
+00 2 0\f, 0 a,
+00 0 Offa} fo _la,
+0 0.0 Offa| fof Were SP)=| 4
+0 20 o/\a) \o ay
+or
+a,=0, a;=0. (9.28)
+The isotropy group fixing po is E(2), consisting of all matrices of the form
+e” b
+Let Y < C* denote the set of vectors satisfying (9.28). Thus Y is the two-dimensional
+space of all sections of the form
+e b 0 0
+(S b _|90 e 6 0 0
+0 e#) 10 0 e® 0
+0 0 -b e¥
+so
+‘a; ea,
+e? b 0 0
+(5 2») o} >] o
+CH e Pay
+Thus, on ¥ restriction of t to E(2) decomposes as a direct sum of the two one-
+dimensional representations corresponding to s= +} and s = — 4. So, by the same
+arguments as before, the set of all functions from My to C* which satisfy (9.26) can
+be identified with the space of all sections of
+ES@ Eo,
+and so coincides with the direct sum of the two irreducible representations of the
+Poincaré group corresponding to m=0, s=4 and m=0, s= —4.

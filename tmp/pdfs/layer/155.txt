@@ -1,0 +1,31 @@
+3.8 Semidirect products and their representations 141
+Table 23.
+eo
+py ol 1
+pP2 1 1
+Table 24.
+Ry %
+3 -1 1
+4 -1 -1
+It remains to do the third orbit, which consists of yo. The little group is H, and R, is
+obviously represented by +1 since 79 = 1. For a, we have again
+%L(€; Y)] = Le, p(s)¥0)] = + Le, Po) ].-
+So the other two one-dimensional representations are as in Table 25.
+This is summarized in Table 26, which of course checks with the known character
+table for D4.
+Let M bean orbit of H in N*. Let HoéH be the isotropy group of xe M. Let (p, V) be
+a representation of Ho. For future use, let us write once again the action of various
+elements of G on I'(E), where E is the associated vector bundle: if seI'(E) and neN, then
+(ns)(x) = x(n)s(x). (8.5)
+To evaluate the action of heH on I(E) in a convenient way, we first make some
+preliminary remarks. We know that the most general element of E can be written as
+an equivalence class [(a, v)], where acH and veV, cf. Section 3.3. Let us choose some
+“cross section’
+r:M > H such that r(x)x%o = x.
+We can write any section s of E as
+3) = LW), ¥)I
+where :M > V. Then if aeH, we have
+(as)(x) = as(a~*y)
+= [ar(a~*y), wa-*))1
+= LOG)" tar(a~*y), Wa-*y)]
+= [r(), era)" tar(a~*y)) wa *))].

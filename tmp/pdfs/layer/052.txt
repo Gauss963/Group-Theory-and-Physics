@@ -1,0 +1,33 @@
+1 3 © ®)
+Reflection plane
+Dy
+2 4 ® Cc)
+~~ Cry
+i} |
+i Reflection plane
+(a) (b)
+Cry
+(c) (da)
+Fig. 1.15
+Fig. 1.15(c). The subscript d refers to the ‘diagonal’ reflection planes (broken lines)
+which bisect the angles between the rotation axes (solid lines).
+Since D, contains C, as a normal subgroup of index 2, we can also obtain a six-
+element non-rotation group from it by multiplying the three 180° rotations of D, by —I
+to obtain three reflections in vertical planes. The resulting group, called C;,, is the
+symmetry of Fig. 1.15(d).
+By multiplying the elements of D, and D, by —I, we obtain groups D4, (16 elements)
+and Dg, (24 elements), which are the complete symmetry groups (including reflections) of
+the square and the hexagon, respectively (Fig. 1.16). Using the normal subgroups C,
+and C,, and multiplying all the 180° rotations by —J, we obtain the groups C,, and
+Cg,, which include reflections in vertical planes (broken lines). There is another way of
+converting D, to a non-rotation group. We choose the normal subgroup D,, which is
+not isomorphic to C,. Multiplying the four elements of D, which are not in D, by —I,
+we obtain the eight-element group D,,, which includes two reflections in vertical planes
+at 45° to the coordinate axes and two rotations, through 90° and 270°, which are
+followed by reflections in a horizontal plane. D2, is the symmetry group of Fig. 1.17. In
+a similar manner, starting with D3 as a normal subgroup Dg, we obtain the 12-element
+group D3,, which is the complete symmetry group (including reflections) of the
+equilateral triangle.
+By multiplying each element of the group T by —J, we add 12 more elements to
+complete the group T,,. This may be interpreted as the symmetry group of a cube which
+has ‘right-hand’ objects attached to one tetrahedron of four vertices, ‘left-handed’

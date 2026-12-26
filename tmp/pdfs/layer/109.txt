@@ -1,0 +1,36 @@
+3.1 Small oscillations and group theory 95
+Ws —e—n—e
+m m™ m
+Fig. 3.1
+Fig. 3.1). For simplicity, we assume that the atoms can be displaced only in one
+dimension, so that the vector
+completely describes the deviation of the molecule from equilibrium. Then Newton’s
+law says that
+d?q
+maa = Kd2— 4)
+dq.
+maa = Kas — 42) — Kaa — 43)
+dq.
+m de = —k(q3— 42)
+so that
+dq
+aet Fq=0
+where
+1 -1 0
+k
+F=— 1-1 2 -1
+mo -1 1
+The symmetry of the matrix F indicates that it represents a self-adjoint operator. The
+eigenvalues and eigenvectors of F correspond to the ‘normal modes’ of vibration of the
+system as in Table 18.
+If the ‘molecule’ possesses a symmetry group G, then G acts on the space of
+displacements from equilibrium. (An exact description of this action will be presented
+in the next section.) As the group G acts as symmetries of the forces holding the
+‘molecule’ together, the operator F must commute with the action of G. In the
+preceding example, G includes the interchange of molecules 1 and 3, and the matrix
+001
+0 1 0},
+100
+which interchanges the displacements q, and q3, commutes with the matrix F. We are
+thus in the following situation. We are given a representation r of a group G on a vector
+space V and we are given a self-adjoint operator F on V which commutes with the

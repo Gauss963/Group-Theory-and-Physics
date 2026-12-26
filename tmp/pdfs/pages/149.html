@@ -1,0 +1,63 @@
+<div data-bbox="25 9 67 28" data-label="Page-Header">3.8</div>
+<div data-bbox="221 9 770 31" data-label="Page-Header">Semidirect products and their representations</div>
+<div data-bbox="918 9 970 28" data-label="Page-Header">135</div>
+<div data-bbox="151 65 837 89" data-label="Section-Header">
+<h3>3.8 Semidirect products and their representations</h3>
+</div>
+<div data-bbox="23 108 970 170" data-label="Text">
+<p>Let <math>G</math> be a group and <math>N</math> a subgroup. Recall that <math>N</math> is called a <i>normal</i> subgroup if <math>aNa^{-1} = N</math> for all <math>a \in G</math>. Then we can define the quotient group <math>G/N</math>. We multiply <math>aN</math> and <math>bN</math> by the rule</p>
+</div>
+<div data-bbox="400 183 583 200" data-label="Equation-Block">
+<math display="block">aN \cdot bN = (ab)N.</math>
+</div>
+<div data-bbox="23 213 307 231" data-label="Text">
+<p>This is well defined since</p>
+</div>
+<div data-bbox="388 243 593 288" data-label="Equation-Block">
+<math display="block">\begin{aligned} anbn' &amp;= abb^{-1}nbn' \\ &amp;= (ab)n''n' \end{aligned}</math>
+</div>
+<div data-bbox="23 293 254 312" data-label="Text">
+<p>with <math>n'' = b^{-1}nb \in N</math>.</p>
+</div>
+<div data-bbox="23 313 965 353" data-label="Text">
+<p>For example, consider the group of Euclidean motions in <math>\mathbb{R}^3</math>. It consists of all <math>4 \times 4</math> matrices of the form</p>
+</div>
+<div data-bbox="378 364 600 408" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} A &amp; v \\ 0 &amp; 1 \end{pmatrix} \quad A \in SO(3) \\ \begin{pmatrix} v &amp; 0 \\ 1 &amp; 0 \end{pmatrix} \quad v \in \mathbb{R}^3.</math>
+</div>
+<div data-bbox="23 419 964 460" data-label="Text">
+<p>Such a matrix sends the point <math>x</math> in <math>\mathbb{R}^3</math> into <math>Ax + v</math>. This can be written as a matrix multiplication:</p>
+</div>
+<div data-bbox="342 466 640 510" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} A &amp; v \\ 0 &amp; 1 \end{pmatrix} \begin{pmatrix} x \\ 1 \end{pmatrix} = \begin{pmatrix} Ax + v \\ 1 \end{pmatrix}.</math>
+</div>
+<div data-bbox="23 520 189 539" data-label="Text">
+<p>The inverse of</p>
+</div>
+<div data-bbox="311 539 674 585" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} A &amp; v \\ 0 &amp; 1 \end{pmatrix} \text{ is } \begin{pmatrix} A^{-1} &amp; -A^{-1}v \\ 0 &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="23 595 961 636" data-label="Text">
+<p>as can be checked by matrix multiplication. Let <math>N</math> denote the subgroup consisting of all translations. So <math>N</math> consists of all matrices of the form</p>
+</div>
+<div data-bbox="438 646 537 690" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} I &amp; w \\ 0 &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="23 701 504 722" data-label="Text">
+<p>where <math>I</math> is the <math>(3 \times 3)</math> identity matrix. Then</p>
+</div>
+<div data-bbox="221 733 963 777" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} A &amp; v \\ 0 &amp; 1 \end{pmatrix} \begin{pmatrix} I &amp; w \\ 0 &amp; 1 \end{pmatrix} \begin{pmatrix} A^{-1} &amp; -A^{-1}v \\ 0 &amp; 1 \end{pmatrix} = \begin{pmatrix} I &amp; Aw \\ 0 &amp; 1 \end{pmatrix}. \quad (8.1)</math>
+</div>
+<div data-bbox="23 790 964 832" data-label="Text">
+<p>So <math>N</math> is a normal subgroup. Notice that there are two further special properties that hold for this example:</p>
+</div>
+<div data-bbox="47 834 234 853" data-label="Text">
+<p>(i) <math>N</math> is Abelian.</p>
+</div>
+<div data-bbox="47 852 964 916" data-label="Text">
+<p>(ii) There is a subgroup <math>H</math> (consisting of all <math>\begin{pmatrix} A &amp; 0 \\ 0 &amp; 1 \end{pmatrix}</math>) such that every element of <math>G</math> can be written uniquely as <math>hn</math> with <math>h \in H</math> and <math>n \in N</math>.</p>
+</div>
+<div data-bbox="50 915 965 937" data-label="Text">
+<p>Suppose that <math>G</math> is any group with a normal Abelian subgroup, <math>N</math>, and some other</p>
+</div>

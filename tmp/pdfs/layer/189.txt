@@ -1,0 +1,34 @@
+41 Haar measure 175
+for all beG and i=1,...,n. Then
+Q=0, A+ AM,
+is an invariant n-form, and if it does not vanish, it gives us our invariant integral.
+Let us illustrate the method first for the multiplicative group G = R*. A point of the
+group is given by a positive real number x, and the most general linear differential form
+is given as k(x)dx. Then L,x =b~'x and
+L&t(k(x) dx) = k(b~'x)db~!x = k(b~1x)b71 dx.
+We wish to choose k so that k(b~!x)b~ ! = k(x) and the solution is clear. Take
+k(x) =x71,
+Thus
+@=Q=x7'dx
+is the left invariant form, and the Haar integral is given by
+[ s=| Sf (x)x71 dx.
+G R*
+The method generalizes as follows. Suppose we are given a representation of our
+group on R* or C*. Thus we are given a matrix valued function, A, on the group G. Then
+dA
+is a k x k matrix of differential forms on G: if
+A=(A;) then dA =(dA;,)
+by definition. Also
+A-'dA
+isa k x k matrix of linear differential forms. I claim that each of the entries of A~ ‘dA is
+a left invariant differential form! Indeed,
+Li(A)= BA,
+where B is the (constant) matrix representing b. Then
+Lx dA =d(B"1A)=B-1dA
+since B is a fixed constant matrix and
+LEA~! =(BO1A)"1 = AB
+so
+#(A7!dA)=A7!BB-1dA = A7'dA.
+If Ais acomplex matrix, then each of the real and imaginary parts of the matrix entries
+will be invariant.
+Let us illustrate the method for the group SU(2). We can write each element of SU(2)

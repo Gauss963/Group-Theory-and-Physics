@@ -1,0 +1,41 @@
+118 Molecular vibrations and vector bundles
+we are given a unitary representation of the finite group, G, on the Hilbert space #.
+Let € be any vector in #. Then the set of all linear combinations of the vectors aé, asa
+ranges over G, clearly forms a finite-dimensional subspace of #, which is invariant
+under the action of the group, G. Thus every vector lies in some finite-dimensional
+invariant subspace of #. Of course, each such subspace can be decomposed into an
+orthogonal direct sum of irreducible finite-dimensional subspaces. Let W; and W; be
+irreducible (finite-dimensional) subspaces corresponding to two inequivalent repres-
+entations of G. Let P denote the map from W; to W, given by orthogonal projection in
+H: if FEW, then ¢’ = PEeW, is the unique vector in W; such that
+én) =<Esn> for all neW,,
+It follows that gP = Pg for all géG and hence, from Schur’s lemma, that P = 0. In other
+words, irreducible subspaces corresponding to inequivalent representations are
+orthogonal.
+Let F;, be the subset consisting of those y which belong to some irreducible
+subspace, W,, with representation, r;, inequivalent to the ith irreducible representation,
+r; Then #,=(F;)* is a closed subspace, and every vector €¢.#; belongs to an
+irreducible representation isomorphic to r;. We clearly have
+H=H,@- OH,
+giving a decomposition of #.
+Let L(#) denote the space of linear operators on #. (In order to avoid
+complications about domains, the reader may prefer to replace L(#) by the space of
+bounded linear operators or by some space or operators with a common dense
+domain.) The group G acts on L= L(#) by sending TeL into gTg~'. This gives a
+representation of G on L.
+Let r be some representation of G on some auxiliary vector space, V (usually finite
+dimensional). By a representation operator belonging to r, or, more simply, an r-
+operator, we shall mean some element, R, of Hom, (V, L). Thus R: V > Lisa linear map
+such that
+R(gv)=gR(v)g"! for geG and veV.
+(In the physics literature, a representation operator is frequently called a tensor
+operator.) The value, R(v), of the r-operator at some ve V we shall call a representative
+operator. Thus a representative operator is an actual operator on #, i.e. an element of
+L, whereas the r-operator, R, is not an operator but a map from V to the space of
+operators.
+Let W, and W, be irreducible subspaces of #, and let R:V > L be a representation
+operator. The set of all vectors of the form
+R(v)n, veV, new,
+clearly forms an invariant subspace of # equivalent to the image of V x W, under the
+bilinear map of V x W,> # sending (v,n) to R(v)n. We know that W, will be
+orthogonal to this subspace, unless V @ W, contains a subrepresentation equivalent to

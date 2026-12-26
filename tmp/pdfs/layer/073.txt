@@ -1,0 +1,35 @@
+2.4 Characters and their orthogonality relations 59
+let y; be the character of r', so that
+b=nt the
+Let s be some particular irreducible representation of G and let x be its character. Then
+(G0) = Gat + lod
+The terms on the right are all zero or one, according as r' £r or r'~r. Thus,
+(¢, x) is the number of terms in the decomposition of r which are (4.8)
+isomorphic to s. In particular, this number does not depend on the
+particular choice of decomposition.
+From (4.8) it follows that two representations with the same character are equivalent.
+Indeed, by taking scalar products with the characters of all the irreducible representa-
+tions, we can determine how many times each irreducible occurs in a decomposition
+of the given representation.
+Notice that any character ¢ can be written as
+P= Mf to + Mphps
+where the x; are orthogonal characters and the m; are non-negative integers. It follows
+that
+(6.9) = mj +--+ m5 (4.9)
+and, in particular,
+o is irreducible if and only if (f, ¢) = 1.
+Let @ be the character of a representation of G on a vector space W, and let x be the
+character of an irreducible representation of G on the vector space V. If we decompose
+W=W,®-- OW,
+into irreducibles, we see that
+Hom, (W, V) = Hom, (W;, V)® --- @ Homg(W;, V).
+By Schur’s lemma, each of these spaces is either one dimensional or zero dimensional
+according to whether the representation of G on W, is or is not equivalent to the
+representation of G on V. Combining this with (4.8) we see that
+($,) = dim Hom, (W, V). (4.10)
+Now let r, and r, be representations of G on U and V. We do not assume that r, and r,,
+are irreducible. We wish to compute dim Hom, (U, V).
+Let us first consider a special case. Suppose U = V = W@ W, where W is irreducible.
+We can write any vector in U as (w,,w.), where w, and w, are in W. Thus, for any
+TeHom(V, V) we have
+T(W1,W2) =(TyiWi + Ti 2W2, T21W1 + T22W2)

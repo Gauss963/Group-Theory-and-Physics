@@ -1,0 +1,59 @@
+<div data-bbox="25 12 75 30" data-label="Page-Header">106</div>
+<div data-bbox="253 12 740 31" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 48 673 68" data-label="Text">
+<p>If we change our choice of <math>g</math> by replacing <math>g</math> by <math>gh</math>, we get</p>
+</div>
+<div data-bbox="269 83 717 104" data-label="Equation-Block">
+<math display="block">\phi_{gh}(\mathbf{v}) = [(gh, \mathbf{v})] = [(g, s(h)\mathbf{v})] = \phi_g(s(h)\mathbf{v})</math>
+</div>
+<div data-bbox="23 104 107 120" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="415 126 963 146" data-label="Equation-Block">
+<math display="block">\phi_{gh} = \phi_g \circ s(h). \quad (3.2)</math>
+</div>
+<div data-bbox="23 157 963 199" data-label="Text">
+<p>This equation shows that we may use the map <math>\phi_g</math> to define a vector space structure on <math>E_x</math> which is independent of the particular choice of <math>g</math>. If <math>\mathbf{e}_i = \phi_g(\mathbf{v}_i)</math>, we define</p>
+</div>
+<div data-bbox="376 211 610 229" data-label="Equation-Block">
+<math display="block">\mathbf{e}_1 + \mathbf{e}_2 = \phi_g(\mathbf{v}_1 + \mathbf{v}_2).</math>
+</div>
+<div data-bbox="23 240 963 300" data-label="Text">
+<p>In view of (3.2) and the fact that <math>s(h)</math> acts linearly on <math>V</math>, the value of this sum does not depend on the choice of <math>g</math>, and similarly for the definition of multiplication of a vector by a scalar.</p>
+</div>
+<div data-bbox="23 302 963 342" data-label="Text">
+<p>We have thus made <math>E</math> into a vector bundle over <math>M</math>. We define the action of the group <math>G</math> on this vector bundle by multiplication on the left:</p>
+</div>
+<div data-bbox="382 353 603 372" data-label="Equation-Block">
+<math display="block">a[(g, \mathbf{v})] = [(ag, \mathbf{v})].</math>
+</div>
+<div data-bbox="23 384 967 509" data-label="Text">
+<p>It is obvious that this definition is independent of the choice of representative. It defines a linear map from <math>E_x \rightarrow E_{ax}</math> by the very definition of the linear structure on these fibers. Thus <math>E</math> is a homogeneous vector bundle for <math>G</math>, and we obtain a representation of <math>G</math> on <math>\Gamma(E)</math>. This representation was obtained from the subgroup <math>H</math> and the representation <math>s</math> of <math>H</math>. It is called the representation of <math>G</math> <i>induced</i> from the representation <math>s</math>, and we will denote it by <math>(s \uparrow G)</math>.</p>
+</div>
+<div data-bbox="23 510 967 612" data-label="Text">
+<p>Before proceeding with the general theory of induced representations, let us illustrate the concept with a specific example. Let <math>G = D_k</math> be the dihedral group of order <math>2k</math>, and let <math>H = C_k</math> be our choice of subgroup. Thus <math>C_k</math> is of index two in <math>D_k</math>, so <math>M = G/H = D_k/C_k</math> consists of two points. If we choose some <math>g \notin H</math>, then the two points can be denoted by</p>
+</div>
+<div data-bbox="375 625 621 643" data-label="Equation-Block">
+<math display="block">x = H \quad \text{and} \quad y = gH.</math>
+</div>
+<div data-bbox="28 656 413 675" data-label="Text">
+<p>The action of <math>G</math> on <math>M</math> is given by</p>
+</div>
+<div data-bbox="304 691 697 736" data-label="Equation-Block">
+<math display="block">\begin{aligned} hx &amp;= x &amp; hy &amp;= y &amp; h \in H \\ (gh)x &amp;= y &amp; (gh)y &amp;= x &amp; h \in H, \quad g \notin H. \end{aligned}</math>
+</div>
+<div data-bbox="26 752 967 793" data-label="Text">
+<p>We can write <math>H = \{e, a, a^2, \dots, a^{k-1}\}</math>, where <math>a</math> is the rotation through angle <math>2\pi/k</math>. Let us choose a one-dimensional representation, <math>s</math>, of <math>H</math>, so that</p>
+</div>
+<div data-bbox="452 806 541 823" data-label="Equation-Block">
+<math display="block">s(a) = \varepsilon,</math>
+</div>
+<div data-bbox="26 835 526 855" data-label="Text">
+<p>where <math>\varepsilon</math> is a <math>k</math>th root of unity, <math>\varepsilon^k = 1</math>, and so</p>
+</div>
+<div data-bbox="442 866 551 885" data-label="Equation-Block">
+<math display="block">s(a^j) = \varepsilon^j.</math>
+</div>
+<div data-bbox="26 897 967 960" data-label="Text">
+<p>Thus <math>E</math> consists of two complex lines, one sitting over each point of <math>M</math>, as shown in Fig. 3.9. Choosing a <math>\mathbf{v} \in \mathbb{C}</math> and a <math>g \notin H</math> then picks out a basis, <math>\mathbf{u} = [(e, \mathbf{v})]</math> of <math>E_x</math> and <math>\mathbf{w} = [(g, \mathbf{v})]</math> of <math>E_y</math>. We thus get a basis, <math>f_{\mathbf{u}}, f_{\mathbf{w}}</math> of <math>\Gamma(E)</math>, where</p>
+</div>

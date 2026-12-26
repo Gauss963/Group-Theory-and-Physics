@@ -1,0 +1,51 @@
+<div data-bbox="27 17 68 36" data-label="Page-Header">2.3</div>
+<div data-bbox="406 16 583 35" data-label="Page-Header">Schur's lemma</div>
+<div data-bbox="937 16 972 33" data-label="Page-Header">55</div>
+<div data-bbox="27 53 972 135" data-label="Text">
+<p>and <math>e_3</math>. In fact, with the choice of basis which we made, the two-dimensional representation matrices are exactly the ones which would have been obtained by regarding <math>S_3</math> as the symmetry group of the equilateral triangle and writing down the usual <math>2 \times 2</math> matrices to represent these rotations and reflections of the plane.</p>
+</div>
+<div data-bbox="366 177 618 196" data-label="Section-Header">
+<h3>2.3 Schur's lemma</h3>
+</div>
+<div data-bbox="27 220 972 342" data-label="Text">
+<p>Let <math>V_1</math> and <math>V_2</math> be vector spaces. The space <math>\text{Hom}(V_1, V_2)</math> denotes the (vector) space of all linear maps from <math>V_1</math> to <math>V_2</math>. Suppose that we have a representation <math>r_1</math> of a group <math>G</math> on <math>V_1</math> and another representation, <math>r_2</math>, of <math>G</math> on <math>V_2</math>. We let <math>\text{Hom}_G(V_1, V_2)</math> denote the space of linear <math>G</math> morphisms from <math>V_1</math> to <math>V_2</math>. Thus, <math>\text{Hom}_G(V_1, V_2) \subset \text{Hom}(V_1, V_2)</math> consists of those linear maps <math>T</math> which satisfy <math>r_2(a)T = Tr_1(a)</math> for all <math>a</math> in <math>G</math>. We can now state the main result.</p>
+</div>
+<div data-bbox="29 365 194 383" data-label="Section-Header">
+<h4>Schur's lemma</h4>
+</div>
+<div data-bbox="29 384 972 426" data-label="Text">
+<p>Let <math>r^1</math> and <math>r^2</math> be irreducible representations of the group <math>G</math> on the vector spaces <math>V_1</math> and <math>V_2</math>. Let <math>T</math> be an element of <math>\text{Hom}_G(V_1, V_2)</math>, i.e. <math>T</math> is a linear map from <math>V_1</math> to <math>V_2</math> such that</p>
+</div>
+<div data-bbox="320 436 669 455" data-label="Equation-Block">
+<math display="block">r^2(a)T = Tr^1(a) \quad \text{for all } a \in G.</math>
+</div>
+<div data-bbox="29 470 83 486" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="59 487 382 507" data-label="Text">
+<p>(i) If <math>r^1 \not\sim r^2</math>, then <math>T = 0</math>, and</p>
+</div>
+<div data-bbox="32 508 972 549" data-label="Text">
+<p>(ii) If <math>r^1 = r^2</math> (so that <math>V_1 = V_2</math>), then <math>T</math> is a scalar operator i.e. <math>T = cI</math> for some scalar <math>c</math>, where <math>I</math> is the identity operator.</p>
+</div>
+<div data-bbox="29 569 974 715" data-label="Text">
+<p><i>Proof</i> The subspace, <math>\ker T</math>, of <math>V_1</math> is invariant, and, hence, since <math>V_1</math> is irreducible, the only alternatives are <math>\ker T = V_1</math> or <math>\ker T = \{0\}</math>. In the first case, <math>T = 0</math>, and there is nothing further to prove. If <math>\ker T = \{0\}</math>, then <math>T(V_1)</math> is a non-trivial invariant subspace of <math>V_2</math>, hence coincides with <math>V_2</math>, showing that <math>T</math> is an isomorphism. This establishes (i). If <math>V_1 = V_2</math>, we can apply (i) to the operator <math>T - cI</math>. Since we are over the complex numbers, the operator <math>T</math> has at least one eigenvalue. Taking <math>c</math> to be this eigenvalue, the operator <math>T - cI</math> is singular, and hence must be zero, by (i). This establishes (ii).</p>
+</div>
+<div data-bbox="29 715 972 776" data-label="Text">
+<p>The group <math>G</math> acts on <math>\text{Hom}(V_1, V_2)</math> by sending <math>S \in \text{Hom}(V_1, V_2)</math> into <math>r^2(a)Sr^1(a)^{-1}</math>. It is easy to check that this defines a linear representation of <math>G</math> on <math>\text{Hom}(V_1, V_2)</math> which we shall denote by <math>\text{Hom}(r^1, r^2)</math>. Thus</p>
+</div>
+<div data-bbox="304 787 689 808" data-label="Equation-Block">
+<math display="block">[\text{Hom}(r^1, r^2)](a)S = r^2(a)Sr^1(a)^{-1}.</math>
+</div>
+<div data-bbox="29 818 972 859" data-label="Text">
+<p>An element <math>T</math> in <math>\text{Hom}(V_1, V_2)</math> belongs to <math>\text{Hom}_G(V_1, V_2)</math>, i.e. is a <math>G</math> morphism if and only if <math>r^2(a)Tr^1(a)^{-1} = T</math>, that is</p>
+</div>
+<div data-bbox="369 870 629 890" data-label="Equation-Block">
+<math display="block">[\text{Hom}(r^1, r^2)](a)T = T</math>
+</div>
+<div data-bbox="29 901 163 920" data-label="Text">
+<p>for all <math>a \in G</math>.</p>
+</div>
+<div data-bbox="57 922 952 943" data-label="Text">
+<p>We now combine Schur's lemma with the method of averaging over the group:</p>
+</div>

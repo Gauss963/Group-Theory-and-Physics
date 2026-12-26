@@ -1,0 +1,63 @@
+<div data-bbox="21 10 62 28" data-label="Page-Header">3.3</div>
+<div data-bbox="346 9 637 29" data-label="Page-Header"><i>Induced representations</i></div>
+<div data-bbox="914 11 963 28" data-label="Page-Header">111</div>
+<div data-bbox="387 49 596 122" data-label="Equation-Block">
+<math display="block">\begin{array}{ccc} \Gamma(E) \sim \hat{\Gamma} &amp; \xrightarrow{T_S} &amp; W \\ c &amp; \searrow s &amp; \\ F &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="23 139 503 158" data-label="Text">
+<p>This is the Frobenius reciprocity theorem:</p>
+</div>
+<div data-bbox="312 169 963 189" data-label="Equation-Block">
+<math display="block">\text{Hom}_H(F, W) \sim \text{Hom}_G(\Gamma(E), W). \quad (3.7)</math>
+</div>
+<div data-bbox="23 200 966 323" data-label="Text">
+<p>The Frobenius reciprocity theorem says that, in a sense, the operations of restriction and induction are reciprocal to one another. (They are adjoint, in the language of category theory.) We can formulate (3.7) as, say, that the induced representation can be viewed as the solution of a ‘universal problem’: given an <math>H</math> morphism, <math>S</math>, from <math>F</math> to the <math>G</math> representation space, <math>W</math>, there is a unique <math>G</math> morphism, <math>T_S</math>, from <math>\Gamma(E)</math> to <math>W</math> such that <math>S = T_S \circ c</math>, where <math>c</math> is the map of <math>F \rightarrow \hat{\Gamma}(E)</math> defined above.</p>
+</div>
+<div data-bbox="23 323 966 448" data-label="Text">
+<p>For many purposes it is convenient to be able to replace the space <math>\Gamma(E)</math> by a space of functions from <math>M</math> to a fixed vector space <math>V</math>, i.e. to replace the vector bundle <math>E</math> by a ‘trivial bundle’ <math>M \times V</math>. Let us describe one situation where this is always possible. Suppose, as before, that <math>G</math> acts transitively on <math>M</math>, that <math>H</math> is the isotropy group of some point <math>m \in M</math> and that <math>E</math> is induced from some representation <math>(\rho, V)</math> of <math>H</math>. Thus, a typical point of <math>E</math> is an equivalence class</p>
+</div>
+<div data-bbox="452 460 532 479" data-label="Equation-Block">
+<math display="block">[(a, v)]</math>
+</div>
+<div data-bbox="23 481 77 500" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="383 501 602 520" data-label="Equation-Block">
+<math display="block">(ah^{-1}, \rho(h)v) \sim (a, v)</math>
+</div>
+<div data-bbox="23 532 426 552" data-label="Text">
+<p><math>a \in G</math>, <math>h \in H</math>, <math>v \in V</math>. Now suppose that</p>
+</div>
+<div data-bbox="116 563 870 583" data-label="Text">
+<p>there is a representation, <math>\tau</math>, of <math>G</math> on <math>V</math> such that <math>\tau(h) = \rho(h)</math> for all <math>h \in H</math>.</p>
+</div>
+<div data-bbox="23 595 518 614" data-label="Text">
+<p>Then let us define the map <math>\phi: E \rightarrow M \times V</math> by</p>
+</div>
+<div data-bbox="372 626 614 645" data-label="Equation-Block">
+<math display="block">\phi[(a, v)] = (am, \tau(a)v).</math>
+</div>
+<div data-bbox="23 657 308 675" data-label="Text">
+<p>This is well defined since</p>
+</div>
+<div data-bbox="422 687 565 705" data-label="Equation-Block">
+<math display="block">ah^{-1}m = am</math>
+</div>
+<div data-bbox="23 720 71 736" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="323 738 667 810" data-label="Equation-Block">
+<math display="block">\begin{aligned} \tau(ah^{-1})\rho(h)v &amp;= \tau(a)\tau(h^{-1})\rho(h)v \\ &amp;= \tau(a)\rho(h^{-1})\rho(h)v \\ &amp;= \tau(a)v \end{aligned}</math>
+</div>
+<div data-bbox="23 821 963 862" data-label="Text">
+<p>It is clear that <math>\phi</math> is an isomorphism of vector bundles. Let us define the action of <math>G</math> on <math>M \times V</math> by</p>
+</div>
+<div data-bbox="360 874 589 893" data-label="Equation-Block">
+<math display="block">b(m, w) = (bm, \tau(b)w).</math>
+</div>
+<div data-bbox="23 895 88 913" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="311 915 596 935" data-label="Equation-Block">
+<math display="block">\phi(b[(a, v)]) = \phi([(ba, v)])</math>
+</div>

@@ -1,0 +1,37 @@
+6 Basic definitions and examples
+4 3y
+2 3 4 1 3 3 4
+” Pee [|
+— —
+1 4 1 | 2 2 1
+Fig. 1.2
+D4, asa subgroup of S,, but not every element of S4 (which has 24 elements all together)
+lies in D,, which has only eight elements. Similarly, the group D,, the group of
+symmetries of the regular polygon with n sides, is a subgroup of the group S, of
+permutations of n symbols. The reader should check that D, contains 2n elements.
+1.2 Homomorphisms: the relation between SL(2,C) and the Lorentz
+group
+Let G, and G, be groups. Let ¢ be a map from G, to G. We say that ¢ is a
+homomorphism if
+(ab) = $(a)¢(b) for all a and b in G,.
+The notion of homomorphism is central to the study of groups and so we give some
+examples. Take G, = Z to be the integers and G, = C;. Define the map ¢ by
+o(n) =(—1)"
+Recall that group ‘multiplication’ is ordinary addition in Z so that the condition that 6
+be a homomorphism reduces to the assertion that
+(a + b) = o(a)o(b),
+ie that
+(—pe*?=(—){-1?
+which is clearly true. More generally, we can define a homomorphism from Z to C, by
+(a) = exp 2zia/k = w*, where w equals exp 2zi/k.
+This generalizes the construction of Example | of the preceding section. Basically, what
+the homomorphism @ is telling us is that we can regard multiplication in C, as ‘addition
+modulo k’ in the integers.
+We now want to describe another homomorphism which has many important
+physical applications and which will recur frequently in the rest of this book. For this
+we need to introduce still another group, the Lorentz group. Let M denote the four-
+dimensional space M = R*, with the ‘Lorentz metric’
+XO
+x
+|x|]? =x3 —x?-—x3-—x3, where x = x
+2

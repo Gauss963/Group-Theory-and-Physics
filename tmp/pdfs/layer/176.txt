@@ -1,0 +1,37 @@
+162 Molecular vibrations and vector bundles
+Let us set
+Vi= Bx.
+Recall from the beginning of Section 3.3 that the element g; defines an isomorphism @,,:
+VV, =E,, given by 9,(v) =[(9i,0)].
+Then k;€K; acts on V; according to the representation defined by
+KiPgiv = Py,S(9; *kigidv- (11.4)
+The right-hand side makes sense, since the element g; 'k,g; belongs to H. Let us identify
+V with V; via @,,, and let us define the representation, s‘, of K; by
+si(k) = (9; *kigi). (11.5)
+It follows from the above considerations that the homogeneous vector bundle, E;, is
+isomorphic to the bundle induced over M; = K/K; by the representation, s' of K;.
+Then (3.1) becomes the Mackey subgroup decomposition formula
+(stG)|K ~(s'tK)®--- @(s"tK) (11.6)
+where there is one summand for each double coset, Kg;H, and where the represent-
+ations s‘ are given by (11.5) on the subgroups K; of K given by (11.3) and the s‘} K are
+the corresponding induced representations of K.
+We wish to apply (11.6) to the following very important special case. Let H’ and H" be
+two subgroups of a group, G. Then their direct product, H’ x H” is a subgroup of the
+direct product, G x G of G with itself. We can consider G as the ‘diagonal’ subgroup of
+G x G consisting of all pairs of the form (g, g). Thus, in (11.6) G will play the role of
+K, G x G will play the role of G and H = H’ x H” will be the H. If we are given a
+representation, s’, of H’ on V’ and a representation, s”, of H” on V", we obtain a
+representation of H’ x H” on the space Hom(V’, V") by setting
+(A h)T =h'Th*.
+Let s be this representation, so that
+S(h)T =h'Th'"! if, h=(h,h")eH =H' x H".
+We wish to apply (11.6), but before doing so we make some identifications. We can write
+M =(G x G)/H =(G x G)/H' x H" =(G/H’) x (G/H")
+=M' x M"
+where we have set M' = G/H’ and M" = G/H". Let E be the vector bundle induced by s
+over M, and E’, E” the vector bundles corresponding to s’,s”. Let (x’, x”) be a point of
+M. There is a natural identification of
+Eve,x) With Hom(E’,, E%.).
+Indeed, if x’ = g'H" and x” = g"H", then the left-hand side consists of all equivalence
+classes
+{(@',9"T)] TeHom(V’,v")

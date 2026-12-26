@@ -1,0 +1,41 @@
+<div data-bbox="35 10 71 30" data-label="Page-Header">80</div>
+<div data-bbox="275 10 736 31" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="33 47 796 67" data-label="Text">
+<p>contains <math>\lambda_1</math> elements, the second set contains <math>\lambda_2</math> elements, etc. Thus</p>
+</div>
+<div data-bbox="293 75 739 172" data-label="Equation-Block">
+<math display="block">\{3, 5, 2\} \{1, 7\} \{4\} \{6\} \quad \text{or} \quad \left\{ \begin{array}{ccc|c} 3 &amp; 5 &amp; 2 \\ 1 &amp; 7 &amp; \\ 4 &amp; &amp; \\ 6 &amp; &amp; \end{array} \right\}</math>
+</div>
+<div data-bbox="33 182 976 221" data-label="Text">
+<p>is a Young tabloid corresponding to the Young diagram <math>(3, 2, 1, 1)</math>. The individual subsets are unordered so</p>
+</div>
+<div data-bbox="293 229 739 325" data-label="Equation-Block">
+<math display="block">\{2, 3, 5\} \{7, 1\} \{4\} \{6\} \quad \text{or} \quad \left\{ \begin{array}{ccc|c} 2 &amp; 3 &amp; 5 \\ 7 &amp; 1 &amp; \\ 4 &amp; &amp; \\ 6 &amp; &amp; \end{array} \right\}</math>
+</div>
+<div data-bbox="33 336 794 356" data-label="Text">
+<p>is the same tabloid. However, the order of the subsets is important,</p>
+</div>
+<div data-bbox="293 364 739 461" data-label="Equation-Block">
+<math display="block">\{3, 5, 2\} \{1, 7\} \{6\} \{4\} \quad \text{or} \quad \left\{ \begin{array}{ccc|c} 3 &amp; 5 &amp; 2 \\ 1 &amp; 7 &amp; \\ 6 &amp; &amp; \\ 4 &amp; &amp; \end{array} \right\}</math>
+</div>
+<div data-bbox="31 470 973 529" data-label="Text">
+<p>is a different tabloid. We can think of a tabloid as a way of putting the number <math>\{1, 2, \dots, n\}</math> into the boxes of a Young diagram, where the order of numbers within each row does not matter.</p>
+</div>
+<div data-bbox="31 531 975 614" data-label="Text">
+<p>We let <math>M_\lambda</math> denote the set of all tabloids corresponding to a Young diagram <math>\lambda</math>. If <math>\{t\}</math> is a fixed tabloid corresponding to <math>\lambda</math>, the isotropy group of <math>\{t\}</math> is clearly isomorphic to <math>S_{\lambda_1} \times S_{\lambda_2} \times \dots \times S_{\lambda_p}</math>, the subgroup which permutes elements within each row of the diagram. Since <math>S_n</math> acts transitively on <math>M_\lambda</math>, we see that</p>
+</div>
+<div data-bbox="398 626 600 669" data-label="Equation-Block">
+<math display="block">\#M_\lambda = \frac{n!}{\lambda_1! \dots \lambda_p!}.</math>
+</div>
+<div data-bbox="31 677 973 719" data-label="Text">
+<p>Since <math>S_n</math> acts on the set <math>M_\lambda</math>, we get a representation of <math>S_n</math> on <math>\mathcal{F}(M_\lambda)</math>. For example, <math>M_{(n)}</math> contains only one element,</p>
+</div>
+<div data-bbox="296 728 696 752" data-label="Equation-Block">
+<math display="block">\{1, \dots, n\} \quad \text{or} \quad \{ \begin{array}{ccccc|c} 1 &amp; 2 &amp; 3 &amp; \dots &amp; n \end{array} \}.</math>
+</div>
+<div data-bbox="31 761 973 905" data-label="Text">
+<p>All permutations carry this tabloid into itself, so the representation of <math>S_n</math> on <math>\mathcal{F}(M_{(n)})</math> is the trivial representation. An element of the set <math>M_{(n-1,1)}</math> is of the form <math>\{1, \dots, \hat{k}, \dots, n\} \cup \{k\}</math>, where the symbol <math>\hat{k}</math> means that <math>k</math> is <i>missing</i>. So <math>M_{(n-1,1)}</math> can be identified with the set <math>\{1, \dots, n\}</math>, where <math>k \in \{1, \dots, n\}</math> corresponds to the missing <math>\{k\}</math>. For example, if <math>n = 3</math> there are three tabloids, <math>\{23\}</math>, <math>\{1\}</math>; <math>\{13\}</math>, <math>\{2\}</math>; and <math>\{12\}</math>, <math>\{3\}</math>, which may be identified with <math>1, 2</math>, and <math>3</math>, respectively. We have seen that <math>S_n</math>, acting on <math>M_{(n-1,1)} \times M_{(n-1,1)}</math>, has two orbits, so that</p>
+</div>
+<div data-bbox="341 915 653 937" data-label="Equation-Block">
+<math display="block">\mathcal{F}(M_{(n-1,1)}) = \mathbb{C} \oplus F_{(n-1,1)},</math>
+</div>

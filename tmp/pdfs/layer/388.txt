@@ -1,0 +1,40 @@
+374 Appendix E
+is a superposition of the matrix function ri(g), and there are only n? linearly
+independent such functions. This completes the proof of the Peter-Weyl theorem.
+There are a number of immediate corollaries and minor improvements of the Peter—
+Weyl theorem which are worth recording. We recall that a function, f, is called a
+central function if it satisfies f(ab) = f(ba), i.e. if it is constant on conjugacy classes. For
+a central function, f, the operator C, = J f(a)r,-1 da satisfies
+cin=| fas da~ f fibay,-.da~ | S(ab)rg-1 da =r,Cy.
+G G G
+By Schur’s lemma, if r is irreducible then C, is a scalar operator and
+trC,=(f, 7), 80 Cp =(1/Xe)(F. I.
+Writing this out as an equation for the matrix entries with 7 = y* gives
+ik 1 ko
+Fri=— dF, 2).
+nm
+If we now apply (E.14) and (E.15) we get
+if f is a central function then f = )\(f, z*)z*. (E.19)
+k
+The equality in (E.15) and (E.19) are in the sense of L(G), the series converge in the
+norm of the Hilbert space. If f is a continuous function, it need not be true that the
+series converge in the sup norm. Nevertheless, the representative functions are dense in
+the sup norm: This is the content of the next proposition, which asserts that any
+continuous function can be uniformly approximated by representative functions. But,
+as we mentioned, the specific ‘Fourier series’ given by the right-hand side in (E.15) or
+(E.19) need not converge in the uniform (sup) norm.
+Proposition E.4
+Given any continuous function, f, on the compact group, G, and given any ¢ > 0, there
+exists a representative function, q, such that
+sup | f(g) — 4g) <«.
+9eG
+Proof Ifhis any continuous function on G and peV @ V* is a representative function,
+then, letting r denote the regular representation of G on L(G), we have
+R,peV @V*.
+On the other hand, if v denotes any element of L7(G), we have
+(Ryv(a) = {
+G
+h(g)o(g~ *a)dg = { h(ag~')v(g) dg = hxv.
+G
+Suppose we choose some neighborhood, U, of e such that
+If) -—fO)|<e for xy~teU.

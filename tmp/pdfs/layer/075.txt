@@ -1,0 +1,39 @@
+2.5 Action on function spaces 61
+We denote the representation defined by this action of G on F(M) by r™. So we may
+write
+(af)(x) = [r(a) fx) = f(a“ 429).
+The representation r™ is not irreducible, unless M consists of a single element, because
+the constant functions on M always form a one-dimensional invariant subspace, on
+which G acts by the trivial (identity) representation.
+As an illustration, we construct representations of D, by letting the group act on the
+space of functions on the vertices of the square. As a convenient notation, we denote
+each function by a diagram showing its value on each vertex. Thus, for example,
+4 3
+3 i
+1 2
+is the function with f(1)=1, f(2)=—1, f(3)=0, f(4) = —1. Then the action of a
+group element on a function may be determined simply by letting the element act on the
+diagram which represents the function. For example, if a is a 90° counterclockwise
+rotation, then the rotated diagram
+4
+1
+Nel w
+correctly describes af. The diagram shows that af(2)= +1; and we check that
+af(2)= f(a~'2)= f= +1.
+The space of functions on the vertices of the square is clearly four dimensional. One
+invariant subspace is spanned by
++ +
++ +
+the constant function; this gives rise to the trivial representation. Another invariant
+subspace is spanned by
+- +
++ -
+Clearly this gives rise to a representation in which the identity, the 180° rotation in the
+plane of the page, and rotations about the diagonals are represented by + 1, while the
+90° and 270° rotations and the rotations about lines parallel to the sides of the square
+are represented by — 1. Finally, there is a two-dimensional invariant subspace, spanned
+by
++ + + =
+f= and Sa=
+0 -1
+The 90° rotation carries f, into f,, f, into — f;, and so is represented by ({ 6)

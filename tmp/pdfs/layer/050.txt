@@ -1,0 +1,43 @@
+36 Basic definitions and examples
+rotation constitutes (—I)G_. We multiply the 180° rotation,
+-1 0 0
+R,=] 0 -1 0
+0 o1
+by —IJ, obtaining
+10 0
+R,=|0 1 oO},
+00 -!1
+which of course represents a reflection in the xy plane. The resulting group {I, R,} is
+called C,.
+The groups C, and C, are of course isomorphic as abstract groups, but they are
+different subgroups of O(3) in the sense that one cannot be obtained from the other by
+conjugation with any element of O(3).
+From C, we obtain also a four-element group by including —J. This group,
+{I, -—1,R,,R,}, is called C,, because it contains both a two-fold rotation axis and a
+‘horizontal’ reflection plane perpendicular to that axis. As an abstract group C», is
+sometimes called V, the four-group’. Its four elements {e,a,b,c} satisfy a? =b? =
+c? =e, ab=c, be=a, ac=b. This group is Abelian (commutative), but it is not
+isomorphic to the cyclic group C4.
+The group C3, which contains an odd number of elements, of course cannot include a
+normal subgroup of index 2. We can, however, obtain a six-element non-rotation group
+from C, by multiplying each element by the inversion — J. Since —/ is the product of a
+180° rotation and a reflection in the xy plane, the three new elements are rotations
+through 180°, 120° + 180° = 300°, and — 120° + 180° = 60° all followed by reflection in
+the xy plane. This group, denoted S° or 3, is isomorphic as an abstract group to C¢, but
+the ‘odd’ rotations, through 60°, 180° and 300°, are multiplied by a reflection in the xy
+plane. Fig. 1.14(a), where @ denotes a vector into the page, © a vector out of the page,
+has S° as its symmetry group. Note that it has no plane of reflection symmetry and no
+axis of rotational symmetry in the plane of the page.
+By including the inversion —J along with C,, we obtain the group C4, whose
+elements consist of rotations through 0°, 90°, 180° and 270°, plus the same four
+rotations multiplied by reflection in the xy plane. Fig. 1.14(b) has Cy, symmetry.
+Since C, contains a normal subgroup C, of index 2 consisting of the identity J anda
+180° rotation R, we can also obtain from it a four-element non-rotation group by
+multiplying the 90° and 270° rotations by —J. The resulting group is called S*; it is
+isomorphic as an abstract group to C*, but the 90° and 270° rotations are multiplied
+by a reflection in the xy plane. Fig. 1.14(c) has S* symmetry.
+By combining the inversion —J with C,, we obtain the 12-element group Cg,. Since
+C, contains C, as a normal subgroup of index 2, we can also create a six-element non-
+rotation group from C, by multiplying the 60°, 180° and 300° rotations, which are not
+elements of C;, by —J. This yields rotations of 240°, 0° and 120°, respectively, all
+multiplied by a reflection in the xy plane. The resulting group is C3,; it consists of

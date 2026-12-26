@@ -1,0 +1,35 @@
+Compact groups, Haar measure, Peter—-Weyl theorem 377
+An entirely different kind of compact, or rather totally bounded, group is provided
+by the theory of almost periodic functions, which plays an important role in celestial
+mechanics. Let G be any group (not necessarily carrying a topology). A function, f,
+on G is called almost periodic if the family of functions, f,, on G x G, where
+Sy(a, b) = f(agb)
+is totally bounded relative to the uniform norm on G x G. The set of all almost
+periodic functions forms a vector space, and each almost periodic function induces
+a notion of distance on G by setting
+d,(a, b) = sup | f(gah) — f(gbh)|.
+g.heG
+It is clear that
+d,(a, b) = d,(aa’, ba')=d,(a'a,a'b) for any a'eG,
+ie. dy is both right and left invariant. Also
+(442, bybz) < dp(a,a, a,b) + ds(a,b2, bybz) = dp(4, bz) + day, by),
+d,(a~*, b~') = d,(aa~ 'b, ab~"b) = d,(b, a) = d,,(a, b)
+and
+IF (a) — f(b)| <4; (a, b).
+If F={f,,..., fy} is any finite collection of almost periodic functions, and we set
+d,(a, b) = max d,(a, b),
+then it is clear that d, also satisfies the above relations, i.e.
+d,(a, b) = d,(a’a, a’b) = d,(aa’, ba’) (E.20)
+dp(a 14,12) < dp(4,, by) + dp(4z, bo) (E21)
+d,a~1,b~1) = d,(a,b) (E.22)
+and
+|f(@) — f(b)| <dp(a,b) if feF. (E.23)
+If we let Hy = {a|d;(a, e) =0} then it follows from (E.20) and (E.21) that Hy is a
+normal subgroup of G. Let Gr denote the quotient group, Gp = G/Hr. It follows from
+(E.20)-(E.22) that d, induces a right and left invariant metric on Gy which we shall
+continue to denote by d,. It follows from (E.23) that any feF induces a continuous
+function on Gy which we shall continue to denote by f. It is clear that if F and F’ are
+two finite sets of almost periodic functions with F c F’ then
+d,(a, b) < d;-(a, b)
+and therefore Hy. < H; so that we get an induced map of G; > G,. which is continuous.
+If f is any almost periodic function, then the assertion that f, is uniformly bounded

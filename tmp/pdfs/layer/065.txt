@@ -1,0 +1,43 @@
+2.1 Definitions, examples, irreducibility 51
+Thus there are two possibilities:
++ 1 for rotations
+RST or K(a)=sgn(a)= _ 1 for reflections.
+(We shall see later that k=1 and x(a)=sgn(a) are the only one-dimensional
+representations of S,, for any n.)
+The group S; also has a natural two-dimensional representation. If we think of S; as
+symmetries of the triangle, this determines an action of S; on the plane R?, ie. a
+homomorphism of S$; into GL(2, R). We can think of GL(2, R) as a subgroup of GL(2, C)
+so the action of S; as symmetries of the triangle gives rise to a two-dimensional
+representation of S$. (More generally, the same argument shows that any represent-
+ation of any group on a real vector space gives rise to a representation of a complex
+vector space: in terms of a basis, just think of the real matrices (r;,(a)) as being complex
+matrices.) The two-dimensional representation of S, that we have just constructed is
+irreducible. Indeed, let a be rotation through 120°. As a complex matrix r(a) has two
+distinct eigenvalues, w = exp (27i/3) and @ = exp(— 2zi/3) with corresponding eigen-
+vectors v and ¥. Since w and @ are distinct, the only lines in C? which are left
+invariant by r(a) are the lines through v and through ¥. Any non-trivial invariant
+subspace of C? would have to be one dimensional and hence coincide with one of
+these lines. If b is a reflection, then bab~!=a™~', and hence r(a)r(b~')v=
+r(b-)r(a~ vw = r(b~!)(@v) = Gr(b~)v. In other words, r(b) or r(b~!) interchanges
+the lines through v and through ¥. Hence, neither of these lines can be invariant
+under S3.
+As we shall prove later, it follows from the equation
+1? 41742? =6=#5,
+(the sum of the squares
+of the dimensions)
+that the three representations, the two one-dimensional ones and the two-dimensional
+one, are, up to equivalence, the only irreducible representations of S3.
+In the preceding chapter we described two inequivalent real representations of S4,
+both three dimensional -—the representation r; of S4 as all symmetries of the
+tetrahedron, and the representation ro of S, as all rotational symmetries of the cube.
+Each of these gives rise to a complex three-dimensional representation, and the proof
+given in Chapter 1 still works to prove that these two representations are not
+equivalent over the complex numbers. It is not hard to show directly, and will follow
+from machinery to be developed later, that these representations are both irreducible.
+To discover a two-dimensional representation of S4, we note that there is a
+homomorphism from S, to $3. One way of defining it is as follows: think of S, as the
+rotational symmetries of the cube. There are three lines which pass through the centers
+of opposite faces; if the cube is the one with the vertices (+ 1, + 1, + 1), then these lines
+are the coordinate axes. Any symmetry of the cube must permute these three lines. This
+gives a homomorphism ¢ from S, to S;. We have already constructed a two-
+dimensional representation, r, of S;. Then re@, sending each a in S, to r(¢(a)), is an

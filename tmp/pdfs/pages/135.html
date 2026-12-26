@@ -1,0 +1,39 @@
+<div data-bbox="25 12 67 31" data-label="Page-Header">3.6</div>
+<div data-bbox="229 12 761 31" data-label="Page-Header">Representative operators and selection rules</div>
+<div data-bbox="918 12 966 29" data-label="Page-Header">121</div>
+<div data-bbox="25 49 410 67" data-label="Text">
+<p>Then the integral in (6.3) becomes</p>
+</div>
+<div data-bbox="25 85 966 126" data-label="Equation-Block">
+<math display="block">i\hbar c_m^{(1)}(t) = \langle A\phi_k, \phi_m \rangle \frac{\exp[i(\omega_{mk} - \omega)t] - 1}{\omega_{mk} - \omega} + \langle A^*\phi_k, \phi_m \rangle \frac{\exp[i(\omega_{mk} + \omega)t] - 1}{\omega_{mk} + \omega} \quad (6.4)</math>
+</div>
+<div data-bbox="25 140 969 325" data-label="Text">
+<p>for those values of <math>\omega</math> and <math>t</math> for which the left-hand side is sufficiently small, so that it still may be considered a good approximation to the solution of (6.2). This will be the case if <math>\omega</math> is not too close to <math>\pm \omega_{mk}</math> or if <math>t</math> is not too large. Suppose, to fix the ideas, that we consider the situation where <math>E_m &gt; E_k</math>. Then <math>|c_m(t)|^2</math> can be regarded as the ‘transition probability at time <math>t</math>’ for unperturbed state, <math>\phi_k</math>, whose energy was <math>E_k</math>, to ‘absorb the quantum of energy <math>h\nu</math>’ and pass into the state <math>\phi_m</math> whose energy is <math>E_m</math> in the unperturbed system. According to (6.4), for moderate values of <math>t</math>, this transition probability will be non-negligible only for <math>\omega</math> close to <math>\omega_{mk}</math>. Plugging into (6.4) and ignoring the second term, we obtain the approximation</p>
+</div>
+<div data-bbox="129 333 969 377" data-label="Equation-Block">
+<math display="block">\hbar^2 |c_m^{(1)}(t)|^2 = t^2 |\langle A\phi_m, \phi_n \rangle|^2 \left| \frac{\sin^2 \zeta(\omega, t)}{\zeta^2(\omega, t)} \right|, \quad \text{where } \zeta = (\omega_{mk} - \omega)t/2. \quad (6.5)</math>
+</div>
+<div data-bbox="25 389 969 491" data-label="Text">
+<p>This is the formula for a fixed frequency, <math>\omega</math>. If we are given a whole spectrum of perturbations of the form <math>\int A(\omega)e^{i\omega t} d\omega + (\text{adjoint})</math>, we must integrate (6.5) with respect to <math>\omega</math>. Again, the major contribution comes from the values of <math>\omega</math> near <math>\omega_{mk}</math>, so that if <math>A</math> is approximately constant near <math>\omega_{mk}</math>, we can pull it out of the integral sign to obtain (with <math>A</math> now denoting <math>A(\omega_{mk})</math>)</p>
+</div>
+<div data-bbox="345 502 645 545" data-label="Equation-Block">
+<math display="block">t^2 |\langle A\phi_m, \phi_k \rangle|^2 \int \frac{\sin^2 \zeta}{\zeta^2} d\omega.</math>
+</div>
+<div data-bbox="25 557 550 575" data-label="Text">
+<p>By a change of variables, the integral becomes</p>
+</div>
+<div data-bbox="338 588 657 630" data-label="Equation-Block">
+<math display="block">4t^{-1} \int (\sin^2 x/x^2) dx = 4\pi t^{-1}</math>
+</div>
+<div data-bbox="25 632 114 648" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="330 652 969 674" data-label="Equation-Block">
+<math display="block">|c_m(t)|^2 = 4\pi t |\langle A\phi_m, \phi_k \rangle|^2 / \hbar^2. \quad (6.6)</math>
+</div>
+<div data-bbox="25 688 968 729" data-label="Text">
+<p>Thus, up to constant factors, and to the extent that the approximations are valid, the expression <math>|\langle A\phi_m, \phi_k \rangle|^2</math> gives the transition probabilities per unit time.</p>
+</div>
+<div data-bbox="25 729 969 955" data-label="Text">
+<p>That transition probabilities are non-negligible only for <math>\omega</math> close to <math>\omega_{mk}</math> can be formulated as saying that the system described by <math>H_0</math> can only ‘absorb’ or ‘emit’ energy to the vibrating system in discrete units corresponding to differences in the energy levels on <math>H_0</math>. It took about a century of investigation of spectra to realize that the observed spectral lines of atoms or molecules could best be described as differences between various values. The Planck–Einstein relation between energy and frequency, <math>E = h\nu</math>, led to the understanding that one was really dealing with differences of energy. Not all differences <math>E_k - E_m</math> make their appearance in the spectrum, so this raised the question of why certain differences do occur and others do not; i.e. what are the ‘selection rules’? In terms of (6.4) or (6.5), why should <math>\langle Aq_k, q_n \rangle</math> vanish? The answer of course is group theoretical:</p>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="27 7 69 27" data-label="Page-Header">1.4</div>
+<div data-bbox="283 7 707 28" data-label="Page-Header">Conjugation and conjugacy classes</div>
+<div data-bbox="933 7 970 26" data-label="Page-Header">15</div>
+<div data-bbox="29 45 970 86" data-label="Text">
+<p>Correspondingly, the isotropy subgroup of each group element, <math>G_b</math>, consists of the identity alone, since <math>ab = b</math> implies that <math>a = e</math>.</p>
+</div>
+<div data-bbox="29 87 970 148" data-label="Text">
+<p>There is another natural way for a group to act on itself which leads to less trivial orbits and isotropy subgroups. We say that <math>G</math> acts on itself by <i>conjugation</i> if <math>a</math> acting on <math>b</math> is <math>aba^{-1}</math>. Conjugation always defines a group action, since the action of <math>ac</math> on <math>b</math> yields</p>
+</div>
+<div data-bbox="276 162 719 183" data-label="Equation-Block">
+<math display="block">(ac)b(ac)^{-1} = acbc^{-1}a^{-1} = a(cbc^{-1})a^{-1},</math>
+</div>
+<div data-bbox="29 196 940 216" data-label="Text">
+<p>which is the same as the action (by conjugation) of <math>c</math> followed by the action of <math>a</math>.</p>
+</div>
+<div data-bbox="29 217 970 276" data-label="Text">
+<p>The orbits of a group under conjugation are called the <i>conjugacy classes</i> of the group. Two elements <math>b</math> and <math>c</math> belong to the same conjugacy class if there exists an element <math>a</math> such that</p>
+</div>
+<div data-bbox="433 288 553 306" data-label="Equation-Block">
+<math display="block">aba^{-1} = c.</math>
+</div>
+<div data-bbox="29 319 718 339" data-label="Text">
+<p>From this equation follow two straightforward consequences:</p>
+</div>
+<div data-bbox="29 340 967 401" data-label="List-Group">
+<ol style="list-style-type: none;">
+<li>(1) The identity is always a one-element conjugacy class. <i>Proof:</i> <math>aea^{-1} = e</math> for any <math>a</math>.</li>
+<li>(2) For an Abelian (commutative) group, every element is in a conjugacy class by itself. <i>Proof:</i> <math>aba^{-1} = aa^{-1}b = b</math> in this case.</li>
+</ol>
+</div>
+<div data-bbox="29 402 968 505" data-label="Text">
+<p>The isotropy group <math>G_b</math> of an element <math>b</math> under conjugation consists of those elements <math>a</math> for which <math>aba^{-1} = b</math>. One such element is <math>a = e</math>, another is <math>b</math> (if <math>b \neq e</math>), and a third is <math>b^{-1}</math> (if <math>b^{-1} \neq b</math>). The number of elements in the subgroup <math>G_b</math> of course obeys the general rule <math>\#G = \#(G \cdot b) \cdot \#G_b</math> for any finite group. It follows that the number of elements in any conjugacy class is always a divisor of the number of elements of the group.</p>
+</div>
+<div data-bbox="55 506 833 525" data-label="Text">
+<p>For any group of matrices, conjugate group elements <math>B</math> and <math>C</math> satisfy</p>
+</div>
+<div data-bbox="422 539 565 558" data-label="Equation-Block">
+<math display="block">ABA^{-1} = C.</math>
+</div>
+<div data-bbox="29 575 967 614" data-label="Text">
+<p>It follows immediately that matrices <math>B</math> and <math>C</math> have the same eigenvalues, and hence the same determinant and trace.</p>
+</div>
+<div data-bbox="29 616 968 740" data-label="Text">
+<p>As an example, we list the conjugacy classes of the group <math>S_3</math>. One class consists of the identity element <math>e</math> alone. The second class consists of the two elements (123) and (132) (note that <math>(23)(123)(23)^{-1} = (132)</math>.) Both these elements represent <math>120^\circ</math> rotations of an equilateral triangle. The third conjugacy class consists of the remaining three elements, (12), (13) and (23), which represent reflections of an equilateral triangle in the perpendicular bisector of a side.</p>
+</div>
+<div data-bbox="29 741 968 803" data-label="Text">
+<p>More generally, for any permutation group, one can show that elements with the same ‘cycle structure’ always belong to the same conjugacy class*. For example, the group <math>S_4</math> has five conjugacy classes as follows:</p>
+</div>
+<div data-bbox="93 821 587 924" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>• the identity <math>e</math> (one element);</li>
+<li>• (123), (132), (124), etc. (eight elements);</li>
+<li>• (12), (13), etc. (six elements);</li>
+<li>• (12)(34), (13)(24), (14)(23) (three elements);</li>
+<li>• (1234), (1243), etc. (six elements).</li>
+</ul>
+</div>
+<div data-bbox="25 956 303 976" data-label="Footnote">
+<p>* See Section 8, Chapter 2.</p>
+</div>

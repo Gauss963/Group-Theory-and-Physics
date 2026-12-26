@@ -1,0 +1,77 @@
+<div data-bbox="21 7 71 26" data-label="Page-Header">176</div>
+<div data-bbox="295 6 687 26" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="23 45 321 64" data-label="Text">
+<p>as a complex <math>2 \times 2</math> matrix</p>
+</div>
+<div data-bbox="269 72 716 115" data-label="Equation-Block">
+<math display="block">A = \begin{pmatrix} \bar{\alpha} &amp; -\beta \\ \bar{\beta} &amp; \alpha \end{pmatrix}, \text{ where } |\alpha|^2 + |\beta|^2 = 1.</math>
+</div>
+<div data-bbox="23 118 88 135" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="383 137 602 179" data-label="Equation-Block">
+<math display="block">dA = \begin{pmatrix} d\bar{\alpha} &amp; -d\beta \\ d\bar{\beta} &amp; d\alpha \end{pmatrix}</math>
+</div>
+<div data-bbox="23 183 72 199" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="371 200 636 243" data-label="Equation-Block">
+<math display="block">A^{-1} = A^* = \begin{pmatrix} \alpha &amp; \beta \\ -\bar{\beta} &amp; \bar{\alpha} \end{pmatrix}</math>
+</div>
+<div data-bbox="23 248 55 263" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="105 262 896 308" data-label="Equation-Block">
+<math display="block">A^{-1} dA = \begin{pmatrix} \alpha &amp; \beta \\ -\bar{\beta} &amp; \bar{\alpha} \end{pmatrix} \begin{pmatrix} d\bar{\alpha} &amp; -d\beta \\ d\bar{\beta} &amp; d\alpha \end{pmatrix} = \begin{pmatrix} \alpha d\bar{\alpha} + \beta d\bar{\beta} &amp; -\alpha d\beta + \beta d\alpha \\ -\bar{\beta} d\bar{\alpha} + \bar{\alpha} d\bar{\beta} &amp; +\bar{\beta} d\beta + \bar{\alpha} d\alpha \end{pmatrix}.</math>
+</div>
+<div data-bbox="23 322 967 383" data-label="Text">
+<p>(Notice that the matrix <math>A^{-1} dA</math> is skew-adjoint. This is no accident, as we shall see.) Each of the real and imaginary parts of the entries is left invariant. But let us multiply these entries directly:</p>
+</div>
+<div data-bbox="227 396 764 468" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\bar{\alpha} d\alpha + \bar{\beta} d\beta) \wedge (-\alpha d\beta + \beta d\alpha) &amp;\wedge (-\bar{\beta} d\bar{\alpha} + \bar{\alpha} d\bar{\beta}) \\ &amp;= (-\alpha \bar{\alpha} - \bar{\beta} \beta) d\alpha \wedge d\beta \wedge (-\bar{\beta} d\bar{\alpha} + \bar{\alpha} d\bar{\beta}) \\ &amp;- d\alpha \wedge d\beta \wedge (-\bar{\beta} d\bar{\alpha} + \bar{\alpha} d\bar{\beta}) \end{aligned}</math>
+</div>
+<div data-bbox="23 478 967 500" data-label="Text">
+<p>since <math>|\alpha|^2 + |\beta|^2 = 1</math>. We can simplify this expression by differentiating the equation</p>
+</div>
+<div data-bbox="427 510 560 529" data-label="Equation-Block">
+<math display="block">\alpha \bar{\alpha} + \beta \bar{\beta} = 1</math>
+</div>
+<div data-bbox="23 532 136 549" data-label="Text">
+<p>to obtain</p>
+</div>
+<div data-bbox="333 551 658 571" data-label="Equation-Block">
+<math display="block">\alpha d\bar{\alpha} + \bar{\alpha} d\alpha + \beta d\bar{\beta} + \bar{\beta} d\beta = 0</math>
+</div>
+<div data-bbox="23 574 175 593" data-label="Text">
+<p>or, for <math>\beta \neq 0</math>,</p>
+</div>
+<div data-bbox="329 595 660 636" data-label="Equation-Block">
+<math display="block">d\bar{\beta} = -\frac{1}{\beta}(\alpha d\bar{\alpha} + \bar{\alpha} d\alpha + \bar{\beta} d\beta).</math>
+</div>
+<div data-bbox="33 648 968 668" data-label="Text">
+<p>The terms involving <math>d\alpha</math> and <math>d\beta</math> disappear when we multiply by <math>d\alpha \wedge d\beta</math>, so writing</p>
+</div>
+<div data-bbox="388 681 610 722" data-label="Equation-Block">
+<math display="block">-\bar{\beta} d\bar{\alpha} \text{ as } -\frac{1}{\beta} \beta \bar{\beta} d\bar{\alpha}</math>
+</div>
+<div data-bbox="28 725 107 742" data-label="Text">
+<p>we get</p>
+</div>
+<div data-bbox="411 750 590 788" data-label="Equation-Block">
+<math display="block">\frac{1}{\beta} d\alpha \wedge d\beta \wedge d\bar{\alpha},</math>
+</div>
+<div data-bbox="28 802 968 846" data-label="Text">
+<p>using <math>\alpha \bar{\alpha} + \beta \bar{\beta} = 1</math> once again. So <math>(1/\beta) d\alpha \wedge d\beta \wedge d\bar{\alpha}</math> is a left invariant form. Let us write this out in 'polar coordinates'</p>
+</div>
+<div data-bbox="349 858 464 875" data-label="Equation-Block">
+<math display="block">\alpha = w + iz</math>
+</div>
+<div data-bbox="349 881 750 902" data-label="Equation-Block">
+<math display="block">\beta = x + iy \quad x^2 + y^2 + z^2 + w^2 = 1</math>
+</div>
+<div data-bbox="346 909 453 927" data-label="Equation-Block">
+<math display="block">w = \cos \theta</math>
+</div>
+<div data-bbox="351 935 509 954" data-label="Equation-Block">
+<math display="block">z = \sin \theta \cos \psi</math>
+</div>

@@ -1,0 +1,24 @@
+308 The irreducible representations of SU(n)
+Omin < U — Sand we choose fo to be a section of O,,;,. According to our assumptions,
+such an fo exists, and the group Gau(P,) acts transitively on the space of such
+sections. Let
+HOS = VOI,
+go(m)?
+where fo =(go,lo) So that go is the constant function which maps Px to Oni, AT. By
+the transitivity of the Gau(P,) action and the invariance of our Lagrangian, we may
+assume that we have chosen fo) with ro = H. If we then write L = L’or* we find that,
+ignoring overall constants,
+L = |d0,||? +4) 15 + Fall? +o (13.23)
+The quadratic terms in (13.23) are those of the Maxwell equations in the Ay
+component but the Proca Lagrangian (positive mass, spin 1) in the / component. To
+summarize, we have proved Proposition 13.2.
+Proposition 13.2 (Mass acquisition for vector bosons)
+Suppose that we expand (13.22) about a non-zero minimum section under our
+assumptions as to the existence of the cross section and the action of Gau(P,). This
+then leads to a reduction of the principal bundle as in Proposition 13.1, and the
+replacement of (13.22) by (13.23) so that the / components of A acquire mass.
+Similarly, the additional term in the Lagrangian for the fermions leads to mass
+acquisition for them as well.
+The above describes, in schematic terms, the methodology of the Higgs mechanism.
+However, the detailed implementation, including a detailed prediction of the mass
+spectrum and of the generational phenomenon, remains a desired goal.

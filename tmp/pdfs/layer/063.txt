@@ -1,0 +1,41 @@
+21 Definitions, examples, irreducibility 49
+and
+rab) = x ru a)ri,db).
+The matrices r;; depend on the choice of basis for V. They are determined by the
+representation only up to conjugacy.
+Let r and r’ be representations of the same group, G, on vector spaces V and V’. We
+say that r and r’ are similar, or equivalent, and write r ~ r’ if there exists a non-singular
+linear transformation, T, mapping V onto V’ such that
+r(a)T = Tr(a) for all aeG.
+In other words, T is a morphism for the group G and is an isomorphism of vector
+spaces.
+Let r be a representation of a group G ona vector space V. A subspace W of V is said
+to be invariant if r(a)W < W for alla in G. This means that for every w in W and every a
+in G the vector r(a)w is again in W. Applying r(a~ ') = r(a)~ ' we see that W is invariant if
+and only if r(a)W = W for all ain G. If W is an invariant subspace, then the restriction of
+1(a) to W, i.e. the operator r(a) applied only to elements of W, is a linear transformation
+of W into itself, which we may denote by r(a)|w. Since r(a)|wr(b)|w = (r(a)r(b)) lw =
+r(ab) |, we see that the map r|y sending aéG into r(a)|y is a representation of G on
+W. It is sometimes called a subrepresentation of the representation r.
+For any r, the vector space V itself and the subspace {0} are clearly (trivial) invariant
+subspaces. A representation r is called irreducible if these are the only invariant
+subspaces.
+Examples
+Any representation of G on a one-dimensional complex vector space is automatically
+irreducible, since there is no room for any subspace between {0} and V. A linear
+transformation on a one-dimensional vector space is just multiplication by a complex
+number. So a linear representation of G on a one-dimensional vector space is a rule
+which assigns to each a in G a complex number, x(a); i.e. a representation on a one-
+dimensional vector space is just a complex-valued function, x, on the group, subject to
+the conditions x(ab) = «(a)x(b) and x(e) = 1. For any finite group, a*° = e, so K(a)** = 1.
+Thus x(a) is a root of unity, whose order is some divisor of #G. Any two linear
+transformations on a one-dimensional space are equivalent if and only if they are
+multiplication by the same complex number. Thus the equivalence class of the one-
+dimensional representation is also completely determined by the function x.
+For example, consider the group C,, and let b be a generator of C,, i.e. an element
+whose powers include all elements of C,. Then for each k with 0 < k <n we can define k,
+by
+x,(b) = exp 2nik/n and hence  x,(b*) = exp 2zisk/n.
+These give n distinct irreducible representations of C,. We shall see later on that it
+follows from the formula
+174 1?4+.---+1?=n=#C,, n summands,

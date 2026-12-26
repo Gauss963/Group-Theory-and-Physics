@@ -1,0 +1,54 @@
+<div data-bbox="31 11 71 30" data-label="Page-Header">2.7</div>
+<div data-bbox="397 11 601 30" data-label="Page-Header">Character tables</div>
+<div data-bbox="942 11 977 29" data-label="Page-Header">69</div>
+<div data-bbox="30 50 92 66" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="300 68 676 143" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{tr } \hat{\rho}(f)(u \otimes l) &amp;= \sum f(a) \text{tr } \rho(a)(u \otimes l) \\ &amp;= \sum f(a) \langle au, l \rangle \\ &amp;= \sum f(a) f_u^l(a^{-1}). \end{aligned}</math>
+</div>
+<div data-bbox="28 153 972 195" data-label="Text">
+<p>We may identify <math>\mathcal{F}(G)</math> with <math>\mathcal{F}(G)^*</math> if we consider <math>h \in \mathcal{F}(G)</math> as a linear function on <math>\mathcal{F}(G)</math> sending <math>f</math> into <math>\sum f(a) h(a^{-1})</math>. Then the above equation says</p>
+</div>
+<div data-bbox="134 204 862 225" data-label="Text">
+<p><math>\hat{\rho}: \mathcal{F}(G) \rightarrow W \otimes W^*</math> is the transpose of the map <math>W \otimes W^* \rightarrow \mathcal{F}(G)</math></p>
+</div>
+<div data-bbox="28 235 972 276" data-label="Text">
+<p>which we know to be injective. But this means that <math>\hat{\rho}</math> is surjective. But the image of <math>\hat{\rho}</math> consists of linear combinations of the <math>\rho(a)</math>. We have thus proved the important</p>
+</div>
+<div data-bbox="120 287 972 327" data-label="Text">
+<p>if <math>(\rho, W)</math> is an irreducible representation, then the <math>\rho(a)</math>, <math>a \in G</math> span all of <math>\text{Hom}(W, W)</math>. (6.6)</p>
+</div>
+<div data-bbox="28 339 972 401" data-label="Text">
+<p>In fact, we have proved more: let <math>W_1, \dots, W_k</math> be any family of inequivalent irreducible representations. Then the map of <math>W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^* \rightarrow \mathcal{F}(G)</math> is injective, so the transpose is surjective. This means that</p>
+</div>
+<div data-bbox="120 415 982 456" data-label="Text">
+<p>given <math>T_1 \in \text{Hom}(W_1, W_1), T_2 \in \text{Hom}(W_2, W_2), \dots, T_k \in \text{Hom}(W_k, W_k)</math>, (6.7)<br/>there is an <math>f \in \mathcal{F}(G)</math> such that</p>
+</div>
+<div data-bbox="345 472 634 491" data-label="Equation-Block">
+<math display="block">\hat{\rho}_1(f) = T_1, \dots, \hat{\rho}_k(f) = T_k.</math>
+</div>
+<div data-bbox="345 563 637 583" data-label="Section-Header">
+<h2>2.7 Character tables</h2>
+</div>
+<div data-bbox="25 605 972 668" data-label="Text">
+<p>Let <math>\chi_1, \dots, \chi_p</math> be the distinct irreducible characters of the group <math>G</math>, and let <math>C_1, \dots, C_p</math> denote the distinct conjugacy classes. We denote by <math>\chi_i(j)</math> the (constant) value of the character <math>\chi_i</math> on any element of the conjugacy class <math>C_j</math>. Then</p>
+</div>
+<div data-bbox="184 686 812 725" data-label="Equation-Block">
+<math display="block">(\chi_i, \chi_k) = (1/\#G) \sum_{a \in G} \chi_i(a) \overline{\chi_k(a)} = (1/\#G) \sum_{j=1}^p (\#C_j) \chi_i(j) \overline{\chi_k(j)}.</math>
+</div>
+<div data-bbox="25 741 730 760" data-label="Text">
+<p>We can thus write the orthogonality relations (4.6) and (4.7) as</p>
+</div>
+<div data-bbox="164 775 972 818" data-label="Equation-Block">
+<math display="block">(\#C_1) \chi_i(1) \overline{\chi_k(1)} + \dots + (\#C_p) \chi_i(p) \overline{\chi_k(p)} = \begin{cases} \#G &amp; \text{if } i = k \\ 0 &amp; \text{if } i \neq k. \end{cases} \quad (7.1)</math>
+</div>
+<div data-bbox="25 829 673 849" data-label="Text">
+<p>We can write the orthogonality relations (6.4) and (6.5) as</p>
+</div>
+<div data-bbox="187 859 972 902" data-label="Equation-Block">
+<math display="block">(\#C_j) [\chi_1(j) \overline{\chi_1(l)} + \dots + \chi_p(j) \overline{\chi_p(l)}] = \begin{cases} \#G &amp; \text{if } j = l \\ 0 &amp; j \neq l. \end{cases} \quad (7.2)</math>
+</div>
+<div data-bbox="25 918 972 980" data-label="Text">
+<p>Equations (7.1) and (7.2) can be summarized in the form of a table. We label the columns by the conjugacy classes, indicating, alongside <math>C_j</math>, the number of its elements <math>\#C_j</math>. We label the rows by the characters <math>\chi_i</math>, and place the value <math>\chi_i(j)</math> in the <math>i, j</math> position. Then (7.1)</p>
+</div>

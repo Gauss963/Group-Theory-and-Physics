@@ -1,0 +1,22 @@
+254 The irreducible representations of SU(n)
+for all integers and any j. Erase the numbers in the added nodes. The diagrams so
+obtained, counted with multiplicity, give the Clebsch—Gordan coefficients. Example:
+A=
+w= =
+so
+(Check the dimensions on both sides of this equation when d = 3.)
+5.5 Description of tensors belonging to W,
+In this section we make use of the notations and arguments of Section 2.8. We advise
+the reader to review that section before proceeding.
+Let 1 be a Young diagram and F,, the corresponding irreducible representation of S,.
+We know that T,V has a component W, = U,@® F,. We now wish to describe which
+tensors actually belong to W,. More precisely, let t be a tableau of type 4. For any
+geHomsg (F,, T,V), the element $(e,) will be in W,. We would like to describe the set of
+all such tensors as ¢ ranges over all of Homs (F,, T,V). In terms of the decomposition
+T,V = @ W, and W, = U, ® F,, these elements will, of course, all lie in W, and be of the
+form u@ e,. But we would like a more transparent description in terms of the symmetry
+properties of the tensor. We claim the following: let R, denote the subgroup of S, which
+is the isotropy subgroup of {¢} (so that zeR, if and only if permutes the elements in the
+various rows of t). Let C, be the subgroup permuting the elements of the columns of t.
+Set
+and

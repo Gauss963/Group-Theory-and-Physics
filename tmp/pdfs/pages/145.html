@@ -1,0 +1,61 @@
+<div data-bbox="28 13 69 32" data-label="Page-Header">3.7</div>
+<div data-bbox="276 13 724 33" data-label="Page-Header">The semiclassical theory of radiation</div>
+<div data-bbox="922 13 969 31" data-label="Page-Header">131</div>
+<div data-bbox="28 49 969 110" data-label="Text">
+<p>where <math>\mathbf{A} = (A_x, A_y, A_z)</math> is called the vector potential and <math>\phi</math> is called the scalar potential. (Of course <math>\Xi</math> is only determined up to the addition of <math>d\psi</math> for some function <math>\psi</math> – replacing <math>\Xi</math> by <math>\Xi + d\psi</math> is known as a gauge transformation.) Explicitly,</p>
+</div>
+<div data-bbox="333 121 667 140" data-label="Equation-Block">
+<math display="block">E_x = -(1/c)(\partial A_x/\partial t) - \partial\phi/\partial x,</math>
+</div>
+<div data-bbox="28 143 122 159" data-label="Text">
+<p>etc. and</p>
+</div>
+<div data-bbox="333 163 584 182" data-label="Equation-Block">
+<math display="block">B_x = \partial A_z/\partial y - \partial A_y/\partial z,</math>
+</div>
+<div data-bbox="28 194 739 213" data-label="Text">
+<p>etc. The equations of motion become (for a particle of mass <math>m</math>)</p>
+</div>
+<div data-bbox="127 225 866 269" data-label="Equation-Block">
+<math display="block">m \frac{d^2 x}{dt^2} = -q \frac{\partial \phi}{\partial x} - \frac{q}{c} \frac{\partial A_x}{\partial t} + \frac{q}{c} \left[ \frac{dy}{dt} \left( \frac{\partial A_y}{\partial x} - \frac{\partial A_x}{\partial y} \right) + \frac{dz}{dt} \left( \frac{\partial A_z}{\partial x} - \frac{\partial A_x}{\partial z} \right) \right]</math>
+</div>
+<div data-bbox="28 280 351 298" data-label="Text">
+<p>etc., which can be written as</p>
+</div>
+<div data-bbox="318 310 832 405" data-label="Equation-Block">
+<math display="block">\frac{dx}{dt} = \frac{1}{m} \left( p_x - \frac{q}{c} A_x \right)</math>
+<math display="block">\frac{dp_x}{dt} = \frac{q}{mc} \left( \frac{dx}{dt} \frac{\partial A_x}{\partial x} + \frac{dy}{dt} \frac{\partial A_y}{\partial x} + \frac{dz}{dt} \frac{\partial A_z}{\partial x} \right) - q \frac{\partial \phi}{\partial x}</math>
+</div>
+<div data-bbox="28 409 110 426" data-label="Text">
+<p>etc., or</p>
+</div>
+<div data-bbox="329 429 600 472" data-label="Equation-Block">
+<math display="block">\frac{dx}{dt} = \frac{\partial H}{\partial p_x}, \quad \frac{dp_x}{dt} = -\frac{\partial H}{\partial x}</math>
+</div>
+<div data-bbox="28 473 150 489" data-label="Text">
+<p>etc., where</p>
+</div>
+<div data-bbox="154 490 840 534" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2m} \left[ \left( p_x - \frac{q}{c} A_x \right)^2 + \left( p_y - \frac{q}{c} A_y \right)^2 + \left( p_z - \frac{q}{c} A_z \right)^2 \right] + q\phi.</math>
+</div>
+<div data-bbox="28 545 540 564" data-label="Text">
+<p>If we compare this with the free Hamiltonian</p>
+</div>
+<div data-bbox="361 577 631 615" data-label="Equation-Block">
+<math display="block">H_0 = \frac{1}{2m} [p_x^2 + p_y^2 + p_z^2],</math>
+</div>
+<div data-bbox="28 629 969 733" data-label="Text">
+<p>we see that <math>H</math> may be obtained from <math>H_0</math> by replacing the energy momentum vector <math>(p_x, p_y, p_z, E)</math> by <math>(p_x - (q/c)A_x, \dots, E + q\phi)</math> in the Hamiltonian. This scheme is the one we shall use in the quantum mechanical formulation of the problem as well. In quantum mechanics the momentum, <math>p_x</math>, becomes the operator <math>-i\hbar(\partial/\partial x)</math>, so that the expression <math>(p_x - (q/c)A_x)^2</math> becomes the operator</p>
+</div>
+<div data-bbox="145 743 853 786" data-label="Equation-Block">
+<math display="block">\left[ -i\hbar(\partial/\partial x) - \frac{q}{c} A_x \right]^2 = -\hbar^2 \frac{\partial^2}{\partial x^2} + i\hbar \frac{q}{c} A_x \frac{\partial}{\partial x} + i\hbar \frac{q}{c} \frac{\partial A_x}{\partial x} + \frac{q^2}{c^2} A_x^2.</math>
+</div>
+<div data-bbox="28 798 969 879" data-label="Text">
+<p>Now the second Maxwell equation in free space, <math>d\Omega = 0</math>, implies (as is easily seen) that we can, by an appropriate gauge transformation, arrange that <math>\phi = 0</math>, and <math>\partial A_x/\partial x + \partial A_y/\partial y + \partial A_z/\partial z = 0</math>. Thus, substituting this choice of gauge into the quantum mechanical expression for <math>H</math>, we obtain</p>
+</div>
+<div data-bbox="187 888 813 933" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left[ -\hbar^2 \Delta + i\hbar \frac{q}{c} \left( A_x \frac{\partial}{\partial x} + A_y \frac{\partial}{\partial y} + A_z \frac{\partial}{\partial z} \right) + \frac{q^2}{c^2} \|A\|^2 \right]</math>
+</div>
+<div data-bbox="28 943 969 984" data-label="Text">
+<p>as the Hamiltonian of a particle of mass <math>m</math> and charge <math>q</math> in the presence of an electromagnetic field in free space. For the case of an electromagnetic field of weak to</p>
+</div>

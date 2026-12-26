@@ -1,0 +1,44 @@
+<div data-bbox="33 11 68 30" data-label="Page-Header">52</div>
+<div data-bbox="272 12 731 33" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="31 48 972 89" data-label="Text">
+<p>irreducible two-dimensional representation of <math>S_4</math>. We also have the two one-dimensional representations given by <math>\kappa \equiv 1</math> and <math>\kappa(a) = \text{sgn}(a)</math>. From</p>
+</div>
+<div data-bbox="311 100 687 120" data-label="Equation-Block">
+<math display="block">3^2 + 3^2 + 2^2 + 1^2 + 1^2 = 24 = \#S_4</math>
+</div>
+<div data-bbox="31 132 957 152" data-label="Text">
+<p>we will be able to conclude that these are all the irreducible representations of <math>S_4</math>.</p>
+</div>
+<div data-bbox="323 192 671 213" data-label="Section-Header">
+<h2>2.2 Complete reducibility</h2>
+</div>
+<div data-bbox="29 234 972 276" data-label="Text">
+<p>Let <math>r^1</math> and <math>r^2</math> be representations of the group <math>G</math> on the vector spaces <math>V_1</math> and <math>V_2</math>. We obtain a representation of <math>G</math> on their direct sum, <math>V_1 \oplus V_2</math> by setting</p>
+</div>
+<div data-bbox="242 283 751 304" data-label="Equation-Block">
+<math display="block">r(a)(\mathbf{v}_1 + \mathbf{v}_2) = r^1(a)\mathbf{v}_1 + r^2(a)\mathbf{v}_2 \quad \mathbf{v}_1 \in V_1, \mathbf{v}_2 \in V_2</math>
+</div>
+<div data-bbox="29 310 972 352" data-label="Text">
+<p>for all <math>a \in G</math>. We denote the representation by <math>r^1 \oplus r^2</math>. With respect to a direct sum basis, the matrices of <math>r^1 \oplus r^2</math> clearly have the form</p>
+</div>
+<div data-bbox="390 358 603 402" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} (r_{ij}^1(a)) &amp; (0) \\ (0) &amp; (r_{kl}^2(a)) \end{pmatrix}.</math>
+</div>
+<div data-bbox="28 410 972 701" data-label="Text">
+<p>Let <math>r</math> be a representation of <math>G</math> on <math>V</math> and suppose that there is an invariant subspace, <math>W</math>, of <math>V</math>. Then, by restricting each <math>r(a)</math> to a linear transformation on <math>W</math>, we obtain a representation of <math>G</math> on <math>W</math>, which we have denoted by <math>r|_W</math>. We claim that there always exists a complementary subspace, <math>W'</math>, invariant under <math>G</math>, so that <math>r \sim r_W \oplus r_{W'}</math>. To prove this claim, we assume that there is an Hermitian scalar product <math>(, )</math> defined on <math>V</math> which is <i>invariant</i> under <math>G</math>, i.e. a scalar product satisfying <math>(r(a)\mathbf{u}, r(a)\mathbf{v}) = (\mathbf{u}, \mathbf{v})</math> for all <math>\mathbf{u}</math> and <math>\mathbf{v}</math> in <math>V</math> and all <math>a \in G</math>. Then let <math>W'</math> be the subspace orthogonal to <math>W</math> with respect to this scalar product. We claim that <math>W'</math> is invariant. Indeed, if <math>\mathbf{u} \in W'</math>, then <math>(r(a)\mathbf{u}, \mathbf{v}) = (\mathbf{u}, r(a^{-1})\mathbf{v})</math>. Taking <math>\mathbf{v}</math> in <math>W</math> shows that <math>r(a)\mathbf{u} \in W'</math>, which proves that <math>W'</math> is invariant. Thus, the existence of an invariant complement follows from the existence of an invariant scalar product. But we can always construct an invariant scalar product by the process of 'averaging over the group', as follows: we can always choose some positive definite scalar product, <math>(, )_0</math>, on <math>V</math>, which need not be invariant. (Just choose some basis for <math>V</math> and declare it to be orthonormal.) We then define <math>(, )</math> by averaging over the group:</p>
+</div>
+<div data-bbox="305 711 633 742" data-label="Equation-Block">
+<math display="block">(\mathbf{u}, \mathbf{v}) = (1/\#G) \sum_{b \in G} (r(b)\mathbf{u}, r(b)\mathbf{v})_0.</math>
+</div>
+<div data-bbox="28 744 84 760" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="258 762 734 825" data-label="Equation-Block">
+<math display="block">\begin{aligned} (r(a)\mathbf{u}, r(a)\mathbf{v}) &amp;= (1/\#G) \sum_{b \in G} (r(ba)\mathbf{u}, r(ba)\mathbf{v})_0 \\ &amp;= (1/\#G) \sum_{c \in G} (r(c)u, r(c)v)_0 = (\mathbf{u}, \mathbf{v}) \end{aligned}</math>
+</div>
+<div data-bbox="28 836 972 897" data-label="Text">
+<p>since, as <math>b</math> ranges over the group, so does <math>c = ba</math>. This proves the existence of the invariant scalar product. Notice that we have used the fact that the group is finite since we summed over all group elements.</p>
+</div>
+<div data-bbox="28 898 972 962" data-label="Text">
+<p>This property of representations of finite groups is known as <i>complete reducibility</i>. It need not hold for representations of infinite groups. For instance, the map <math>t \rightsquigarrow \begin{pmatrix} 1 &amp; t \\ 0 &amp; 1 \end{pmatrix}</math></p>
+</div>

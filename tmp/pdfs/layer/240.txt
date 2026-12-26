@@ -1,0 +1,38 @@
+226 Compact groups and Lie groups
+Now instead of thinking of f as a function defined on M,*, we can think of
+u= f65(\|p||? —m?) (9.4)
+as a function defined on all of momentum space, V*. Since the support of 6( || p ||? — m2)
+is Mx UM,,, we assume that f is defined to be zero on M,,. Now a necessary and
+sufficient condition for a distribution to be of the form (9.4) is
+(\|p ||? — m?)u = 0. (9.5)
+Let us consider the inverse Fourier transform of u,
+= 1 in- 4 =—F-1
+"= Ope Jie ip:x)u(p)d*p, w=F tu (9.6)
+u= 1 (exp — ip: x)w(x) d*x, = Fw (9.7)
+= Om? Pp — ip: x)w(x, , u= . .
+Here xeV, where V denotes Minkowski space and peV* is an energy momentum
+vector. Then the Fourier transform of
+ow
+=— is ip
+x; Pi
+so (||p||? — m?) is the Fourier transform of —((]? + m?)w, where
+oe é 6 é
+2
+O"= 6x2 Ax? x3 x3” (98)
+Thus u satisfies (9.5) if and only if w is a solution of the Klein—Gordan equation
+(D0? + m?)w =0. (9.9)
+Let po denote the positive mass spin zero irreducible representation of the
+Poincaré group that we are studying. Let p denote the usual representation of the
+Poincaré group function on Minkowski space, V. Let K-G,, denote the space of
+solutions of the Klein—Gordan. Then it is easy to check that
+Fo" pp.o(@)u = pla)F~*u. (9.10)
+Thus the Fourier transform is a morphism for the Poincaré group.
+Thus we can regard p,,,9 as acting on the space of solutions of the Klein—Gordan
+equation. Of course we do not want all solutions. First of all, we are only interested in
+the positive energy solutions, i.e. those w for which Fw has its support in M,t. Secondly,
+we want to only consider those weK-G,, for which the corresponding u = Fw is given
+by (9.4) with F square integrable. For such w, one defines the scalar product (w,,w2)
+(vsma)=Uishal= | fifa (9.11)
+where
+£,5(\| p||? — m?) = Fw;.
+It is slightly awkward to express the scalar product (9.11) directly in terms of w, and w2.

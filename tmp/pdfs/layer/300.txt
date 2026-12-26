@@ -1,0 +1,34 @@
+286 The irreducible representations of SU(n)
+Tyo
+Fig. 5.13
+Y=BtS
+e e
+n P 939
+A° A 1115
+— O 21;
+= xe zt = 1192
+e e
+=z | zo 1314
+Fig. 5.14
+in addition to the direct decay A>B+D+E, we would get a mix of these two
+distributions, and so a probability curve of the form shown in Fig. 5.13 would result.
+The blip in this curve indicates the formation of an intermediate particle whose mass we
+can compute from Tyo. In practice, the situation is more complicated in that, instead of
+a decay ofa single particle from rest, one studies collisions and subsequent decays. But
+the principle is the same.
+Thus, in 1961, in pion—deuteron scattering experiments
+ni+dop+ptnt+nr+n,
+two peaks were observed. One, corresponding to a mass of 549 MeV, was called the 7
+and the other at 794 MeV the .
+A large proliferation of particles emerged, and a search was on for finding some
+organizational principle. The idea was to find some group larger than SU(2) whose
+representations would give some order to the growing list of particles. After various
+attempts and false starts, this was achieved by Gell-Mann and Ne’eman working
+independently. Consider the collection of eight baryons listed at the end of Section 5:9.
+Suppose we plot this collection on a graph with coordinates Y and I (Fig. 5.14). Notice
+that they fit the same pattern as the weights for the eight-dimensional (adjoint)
+representation of SU(3). On the right of the figure we have listed the average mass in
+MeV for the given isospin family. Similarly, if we add the 7 to the list of seven mesons in
+Table 45, we can plot these mesons on the same weight diagram (Fig. 5.15). A number
+of meson resonances also fit into this octet pattern; for example, see Fig. 5.16. It
+therefore became reasonable to search for other representations whose weight

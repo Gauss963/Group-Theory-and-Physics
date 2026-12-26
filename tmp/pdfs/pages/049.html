@@ -1,0 +1,48 @@
+<div data-bbox="27 13 67 32" data-label="Page-Header">1.9</div>
+<div data-bbox="244 13 744 34" data-label="Page-Header">Classification of finite subgroups of <math>O(3)</math></div>
+<div data-bbox="932 13 967 32" data-label="Page-Header">35</div>
+<div data-bbox="29 52 75 68" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="251 71 740 91" data-label="Equation-Block">
+<math display="block">B_1 B_2 \in T \quad \text{so} \quad B_1 B_2 \rightarrow B_1 B_2 = (-B_1)(-B_2).</math>
+</div>
+<div data-bbox="29 103 969 164" data-label="Text">
+<p>Since <math>O</math> also has 24 elements, we see that <math>O</math> is also isomorphic to <math>S_4</math>. Thus <math>O</math> and <math>T_d</math> are isomorphic as abstract groups, and they are both isomorphic to <math>S_4</math>. However, they are <i>not</i> conjugate in <math>\mathbb{R}^3</math>: there cannot exist any matrix <math>R \in GL(3, \mathbb{R})</math> with</p>
+</div>
+<div data-bbox="422 173 569 192" data-label="Equation-Block">
+<math display="block">ROR^{-1} = T_d</math>
+</div>
+<div data-bbox="29 206 969 308" data-label="Text">
+<p>since all elements of <math>O</math>, and hence of <math>ROR^{-1}</math>, have positive determinant, while <math>T_d</math> contains some elements with negative determinant. We say that we have two <i>inequivalent representations</i> of <math>S_4</math> on <math>\mathbb{R}^3</math>: as all symmetries of the tetrahedron and as all rotational symmetries of the cube. The theory of representations will be developed in the next chapter.</p>
+</div>
+<div data-bbox="29 310 969 350" data-label="Text">
+<p>The preceding analysis applies more generally: for any <math>G</math> containing an element <math>a</math> with <math>\det a = -1</math> there are two possibilities:</p>
+</div>
+<div data-bbox="55 352 687 392" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>(a) the matrix <math>-I \in G</math> (where <math>I</math> is the identity matrix); or</li>
+<li>(b) <math>-I \notin G</math>.</li>
+</ul>
+</div>
+<div data-bbox="29 393 969 454" data-label="Text">
+<p>Let <math>G_+</math> denote the subgroup consisting of <math>a</math> with <math>\det a = +1</math> and let <math>G_-</math> denote the set of elements with <math>\det a = -1</math>. In case (a) we have <math>G_- = (-I)G_+</math> and so <math>G</math> is completely determined once we know <math>G_+</math>. In case (b) consider the set</p>
+</div>
+<div data-bbox="384 459 612 478" data-label="Equation-Block">
+<math display="block">G^\vee = G_+ \cup (-I)G_-.</math>
+</div>
+<div data-bbox="29 485 970 712" data-label="Text">
+<p>We claim that <math>G^\vee</math> is a group. Indeed, the product of any two elements of <math>G_+</math> is in <math>G_+</math>. The product of an element, <math>a</math>, of <math>G_+</math> and <math>(-I)b</math> of <math>(-I)G_-</math> equals <math>(-I)ab \in (-I)G_-</math>, and <math>(-I)b(-I)c = bc</math> is in <math>G_+</math> for <math>b</math> and <math>c</math> in <math>G_-</math>. Thus, <math>G^\vee</math> is a group, and clearly all the elements of <math>G^\vee</math> have positive determinant. Furthermore, <math>G_+</math> is a normal subgroup of index* two in <math>G^\vee</math>. (To say a subgroup <math>H</math> is normal means that <math>aHa^{-1} = H</math> in all <math>a</math> in <math>G</math>.) Given <math>G^\vee</math> and its normal subgroup, <math>G_+</math>, we can recover <math>G</math>: we write <math>G^\vee = G_+ \cup aG_+</math>, where <math>a \notin G_+</math>, and we set <math>G_- = (-I)aG_+</math>. Since we know all finite groups of rotations (i.e. of orthogonal matrices with determinant <math>+1</math>), then we can apply the preceding analysis to obtain the list of all finite subgroups of <math>O(3)</math>. In this section, we shall restrict our attention to the groups arising in crystallography. In Section 1.10 we shall make a special study of the icosahedral group.</p>
+</div>
+<div data-bbox="29 714 969 815" data-label="Text">
+<p>From the 11 rotation groups listed at the end of the preceding section, we obtain 11 non-rotation groups by including <math>-I</math>. In addition, we must check for the normal subgroups of index two in each rotation group in order to construct non-rotation groups which do not include <math>-I</math>. We now carry out this procedure explicitly for each rotation group.</p>
+</div>
+<div data-bbox="29 817 969 879" data-label="Text">
+<p>Starting with <math>C_1</math>, which consists of the identity alone, we obtain, by including <math>-I</math>, the two-element group called <math>C_1</math>. This is isomorphic, as an abstract group, to <math>C_2</math>, but <math>C_1</math> and <math>C_2</math> are not conjugate subgroups of <math>O(3)</math>.</p>
+</div>
+<div data-bbox="29 880 969 920" data-label="Text">
+<p>The next rotation group, <math>C_2</math>, consists of the identity <math>I</math> and a <math>180^\circ</math> rotation <math>R_\pi</math>. The identity alone constitutes a normal subgroup of index 2, which we use as <math>G_+</math>; the <math>180^\circ</math></p>
+</div>
+<div data-bbox="122 929 875 963" data-label="Footnote">
+<p>* The index of a subgroup <math>H</math> of a group <math>G</math> is the number of elements in <math>G/H</math>; index <math>H = \#(G/H)</math>.</p>
+</div>

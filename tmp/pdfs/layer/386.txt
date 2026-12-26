@@ -1,0 +1,37 @@
+372 Appendix E
+then
+RyRy, = (1, Si(@)fa(b)ras da db -{ [ fi(ab~") f2(b) dbr, da
+GJG
+and so
+Rp Re =Revase (E.10)
+Ifr! and r? are inequivalent irreducible representations we have for the matrix elements
+risra(g) = Eri) | rib” " rib) db = 0
+G
+so that
+rip*tq = 0 ifr! and r? are inequivalent irreducible finite-dimensional  (E.11)
+representations,
+and a similar argument shows that
+1ij* Ta = (1/n)d xra if r is an irreducible representation of degree n.  (E.12)
+Taking the trace of (E.11) and (E.13) gives, for irreducible characters
+0 if x4
+(Ox ife=x
+where y/ and 7/ are irreducible characters.
+Combining (E.10) with (E.13) shows once again that
+P,=L(OR;i
+a= (E.13)
+is a projection operator for any unitary representation, r. We first propose to show that
+the sum of all these projections, as z' ranges over all the finite-dimensional irreducible
+characters, is the identity operator. The following amounts to the same thing: we want
+to show that if v is a vector in the representation space such that P,v = 0 for all i, then
+v =O. Indeed, let us define the function f by
+SQ) = Cv, 7yb>.
+Then
+f*G(@) = I 0, (b)ray-1v> db = (1/7'(e))<v,74Piv) = 0.
+G
+Now the function f is continuous, and hence has an expansion in terms of the
+(orthogonal system of functions given by) the matrix coefficients, rf, as r* ranges over
+the irreducible representations of G: if we set
+ch 1) = (fr) (E.14)
+then
+f= Snkeh( rtp Isv?=En(EIehine ) E15)
+This is true for any f €L?(G) by virtue of that portion of the Peter—Weyl theorem that

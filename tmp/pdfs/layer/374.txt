@@ -1,0 +1,37 @@
+360 Appendix E
+group U(n) of all n x n unitary matrices is a compact group as is the special unitary
+group, ofall unitary matrices of determinant 1. These will be among the most important
+of our examples.
+In what follows, we will not use the full fact that our groups are compact, but only
+that they are totally bounded: a group G is totally bounded if there exists a fundamental
+family of neighborhoods of the origin, U;, and, for each i, a finite number of elements
+91>++++9j) Such that the sets g,Uj,...,9ji)U; cover G for each fixed i. Thus, if G is
+compact it is certainly totally bounded. Also, suppose that G possesses a metric, d,
+which is invariant under right and left translation, and that the diameter of G is finite
+with respect to this metric. Then we can take U; to be the ball of radius 1/i about e. This
+gives another example of a totally bounded group. For the rest of this section, we will
+assume without mentioning it any further that G is a totally bounded group.
+The existence of the Haar integral will follow from the following theorem.
+Theorem E.1 (The mean ergodic theorem)
+Let T be a linear transformation of a normed vector space, V, such that
+(i) There is some constant, c, such that
+| Tel] <elol|
+for all veV and all positive integers, n, and
+(ii) For some fixed we V the sequence
+S,w = (1/n)(w + Tw + + + T"4w)
+possesses a subsequence which converges to some element w (or, in fact, only converges
+weakly to w, ie. f(S,,w—w)—0 for any continuous linear function, f).
+Then Tw = w and the sequence S,,w converges to w.
+Proof We first observe that the subspace (I— T)V consists of all zeV such that
+S,z— 0. Indeed, if z =(I — T)v, then
+8,2] = |(1/ny(T"v — v) || <(c/n)|| vl] + (1/n) || v|] +0,
+so that every vector in (J — T)V satisfies S,z > 0. On the other hand, (i) implies that the
+space of z satisfying S,,z +0 is closed, so that every element of (I — T)V satisfies S,z > 0.
+Conversely, suppose that S,z 0. Then for any positive ¢ we can find some n such that
+lz-(@-S,2) <e.
+We claim that for any n, z— S,ze(I — T)V. Indeed,
+2—S,z=(I/n){(I— T)z + (I— T?)x + + +(1— T"~})z}
+=(1/n){(I— T)z + (I — T)(1 + T)z +--+ +(I—T)
+(I+ T +--+ T"*)ze(I — T)V}.
+Now suppose that
+S,jW > W.

@@ -1,0 +1,40 @@
+340 Appendix C
+to c’s. If a term x in s* is a c—1 that occurs before the pth marked c—1, then x was
+an unmarked c—1 in s. Thus the number of (c—1)’s before x, in s* = the number
+of unmarked (c—1)’s in s before x < the number of good (c—1)’s before x by the
+sublemma < the number of good (c—2)’s before x, with strict inequality if x is a
+bad unmarked c—1. Thus the good unmarked (c— 1)’s remain good, and all the bad
+(c—1)’s in s have either been changed to c’s or have become good because some
+preceding good c—1 has been changed to a c. This completes the proof of the lemma,
+and with it the proof of the main theorem. We now know that the e?"* span F,,.,
+and that the sequence
+05 Fag > Fa? Fray 20
+(4a)
+is exact, with all the consequences of this fact.
+C.3 The Littlewood—Richardson rule and Young’s rule
+We now show how the preceding methods give proofs of two important formulas in the
+representation theory of S,. Let F, be an irreducible module for S,, and F, an
+irreducible module for S,. Then F,@F, is an irreducible representation space for
+Sm X S, which we can regard as a subgroup of the group S,,,, in the obvious way.
+We can thus form the representation of S,, ,,, induced from the representation F, ® F,
+of S,, x S,. The Littlkewood—Richardson rule tells how to decompose this induced
+representation into irreducibles.
+Consider the space E,, of formal integer combinations of proper diagrams associated
+to n, ie. all expressions of the form }.a,v. (If we think of v as labeling F,, then the
+expression >a,v with all the a, > 0 labels the most general representation S,. We can
+then think of E, as the ‘Grothendieck ring’ or the ring of all ‘virtual representations’ of
+S,-) Let (4’, 4) be a partition pair, where A is a partition of some integer k. We shall
+associate an operator O,,,:E,—> E,+, to (A’, 2). Extending by linearity, it suffices to
+define O,,,v. We do so as follows. Think of / as consisting of 1, 1’s, A, 2’s, etc. Apply
+the following steps:
+(1) Start at i= 1. Suppose we have added all the (i— 1)’s to v. Add all the i’s to vso no
+two is lie in the same column and the ensuing figure has the shape of a proper diagram.
+Continue through all of 4.
+(2) For each resulting diagram, read the added entries from right to left in successive
+rows. If the resulting sequence is not an S(J’, 2) sequence, scratch out the result.
+(3) Replace all the added integers in each term by X’s and sum up the resulting
+diagrams.
+Example Suppose p = (2,1) and take (4’, 2) = (2, 1), (2, 1)). Then step (1) gives
+ws? XX11 XX11 XX1
+X 2 xX X12
+2

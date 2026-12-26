@@ -1,0 +1,34 @@
+64 Representation theory of finite groups
+for all aeG. In other words, the function K must be constant on orbits of Gon N x M.
+Thus
+dim Hom, (F(M), F(N)) = # of G orbits on N x M. (5.2)
+In particular, on taking M =N we see that
+dim Hom, (F (M), F(M)) = # of G orbits on M x M
+= Pitt De (5.3)
+where p; is the number of times that the ith irreducible representation of G occurs in
+F(M).
+Example
+Consider the group S, acting on the n-element set M = {1,...,n}.On M x M there are
+two orbits
+{yx #y} and {(x,x)}.
+Indeed, if x ¢ y and z 4 w we can find a permutation o such that o(x) =z and o(y)=w
+Thus, the set {(x, y)|x # y} is a single orbit in M x M. Similarly the set {(x,x)} is a
+single orbit. Thus,
+dim Homg(F(M), F(M)) =2 =p? + +--+ p?
+so k=2 and p, = p, = 1. Thus, F(M) is the direct sum of two irreducible represent-
+ations. We already know one of them — the trivial one-dimensional representation,
+corresponding to the constant functions. The other must then be n— 1 dimensional.
+Thus
+F(M)= VY, + V,
+t t
+one n-1
+dimensional dimensional
+2.6 The regular representation
+We apply the results of the preceding section to the special case where M = G and G
+acts on itself by left multiplication. The corresponding representation, r°, of Gon ¥(G)
+is called the regular representation. It is defined by [r°(a)f](b) = f(a~ 1b). We have
+#G = dim F(G) = ¥ pin;
+where p; is the number of times that the ith irreducible representation occurs in F(G),
+while n; is the dimension of the ith irreducible representation. Also
+dim Homg (F(G), F(G)) = ¥ p?
+= # of G orbits on G x G.

@@ -1,0 +1,54 @@
+<div data-bbox="25 8 67 27" data-label="Page-Header">2.8</div>
+<div data-bbox="232 8 760 29" data-label="Page-Header">The representations of the symmetric group</div>
+<div data-bbox="937 8 972 27" data-label="Page-Header">77</div>
+<div data-bbox="25 46 410 65" data-label="Text">
+<p>element of <math>S_5</math> would be written as</p>
+</div>
+<div data-bbox="450 70 536 89" data-label="Equation-Block">
+<math display="block">(15423)</math>
+</div>
+<div data-bbox="25 102 650 122" data-label="Text">
+<p>since 1 goes to 5, 5 goes to 4, etc. Similarly the element</p>
+</div>
+<div data-bbox="439 132 547 175" data-label="Equation-Block">
+<math display="block">\binom{12345}{31254}</math>
+</div>
+<div data-bbox="25 187 504 206" data-label="Text">
+<p>would be written in terms of two cycles as</p>
+</div>
+<div data-bbox="439 218 546 237" data-label="Equation-Block">
+<math display="block">(132)(45).</math>
+</div>
+<div data-bbox="25 250 416 269" data-label="Text">
+<p>It is the product of (45) with (132).</p>
+</div>
+<div data-bbox="52 269 739 289" data-label="Text">
+<p>Let <math>s = (132)(45)</math> and let <math>t</math> be some other element of <math>S_5</math>. Then</p>
+</div>
+<div data-bbox="320 299 614 319" data-label="Equation-Block">
+<math display="block">(tst^{-1})(t(1)) = t(s(1)) = t(3),</math>
+</div>
+<div data-bbox="320 325 656 345" data-label="Equation-Block">
+<math display="block">(tst^{-1})(t(3)) = t(s(3)) = t(2), \text{ etc.}</math>
+</div>
+<div data-bbox="25 356 970 378" data-label="Text">
+<p>The general rule is that <math>tst^{-1}(t(i)) = t(s(i))</math>, so we may write <math>tst^{-1}</math> in terms of cycles as</p>
+</div>
+<div data-bbox="338 388 649 407" data-label="Equation-Block">
+<math display="block">tst^{-1} = (t(1)t(3)t(2))(t(4)t(5)).</math>
+</div>
+<div data-bbox="25 419 972 542" data-label="Text">
+<p>The same argument shows that, in general, for a permutations <math>s \in S_n</math> which is written in cycle form, the element <math>tst^{-1}</math> is obtained by replacing each integer <math>i</math> in the cycle form of <math>s</math> by <math>t(i)</math>. Conversely, if <math>s_1</math> and <math>s_2</math> have the same cycle structure, so that there is a permutation <math>t</math> relating the entry <math>i</math> in <math>s_1</math> to <math>t(i)</math> in <math>s_2</math>, then <math>s_2 = ts_1t^{-1}</math>. Thus, two elements of <math>S_n</math> are conjugate if and only if they have the same cycle structure. Thus, for example, the five conjugacy classes of <math>S_4</math> are</p>
+</div>
+<div data-bbox="134 554 766 677" data-label="Equation-Block">
+<math display="block">\begin{aligned} \{e\} \\ \{(ab)\} &amp;= \{(12), (13), (14), (23), (24), (34)\} \\ \{(ab)(cd)\} &amp;= \{(12)(34), (13)(24), (14)(23)\} \\ \{(abc)\} &amp;= \{(123), (124), (132), (134), (142), (143), (234), (243)\} \\ \{(abcd)\} &amp;= \{(1234), (1243), (1324), (1342), (1423), (1432)\}. \end{aligned}</math>
+</div>
+<div data-bbox="25 687 972 810" data-label="Text">
+<p>Notice that any <i>cyclic</i> permutation of the entries of a cycle does not change the permutation: (123) and (231) are the same permutation, as follows from the definition of cycle. Also, interchanging two disjoint cycles gives the same permutation. (12)(34) and (34)(12) are the same. A conjugacy class of <math>S_n</math> is thus determined by <math>[v_1, \dots, v_n]</math>, where <math>v_1</math> is the number of one-cycles, <math>v_2</math> is the number of two-cycles, etc. Of course, the <math>v</math>'s are constrained by</p>
+</div>
+<div data-bbox="363 823 626 842" data-label="Equation-Block">
+<math display="block">v_1 + 2v_2 + \dots + nv_n = n.</math>
+</div>
+<div data-bbox="25 852 972 956" data-label="Text">
+<p>The number of elements in a conjugacy class is given by <math>\#S_n/\#H</math>, where <math>H</math> is the isotropy subgroup of some element <math>s</math> in the conjugacy class, i.e. <math>H = \{t | tst^{-1} = s\}</math>. Suppose <math>s</math> has the cycle structure <math>[v_1, \dots, v_n]</math>. Then <math>t</math> cannot interchange entries coming from cycles of different length. Within the set of cycles of a fixed length, <math>t</math> can act as a cyclic permutation within each cycle and can permute cycles as a whole. Thus,</p>
+</div>

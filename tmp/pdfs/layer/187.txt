@@ -1,0 +1,38 @@
+41 Haar measure 173
+nxn matrices. This is an open set in the space of all n x n matrices, which gives it
+its structure as a differentiable manifold of dimension n?. Multiplication and inverse
+are clearly differentiable maps. For complex V =C", we have the group Gi(n,C)
+which is an open subset of C”. We may identify C” with R?” by taking the real
+and imaginary part of each coordinate. Again, Gi(n,C) is a Lie group, of dimension
+2n?.
+It is a theorem in differential calculus (the implicit function theorem) that if
+F:X >W
+is a map between vector spaces X and W such that
+dF, is surjective when F(x) =0,
+then F~1(0) is a submanifold of X. Here dF,, denotes the differential of F at x defined by
+. 1
+dF,(y) = lim {F(x + ty) — F(x)}.
+t=0
+If we examine many of the groups we have been considering, we can see that they
+were in fact defined by the vanishing of some F. For example, S/(n, R) was defined by the
+vanishing of
+F(A) =det A—1,
+where F maps the vector space of all matrices into R.
+A group that is given as a (closed) submanifold of one of the groups GI(V) is called a
+linear Lie group. Thus, for example, the groups Si(n, R), O(n), O(1,3) were defined as
+submanifolds of Gi(n, R) and hence are linear Lie groups, while Si(n, C), U(n), and SU(n)
+were defined as (real) submanifolds of Gi(n,C) and hence are also linear Lie groups.
+4.1 Haar measure
+Our first item of business is to introduce the notion of invariant integral. A continuous
+function f on G is said to have compact support if it vanishes outside a compact set.
+(This means, for the kinds of matrix groups that we are studying, that f vanishes
+whenever any of the matrix entries of the group exceeds some bound. For a group such
+as O(n), where all the matrix entries are bounded (indeed < 1), this is no restriction at all
+on f.) We let F o(G) denote the space of continuous functions of compact support. We
+can think of integration as a linear function on ¥ 9(G) which satisfies the appropriate
+axioms (for example, is non-negative on non-negative functions, etc.). Thus it is a rule
+which assigns to each f ¢F9(G) a number, fg f(a) da.
+We say that the integration is invariant if r(b)f and f yield the same values, i.e.
+[ (r(b)f, Va)da= f f(a)da
+G G
+for all fF o(G) and all beG. Since r(b) f(a) = f(b~ ‘a), we can also write this condition

@@ -1,0 +1,109 @@
+<div data-bbox="25 9 66 29" data-label="Page-Header">
+<p>2.7</p>
+</div>
+<div data-bbox="394 12 598 31" data-label="Page-Header">
+<p>Character tables</p>
+</div>
+<div data-bbox="933 14 968 33" data-label="Page-Header">
+<p>71</p>
+</div>
+<div data-bbox="211 60 311 77" data-label="Caption">
+<p>Table 7.</p>
+</div>
+<div data-bbox="211 87 770 289" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th><math>nC_n</math></th>
+<th><math>1[e]</math></th>
+<th><math>1[a]</math></th>
+<th><math>1[a^2]</math></th>
+<th><math>\cdots</math></th>
+<th><math>1[a^{n-1}]</math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math>\chi_1</math></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td><math>\cdots</math></td>
+<td>1</td>
+</tr>
+<tr>
+<td><math>\chi_2</math></td>
+<td>1</td>
+<td><math>\varepsilon</math></td>
+<td><math>\varepsilon^2</math></td>
+<td><math>\cdots</math></td>
+<td><math>\varepsilon^{n-1}</math></td>
+</tr>
+<tr>
+<td><math>\chi_3</math></td>
+<td>1</td>
+<td><math>\varepsilon^2</math></td>
+<td><math>\varepsilon^4</math></td>
+<td><math>\cdots</math></td>
+<td><math>\varepsilon^{2(n-1)}</math></td>
+</tr>
+<tr>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+</tr>
+<tr>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+<td><math>\cdots</math></td>
+</tr>
+<tr>
+<td><math>\chi_n</math></td>
+<td>1</td>
+<td><math>\varepsilon^{n-1}</math></td>
+<td><math>\varepsilon^{2(n-1)}</math></td>
+<td><math>\cdots</math></td>
+<td><math>\varepsilon^{(n-1)^2}</math></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div data-bbox="25 310 575 330" data-label="Text">
+<p>For <math>j = l = 2</math>, and <math>j = l = 3</math> (7.2) says, respectively,</p>
+</div>
+<div data-bbox="370 340 630 360" data-label="Equation-Block">
+<math display="block">3[1^2 + 0^2 + (-1)^2] = 6</math>
+</div>
+<div data-bbox="25 363 75 380" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="360 380 635 400" data-label="Equation-Block">
+<math display="block">2[1^2 + (-1)^2 + 1^2] = 6.</math>
+</div>
+<div data-bbox="25 410 970 495" data-label="Text">
+<p>Notice that all the entries of the character table for <math>S_3</math> happen to be integers. This is not true for the general finite group, but happens to be true for all the symmetric groups. We will discuss the representations of the general symmetric group, <math>S_n</math>, in the next section and in Appendix C.</p>
+</div>
+<div data-bbox="25 495 970 660" data-label="Text">
+<p>The purpose of this section is to derive the character table for many interesting groups. We begin with some general remarks. Suppose that the group <math>G</math> is Abelian. Then each element makes up its own conjugacy class, so that there are <math>\#G</math> conjugacy classes in all. Then (6.2) and (6.3) imply that all the <math>n_i = 1</math>, so that all irreducible representations of <math>G</math> are one dimensional. Conversely, suppose that all the <math>n_i = 1</math>. Then (6.2) can hold only if <math>k = \#G</math>. This means that there are <math>\#G</math> distinct conjugacy classes. Thus, each conjugacy class contains exactly one element, i.e. <math>G</math> is Abelian. We have thus proved</p>
+</div>
+<div data-bbox="115 670 970 710" data-label="Text">
+<p><math>G</math> is Abelian if and only if all its irreducible representations are one (7.3) dimensional.</p>
+</div>
+<div data-bbox="25 720 970 825" data-label="Text">
+<p>We can now write down the character table for the cyclic group <math>C_n</math>. Let <math>a</math> be a generator for <math>C_n</math>, so that the conjugacy classes are the various <math>[a^{j-1}]</math>, <math>j = 1, 2, \dots, n</math>. Let <math>\varepsilon</math> be a primitive <math>n</math>th root of unity. Then the characters <math>\chi_i</math>, determined by <math>\chi_i(a) = \varepsilon^{i-1}</math>, <math>i = 1, 2, \dots, n</math>, are all distinct, and thus give all the characters. The character table of <math>C_n</math> is thus given by Table 7.</p>
+</div>
+<div data-bbox="50 825 750 845" data-label="Text">
+<p>Before proceeding further, we record the following useful fact:</p>
+</div>
+<div data-bbox="115 855 970 900" data-label="Text">
+<p>Suppose that the group <math>G</math> has a commutative subgroup <math>H</math>. Then (7.4) any irreducible representation of <math>G</math> has degree at most <math>\#G/\#H</math>.</p>
+</div>
+<div data-bbox="25 915 970 960" data-label="Text">
+<p><i>Proof</i> Let <math>r</math> be an irreducible representation of <math>G</math> on the vector space <math>V</math>. Then <math>r_H</math>, the restriction of <math>r</math> to <math>H</math>, gives a representation of the Abelian group <math>H</math> on <math>V</math>. Let <math>W</math></p>
+</div>

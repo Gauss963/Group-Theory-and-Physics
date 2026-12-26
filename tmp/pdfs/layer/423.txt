@@ -1,0 +1,41 @@
+Characters and fixed point formulas for Lie groups 409
+The densities are objects that can be integrated over manifolds and thus each smooth
+density defines a linear functional on C?(M) according to the rule
+cour f up. (G.3)
+M
+For this reason we will refer to a distribution as a ‘generalized density’. We will denote
+the space of smooth densities on M by C*((])M) and we will denote the space of
+generalized densities by C” °((.M). If p is a density of compact support, then p has
+compact support as a distribution. Conversely, if p is smooth and has compact support
+as a distribution, then p has compact support, as can be easily proved. We will denote
+the space of smooth densities of compact support by C#(LJM) and the space of
+generalized densities of compact support by Co (11M). If p is a smooth density of
+compact support and u is a smooth function, then we can consider (G.3) as making u
+into a continuous linear function of p (where we put the obvious topology on the linear
+space C#((JM). A generalized function is any continuous linear function on C? (TM).
+We denote the space of generalized functions by C~ *(M). We can define the support of
+a generalized function in a manner similar to the definition we gave above of the
+support of a generalized density. We denote the space of generalized functions of
+compact support by Cy *(M).
+Let p be a smooth density on M. We claim that p can be regarded as a section of
+a smooth line bundle over M. As this point of view will be of importance to us, we
+pause briefly to explain it.
+Let V be a finite-dimensional vector space, with dim V =n. By a volume element
+of V we mean a rule, a, which assigns to each n vectors, v,,...,0,, a number
+a(v,,...,U,) and satisfies the condition
+a(Av,,...,Av,) =|det Ala(v,,...,0,)
+for any linear transformation, A. Any volume element, «, is clearly determined by its
+values on a basis, v;,...,U,, and hence the set of all volume elements on V forms a
+one-dimensional vector space which we shall denote by OV. If W is a subspace of
+V, and w,,...,W, is a basis of W, and W,4,,...,W, is a basis of V/W, then we can
+find a basis, wy,...,W,, Wk+15--+>W,, Such that the w; project onto w;fori=k+1,...,n.
+Furthermore, any two such differ by a matrix whose determinant is one. Thus, if ay
+is a volume element on W and ay wy is a volume element on V/W then we get a
+volume element on V by setting
+Oey (Wy 5-24 Wa) = Oewy(Wa oes Wi)y (M+ 19-229 Wn): (G4)
+It is easy to check that ay satisfies the identity for volume elements for those linear
+transformations A, such that AWc W, which is the consistency condition necessary
+for the above equation to make sense. We then extend ay for all vectors v,,...,v, by
+the identity for volume elements. Conversely, if we start with a, then (G.4) defines
+ay and ayy up to the replacement ay ~— coy and ayy ~ C7 ‘oy;y, where c is any
+non-zero constant. In short,

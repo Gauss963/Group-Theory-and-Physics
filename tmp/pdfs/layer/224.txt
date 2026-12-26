@@ -1,0 +1,36 @@
+210 Compact groups and Lie groups
+E
+e
+e
+e
+° ° o e
+°
+ee e
+° ° °
+|
+© Nodd N=r
+>N
+Fig. 4.13
+E
+W N= 126
+Fig. 4.14
+There is additional evidence supporting the stability at these magic numbers, and
+that comes from the energy gap between the ground state and the first excited state. A
+large energy gap implies that it is hard to excite the nucleus to its first excited state.
+Presumably, this means extra stability in the sense that it will be hard to excite the
+nucleus to higher states — in particular, enough to dislodge a neutron. Fig. 4.14 shows
+the energy gaps of different isotopes of lead. Notice the extra large gap at N = 126.
+The first function of the shell model of the nucleus is to explain the magic numbers.
+As in the study of the atomic spectrum, one begins with a self-consistent field -
+independent particle model. That is, we assume that each neutron or each proton
+responds (in the center of mass frame) to a potential V(r), where V is some function
+obtained by averaging the nuclear forces. Now in our atomic model, we began with the
+assumption that for a simple electron, the potential was of the 1/r type. For nuclear
+forces, we know nothing about the ‘single nucleon’ potential other than it must be of
+quite short range, and strong enough to overcome the electric repulsion between
+protons. As a reasonable guess, we can expect that if the attraction between nucleons is
+of short range, then the smeared (self-consistent field) potential will be similar in form to
+the nuclear density. We might expect its shape to be similar to that shown in Fig. 4.15.
+Suppose we approximate V(r) by a quadratic potential. Then the corresponding one-
+body quantum mechanical problems can be solved explicitly: the eigenvalues are
+evenly spaced and the kth level corresponds to S*(C*) and hence has multiplicity

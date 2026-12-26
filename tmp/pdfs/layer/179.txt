@@ -1,0 +1,39 @@
+3.11 The Mackey theorems 165
+There are many important applications of the Mackey formula, (11.11). Forexample,
+suppose that we take s’ and s” to be the trivial one-dimensional representations of H’
+and H”. Then each of the summands on the right-hand side of (11.11) is one
+dimensional. The number of summands is exactly the number of G orbits on M’ x M”.
+Thus (11.11) reduces to
+dim Hom (F(M’), F(M")) = #(of G orbits on M’' x M")
+which is just equation (5.2), Chapter 2. At another extreme, let us consider the case
+where H’ = H is a subgroup of G and where we take H” = G. In this case there is only
+one double coset so that in (11.9) and (11.11) we may take g, =e and G, = H. We are
+now given a representation s of H and construct the vector bundle I'(E) which is the
+T(E’) in (11.11), and we are also given a representation r of G on some vector space W,
+and the I(E”) in (11.11) is just W itself, and the induced representation is just r. The left-
+hand side is Hom,(I(E), W) and the right-hand side reduces to the single summand
+Hom,(V, W). Thus (11.11) reduces to the Frobenius reciprocity theorem
+Hom, (T(E), W) ~ Hom,(V, W).
+For the remainder of this section we wish to given some applications of the Mackey
+formula (11.11) to the theory of the representations of the symmetric group. We shall
+take G = S,,. Let A be a Young diagram, and let t be a Young tableau of type /, and let {t}
+be the corresponding tabloid, so that {t} is a partition of {1,...,n} into disjoint subsets.
+We shall take H’ and H” in (11.11) be of the type G,, for various choices of 2 and t. Thus
+the spaces M’ and M” will be the spaces M, of Section 2.8.
+In order to apply (11.11) we must first describe the S, orbits on M, x M, for two
+Young diagrams / and p. Consider two tabloids, {t}—eM, and {s}—_M,,. Then {t} isa
+disjoint union of subsets {t} =t,U---Ut, of subsets of {1,...,n} with #t;= 2, and
+similarly for s and y. Then t;,7s; is a subset of 1,...,n, and the number
+my = #(t;0S))
+is clearly a function on M, x M, which is invariant under the action of S,,, and hence is
+constant on S,, orbits. Conversely, we claim that the matrix of entries (m,,) completely
+determines the orbit: since the values m,; determine A, as 4; = )jm,;, and the group S,
+acts transitively on M,, it is clearly enough to prove the following — suppose that
+At, 08) = Ht).
+Then there exists a permutation which preserves {t} and carries {s} into {s’}. But the
+condition implies that for each fixed i the decompositions
+t=UGas) and t= UGos)
+are partitions of the set t; into subsets of equal sizes. Hence we can find a permutation of
+the set t; which carries t;>s; into t;.s;. Considering one such permutation for each i
+gives a teS, such that
+At.) = Ut).

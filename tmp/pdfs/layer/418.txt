@@ -1,0 +1,41 @@
+404 Appendix F
+This is precisely the form of Balmer’s formula for the hydrogen spectrum if we take
+n=2. As Bohr points out, if we put n = 3 we get the series observed by Paschen and
+previously suspected by Ritz. Furthermore, Bohr writes, if we set n= 1 orn=4,5,...
+‘we get series respectively in the extreme ultra-violet and the extreme
+ultra-red, which are not observed, but the existence of which may be
+expected.
+The agreement in question is quantitative as well as qualitative.
+Putting
+e=47-1071°, <= 5.31:10'7 and h = 6.5:107?7
+we get
+ee =3.1-10'5
+The observed value. ..is
+3.290: 1015
+‘The agreement between the theoretical and observed values is
+inside the uncertainty due to the experimental errors in the constants
+entering in the expression for the theoretical value.’
+A little later on in the same paper he writes about other atomic spectra:
+‘According to Rydberg’s theory — with the generalization given by
+Ritz — the frequency corresponding to the lines of the spectrum of an
+element can be expressed by
+v= F,(t,) — F(t)
+where t, and t, are entire numbers, and F,, F, F3,... are functions of
+t which approximately are equal to K/(t + a,)? K/((t +.43)?,... Kisa
+universal constant, equal to the factor outside the bracket in the
+formula... for the spectrum of hydrogen. The different series appear if
+we put tT, or tT, equal to a fixed number and let the other vary.
+‘The circumstance that the frequency can be written as the
+difference between two functions of entire numbers suggests an origin
+of the lines in the spectra in question similar to the one we have
+assumed for hydrogen; i.e. that the lines correspond to a radiation
+emitted during the passing of the system between two different
+stationary states. For systems containing more than one electron the
+detailed discussion may be very complicated, as there will be many
+different configurations of the electrons which can be taken into
+consideration as stationary states. This may account for the different
+sets of series in the line spectra emitted from the substances in
+question. Here I shall only try to show how, by help of the theory, it
+can be simply explained that the constant K entering into Rydberg’s
+formula is the same for all substances.
+‘Let us assume that the spectrum in question corresponds to the

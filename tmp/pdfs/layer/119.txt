@@ -1,0 +1,38 @@
+3.3 Induced representations 105
+outside of N, ie those f for which f(y) =0 for y¢N. If M = UM, is a disjoint union,
+then we have the direct sum decomposition
+T(E) =T(Ey,)® -- ®T(Em,)-
+If the M;, are invariant, in particular if they are orbits, we obtain the Mackey
+decomposition formula:
+Te= "ry, O- Orr, G1),
+and the corresponding character decomposition
+ke = Hey, tt heyy (3.1),
+So we might as well look at the case where G acts transitively on M. Let m be a point
+of M and H = G,,, the isotropy group of m. Each element of H maps E,, into E,, and acts
+linearly. In other words, we get a representation of H on E,,. Let us denote this
+representation by s. Let n be some other point of M. Since G acts transitively, we
+can write
+n=am
+for some aeG, and if n = bm, then b = ah for some heH. Any vector in E,, is the image of
+some vector in E,, under the action of a. In other words, we can write any vector in E, as
+w=au ucE,,.
+If also
+w=by
+then by = au or a” 'by=u or
+u=s(h)v.
+This shows that the representation s determines the vector bundle E. We now show
+how to construct a homogeneous vector bundle from a representation of a subgroup.
+So suppose we start with G and a subgroup H. We can reconstruct M as the coset
+space G/H: a point of M = G/H is a coset aH. Suppose that s is a representation of
+the subgroup H ona vector space V. On the space G x V we introduce the equivalence
+relation
+(gh, v) ~ (g,s(h)v)
+and let E denote the set of all equivalence classes. We denote the equivalence class
+of (g, v)eEG x V by [(g, v)]. We write
+E=GxV.
+H
+The map sending (g, v)~»gH eM is clearly constant on equivalence classes, and hence
+defines a map from EM. Suppose that x = gH. Let E, consist of all equivalence
+classes of elements (g, v) as v ranges over V. We have an identification of the set E,
+with the vector space V, which depends on the choice of g:
+oy:V>E,, $v) =C9,9)]-

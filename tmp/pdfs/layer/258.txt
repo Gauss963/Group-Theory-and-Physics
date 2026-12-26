@@ -1,0 +1,43 @@
+244 Compact groups and Lie groups
+rotation group are presented and used in Lie algebra form, where they are called the
+‘theory of angular momentum’.
+We close this section by giving a sketch of the group theoretical explanation of the
+degeneracy of the hydrogen atom spectrum. (Actually, this explanation, using the
+language of angular momenta, was discovered by Pauli in 1925, one year before
+Schrédinger obtained his equation.) In the classical central force problem, the bound
+states are ellipses. Thus in addition to the conservation of angular momentum,
+L=rxp,
+which guarantees motion in a plane, and Kepler’s area law, the parameters describing
+the ellipse are also constants of motion. In particular, a direct computation shows that
+the vector
+pxL. eé&
++-—r,
+a= >
+m (rll
+called the Runge-Lenz vector, is conserved. It can be checked that a points along the
+direction of the major axis of the ellipse and has length ||a|| =e7e. where ¢ is the
+eccentricity of the ellipse.
+Pauli’s idea was to consider a quantum mechanical version of A. Let E<0 be an
+eigenvalue of the hydrogen atom Hamiltonian and W, the corresponding eigenspace.
+On W, define the operator A = A, by
+1 2r
+A= = =
+qo (E*? pxL+),
+where p = (p,; Py, Pz) = — ih(/Ax, 6/dy, d/dz) is the vector whose components are the
+linear momentum operators, etc. Then one checks that the components of Land of A all
+commute with H on W,. Furthermore, the six component operators satisfy
+[Ly,L,] =iL3 +++, ete.
+[L,,4,]=iA3+---, ete.
+[A;, Az] =iL; + ---, ete.
+Setting
+Cj= —4i(L;+A,) and D,=—4i(Lj;— A))
+satisfy
+[C,, Cz] = C3, ete.
+[D,, D2] = Ds, ete.
+and
+[C;, Dj] =0.
+Thus the Lie algebra spanned by the C’s and D’s is just su(2) x su(2). Its irreducible
+representations are just the tensor product of one irreducible for each su(2) factor,
+hence are parametrized by pairs of integers, (s,t), each giving the value s(s + 1) and
+t(t + 1) to the operators
+C?=C?4+C2+C3 and D?=D?+D3+D3.

@@ -1,0 +1,46 @@
+Integral geometry and symmetric group 337
+The first element belongs to S(2,0; 2,2) — S(2, 1; 2,2) and under R = Ryo9,40) We have
+ere) =R( {> ty=0 23 4}={3 42 1}
+21
+spans the image, while the e?" with 1’ = (2, 1), A = (2, 2) lie in the kernel. We know the
+kernel is five dimensional and that the five elements e?' are linearly independent.
+Hence they form a basis for Fy... 12,2), Now look at the next sequence
+R
+9 > Fea,2,2,29 7 Fania. —> Fea.ayea.1y) > 9
+We know that
+Re
+ok
+“hse,
+i
+a1 Ref$=ers iRefi=e, ys.
+4
+3 4 3}
+On the right-hand side of these equations we have written e, for e(°"""") The elements e,
+occurring on the right-hand side are linearly independent, and hence span the three-
+dimensional space F (3, :),3,1- If we take 2” = (2, 2) then we know that the e?””* lie in
+the kernel and are linearly independent for the last two 1’s in our list. This proves
+that the sequence is exact and that we have constructed a basis of Fy9,»),2,2y)-
+Again, before proving the lemma, let us derive some of its consequences. First of
+all, since we can get to F, by a sequence of operations of type a, we conclude that
+F,, is an intersection of ker R for suitable R’s. (C.2)
+Secondly, the basis we have constructed shows that the set of all A sequences all of
+whose entries are good give a basis of F, = F,,,. Now the tableau corresponding to
+such a sequence is standard, i.e. is increasing from left to right in rows and down
+columns. Conversely, it follows from the definitions that given any such standard
+tableau, the corresponding sequence has all of its elements good. Thus,
+the elements e,,t standard, form a basis of F,. (C.3)
+Let u lie in F, and suppose that u is an integer combination of tabloids. Let t be the
+last tabloid that occurs in the expression for u, so that u = at + expressions involving
+earlier tabloids, and where a is an integer. From (C.3) we know that u can be written asa
+linear combination of the e,, where s is standard. Suppose that we have ordered the e,
+according to the order of the standard tabloids, s. Let t’ be the last standard tabloid that
+occurs in the expression of u as a linear combination of the e,. Sou =a’e, + linear
+combination of e, with 1’ later than s. We claim that ¢’ is later than all the other tabloids
+that occur in the right-hand side of this last expression. Indeed, for any standard
+tableau, s, the last tabloid that occurs in e, is clearly s. Thus ¢’ is later than all the other
+tabloids occurring in e, and certainly later than all the tabloids occurring in the earlier
+e,. But this implies that t’ = t and hence a’ = a. Subtracting off ae, from u, we get an
+element v in F, which is an integral combination of tabloids, and involves only earlier
+tabloids than those in the expression for u. Proceeding in this way we see that
+any u in F, which is an integer combination of tabloids is an integer
+combination of the basis elements of (C.3).

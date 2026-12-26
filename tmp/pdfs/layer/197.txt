@@ -1,0 +1,40 @@
+43 The irreducible representations of SU(2) 183
+To prove this, observe that
+s—mgs+myas—m
+y e"(z)e"(w) = > 72 Wi W2
+uees (s + m)!(s — m)!
+5 s+m
+21
+1 , ” Se 1 s
+= Ogi 7 + 2,2)? “ani w)?
+where (z,w) denote the Hermitian scalar product in C?, (z,w)=2,, + 22W 2. Now
+AeSU(2) preserves (,) so
+XLe.(A)e"] (2)Lps(A)e" lw) = Ye"(A-*z)e"(A~ tw)
+1 Ani A711 Ss _ 1 Se mi, mi
+= 5g (Ft A tw) = te, w= eM eeM(w.
+If we work out the matrices r(A) relative to the e”, ie.
+p(A)e" = Vi r7( Adel,
+the preceding equation says
+Yer(zyen(w) = Y rr Aye(z) Y re(AeX(w)
+or
+Tk\m=~s
+x( rm Ayre) — 3) e401) =0.
+Now the functions e/(z)e*(w) are clearly linearly independent of one another for different
+values of j and k, when considered as functions on C? x C?. Thus
+LerMAyre(A) = 5 ,-
+But this is precisely the condition that
+r(A)(r(A))* = 1,
+ie. the matrix of p,(A) relative to the e basis is unitary. Thus we have an orthonormal
+basis.
+For the first few values of s, we have
+s=0 1
+s=} 2 2
+2 2
+Zt 23
+s=1 Sy 21225
+pee 12? og
+zioziz, 2,23 23
+3
+S26 DF oF GE
+We can use our explict formula for the characters , of the representations (,, V,)
+to obtain the decomposition of V,,@V,, into irreducibles, known as the Clebsch—

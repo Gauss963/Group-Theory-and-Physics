@@ -1,0 +1,111 @@
+% Source PDF 108
+\chapter{Molecular vibrations and homogeneous vector bundles}
+\origpage{94}%
+As a physical problem to guide us through the mathematics of this chapter, consider the following situation. Suppose we have a system of point masses held together by forces which keep the system fairly rigid. We may think of this system as a model of a molecule. (We say 'model' because, for the moment, we want to treat the problem as one in classical mechanics. Of course, we are interested in actual molecules, and hence should really use quantum mechanics. We shall discuss the quantum version later in this chapter.)
+
+\section{Small oscillations and group theory}
+
+We assume that we know the number of point masses but not the shape of the system at equilibrium. The system is in a 'black box' which we can shake at various frequencies and so determine the resonant frequencies of the system, which are the same as its frequencies of free oscillation about equilibrium. We want to show how to use this information, together with group theory, to determine the shape of the 'molecule' at equilibrium.
+
+Let $\mathbf{q}$ be the vector which describes the deviation of the system from equilibrium by specifying the displacement of each 'atom'. Thus, if there are $N$ 'atoms', $\mathbf{q}$ will be a vector in a $3N$-dimensional space, since each atom can move independently in three dimensions. (It is sometimes convenient to take out overall translational and rotational motion, i.e. remove six degrees of freedom so $\mathbf{q}$ varies in a $(3N - 6)$-dimensional space.) From the theory of small oscillations we know that the behaviour of the system near equilibrium is described by a second-order differential equation of the form
+\[\frac{d^2\mathbf{q}}{dt^2} + F\mathbf{q} = 0\]
+where $F$ is a self-adjoint operator. The eigenvalues of $F$ determine the vibrational frequencies, and the eigenvectors determine the associated 'normal mode configuration'.
+
+As an example, suppose that the 'molecule' consists of three identical 'atoms', each of mass $m$ arranged in a line and joined by identical springs of force constant $k$ (see
+% Source PDF 109
+\origpage{95}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-1}
+  \caption{}\label{fig:3.1}
+\end{figure}
+Fig.~3.1). For simplicity, we assume that the atoms can be displaced only in one dimension, so that the vector
+\[\mathbf{q} = \begin{pmatrix} q_1 \\ q_2 \\ q_3 \end{pmatrix}\]
+completely describes the deviation of the molecule from equilibrium. Then Newton's law says that
+\[m \frac{d^2 q_1}{dt^2} = k(q_2 - q_1)\]
+\[m \frac{d^2 q_2}{dt^2} = k(q_3 - q_2) - k(q_2 - q_1)\]
+\[m \frac{d^2 q_3}{dt^2} = -k(q_3 - q_2)\]
+so that
+\[\frac{d^2 \mathbf{q}}{dt^2} + F \mathbf{q} = 0\]
+where
+\[F = \frac{k}{m} \begin{pmatrix} 1 & -1 & 0 \\ -1 & 2 & -1 \\ 0 & -1 & 1 \end{pmatrix}.\]
+The symmetry of the matrix $F$ indicates that it represents a self-adjoint operator. The eigenvalues and eigenvectors of $F$ correspond to the 'normal modes' of vibration of the system as in Table~18.
+
+If the 'molecule' possesses a symmetry group $G$, then $G$ acts on the space of displacements from equilibrium. (An exact description of this action will be presented in the next section.) As the group $G$ acts as symmetries of the forces holding the 'molecule' together, the operator $F$ must commute with the action of $G$. In the preceding example, $G$ includes the interchange of molecules 1 and 3, and the matrix
+\[\begin{pmatrix} 0 & 0 & 1 \\ 0 & 1 & 0 \\ 1 & 0 & 0 \end{pmatrix},\]
+which interchanges the displacements $q_1$ and $q_3$, commutes with the matrix $F$. We are thus in the following situation. We are given a representation $r$ of a group $G$ on a vector space $V$ and we are given a self-adjoint operator $F$ on $V$ which commutes with the
+% Source PDF 110
+\origpage{96}%
+Table~18.
+\begin{tabular}{ccc}
+Eigenvalue & Eigenvector & Mode \\
+0 & $\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}$ & uniform translation \\
+
+$\frac{k}{m}$ & $\begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix}$ & symmetric vibration \\
+
+$\frac{3k}{m}$ & $\begin{pmatrix} -1 \\ 2 \\ -1 \end{pmatrix}$ & anti-symmetric vibration \\
+\end{tabular}
+
+action of $G$. Let us first look at the extreme case where the action of $G$ on $V$ is irreducible. Then by Schur's lemma $F$ must be a scalar multiple of the identity, i.e. $F$ has just one eigenvalue. On the other hand, if we pick an operator $F$ at 'random' on $V$, not requiring that it commute with $G$, then we would expect that $F$ has $n$ distinct eigenvalues, where $n = \dim V$. As usual in science, we argue backwards: if we observe only one eigenfrequency, where there 'should be' $n$, we conclude that there must be some reason; most likely that there is a group $G$ which acts irreducibly on the space and commutes with $F$, forcing all the eigenvalues of $F$ to coincide. More generally, let us drop the requirement that $V$ be irreducible. Let $\mathbf{v}$ be an eigenvector of $F$ with eigenvalue $\lambda$, so that
+\[F\mathbf{v} = \lambda\mathbf{v}.\]
+Then
+\[Fr(a)\mathbf{v} = r(a)F\mathbf{v} = \lambda r(a)\mathbf{v}, \quad \text{for any } a \in G.\]
+In other words, the space of all eigenvectors of $F$ corresponding to the same eigenvalue $\lambda$ is invariant under $G$. Since $F$ is self-adjoint, we can decompose $V$ into a direct sum of eigenspaces corresponding to the various distinct eigenvalues of $F$;
+\[V = Z_1 \oplus \cdots \oplus Z_s.\]
+Each of the eigenspaces $Z_j$ is invariant under $G$. We can further decompose each $Z_j$ into irreducibles under $G$. Then
+\[V = V_1 \oplus V_2 \oplus \cdots \oplus V_p\]
+is a decomposition of $V$ into irreducibles, where each $V_i$ lies in some $Z_j$ and hence $F$ has a constant eigenvalue on $V_i$. Thus $F$ has at most $p$ distinct eigenvalues, where $p$ is the number of irreducible components in the decomposition. But the number of irreducible
+% Source PDF 111
+\origpage{97}%
+components is independent of the particular choice of decomposition, and has nothing to do with $F$. It depends only on the representation.
+
+Suppose, for the sake of illustration, that $V$ has two possible groups acting on it, $G_1$ and $G_2$. Under the representation of $G_1$, $V$ decomposes into
+\[V = V_1 + V_2 + V_3 + V_4 + V_5 + V_6,\]
+six irreducible components, while under the representation of $G_2$
+\[V = U_1 + U_2 + U_3 + U_4,\]
+four irreducible components. Suppose that by observing the resonant frequencies, we see six distinct eigenvalues. Then we know that $G_2$ cannot be the correct group. If we observe just four frequencies, this is evidence (although not conclusive) that $G_2$ is the correct group. Thus molecular spectroscopy is an application of Schur's lemma!
+
+The above description of a system in a 'box' which we shake to determine the resonant frequencies does not apply directly to actual molecules, since the laws of classical mechanics must be replaced by quantum mechanics. Instead of shaking the molecule, we shine some electromagnetic radiation on it and observe the frequencies at which the radiation is absorbed (or the displacement in the frequencies). We will explain the modification needed for the quantum theory (in particular the 'selection' rules which prevent some frequencies from being observed) in Section~3.6.
+
+\section{Molecular displacements and vector bundles}
+
+Consider the space of motions of (our molecular model of) carbon tetrachloride. At equilibrium the carbon atom lies at the center, and the four chlorine atoms at the vertices of a regular tetrahedron. We shall label the central carbon atom by C and the four chlorine atoms by 1, 2, 3, 4 (Fig.~3.2). In a small displacement from equilibrium, each of the atoms moves in its own three-dimensional vector space which describes the displacement of that atom from its equilibrium position. We label these spaces as
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-2}
+  \caption{}\label{fig:3.2}
+\end{figure}
+% Source PDF 112
+\origpage{98}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-3}
+  \caption{}\label{fig:3.3}
+\end{figure}
+$E_C, E_1, E_2, E_3$ and $E_4$. A displacement of the molecule as a whole moves each of the atoms, and so is a function $f$ such that
+\[f(C) \in E_C \quad \text{and} \quad f(i) \in E_i, \quad i = 1, 2, 3, 4,\]
+which tells how each atom has been displaced from its equilibrium.
+
+Now we study how the group $S_4$ acts on the set of displacements. Consider, for example, the action of the element $(1, 2, 3) \in S_4$. On the molecule itself, at equilibrium, $(1, 2, 3)$ leaves $C$ fixed, rotates the chlorine atoms 1, 2 and 3 and leaves 4 fixed (Fig.~3.3). It carries a small displacement of 1 (a vector in $E_1$) into a rotated displacement of 2 (a vector in $E_2$). Thus
+\[\begin{aligned} E_1 &\rightarrow E_2 \\ E_2 &\rightarrow E_3 \\ (1, 2, 3): \quad E_3 &\rightarrow E_1 \\ E_4 &\rightarrow E_4 \\ E_C &\rightarrow E_C. \end{aligned}\]
+Although the carbon atom is carried into itself, the transformation determined by $(1, 2, 3)$ on $E_C$ is not the identity transformation, but a rotation. We can now begin to see how the group $S_4$, or the particular element $(1, 2, 3)$, acts on displacements of the molecule as a whole: the \emph{new}, rotated, displacement at atom 2 depends on the old, original, displacement at atom 1. There are two things happening: the atoms are interchanged and the displacements themselves are rotated. In order to describe what is going on, it is simpler to pass to a more abstract setting, the notion of a vector bundle over a finite set.
+
+Let $M$ be a finite set. A \emph{vector bundle} over $M$ consists of a collection of vector spaces $E_x$, one vector space for each point $x$ of $M$. We let $E = \bigcup_{x \in M} E_x$ (union, not direct sum) and sometimes talk of $E$ as being the vector bundle. $E$ is \emph{not} a vector space. We define the map $\pi: E \rightarrow M$ by setting $\pi(v) = x$ if $v \in E_x$. That is, any $v \in E$ belongs to one of the vector spaces $E_x$, and we let $\pi(v)$ be this particular $x$. The space $E_x = \pi^{-1}(x)$ is sometimes called the \emph{fiber} over $x$, Fig.~3.4(a).
+% Source PDF 113
+\origpage{99}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig3-4}
+  \caption{}\label{fig:3.4}
+\end{figure}
+Let $E$ be a vector bundle over $M$. A \emph{section} of $E$ is a function $f$, which assigns a vector $f(x) \in E_x$ to each $x \in M$. Thus, $f$ is a map from $M$ to $E$ with the property that
+\[\pi \circ f = \text{identity}.\]
+In the example of Section~3.1, we introduced a vector
+\[\mathbf{q} = \begin{pmatrix} q_1 \\ q_2 \\ q_3 \end{pmatrix}\]
+to describe the complete displacement of the three-atom molecule. In keeping with the previous discussion, we should think of $\mathbf{q}$ as the \emph{function} which assigns the displacement $q_1$ in space $E_1$ to atom 1, the displacement $q_2$ in the space $E_2$ to atom 2, and the displacement $q_3$ in the space $E_3$ to atom 3. When we draw a ‘picture’ of $\mathbf{q}$, e.g.
+\[\begin{array}{ccc} \leftrightarrow & \leftrightarrow & \cdot \rightarrow \\ 1 & 2 & 3 \end{array}\]
+we are representing the \emph{function} $\mathbf{q}$ by its value on the set on which it acts.
+
+More generally, let $f_1$ and $f_2$ be sections. Since $f_1(x)$ and $f_2(x)$ lie in the same vector space, $E_x$, it makes sense to add them. We can thus define the sum of two sections by
+\[(f_1 + f_2)(x) = f_1(x) + f_2(x).\]
+Similarly, if $c$ is any complex number and $f$ is any section, we define $cf$ by
+\[(cf)(x) = cf(x).\]
+In this way, \emph{the space of all sections becomes a vector space}. We denote this vector space by $\Gamma(E)$. So $\Gamma(E)$ has the same dimension as the direct sum of the spaces $E_x$, but it is not to be thought of as the same space. The distinction will become crucial when we consider vector bundles over sets which are not discrete.
+
+Suppose that the group $G$ acts on $M$ and that $E$ is a vector bundle over $M$. We say

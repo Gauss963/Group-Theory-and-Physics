@@ -1,0 +1,39 @@
+66 Representation theory of finite groups
+other words, we have found, up to equivalence, all the irreducible representations of G.
+This justifies the conclusions that we drew in the examples of Section 1.
+We can extract some further useful information from the proof of (6.1), but for this we
+must introduce some new notions. Let G and H be groups. Their direct product G x H
+consists of all pairs (a,b) with the multiplication law
+(a, b)(c, d) = (ac, bd).
+Suppose that (r, U) is a representation of G and (s, V) is a representation of H. We can
+form the tensor product, U @ V, of the two vector spaces U and V'. Recall from the
+theory of tensor products that if AeHom(U, U) and BeHom(V, V), then there is a
+unique transformation A® B on U® V such that
+(A@ B)(u@v) = Au® By.
+Also
+tr(A@ B) =(tr A)-(tr B).
+Furthermore, if CeHom(U, U) and DeHom(V, V), then
+(A@ B)(C@D)= AC@BD.
+This shows that we get a representation r®s of G x H on U@V by setting
+(r@s)(a, b) = r(a)@ s(b),
+and that
+£°*(a,b) = 7 (Ax).
+If (, )gxq denotes the scalar product on G x H, and || |g, the corresponding
+norm, then
+Wyre r@s
+bx = LL Gx a
+1 —
+-HExm ¥, x°"(a,b)x(a,b)
+beH
+1 1 ra\aEaY y5(b)y5)
+Or (a @)( x (oy )
+= lela.
+In particular, if || 7" \]2 = || z°ll7, =1, then || 7"®*||2, , = 1. Thus,
+If r is an irreducible representation of G and s is an irreducible
+representation of H, then r@s is an irreducible representation of
+Gx H.
+Let r be a representation of G on W. We can construct a representation f of G on the
+dual space W* by defining
+P(a)l =r(a)*~ 11.
+* See Appendix B for a summary and presentation of the basic facts about
+tensor products.

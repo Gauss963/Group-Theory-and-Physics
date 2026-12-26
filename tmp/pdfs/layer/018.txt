@@ -1,0 +1,31 @@
+4 Basic definitions and examples
+Table 1.
+1 -1
+1 ~
+-1|-1
+Table 2.
+1 1 oo @
+o o wo 1
+o | ow 1 @
+A complex matrix A is unitary if
+(Az, Aw) = (z, w)
+for all z and win C". If we denote A! (the complex conjugate transpose of A) by A*, we
+may say that A is unitary only if AA* =e. The product of two unitary matrices is
+unitary, and the inverse of a unitary matrix is unitary; so the collection of unitary n x n
+matrices forms a group which we denote by U(n). Since det A* = det A, we see that
+|det A| = 1 for A in U(n). The subgroup of U(n) consisting of those matrices which in
+addition satisfy det A = 1 is denoted by SU(n).
+Thus, for example, the group SU(2) consists of all 2 x 2 matrices of the form
+( ‘ ) where |a|? +|b|? =1.
+—b G
+Example 5
+We can generalize Examples 1(a),(b) and (c) by replacing the number 4 by any positive
+integer. For instance, we can consider the group C, consisting of two elements with the
+‘multiplication table’ as in Table 1, which is isomorphic to the additive group of the
+integers modulo 2. Similarly, we can think of the three-element group, C3, with
+elements 1,@,«* where w = exp 2zi/3 which obey the ‘multiplication table’ shown in
+Table 2.
+The group C, can be thought of as the additive group of the integers modulo 3, or as
+the group of all rotations in the plane which preserve an equilateral triangle centered at
+the origin. Thus, w represents rotation through 27/3 = 120°.
+We have already considered the group C, of all rotations preserving a square. It

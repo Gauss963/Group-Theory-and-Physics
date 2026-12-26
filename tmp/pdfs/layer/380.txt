@@ -1,0 +1,35 @@
+366 Appendix E
+Theorem E.2
+(1) The representation functions are dense in L?(G)
+(2) The space L?(G) decomposes into a Hilbert space direct sum of irreducible
+representations of G, each of which is finite dimensional.
+(3) Every irreducible representation of G is finite dimensional.
+(4) Each irreducible representation of G occurs in L?(G) with a multiplicity equal to
+its dimension.
+(5) Any unitary representation of G on any Hilbert space decomposes into a Hilbert
+space direct sum of (finite-dimensional) irreducible representations.
+We begin by proving a special case of (3):
+Proposition E.1
+Let W be a closed subspace of L?(G) which is irreducible in the sense that it possesses no
+proper closed subspaces which are invariant under G. Then W is finite dimensional.
+Let f be a unit vector in L?(G) and consider the function k, defined on G x G by the
+formula
+k (a,b) = [7 (ga) f(gb) dg.
+Since f€L7(G), it is easy to see that k, is a continuous function on G x G. On the other
+hand, let P, denote projection onto the line spanned by f, so that P;v =(v, f) and
+define the operator K, by
+«= [ g*Psg dg,
+G
+so that for any v, we L(G), we have, by unitarity,
+(K;v,w) = I, (P gv, gw) dg
+= [ oo. n¢haoma
+Assume, for the moment, that v and w are continuous functions. Then this last
+expression can be written as
+I (gv. f)(f.gw)dg = i} | vga) f(a) da | S(b)w(g" *b) db dg
+G GJG G
+= I i} wa) Fa) a | S(gb)w(b) db dg
+GJG G
+-| I k (a, b)v(a)w(b) da db
+GJG
+-({ k,(a,-)v(a)da, ")
+G

@@ -1,0 +1,37 @@
+306 The irreducible representations of SU(n)
+Notice that r* is one-to-one since Px x xF = Py x yK x xF = Py X yF. Now let us
+examine how connections pull back under r. Let h denote the Lie algebra of H so
+that h is a subalgebra of k, the Lie algebra of K. Let us assume that h has an H
+invariant vector space complement, | in k, so that
+k=h+l. (13.14)
+It is always possible to choose such a complement if H is compact or semisimple.
+Now a connection, A, on Px is a k-valued one-form on Px satisfying an equivariance
+condition
+R¥A= Ad¥A (13.15)
+together with the interior product condition
+(p,.)A = 6 Eek, (13.16)
+where ép, is the vector field on Px coming from the right action of K. Now on
+(Py) =P}, only the subgroup H acts. The decomposition (13.14) implies that 4
+decomposes as A = Ay, + 6); i.e., if we restrict to eh, the decomposition (13.14) implies
+that the restriction of A decomposes as a sum of a connection on Py and an element
+of 1(Py, 1), the space of one-forms on M with values in the vector bundle over M
+associated to the principal bundle P,, and the representation, J, of H. In other words,
+if @(Px) denotes the space of connections on Px and (Py) the space of connections
+on Py, the map r defines a pullback map
+1*: (Px) > 6(Py) x (Py, 1). (13.17)
+For example, if K = SU(2) x U(1) and H = U(1), a K connection gives rise to a U(1)
+connection A, which represents an electromagnetic field together with a one-form
+with values in a three-dimensional bundle giving the W,-, W_-, and Zo-particles.
+The relation between the curvature of the connection A on Px at the point p = r(q)
+and the two components of its pullback under (13.17) is given by
+FP) = Fay(@) + 44 9(@) — 2091 611- (13.18)
+Thus we can write down a geometric Lagrangian L': @(Pq) x &/'(Pq, !) > C*(M) such
+that
+Lr*(A)) = IF al?.
+Proposition 13.1 (Reduction of the principal bundle)
+Let r be a section of the bundle associated to K/H. Then r induces a pullback map
+of the fields:
+r*: GPx) x A*(Px) > G(Py) x A*(Py). (13.19)
+For any geometrical Lagrangian, L, on Px there is a Lagrangian, L’, on Py such that
+Lort¥=L.
+In particular this holds for the r component of a Higgs field f =(g,r).

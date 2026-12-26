@@ -1,0 +1,39 @@
+Compact groups, Haar measure, Peter-Weyl theorem 363
+h,, such that
+sup
+9G
+Daf (hye 9) — | f(g) a, <e (E.6)
+G
+Now we could just as well have started our whole procedure with a map T given by
+Tf(g) = AS P;) for a suitable dense sequence of elements, p;. The arguments
+would have gone exactly as before, and we would end up with some integral, f,
+satisfying (E.4), (E.2), (E.5), and with (E.3) replaced by
+[, S(p"*9)4 =f fig)dg
+and with (E.6) replaced by
+sup
+9G
+Lh fa) — I, f(g) ay <e (E.7)
+That is, left multiplication is replaced everywhere by right multiplication. Now (E.6)
+and (E.7) imply that
+LajbefG; 94) — I far] <e
+G
+sup
+geG
+and
+sup Sastay on | fapaa|<e
+= 6
+so that
+{ faraa =f £(9) 49,
+G G
+and therefore (f(g) dg is also left invariant, ic. (E.1) holds. Notice that (E.2), (E.3), (E.4)
+and (E.5) uniquely characterize the integral |, as do (E.1), (E.2), (E.4) and (E.5). Indeed, if
+J is some other integral satisfying (E.2)-(E.5) we have
+{ L(g) dg —€ < Db, F(99)) < | foraa te
+G
+for any real valued function, f, and suitable b; with b;=1 and suitable group
+elements, q;. Applying the integral { to this inequality yields
+Se
+yay | f(g) dg
+G
+Since this holds for all f and for all ¢ we conclude that { = j. A similar argument shows
+that (E.1) works as well as (E.3). We have thus established the existence and uniqueness

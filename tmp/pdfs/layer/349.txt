@@ -1,0 +1,39 @@
+Integral geometry and symmetric group 335
+Here is another example:
+1234567
+3211321
+bbggbgg
+3
+There are four good 1’s, three good 2’s, two good 3’s and one good 4. Notice that
+the numbers in the enclosed region are all increasing from left to right and from top
+down. (The numbers outside decrease from left to right in rows.) A moment’s reflection
+shows that this is true in general. For any 4 sequence, let 1{ = 1{(s) =, denote
+the number of good 1’s, let 23 =5(s) denote the number of good 2’s, etc. Then
+4 >A, 23... (by the defining properties of good and bad) and the tableau we
+construct from s increases from left to right and down columns in the enclosed
+region of the partition pair (4”, 4). (For example, if the second position in the third row
+is enclosed, it is filled by the second good 3. This means that an earlier number is
+placed to the left of it since it is the second good 3. It also means, by the defining property
+of good, that the second good 2 must have occurred earlier, so the number immediately
+above must also be smaller. It is clear that the same argument works for the kth good i,
+proving our contention.)
+Let S(2’, 4) denote the set of 2 sequences with at least 1; good i’s i.e. A/(s) > Jj. Let
+T(4’,4) denote the corresponding set of tableaux. Thus every te T(/’, A) is ‘standard
+inside 2”, i.e. increasing from left to right and from top down in the enclosed region
+given by 2’.
+Our main task is to prove that the {e,, teT(1’, A)} form a basis of F,,,. The proof
+splits into two parts. By use of a partial order on tabloids, it will be relatively easy
+to show that the e, are linearly independent. A much more delicate combinatorial
+argument, followed by an induction, will show that they actually span.
+We order the / tabloids as follows. We say that t<t’ if the number 1 occurs in a
+later row of ¢ than of ¢’. If 1 occurs in the same row of both, then t <1’ if the number
+2 occurs in a later row of t than of ¢’. If 2 occurs in the same row of both then we
+look at 3, etc. Of course if every number from | to n occurs in the same row of t and
+oft then t=?’
+Let teT(4’,). Let oeC?"4. Then outside of 7’, all the entries of ot agree with the
+entries of t. If oe, then at least one column of ot is not increasing from top down,
+so ot <t. Thus all the tabloids § which enter into the expression for e?’* are <t
+(except for t itself).
+This implies that all the e“(teT(d’, 4)) are linearly independent. Indeed, suppose
+that there were some linear relation
+Yaei*=0 — t,eT (A, d).

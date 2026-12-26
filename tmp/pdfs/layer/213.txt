@@ -1,0 +1,37 @@
+46 The periodic table 199
+which is a sum of operators
+h?
+am A+ V(r), (6.3)
+one for each electron.
+By this method, or by cruder approximations to be described below, one obtains
+various wave functions y which are approximate eigenfunctions y for the single
+electron equation (6.3). Such wave functions are called atomic orbitals. Each atomic
+orbital will carry a label | describing to which representation of SO(3) it belongs. So
+1=0,1,2,... with the conventional notation s, p,d, f etc. For each / one then labels the
+eigenvalues in increasing order by n = | + 1,1 + 2, etc. So the energy levels are labeled by
+the pair (n, |). The usual order of energies is
+1s<2s<2p<3s<3p<3d~4s<4p<5s~4d
+so that one has the schematic energy diagram in Fig. 4.5.
+The self-consistent field calculations of the atomic orbitals are quite difficult and
+frequently replaced by solutions to the central charge problem with Ze replaced by
+(Z —S)e and where the ‘shielding constant’ S depends on the (n, J) label of the orbital
+and the number and type of other electron orbitals present. The rules for the choice
+of S, which are due to Slater, are empirical in nature and somewhat complicated.
+Of course each energy level (n,/) occurs with multiplicity 2/ + 1. Individual orbitals
+within a given eigenspace can be further labeled by a basis of ,, thus by an integer m
+with —l<m<l.
+The electron is a spin 4 particle. In the non-relativistic realm where all particles are
+essentially at rest (relative to the speed of light), all this means is that the , instead of
+being a complex-valued function on R°, actually take values in a two-dimensional
+vector space (corresponding to the 4 representation of SU(2)). For the present purposes,
+we can take this to be ‘the definition of spin 4. Thus we need an addition label,
+corresponding to a basis of this two-dimensional space. Usually 4and — 4 or f and | are
+s Pp d f
+Ss—— Sp —— td A
+4p —
+4:-—— 3d ——
+3p—
+3s——
+so 2p——
+Is
+Fig. 45

@@ -1,0 +1,35 @@
+2.7 Character tables 71
+Table 7.
+nC, fe} Ifa} ia? ta]
+Lu 1 1 1 1
+he 1 € e? ent
+G 1 e ad ern 1)
+An 1 etl e2-D elt 1?
+For j =! =2, and j =1 =3 (7.2) says, respectively,
+3[1? +0? +(—1)7] =6
+and
+2[1? +(-1? + 17] =6.
+Notice that all the entries of the character table for S; happen to be integers. This is
+not true for the general finite group, but happens to be true for all the symmetric
+groups. We will discuss the representations of the general symmetric group, S,, in
+the next section and in Appendix C.
+The purpose of this section is to derive the character table for many interesting
+groups. We begin with some general remarks. Suppose that the group G is Abelian.
+Then each element makes up its own conjugacy class, so that there are #G conjugacy
+classes in all. Then (6.2) and (6.3) imply that all the n;=1, so that all irreducible
+representations of G are one dimensional. Conversely, suppose that all the n;= 1.
+Then (6.2) can hold only if k = #G. This means that there are #G distinct conjugacy
+classes. Thus, each conjugacy class contains exactly one element, ie. G is Abelian.
+We have thus proved
+G is Abelian if and only if all its irreducible representations are one _(7.3)
+dimensional.
+We can now write down the character table for the cyclic group C,. Let a be a
+generator for C,, so that the conjugacy classes are the various [a’~*], j = 1,2,...,n.
+Let ¢ be a primitive nth root of unity. Then the characters y;, determined by x(a) = «'~',
+i=1,2,...,n, are all distinct, and thus give all the characters. The character table of
+C, is thus given by Table 7.
+Before proceeding further, we record the following useful fact:
+Suppose that the group G has a commutative subgroup H. Then (7.4)
+any irreducible representation of G has degree at most #G/#H.
+Proof Let r be an irreducible representation of G on the vector space V. Then ry,
+the restriction of r to H, gives a representation of the Abelian group H on V. Let W

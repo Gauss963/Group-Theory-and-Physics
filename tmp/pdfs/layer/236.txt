@@ -1,0 +1,38 @@
+222 Compact groups and Lie groups
+it is clear that
+" dy,—b  dy,—b
+Ps, ® Psx(A)F (V5 Y2) = (—ey1 + @)*(—cya + a)” F(t 3).
+—cy,+a —cy,+a
+In particular,
+Ps, ® Ps,(Tp)F(V15 ¥2) = Fs — by y2 — b).
+Thus the vectors invariant under T, are of the form F(y,, y2) = G(y; — y2), where Gis a
+polynomial in one variable necessarily of degree at most 2 min (s,,s2). The polynomial
+(y2 — y1)/ is an eigenvector of p,, ® p,,(U,) with eigenvalue exp 2[(s, + 52) —j]i#. Thus
+v, is a multiple of (y, — y,)***?~*, and we shall fix the arbitrary phase by requiring that
+v, be a real positive multiple of (y, — y,)*'**~*. To compute the actual v,, we must
+simply find the length of (y. — y,)****?7*. For example, if s; =4 and s, = 1, then
+ys — Yall? = lly: @1—1@ yal? = lly: @ 1? + 1 @ yall?
+since y, @ 1 and 1 @ y2 are orthogonal in V,, ® V,,. Now || y, @ 1 ||? = ll ys l]2, 112, and
+5, =4 80 lly: lg, =2. Thus || y; @1||? =2 and similarly || 1@ y2 ||? =1 so
+ly2- yi I? =3
+and hence
+v=37*(y,@1—1@yp).
+Now, in V, we have y=|},-—4)>=n and 1=|4,4> =p, while in V, we have 1=
+24|1,1> =2*x* while y, =|1,0> =7°. So the preceding equation can be written as
+v, =(3)'n@x* — (9) p@x°.
+In general we will have
+0, = (S1,52,8)(Y2— yy -*
+where c(s,, 5,5) = ||(¥2 — y1)****2*5||~ 1 as computed above. Having chosen this basis,
+it is now straightforward (but tedious) to compute all the Clebsch-Gordan coefficients.
+We first indicate how to find the matrix coefficients relative to the unnormalized bases
+1, y,y?,.... Indeed, a direct computation shows that
+Ps, ® Psx(A)(¥2 — V1) = (— cys +.) — cy +a)? Hy. — yy)
+_ 95, —j 3
+-02- VE * Nes Neon
+1 2
+x @risitse Jonna yr yen,
++s.-j We have
+while in the space V,
+Ps. +s2—fA)(1) = (— cy + arent d
+= 5(* +82 \ —cyfari-2-I-r,
+r

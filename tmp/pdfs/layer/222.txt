@@ -1,0 +1,39 @@
+208 Compact groups and Lie groups
+subgroup consisting of all elements of the form 1(A) x A. Under this subgroup, the
+Clebsch—Gordan formula tells us that
+Vo@V3=V3
+Vi@V,=VjOV,
+and
+V.@V,=ViOV;
+so
+UAL ARRACELACLA
+under SU(2). Then we would have to evaluate the perturbation matrix. Finding its
+eigenvalues will involve a third-degree polynomial. This method was developed by
+Slater in 1929. We refer the reader to his papers, or to the book by Condon and Shortly
+for the details.
+This spin—orbit coupling becomes very important in the shell model of the nucleus
+which we briefly describe in the next section.
+4.7 The shell model of the nucleus
+By the 1920s it was recognized that the charge of an atomic nucleus was given by
+Q = Ze, where ¢ is the charge of the electron and where Z, the atomic number, gives the
+position of the atom in the periodic table, a position which had been determined earlier
+by purely chemical properties. A given chemical element could exist in forms having
+differing atomic weights, forms which were called isotopes, and which could be
+separated from one another by various techniques. The mass of the nucleus of a given
+isotope was found to be approximately of the form
+M=Am,
+where m, denotes the mass of the proton. Thus the ground state of a given isotope is
+characterized by two integers, Z and A. Originally, it was thought that a nucleus
+consists of A protons and A — Z electrons so that the total residual charge is Z. But this
+led to contradictions — principally with the observed spin values. After the discovery
+of the neutron by Chadwick in 1932, it became clear that the nucleus consists of Z
+protons and N= A—Z neutrons. An isotope of some element — that is, a nuclear
+species with a given value of N and Z — is called a nuclide.
+However, not all (N,Z) values are observed as neutron and proton numbers of
+nuclides. For lighter nuclei, the values of N and Z are approximately equal. For heavier
+nuclei, N tends to be larger than Z.
+If we plot the relative abundance of nuclides, we see an uneven distribution. Thus the
+relative abundance of nuclides with N and Z both even are plotted in Fig. 4.12. There
+are peaks at N or Z values 50, 82, 126.
+The binding energy of a nucleus is defined as follows. Consider a nucleus with Z
+protons and N neutrons. The total mass of the nucleus is slightly smaller than the sum

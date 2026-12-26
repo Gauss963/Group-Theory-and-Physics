@@ -1,0 +1,40 @@
+Bravais lattices and crystal classes 311
+contains no non-zero element of L. Suppose w = x,v, + -+: + X,¥; lies in P(v) with, say
+x,;40. Then w,v>,...,¥, are linearly independent and Vol P(w,v,,...,¥,)=
+x, Vol P(v,,...,¥%) with 0 <x, <1, contradicting our choice of v's.
+For simplicity in discussion, let us restrict attention to the case where the lattice
+spans the whole vector space V, i.e. that there are k linearly independent vectors in L,
+where k is the dimension if V. Let us call any half open parallelepiped whose vertices are
+lattice points a cell. The translates of any cell cover all of the space V. A cell is called a
+primitive cell if its translates cover V in a one-to-one fashion, i.e. that no point lies in
+two translates of the cell, or, what amounts to the same thing, that no translate of the
+cell under any non-zero element of L has any non-empty intersection with the original
+cell. We have seen that there are cells of minimal volume, and these cells are precisely
+the primitive cells. Since the cell is half open, in any primitive cell exactly one vertex
+actually lies in the cell. If we choose a primitive cell whose vertex is the origin, then the
+vectors spanning this parallelepiped form an integral basis for L.
+The notion of a primitive cell of a lattice is related to a more general notion, that of a
+cross section for a group action. Let the group G act on the set M. We say that a subset,
+C, of M isa cross section if C contains exactly one point from each orbit. Thus G(C) = M
+and ax does not lie in C for any x in C if ax # x. In our present case, we can think of Lasa
+group of transformations of V, acting by translations, and a primitive cell is a particular
+kind of cross section for the action of L on V, namely a parallelepiped. (Sometimes the
+word primitive cell is used to describe any (half open) polyhedron which is a cross
+section. Notice that the volume of all such polyhedra must be equal, so that one can still
+talk about the volume of a primitive cell.)
+Frequently we would like our cross sections to have additional nice properties, and
+these are usually hard to come by. For instance, consider the group R acting on R", the
+action being replaced by a vector field, ie. a system of first order time independent
+ordinary differential equations. Here the orbits are all curves in n-dimensional space,
+and we would like to choose our cross section to be a nice (n — 1)-dimensional surface.
+The fact is that in general we are unable to do this, and, in a sense, this is why there
+is a subject called the qualitative theory of ordinary differential equations. We some-
+times have to make do with something less than a cross section in order to have a
+set, C, with reasonable geometric properties.
+A.2 The 14 Bravais lattices
+Let G be a subgroup of the group of Euclidean motions of R". Remember that we have
+agreed to call a group G crystallographic if
+(i) G is discrete, and
+(ii) Lg contains n linearly independent translations, where Lg denotes the trans-
+lation subgroup of G.
+In particular, Lg is a lattice which spans all of R".

@@ -1,0 +1,30 @@
+Appendix B
+TENSOR
+PRODUCT
+The notion of the tensor product of two (or more) vector spaces is essential to much of
+what we do in this book. It is a basic notion in the theory of vector spaces, but as it does
+not appear in many of the elementary linear algebra texts, we give a brief introduction
+to the subject here. For a full development, we refer to the book Multilinear algebra
+by Graeb.
+Let V and W be vector spaces, and let U be a third vector space. A map
+fVxW-aU
+is called bilinear if
+Sv, + 02, ¥) = Fler, w) + f(r, )
+Sv, wy + Wa) = flv, 1) + fe, Wa)
+and
+Sf (av, w) = af (v, w) = f(v, aw).
+In other words, f is called bilinear if it is linear in v when wis held fixed, and is linear in
+w when v is held fixed.
+A familiar example, where V = W = U is the ‘vector product’ in ordinary three-
+dimensional space.
+Starting with V and W we wish to construct a vector space Z and a bilinear map
+b:V x WZ which is ‘universal’ in the following sense. Suppose that f:V x WU is
+any bilinear map. Then there exists a unique linear map |:Z > U such that
+f =leb.
+Diagrammatically,
+VxWw-z
+Nf
+U
+for any f there is a unique linear | making the diagram commute.
+Notice that if b and Z exist, they are unique up to isomorphism. Indeed, suppose b’
+and Z’ were a second ‘universal’ bilinear map. Then taking U = Z’ and f =b' in the

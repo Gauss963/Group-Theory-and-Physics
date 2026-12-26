@@ -1,0 +1,37 @@
+2.2 Complete reducibility 53
+is a representation of the additive group R by 2 x 2 matrices. The subspace y = 0 is
+invariant but has no invariant complement.
+Recall that a representation r of G on V is said to be irreducible if there are no non-
+trivial subspaces invariant under G: every representation can be written as a direct sum
+of irreducibles. Suppose r is not irreducible. Then there is at least one proper invariant
+subspace, W. If there is more than one proper invariant subspace, we choose W to have
+the smallest possible dimension, so that it must be irreducible. The complement, W’,
+has strictly smaller dimension than V. Either W’ is irreducible, or we may again identify
+an irreducible subspace and take its complement. We continue the process. Eventually
+the complement will be irreducible, and we have then expressed r as a direct sum of
+irreducible representations.
+Suppose that V is a vector space with a given positive definite scalar product, (, ). A
+representation of G on V is said to be unitary if (,) is invariant under G. We can
+summarize the results of this section as saying that every unitary (finite-dimensional)
+representation of any group is completely reducible, and V can be decomposed into a
+direct sum of irreducible subspaces. We also proved that an arbitrary finite-
+dimensional representation by a finite group is equivalent to a unitary representation,
+and hence has the same complete reducibility properties.
+As an example of a reducible representation, we construct the three-dimensional
+‘permutation representation’ of S;. We let S, act on the basis elements
+1 0 0
+O}.J 1], and |0
+0/7 \0 1
+of R? as a three-element set. Thus, for example, the permutation (123) carries
+1 0\ (0 0 0 1
+0} into} 1],] 1] into} 0}, and | 0 | into | 0 |;
+0. 0 0 1 1 0
+so it is represented by
+o-oo
+-oo
+con
+Similarly, (23) is represented by
+100
+00 1}.
+0 1 °0
+Clearly, the subspace W spanned by

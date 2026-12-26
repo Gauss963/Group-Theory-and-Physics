@@ -1,0 +1,69 @@
+<div data-bbox="25 9 66 28" data-label="Page-Header">2.4</div>
+<div data-bbox="227 9 763 30" data-label="Page-Header">Characters and their orthogonality relations</div>
+<div data-bbox="932 9 967 28" data-label="Page-Header">59</div>
+<div data-bbox="23 45 420 66" data-label="Text">
+<p>let <math>\chi_i</math> be the character of <math>r^i</math>, so that</p>
+</div>
+<div data-bbox="396 78 587 98" data-label="Equation-Block">
+<math display="block">\phi = \chi_1 + \cdots + \chi_k.</math>
+</div>
+<div data-bbox="25 108 964 129" data-label="Text">
+<p>Let <math>s</math> be some particular irreducible representation of <math>G</math> and let <math>\chi</math> be its character. Then</p>
+</div>
+<div data-bbox="339 141 643 160" data-label="Equation-Block">
+<math display="block">(\phi, \chi) = (\chi_1, \chi) + \cdots + (\chi_k, \chi).</math>
+</div>
+<div data-bbox="23 171 890 192" data-label="Text">
+<p>The terms on the right are all zero or one, according as <math>r^i \not\sim r</math> or <math>r^i \sim r</math>. Thus,</p>
+</div>
+<div data-bbox="114 202 964 264" data-label="Text">
+<p><math>(\phi, \chi)</math> is the number of terms in the decomposition of <math>r</math> which are isomorphic to <math>s</math>. In particular, this number does not depend on the particular choice of decomposition. (4.8)</p>
+</div>
+<div data-bbox="23 274 964 357" data-label="Text">
+<p>From (4.8) it follows that <i>two representations with the same character are equivalent</i>. Indeed, by taking scalar products with the characters of all the irreducible representations, we can determine how many times each irreducible occurs in a decomposition of the given representation.</p>
+</div>
+<div data-bbox="49 358 567 378" data-label="Text">
+<p>Notice that any character <math>\phi</math> can be written as</p>
+</div>
+<div data-bbox="364 391 617 410" data-label="Equation-Block">
+<math display="block">\phi = m_1 \chi_1 + \cdots + m_p \chi_p,</math>
+</div>
+<div data-bbox="23 420 963 460" data-label="Text">
+<p>where the <math>\chi_i</math> are orthogonal characters and the <math>m_i</math> are non-negative integers. It follows that</p>
+</div>
+<div data-bbox="369 472 963 494" data-label="Equation-Block">
+<math display="block">(\phi, \phi) = m_1^2 + \cdots + m_p^2 \quad (4.9)</math>
+</div>
+<div data-bbox="23 504 228 523" data-label="Text">
+<p>and, in particular,</p>
+</div>
+<div data-bbox="272 535 711 554" data-label="Text">
+<p><math>\phi</math> is irreducible if and only if <math>(\phi, \phi) = 1</math>.</p>
+</div>
+<div data-bbox="23 565 964 606" data-label="Text">
+<p>Let <math>\phi</math> be the character of a representation of <math>G</math> on a vector space <math>W</math>, and let <math>\chi</math> be the character of an irreducible representation of <math>G</math> on the vector space <math>V</math>. If we decompose</p>
+</div>
+<div data-bbox="386 617 598 637" data-label="Equation-Block">
+<math display="block">W = W_1 \oplus \cdots \oplus W_k</math>
+</div>
+<div data-bbox="23 648 349 668" data-label="Text">
+<p>into irreducibles, we see that</p>
+</div>
+<div data-bbox="204 680 779 700" data-label="Equation-Block">
+<math display="block">\text{Hom}_G(W, V) = \text{Hom}_G(W_1, V) \oplus \cdots \oplus \text{Hom}_G(W_k, V).</math>
+</div>
+<div data-bbox="23 716 961 777" data-label="Text">
+<p>By Schur's lemma, each of these spaces is either one dimensional or zero dimensional according to whether the representation of <math>G</math> on <math>W_i</math> is or is not equivalent to the representation of <math>G</math> on <math>V</math>. Combining this with (4.8) we see that</p>
+</div>
+<div data-bbox="347 792 963 812" data-label="Equation-Block">
+<math display="block">(\phi, \chi) = \dim \text{Hom}_G(W, V). \quad (4.10)</math>
+</div>
+<div data-bbox="23 823 963 864" data-label="Text">
+<p>Now let <math>r_u</math> and <math>r_v</math> be representations of <math>G</math> on <math>U</math> and <math>V</math>. We do not assume that <math>r_u</math> and <math>r_v</math> are irreducible. We wish to compute <math>\dim \text{Hom}_G(U, V)</math>.</p>
+</div>
+<div data-bbox="23 865 964 926" data-label="Text">
+<p>Let us first consider a special case. Suppose <math>U = V = W \oplus W</math>, where <math>W</math> is irreducible. We can write any vector in <math>U</math> as <math>(\mathbf{w}_1, \mathbf{w}_2)</math>, where <math>\mathbf{w}_1</math> and <math>\mathbf{w}_2</math> are in <math>W</math>. Thus, for any <math>T \in \text{Hom}(V, V)</math> we have</p>
+</div>
+<div data-bbox="245 937 743 958" data-label="Equation-Block">
+<math display="block">T(\mathbf{w}_1, \mathbf{w}_2) = (T_{11}\mathbf{w}_1 + T_{12}\mathbf{w}_2, T_{21}\mathbf{w}_1 + T_{22}\mathbf{w}_2)</math>
+</div>

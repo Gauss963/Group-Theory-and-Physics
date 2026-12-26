@@ -1,0 +1,37 @@
+256 The irreducible representations of SU(n)
+Thus, if we choose a basis of F(S,) whose first f, elements form a basis of L,, we see that
+tra=fics,
+since the matrix of « with respect to this basis has c, on the first f, diagonal elements
+and zero elsewhere. On the other hand, if we write
+E, = (sgn oon,
+the only term in this sum which is a multiple of the identity e is the term corresponding
+too =eand =e. Indeed, ifon =e, then o~ ' = mis a permutation of t which preserves
+both the rows and the columns of t and hence must be the identity. Let us now choose
+the basis of F(S,) consisting of the elements t, as t ranges over S,. Then the t
+component of tE, is exactly t. Thus « has | at all the diagonal elements relative to
+this basis. Thus
+tra=rl,
+proving that
+cgar!/ fy
+Thus
+E,e,=c,e, with c,=r!/f, 40.
+Now let ¢eHoms,(F,, Z) for any representation space, Z, of S,. Let
+x= $e).
+Then
+E,x = E,G(@,) = GE) = €,9(@)) = ci
+so
+1
+xX=E,z, where z=—x.
+Cy
+Conversely, for any z, the map L, > Z sending fE,— fE,z is clearly an S, morphism
+from L, (and hence from F,) to T,V. This proves our claim that the elements of
+U,@e, in T,E is spanned by all tensors of the form E,z.
+Let p be the number of rows in the Young diagram /. The operation A, will involve
+complete anti-symmetrization with respect to certain tensor positions, namely those
+which correspond to p entries of t all lying in the same column. In particular,
+E,z = A,B,z
+will be completely anti-symmetric in this position. For example, if t = 1?
+EX, @Xz@X3) = A(X, OX. @X3 + X2 OX, @X;)
+=X1 @X2 @X3 — X3@X2OX,
++ Xz @X1 @X3 — X3@X1 @X2
+is completely anti-asymmetric in the first and third positions.

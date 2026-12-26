@@ -1,0 +1,37 @@
+2.8 The representations of the symmetric group 83
+then C,, consists of the identity and (32), and e, = 6, — 63. Since the space spanned
+by 6,,6, and 6, has a one-dimensional irreducible subspace spanned by the constant
+function 6, +6, +63, the elements e, and e, which we have constructed span the
+complementary two-dimensional subspace F,. There are four other tableaux for
+which we could construct e,; they would just lead to linear combinations of wifat we
+have already found.
+Since 66,,, =6,,,, we have
+oe, = ¥ sgn (m)b,—4)-
+mele
+We can write this as
+oe, = yi sign (0207 "WB grq~o(t}+
+rete
+But C,,=oC,o~' so we can write the last sum as
+Y sen (9) 5,01) = Car:
+PeCot
+We conclude that
+Oe, = Cat.
+Thus the space spanned by the e, is invariant under S,. We define this space to be
+F,. Thus
+F,,= {linear span of all the e,}.
+Consider, for example, the action of o = (23) on each of the two elements e, and e,
+which we constructed earlier. For
+12
+t= 5 , e,=63—6,,
+while for
+, ih
+t= x) = 6, —63
+143
+Now oe, = @g;, Where ot = > We find e,,= 5-6, =e +e.
+1
+Also, oe, = e,,, where ot’ = 3] 7 SO we have eg, = 63 —6,= —e.
+1 0
+Thus, relative to the basis {e,,e,}, (23) is represented by the matrix ( ‘}
+Continuing in this manner, we can construct the entire two-dimensional represent-
+ation of S3.
+As another example, if 2=(1,1,...,1), then C,=S, and, up to sign, there is only

@@ -1,0 +1,37 @@
+186 Compact groups and Lie groups
+and
+exp 2is0 occurs as an eigenvalue of p(U,).
+Then (p, V) is equivalent to (p,, V,).
+Proof Decompose V into irreducibles:
+V=V,,0--OV,,
+No s, > s can occur since dim V,, = 2s, + 1 > 2s + 1. If only s, <s occur, then all the
+eigenvalues of p(U,) would be of the form expim@ with |m| <s. Thus one of the s,
+must equal s. But dim V, = 2s + 1 =dim V. So V= V,, proving the lemma.
+Let A denote the Laplace operator
+eo Pf &
+A=<54-54+5
+Ox? + oy? + 02?
+acting on smooth functions on R°. Since A is defined in terms of the Euclidean metric,
+it commutes with all Euclidean motions: for any Euclidean motion, A, we have
+Ao(A)f = o( AAS
+where, as usual,
+o(A) f(v) = f(A~ *).
+In particular,
+Ao(R)f =o(R)Af for any RESO(3).
+In terms of polar coordinates, we can write
+@e 20 1
+A=aatia, tds (4.1)
+where
+1 Cn 1 0
+As? = weg oesit
+sin 00" 30 * sin? 0g?
+(4.2)
+is the ‘spherical Laplacian’. Each of the three terms in the (4.2) decomposition of A,
+in particular the spherical Laplacian A,?, commutes with o(R) for all ReSO(3).
+Let P* denote the space of (complex-valued) polynomials on R* which are
+homogeneous of degree k. Thus
+= {1} dim P°=1
+P' = {x,y,z} dim P! =3
+= {2?, xz, yz,xy,x?, y?} dim P? = 6
+In general, any homogeneous polynomial of degree k in R® can be written as
+P(X 942) = Y pies yet!

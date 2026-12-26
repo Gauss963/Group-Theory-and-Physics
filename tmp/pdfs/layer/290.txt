@@ -1,0 +1,39 @@
+276 The irreducible representations of SU(n)
+The strong interaction, which, for example, is responsible for the
+forces holding the nucleus together. It is of short range (10~ 13cm). A
+particle decaying via the strong interaction typically has a lieftime of
+about 1077s.
+The electromagnetic interaction. Of long range. About 10~? as strong
+as the strong interaction.
+The weak interaction. Of short range and about 107 !? of the strength
+of the electromagnetic interactions. The weak interaction is re-
+sponsible for the instability of the neutron, and other forms of
+B decay.
+Gravitation. Of long range, but only 10~%7 of the strength of the
+strong interaction. Usually ignored in elementary particle physics.
+The particles were also classified by various schemes:
+Classification by interaction: hadrons and leptons
+Not all particles seem to participate in the strong interaction. Examples are electrons,
+muons and (their) neutrinos. Such particles are called leptons. Particles which do
+participate in the strong interaction are called hadrons. Examples are the nucleons —
+neutrons and protons — and the pions.
+Classificaton by end product of decays: mesons and baryons
+Any hadron will eventually decay into some collection of protons, electrons, photons
+and neutrinos (and their anti-particles). There may be various decay modes. But the
+total number of protons — the total number of anti-protons in the final product — is
+independent of the mode of decay. This integer, called the baryon number, and denoted
+by B, is thus an intrinsic property of the particle. A particle with B # 0is called a baryon.
+The earliest examples were the neutron and proton, both with B = 1. The pion x* hasa
+decay mode
+ntoyt+y
+Lettyea
+so B(x*)=0. Hadrons with B =0 are called mesons.
+Electric charge
+This is conserved in all interactions. Thus the charge, Q, of a particle is an invariant.
+Classification by mass and spin
+Each elementary particle corresponds to an irredcible representation of P=
+SI(2,C)® R*. It thus is labeled by m and s, where, for m? > 0, s=0,3, 1,3,... and for
+m=0,s=0, +3, +1, +3, etc. In elementary particle physics it is customary to use
+J as the symbol for the spin. Baryons have half-integer spins and mesons have integer
+spins. .
+(We have also seen that as far as strong interactions are concerned, P seemed to

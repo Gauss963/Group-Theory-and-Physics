@@ -1,0 +1,42 @@
+402 Appendix F
+not hy as suggested by Nernst and Bjerrum. Thus the nth rotational frequency is
+determined by the equation
+41 (2nv,)? = nhv,,
+so
+nh
+“aT
+and thus the angular momentum, 2zJv, is quantized according to the law
+2nJv=nh (where h=h/2n).
+Now in the Bjerrum theory, the vibration—rotation bands of the infra-red spectrum
+were explained classically, on the basis of oscillators whose frequencies are Vo + v,. But
+how about the rotation lines in the far infra-red, at energies corresponding to the
+absence of vibration? By what mechanism does the molecule absorb or emit radiation
+precisely at the frequencies v,, corresponding to the quantized levels of angular
+momentum? The explanation must be that by absorbing a quantum of energy hy,, the
+molecule increases its rotational energy by this amount, and a molecule emits the
+quantum hy, when its rotational energy drops by this amount. In other words, the
+observed lines in the infra-red spectrum of diatomic molecules must correspond to
+differences in the levels of rotational energy. The idea of discrete levels of energy was
+used by Nicholson in 1911 for the line spectra observed in nebulae and in the solar
+corona. He postulated the existence of certain elements ‘nebulum’ and ‘protoflourine’
+and proposed atomic models for them, and suggested that the variable portion of their
+energy of an atom involved only its angular momentum which is quantized. In
+discussing the lines of the solar corona he writes
+‘The quantum theory has apparently not been put forward as an
+explanation of ‘series’ spectra consisting of a large number of related
+lines given by a comparatively simple atom. Yet, in the belief of the
+writer, it furnishes the true explanation in certain cases, and we are led
+to suppose that lines of a series may not emanate from the same atom,
+but from atoms whose internal angular momenta have, by radiation
+or otherwise, run down by various discrete amounts from a standard
+value. For example, in this view there are various kinds of hydrogen
+atom, identical in chemical properties and even in weight, but
+different in their internal motions.’
+However, the notion that all the lines in the atomic spectrum corresponded to
+differences in energy levels of the atom was due to Bohr in his epoch making paper of
+1913, ‘On the constitution of atoms and molecules’. He writes that his principal
+assumptions are
+‘(1) That the dynamical dquilibrium of the systems in the stationary
+states can be discussed by help of the ordinary mechanics, while the
+passing of the systems between different stationary states cannot be
+treated on that basis.

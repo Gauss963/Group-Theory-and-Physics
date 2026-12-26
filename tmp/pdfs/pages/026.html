@@ -1,0 +1,62 @@
+<div data-bbox="31 10 66 30" data-label="Page-Header">12</div>
+<div data-bbox="314 11 687 33" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="31 49 537 68" data-label="Text">
+<p>rotates the vector <math>\mathbf{x}</math> to the positive <math>z</math> axis, so</p>
+</div>
+<div data-bbox="398 85 602 167" data-label="Equation-Block">
+<math display="block">SBe_0 = \begin{pmatrix} x_0 \\ 0 \\ 0 \\ \|\mathbf{x}\| \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 177 667 197" data-label="Text">
+<p>The self-adjoint matrix that corresponds to <math>SBe_0</math> is thus</p>
+</div>
+<div data-bbox="358 206 642 251" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} x_0 + \|\mathbf{x}\| &amp; 0 \\ 0 &amp; x_0 - \|\mathbf{x}\| \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 260 815 282" data-label="Text">
+<p>Now choose <math>r</math> so that <math>r^2 = (x_0 + \|\mathbf{x}\|)^{-1} = x_0 - \|\mathbf{x}\|</math>. (Remember that</p>
+</div>
+<div data-bbox="277 291 722 312" data-label="Equation-Block">
+<math display="block">(x_0 + \|\mathbf{x}\|)(x_0 - \|\mathbf{x}\|) = x_0^2 - \|\mathbf{x}\|^2 = 1.</math>
+</div>
+<div data-bbox="31 320 976 360" data-label="Text">
+<p>Then applying <math>M_r</math> gives <math>\phi(M_r)SBe_0 = e_0</math>. Thus <math>\phi(M_r)SB</math> is a rotation; call it <math>R_2</math>. We thus have</p>
+</div>
+<div data-bbox="417 374 582 393" data-label="Equation-Block">
+<math display="block">\phi(M_r)SB = R_2</math>
+</div>
+<div data-bbox="31 395 62 410" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="372 414 626 434" data-label="Equation-Block">
+<math display="block">B = S^{-1}[\phi(M_r)]^{-1}R_1.</math>
+</div>
+<div data-bbox="31 444 822 466" data-label="Text">
+<p>This is the desired decomposition with <math>R_1 = S^{-1}</math> and <math>L_u^z = [\phi(M_r)]^{-1}</math>.</p>
+</div>
+<div data-bbox="31 466 976 506" data-label="Text">
+<p>In Section 1.6 we will prove a theorem due to Euler which asserts that every rotation <math>R</math> in three-dimensional space can be written as a product</p>
+</div>
+<div data-bbox="426 517 572 538" data-label="Equation-Block">
+<math display="block">R = R_\theta^z R_\phi^y R_\psi^z</math>
+</div>
+<div data-bbox="31 547 976 671" data-label="Text">
+<p>that is, as a rotation about the <math>z</math> axis, followed by a rotation about the <math>y</math> axis, followed by a rotation about the <math>z</math> axis again. (The angles <math>\theta</math>, <math>\phi</math>, <math>\psi</math> are called the <i>Euler angles</i> of the rotation <math>R</math>.) Combined with the above lemma, we conclude that every element of the proper Lorentz group can be written as a product of elements of the form <math>L_u^z</math>, <math>R_\theta^z</math> and <math>R_\phi^y</math>. But each of these is in the image of <math>\phi</math>. So, granted Euler's theorem, we conclude that <math>\phi(SL(2, \mathbb{C}))</math> is all of the proper Lorentz group.</p>
+</div>
+<div data-bbox="266 732 734 753" data-label="Section-Header">
+<h3>1.3 The action of a group on a set</h3>
+</div>
+<div data-bbox="31 775 976 836" data-label="Text">
+<p>We now return to some general definitions. Let <math>G</math> be a group and let <math>M</math> be a set. We say that we have an <i>action</i> of <math>G</math> on <math>M</math> if we are given a mapping of <math>G \times M \rightarrow M</math> sending <math>(a, m)</math> into <math>am</math> which satisfies the associative law</p>
+</div>
+<div data-bbox="422 849 575 866" data-label="Equation-Block">
+<math display="block">a(bm) = (ab)m</math>
+</div>
+<div data-bbox="31 880 79 896" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="355 910 643 928" data-label="Equation-Block">
+<math display="block">em = m \quad \text{for any } m \text{ in } M,</math>
+</div>
+<div data-bbox="31 940 976 981" data-label="Text">
+<p>where <math>e</math> is the identity element of the group. Thus, an action of a group <math>G</math> on a set <math>M</math> is nothing other than a homomorphism from <math>G</math> into the group of all one-to-one</p>
+</div>

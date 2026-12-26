@@ -1,0 +1,29 @@
+18 Basic definitions and examples
+NT
+Fig. 1.5
+(a) ()
+Fig. 1.6
+interior of the circle. We use a solid dot in the interior (or boundary) of the circle to
+represent a point coming from the upper hemisphere (or equator). Thus, Fig. 1.6(a)
+represents the north pole, (0,0, 1). For points on the lower hemisphere we project from
+the north pole, and represent the corresponding points (which are now also inside the
+circle) by open dots. Thus, Fig. 1.6(b) represents the south pole, (0,0, 1). If points from
+the upper and lower hemisphere project onto the same point, we use a circle with a
+center dot. The + x direction runs down and the + y direction runs to the right. We can
+now enumerate the different forms of the group O,, corresponding to the different
+possible orbits. For each form it is worthwhile to try to visualize the isotropy group ofa
+point in the orbit (see Fig. 1.7).
+There are, of course, many different forms corresponding to (x, x, z), to (x, y,0) and
+(x, y, z). It turns out to be convenient to distinguish, among the (x, x, z) forms, between
+the cases x > z and x < z. Representative crystals of the first case have triangular faces,
+while in the second case the faces are quadrilaterals (Figs. 1.7(a),(c),(e)). These are the
+‘pure forms’ of a crystal of cubic symmetry. The substance may also crystallize in a
+combination of forms. That is, the set of normals to the faces may constitute more than
+one orbit.
+The relative preponderance of the constituent forms is called the habit of the crystal.
+If we examine the forms that actually arise for a substance possessing cubic symmetry,
+we discover a remarkable fact: although, in principle, the values of the unrestricted
+variables x, y or zin forms of the last four types can be arbitrary, the observed values are
+always small integers. (Actually, the (x, y, z) is only determined up to scalar multiple; it is
+the set of ratios such as x/y that are the invariants. What is observed is that these values
+are always rational numbers, so, multiplying by a suitable factor, we can arrange that

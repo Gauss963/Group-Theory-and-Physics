@@ -1,0 +1,48 @@
+<div data-bbox="27 12 83 31" data-label="Page-Header">3.11</div>
+<div data-bbox="360 12 634 32" data-label="Page-Header">The Mackey theorems</div>
+<div data-bbox="924 12 973 30" data-label="Page-Header">163</div>
+<div data-bbox="25 51 973 113" data-label="Text">
+<p>while the right-hand side becomes identified with <math>\text{Hom}(V', V'')</math> if we use <math>\varphi_{g'}</math> to identify <math>V'</math> with <math>E'_{x'}</math> and <math>\varphi_{g''}</math> to identify <math>V''</math> with <math>E''_{x''}</math>. It is easy to check that the identification is independent of the particular choice of <math>g'</math> and <math>g''</math>.</p>
+</div>
+<div data-bbox="25 114 970 196" data-label="Text">
+<p>Let <math>F \in \Gamma(E)</math> be a section of <math>E</math> over <math>M</math>. We can think of <math>F</math> as assigning an element, <math>F(x', x'') \in \text{Hom}(E_{x'}, E_{x''})</math> to the point <math>(x', x'')</math> in view of the above identification. Furthermore, we can regard such an <math>F</math> as giving a 'kernel' which defines a map from <math>\Gamma(E') \rightarrow \Gamma(E'')</math>. Indeed for any <math>u \in \Gamma(E')</math> define <math>Fu \in \Gamma(E'')</math> by the formula</p>
+</div>
+<div data-bbox="337 215 647 246" data-label="Equation-Block">
+<math display="block">(Fu)(x'') = \sum_{x' \in M'} F(x', x'')u(x').</math>
+</div>
+<div data-bbox="25 257 970 318" data-label="Text">
+<p>In the sum on the right, <math>u(x') \in E'_{x'}</math> and <math>F(x', x'')</math> maps <math>E'_{x'} \rightarrow E''_{x''}</math>, and so we have indeed defined a section of <math>E''</math>. Thus each <math>F</math> defines a map of <math>\Gamma(E') \rightarrow \Gamma(E'')</math> and the map so obtained depends linearly on <math>F</math>. It is easy to see that we have defined an isomorphism</p>
+</div>
+<div data-bbox="349 329 637 349" data-label="Equation-Block">
+<math display="block">\Gamma(E) \sim \text{Hom}(\Gamma(E'), \Gamma(E'')).</math>
+</div>
+<div data-bbox="25 360 973 420" data-label="Text">
+<p>The group <math>G</math> acts on both sides, and this is an equivalence of the corresponding representations. Thus we have identified the representation <math>(s \uparrow (G \times G)) \downarrow G</math> with the representation of <math>G</math> on <math>\text{Hom}(\Gamma(E'), \Gamma(E''))</math>.</p>
+</div>
+<div data-bbox="25 422 970 565" data-label="Text">
+<p>In the case that the representations <math>s'</math> and <math>s''</math> are both the trivial one-dimensional representations of <math>H'</math> and <math>H''</math>, the space <math>\Gamma(E')</math> and <math>\Gamma(E'')</math> reduce to the ordinary function spaces <math>F(M')</math> and <math>F(M'')</math>. The identification that we have just described then becomes the identification of <math>F(M' \times M'')</math> with <math>\text{Hom}(F(M'), F(M''))</math> that we used in Section 5, Chapter 2. We will soon see that the Mackey formula (11.6) will give us a generalization to vector bundles of (5.2) which was so important in the proof of the basic facts about characters in Chapter 2.</p>
+</div>
+<div data-bbox="25 566 970 648" data-label="Text">
+<p>So much for the left-hand side of (11.6) in the case we are considering. To deal with the right-hand side we must examine the <math>G</math>, <math>H</math> double cosets in <math>G \times G</math> and choose a convenient representative for each of them. Given any <math>(g_1, g_2) \in G \times G</math>, its double coset consists of all products of the form</p>
+</div>
+<div data-bbox="308 660 678 680" data-label="Equation-Block">
+<math display="block">(g, g)(g_1, g_2)(h', h'') = (gg_1h', gg_2h'')</math>
+</div>
+<div data-bbox="25 690 973 772" data-label="Text">
+<p>where <math>h' \in H'</math> and <math>h'' \in H''</math>. If we choose <math>g = (g_1h')^{-1}</math> we get all elements of the form <math>(e, H'g_3H'')</math>, where <math>g_3 = g_1^{-1}g_2</math>. Thus the <math>G</math>, <math>H</math> double coset in <math>G \times G</math> gives rise to an <math>H', H''</math> double coset in <math>G</math>. It is easy to see that this relation is one-to-one, the <math>G</math>, <math>H</math> double coset, <math>M_i</math> in <math>G \times G</math> goes over into the <math>H', H''</math> double coset in <math>G</math> given by</p>
+</div>
+<div data-bbox="421 784 566 803" data-label="Equation-Block">
+<math display="block">(e \times G) \cap M_i.</math>
+</div>
+<div data-bbox="25 814 970 855" data-label="Text">
+<p>We may choose our representative in the form <math>(e, g_i)</math> and then it is easy to see that the subgroup <math>K_i</math> in (11.3), which is now a subgroup of <math>G</math>, is given by</p>
+</div>
+<div data-bbox="390 872 973 892" data-label="Equation-Block">
+<math display="block">G_i = H' \cap g_i H'' g_i^{-1}. \quad (11.7)</math>
+</div>
+<div data-bbox="25 909 658 931" data-label="Text">
+<p>The representations <math>s^i</math> on <math>\text{Hom}(V', V'')</math> given by (11.5) is</p>
+</div>
+<div data-bbox="331 939 973 962" data-label="Equation-Block">
+<math display="block">s^i(k)T = (g_i^{-1}kg_i)Tk^{-1} \quad k \in G_i. \quad (11.8)</math>
+</div>

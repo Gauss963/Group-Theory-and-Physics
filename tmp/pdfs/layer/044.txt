@@ -1,0 +1,32 @@
+30 Basic definitions and examples
+(a) (b)
+Fig. 1.11
+the lines which join the midpoints of non-adjacent edges form diad axes. The points of
+intersection of these axes with the sphere form one orbit. The lines joining a vertex to
+the midpoint ofthe opposite face form triad axes. The vertices themselves form one
+orbit and their opposite points form another. Thus the group of rotations of a regular
+tetrahedron is of the type (2, 3, 3). The Schoenflies notation for this group is T, the H-M
+notation is 23 since there are diad and triad axes, and to distinguish it from the dihedral
+group, 32 = D;. Conversely, T is the only group of type (2, 3, 3). To prove this, it suffices
+to prove that the points of the orbit M, form the vertices of a regular tetrahedron, and
+that G contains all permutations of these points which give a linear transformation with
+positive determinant. Let m,,m ,m3 and m, be the poles in M. Then G,,, contains a
+rotation through 120° and hence G,,, acts transitively on m, ,m,,m3. Thus the segments
+joining m, to m,,mz, and m, all have the same length. But since G acts transitively on
+M), we may conclude that all the segments joining the m; have equal length, and so
+they form the vertices of a tetrahedron. Thus G is a subgroup of T. Since it has order 12,
+G=T.
+(2,3,4) withn= 24 Then #M, = 12, 4M, =8 and #M; =6. The group of rotations
+of the cube has this set of poles. Conversely, looking at the orbit M3, we can argue as
+above to conclude that the segments joining two adjacent points in M, all have the
+same length, and hence form the vertices of a regular octahedron.
+As we know, the group of the octahedron and the group of the cube are the same.
+The Schoenflies notation for this group is O. The H—-M notation is 432 since it
+contains fourth-order, third-order and second-order axes.
+(2,3,5) withn=60 Then #M, = 30, #M, = 20 and #M; = 12 Choose some m,, in
+M; and let m,, be the opposite pole of the axis through m,,. We may take these to be
+the north and south poles of our sphere. The remaining ten poles in M, cannot all lie on
+the equator, because if they did there would be some five-fold axis lying in the equatorial
+plane, and it would have to rotate the remaining poles out of the plane. Thus five of the
+ten remaining poles lie in the upper hemisphere, and are all equidistant from m,,, and
+the remaining five lie in the lower hemisphere and are equidistant from m,,. This

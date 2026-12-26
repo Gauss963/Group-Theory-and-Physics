@@ -1,0 +1,38 @@
+338 Appendix C
+Now for any zeS,, we have me, =e,, and so is an integer combination of tabloids.
+Hence
+in the basis given by (C.3) all of the matrix entries of p,(z) are (C4)
+integers for all zeS,,.
+From this follows the remarkable fact that
+all the entries in the character table of S,, are integers. (C.5)
+C.2 Proof of the main combinatorial lemma
+We recall the setup. We are considering a partition pair (/’, 2) and c is an integer such
+that 4; = 4, for all i<c while 2’ < A,. The set S(1’, ) is the set of all A sequences with at
+least 2', good 1’s, 2, good 2’s ete. In particular, if seS(/’, 4) all of the (c — 1)’s in s are
+good. A sequence belonging to S(J’, A) — S(a(d’, 4)) has exactly 2; good c’s and A, — 2,
+bad c’s. We change each such sequence into a sequence where r(2’, A) =(u', 4), by
+changing all the bad c’s to (c — 1)’s and leaving all the remaining entries untouched.
+This defines a map from S(1’, A) — S(a(d’, 4)) into S(0, 1) — the set of 4 sequences. The
+assertion of the lemma is that this defines a one-to-one map between S(2’, 2) — S(a(4’, 4)
+and S(r(d’,A)). The first thing that must be proved is that the image actually lies in
+S(r(’, d)). Since we have not changed anything outside of the (c — 1)st and cth rows,
+what we must show is that the modified sequence has at least 4,_ , good (c — 1)’s and
+that the remaining 2 c’s are all good.
+Consider what happens when we change a bad c to ac — 1, one at a time from the
+right. Such a change does not affect the quality of any good c. Indeed, if the c — 1 that
+is produced is bad, then the quality of no later c — 1 is changed, and so neither is the
+quality of any c. If the c— 1 produced is good, some later c — 1 might become bad, but
+the total number of good (c — 1)’s before each position does not decrease. Thus, after
+changing all the bad c’s to (c — 1)’s the remaining c’s will be all good. Also, the total
+number of good (c — 1)’s is at least equal to 4,_ ,. This proves that we do get a map from
+S(v’,A) — S(a(a’, A) to S(r(4’, 4).
+We now prove that the map is one-to-one. Replace all the (c — 1)’s by left-hand
+parentheses and all the c’s by right-hand parentheses. Thus, the sequence
+1121331242321
+where c = 3 becomes
+11 (1140 a.
+All that matters are the parentheses, so we can simplify the above to
+C CM
+Write p = 1,— A, and q=A,_, +A, — 24), so that p = 1 and q = 3 in our example. We
+can write this as
+To) (Ta(Te3

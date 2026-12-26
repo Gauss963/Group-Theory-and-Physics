@@ -1,0 +1,37 @@
+106 Molecular vibrations and vector bundles
+If we change our choice of g by replacing g by gh, we get
+banl¥) = (Gh, v)] = L(g, s(h)v)] = ,(s(h)v)
+so that
+Pon = $g2s(h). (3.2)
+This equation shows that we may use the map @, to define a vector space structure on
+E, which is independent of the particular choice of g. If e; = ,(v,), we define
+€; + €2 = b4(¥i + V2).
+In view of (3.2) and the fact that s(h) acts linearly on V, the value of this sum does not
+depend on the choice of g, and similarly for the definition of multiplication of a vector
+by a scalar.
+We have thus made E into a vector bundle over M. We define the action of the
+group G on this vector bundle by multiplication on the left:
+aC(g, v)] = C(ag,v)]-
+It is obvious that this definition is independent of the choice of representative. It
+defines a linear map from E, > E,, by the very definition of the linear structure on these
+fibers. Thus E is a homogeneous vector bundle for G, and we obtain a representation of
+G on I(E). This representation was obtained from the subgroup H and the
+representation s of H. It is called the representation of G induced from the
+representation s, and we will denote it by (stG).
+Before proceeding with the general theory of induced representations, let us illustrate
+the concept with a specific example. Let G = D, be the dihedral group of order 2k,
+and let H=C, be our choice of subgroup. Thus C, is of index two in D,, so
+M =G/H = D,/C, consists of two points. If we choose some g¢H, then the two points
+can be denoted by
+x=H and y=gH.
+The action of G on M is given by
+hx =x hy=y heH
+(gh)x=y (gh\y=x heH, g¢H.
+We can write H = {e,a,a’,...,a*~*}, where a is the rotation through angle 27/k. Let us
+choose a one-dimensional representation, s, of H, so that
+s(a) =6,
+where « is a kth root of unity, e* = 1, and so
+s(a/) =e).
+Thus E consists of two complex lines, one sitting over each point of M, as shown in Fig.
+3.9. Choosing a veC and a g¢H then picks out a basis, u=[(e,v)] of E, and
+w=[(g,v)] of E,. We thus get a basis, f,, fy of I(E), where

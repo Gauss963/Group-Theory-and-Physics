@@ -1,0 +1,39 @@
+242 Compact groups and lie groups
+Proposition 11.1
+The finite-dimensional irreducible representations of the algebra su(2) are parametrized
+by m as m ranges over the non-negative half integers. For each value of m, there is a
+unique irreducible representaton on the vector space V,, of dimension 2m + 1. The
+operator A takes on the scalar value m(m+1) on V,,. We can choose a basis,
+Wms Wm—19+++>W-m Of Vj, So that
+Hw;=jw;, E_w,;=(m+j)wj-;, E,w;=(m —j)Wjar-
+We can easily check that these representations are precisely of the form 6, where p
+ranges over the irreducible representations of SU(2). Recall that these are actually
+representations of SI(2,C) acting on the space W,, of homogeneous polynomials of
+degree 2m. Any AeSI(2, C) sends the polynomial, p, into p(A)p, where
+p(A)p(u) = p(A~u) for any weC?.
+If we write u =(x, y), it is clear that W,, is spanned by the polynomials
+x2m x2m-1 2m—2,2
+y,x?m™?y?, ym
+and thus has dimension 2m + 1. Now
+1t
+expiE.=(§ ')
+plexp tE , )p(x, y) = p(x — ty, y)
+so that
+and therefore
+P(E .. jp = — y(Op/0x).
+Also
+et? 0
+exptH = (5 2)
+so that
+plexp tH) p(x, y) = p((exp — t/2)x, (exp t/2)y)
+and
+b(H)p = 3(y(4p/dy) — x(6p/Ox)).
+In particular, we see that
+AE +)(y?") =O
+and
+p(H)(y?") = my",
+where m is the maximum eigenvalue of H. These were the properties we used to
+characterize the irreducible representations on V,, in Proposition 11.1.
+Now let us consider the group SO(3). The homomorphism t:SU(2) > SO(3) is two-
+to-one, but is locally one-to-one near the identity. That is, given any smooth curve
+B(t) in SO(3), with

@@ -1,0 +1,38 @@
+2.5 Action on function spaces 63
+Hom(¥(M), F(N)) and the action of G on it. Notice that
+dim Hom(F(M), F(N)) = dim F(M) x dim F(N)
+=(#M)-(#N)
+=#(N x M)
+= dim F(N x M).
+We claim that there is a natural isomorphism between (NxM) and
+Hom(¥(M), F(N)). Indeed, given any function K on N x M define the operator
+Ty: F(M)- FN) by
+(TA) = Y KYL.
+xeM
+The map sending K into Ty is one-to-one; indeed, for any ueM
+(Tx6,)()) = K(y,u)
+so if T,=0, then K(y,u)=0 for all y and u, ie. K=0. Since F(N x M) and
+Hom(¥(M), ¥(N)) have the same dimension, we conclude that the map sending K to
+Tx is an isomorphism of vector spaces.
+The group G acts on both Hom(¥(M), F(N)) and on F(N x M). We claim that the
+isomorphism just described is a G morphism, i.e. that the representations of G on these
+two spaces are equivalent. Indeed, letting r4°™ denote the representation of G on
+Hom(¥(M), F(N)), we have
+r¥om(q)T,, = rN(a)Tgr™ (a) 1.
+Now
+r™M(a)~* f(x) = f(ax)
+so
+(Tgr“ (a) (y= Y KO, x) f (ax)
+and
+(r'9™(a) Tx f(y) = Ka ty, x) fax)
+=) K(a"'y,a7'x) f(x).
+But
+(r**“(a)K)(y, x) = K(a~"y,a~ x)
+So
+Hom (a) Tx = Ty x may
+which was to be proved.
+Now Homg(¥(M), A(N)) is the space of elements in Hom(¥(M),.4(N)) which
+satisfy
+rHom(q)T = T
+for all aeG. If T= Ty, the preceding equation shows that
+K(a~'y,a~'x) = K(y,x)

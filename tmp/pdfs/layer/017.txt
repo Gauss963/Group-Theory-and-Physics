@@ -1,0 +1,36 @@
+11 Groups: definition and examples 3
+2 x 2 or n x n matrices are invertible, but those that are invertible form a group.) The
+group GL{n,R) is called the real general linear group in n variables. We can also
+consider the group SL(n, R) consisting of the n x n real matrices of determinant 1. It is
+called the real special linear group in n variables. Similarly, we can consider the group
+GL(n,C) of all invertible complex n x n matrices or the group SL(n,C) of all nxn
+complex matrices of determinant 1.
+Example 3
+As a third example of a group we can consider the group, O(3), of all orthogonal
+transformations in Euclidean three-dimensional space. This is the group of all linear
+transformations of three-dimensional space which preserve the Euclidean distance;
+that is, those transformations, A, which satisfy
+Avil = [vil
+for all vectors v in ordinary three-dimensional space. If we choose an orthonormal basis
+for three-dimensional space so that every A becomes identified with a matrix, then A is
+an orthogonal transformation if and only if
+AA‘=e,
+where e denotes the identity matrix in three dimensions. Notice that this equation is the
+same as A'= A~'. We see immediately that the product of any two orthogonal
+transformations is again orthogonal and that the inverse of any orthogonal transform-
+ation exists and is orthogonal. Thus, the collection of all orthogonal transformations
+does indeed form a group. Since det A = det A‘, it follows from AA' = e that (det A)? = 1.
+Thus, for any orthogonal transformation A we have det A = +1. The collection of
+those matrices which are orthogonal, and which satisfy the further condition that det
+A= +1, forms a subcollection of O(3), which in itself is a group and which we will
+denote by SO(3). We say that SO(3) is a subgroup of O(3). SO(3) is called the special
+orthogonal group in three variables. (Similarly, SL(n, C) is a subgroup of GL(n, C), and
+SL(n, R) is a subgroup of GL(n, R).) More generally, if we put the standard Euclidean
+scalar product on the n-dimensional space R", we can consider the orthogonal group
+O(n) of all orthogonal n x n matrices and the corresponding subgroup SO(n) of those
+orthogonal matrices with determinant 1.
+Example 4
+Let C" denote the n-dimensional complex vector space of all complex n-tuples with its
+standard Hermitian scalar product, so that
+(2, w) = 2,Wy + + 2yWny
+where

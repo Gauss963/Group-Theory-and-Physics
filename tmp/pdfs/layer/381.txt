@@ -1,0 +1,38 @@
+Compact groups, Haar measure, Peter-Weyl theorem 367
+so that
+K,v= | k,(a,-)v(a) da.
+G
+Thus K, is given as an integral operator with the continuous kernel k,. In particular,
+K, carries any bounded set in L?(G) into an equicontinuous set, and hence is a
+compact operator:
+|K po(b1) — K so(b2)| < ol] sup |k (a, by) — ky(a,ba)|-
+Finally, since K , was obtained from P, by averaging over the group, it follows in the
+usual fashion that K, commutes with all elements of G. If f lies in some invariant
+subspace, W, then it is clear that K ,(L?(G)) c W. The operator K,, is self-adjoint and
+(Kf, = [ eraranag>o
+since (P,gf,gf)>0 for all g and (P,f, f)=1. Thus K, #0. Therefore K,, being a
+compact operator, has an eigenspace corresponding to some non-zero eigenvalue, and.
+this eigenspace must be finite dimensional (since K , is compact) and invariant under G
+(since Ky commutes with the elements of G). Thus, if W is a non-trivial invariant
+subspace of L(G), we have produced a non-trivial invariant subspace of W which is
+finite dimensional (and hence closed). If W is irreducible, this subspace must coincide
+with W, proving the proposition.
+Now let U; be a fundamental sequence of neighborhoods of e, and let f,>0 be a
+sequence of continuous functions with supp f, < U; and f,(e) > 0. By multiplying f, by a
+suitable constant we may further assume that || f,(g)|dg = 1. We set
+R;=R,,= [ Sf(@ada
+G
+in the regular representation, and notice that
+Ryvlb) = { flao(a~"b) da = { Sfaab~ (a7 ") da = { filba~ !)o(a) da
+G G G
+so that R; is an integral operator with continuous kernel h;(a, b) = f,(ba~ +) and hence is
+compact. On the other hand, the sequence R;v approaches v as i oo. Indeed,
+|Ryw—ov|| =
+| Sf{a)(av — v) da
+G
+< J | fi{a)| lav — v|| da
+U;
+which approaches zero since | f,(a)|da = 1 and av—v as ae. Let us write
+L?(G)= Ho; + 9H; (Hilbert space direct sum),
+7
+where H, is the zero eigenspace of R; and the H,,, are non-zero eigenspaces, and hence

@@ -1,0 +1,35 @@
+128 Molecular vibrations and vector bundles
+representation, 1., and the ‘sign’ representation, 1_, which assigns the value — 1 to
+ry. Thus the three-dimensional representation 3~ | of H must decompose into a sum
+of these one-dimensional representations. To see what this decomposition is, choose
+coordinates so that ry is reflection in the y, z plane. Then the matrix representing rx is
+-1 00
+0 1 O07,
+001
+which shows that we have the block decomposition
+3-|=1.@1,01.,. (68)
+But now Frobenius reciprocity says that 3~ occurs once in the representation induced
+from 1_ and twice in the representation induced from 1,,. Hence it follows from (6.8)
+that dim Hom(3~,I°(E£)) = 5. Subtracting one copy of 3~ corresponding to overall
+translations shows that there are exactly four vibrational lines in the infra-red. This
+proves statement (2) above.
+We can use Frobenius reciprocity together with Table 16 to compute the multi-
+plicities of all the irreducibles in the induced representations. Indeed, the reflection,
+rx, is the product of the inversion —Jd with a rotation py through 180° lying in I:
+Tx = — Px.
+Let K = {e,px} be the corresponding two element subgroup of J, and 1,4 its
+one-dimensional representations. Then for any + representation of J, we have
+dim Hom,(1,.,k* |) = dim Hom,(1x4,k* |),
+whereas for the — representations the signs are reversed:
+dim Hom,(1,,k~ |) =dim Hom,(1xz,k |).
+So, for example,
+dim Hom,,(5*, 1, 1) = dim Hom,(1 ,,5* |) = dim Homg(Ix,,k* |) =4(5+1)=3.
+Proceeding in this way we compute the decompositions
+1, f=17 @2x3" @3* @2x3' @3'* @2x4* O2x 4 @3x5*O2x5” (69)
+and
+~@2x3* @3°" @2x3'* @3 @2x4*@2x4- @3 x57 @2x5*. (6.10)
+We can use (6.9) and (6.10) to determine the number of lines in the Raman spectrum.
+In the Raman experiment the operator, A, transforms like an element of S?(R*)*.
+Using the characters of J, a direct computation shows that
+3@3=30105.
+The first summand on the left is just the space of anti-symmetric tensors. So we see

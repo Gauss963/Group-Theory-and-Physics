@@ -1,0 +1,38 @@
+1.10 The icosahedral group and the fullerenes 45
+dimensional) vertices. Let f denote the number of faces, e the number of edges, and
+v the number of vertices. Then Euler’s formula says
+fr-etv=2.
+For example, the surface of a tetrahedron has four (triangular) faces, six edges (with
+three emanating from each vertex) and four vertices. And 4 — 6 + 4 = 2 in accordance
+with Euler’s formula. The surface of a cube has six (square) faces, 12 edges, and eight
+vertices. Again 6—12+8=2. The regular icosahedron has 12 vertices and 20
+(triangular) faces. Five edges emanate from each vertex, but each edge impinges on
+two vertices. So there are 30 edges (5 x 12/2). Once again, 20—30+12=2. Suppose
+we truncate the icosahedron at one of its vertices. This has the effect of replacing the
+vertex by a hexagonal face. We have added one face, deleted one vertex, and added
+five new edges and five new vertices. This clearly does not change the value of f — e+»,
+so it remains two. If we do this in a symmetric fashion at all the vertices, we obtain
+the buckyball. It has 32 faces (12 pentagons and 20 hexagons), 90 edges and 60 vertices:
+32—90+60=2.
+A proof of Euler’s formula can be found in every elementary text on topology or
+on graph theory. But Euler also derived a consequence of his formula if we make
+the additional assumption that exactly three edges emanate from each vertex.
+Theorem (Euler)
+For any simple polyhedral surface with three edges emanating from each vertex we
+have
+LO6-n f= 12,
+where f,, denotes the number of n-gons.
+Proof The condition on the edges says that v = 3e since each edge impinges on two
+vertices and three edges emanate from each vertex. On the other hand, since each
+edge is on the boundary of two polygons,
+c= 5D fe
+Since f = Df, we have
+2=f—eto=f—Fe=Y fy EI Mfe QED
+For example, if all the polygons are to have four sides, the theorem says that there
+must be exactly six of them as in the cube. The tetrahedron, with only triangles, has
+exactly four of them. The dodecahedron with only pentagons has exactly 12. For
+fullerenes, built entirely out of pentagons and hexagons, Euler’s theorem places no
+restriction on the number of hexagons, and says that there are exactly 12 pentagons.
+For a beautiful discussion of the implementation of Euler’s theorem in biological
+forms, see Chapters 8 and 9 of the classic On growth and form by D’Arcy Thompson.
+For the rest of this section we shall focus on the buckyball C¢o.

@@ -1,0 +1,34 @@
+58 Representation theory of finite groups
+You can check that the identity and sign representations are orthogonal to the entries
+in each position of the 2 x 2 matrices, and that these matrix entries are orthogonal to
+one another.
+2.4 Characters and their orthogonality relations
+Let r be a representation of the group G on the vector space V. The dimension of V is
+called the degree of the representation, r. The character of the representation r is the
+function 7" defined on G by the formula
+¥ (a) = trr(a) = Yri(a). (4.1)
+If we take a =e, so that r(e) is the identity operator, whose trace is dim V, we see that
+xe) =dimV. (4.2)
+For any two linear transformations we have tr AB = tr BA; so, if B is non-singular,
+tr BAB~! =tr A. Thus,
+x(bab~') = x(a) (4.3)
+if x is the character of any representation. In other words, x is a function which is
+constant on conjugacy classes. Such a function is called a central function.
+For any representation r, we can introduce a Hermitian scalar product which is
+invariant under r(a) for all aeG. This means that if we take adjoints with respect to this
+scalar product, we have r(a)* = r(a~ '). But trr(a)* is the complex conjugate of tr r(a), so
+da~*) = x(a). (44)
+Let r! and r? be representations of G. Then it follows from the matrix form of r! @ r?
+that
+tot ot)
+id Mae ie (4.5)
+The character x’ of the representation r! is given by
+w= Uri
+and similarly for the character 7? of r?. It now follows from (3.3) and (3.2) that
+ifr’ 4r?, then (y', 7?) =0, (4.6)
+and
+(x. % = 1, if x is the character of an irreducible representation. (4.7)
+Now let r be a representation of G on a vector space, V, which is not necessarily
+irreducible, and let
+r=r@--@r
+bea decomposition ofr into irreducible representations. Let @ be the character ofr, and

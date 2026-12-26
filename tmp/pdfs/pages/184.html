@@ -1,0 +1,74 @@
+<div data-bbox="25 11 75 30" data-label="Page-Header">170</div>
+<div data-bbox="252 11 740 30" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 48 970 89" data-label="Text">
+<p>Thus the numbers we are looking for are just the ‘Fourier coefficients’ of the function <math>\text{tr } T\rho</math>. We can find them by the usual recipe:</p>
+</div>
+<div data-bbox="367 102 970 142" data-label="Equation-Block">
+<math display="block">\frac{1}{d_i} \text{tr } TP_i = (\text{tr } T\rho, \chi_i)_G. \quad (12.2)</math>
+</div>
+<div data-bbox="25 155 730 174" data-label="Text">
+<p>So our problem becomes one of calculating the function <math>\text{tr } T\rho</math>.</p>
+</div>
+<div data-bbox="25 176 970 236" data-label="Text">
+<p>We shall do this for the case of an induced representation. So <math>W = \Gamma(E)</math>, where <math>E</math> is the vector bundle over <math>M = G/H</math> induced from a representation <math>(\sigma, V)</math> of <math>H</math>. The most general linear operator on <math>\Gamma(E)</math> is given by a ‘kernel’:</p>
+</div>
+<div data-bbox="196 246 790 278" data-label="Equation-Block">
+<math display="block">(Ts)(x) = \sum_y T(x, y)s(y), \quad \text{where } T(x, y) \in \text{Hom}(E_y, E_x).</math>
+</div>
+<div data-bbox="25 288 950 308" data-label="Text">
+<p>If <math>x = aH</math> and <math>y = bH</math>, we can write the most general element of <math>E_r</math> as <math>[(b, v)]</math> and</p>
+</div>
+<div data-bbox="331 319 656 339" data-label="Equation-Block">
+<math display="block">T(x, y)[(b, v)] = [(a, t(a, b)v)],</math>
+</div>
+<div data-bbox="25 350 970 391" data-label="Text">
+<p>where <math>t(a, b) \in \text{Hom}(V, V)</math>. We can replace <math>a</math> by <math>ah_1^{-1}</math> and <math>b</math> by <math>bh_2^{-1}</math> (where <math>h_1</math> and <math>h_2</math> are in <math>H</math>) and</p>
+</div>
+<div data-bbox="181 401 822 447" data-label="Equation-Block">
+<math display="block">\begin{aligned} T(x, y)[(bh_2^{-1}, \sigma(h_2)v)] &amp;= [(ah_1^{-1}, t(ah_1^{-1}, bh_2^{-1})\sigma(h_2)v)] \\ &amp;= [(a, \sigma(h_1)^{-1}t(ah_1^{-1}, bh_2^{-1})\sigma(h_2)v)] \end{aligned}</math>
+</div>
+<div data-bbox="25 460 506 479" data-label="Text">
+<p>so we must have the consistency condition</p>
+</div>
+<div data-bbox="298 489 970 510" data-label="Equation-Block">
+<math display="block">t(ah_1^{-1}, bh_2^{-1}) = \sigma(h_1)t(a, b)\sigma(h_2)^{-1}. \quad (12.3)</math>
+</div>
+<div data-bbox="25 521 970 562" data-label="Text">
+<p>Conversely, given any <math>t: G \times G \rightarrow \text{Hom}(V, V)</math> we get an element of <math>\text{Hom}(\Gamma(E), \Gamma(E))</math>. In terms of the identification of <math>\Gamma(E)</math> with the space of functions from <math>G</math> to <math>V</math> satisfying</p>
+</div>
+<div data-bbox="386 573 593 593" data-label="Equation-Block">
+<math display="block">f(ah) = \sigma(h)^{-1}f(a)</math>
+</div>
+<div data-bbox="25 604 377 624" data-label="Text">
+<p>we can write the operator <math>T</math> as</p>
+</div>
+<div data-bbox="343 637 639 675" data-label="Equation-Block">
+<math display="block">(Tf)(a) = \frac{1}{\#H} \sum t(a, b)f(b).</math>
+</div>
+<div data-bbox="25 688 586 709" data-label="Text">
+<p>It is clear that <math>T \in \text{Hom}_G(\Gamma(E), \Gamma(E))</math> if and only if</p>
+</div>
+<div data-bbox="316 721 666 739" data-label="Equation-Block">
+<math display="block">t(\varepsilon a, cb) = t(a, b) \quad \text{for all } c \in G.</math>
+</div>
+<div data-bbox="25 751 234 769" data-label="Text">
+<p>We can thus write</p>
+</div>
+<div data-bbox="390 781 970 801" data-label="Equation-Block">
+<math display="block">t(a, b) = t(e, a^{-1}b). \quad (12.4)</math>
+</div>
+<div data-bbox="25 803 109 821" data-label="Text">
+<p>Setting</p>
+</div>
+<div data-bbox="412 823 970 843" data-label="Equation-Block">
+<math display="block">t(b) = t(e, b) \quad (12.5)</math>
+</div>
+<div data-bbox="25 854 323 873" data-label="Text">
+<p>we see that (12.3) becomes</p>
+</div>
+<div data-bbox="352 885 970 905" data-label="Equation-Block">
+<math display="block">t(h_1 b h_2) = \sigma(h_1)t(b)\sigma(h_2). \quad (12.6)</math>
+</div>
+<div data-bbox="25 917 970 958" data-label="Text">
+<p>Conversely, any function <math>t</math> satisfying (12.6) gives an invariant <math>T</math> satisfying (12.3) by (12.4) and (12.5).</p>
+</div>

@@ -1,0 +1,35 @@
+44 The irreducible representations of SO(3) 189
+component as f +r?f, +1r4f, +..., where the f,¢H*~ ?‘, But on the unit sphere, r = 1.
+So the Al* are dense in L7(S?).
+Notice that by a pure use of group theory we have computed the spectrum of the
+operator Ago! It has purely discrete spectrum with eigenvalues —k(k + 1),k=0,1,... .
+Any function f in L(S?) has a spherical harmonic expansion
+f=aoY°+a,Yi+- Yeh
+It is conventional to choose an orthonormal basis of H' consisting of eigenvectors
+of U,. Thus
+1
+Y$(0,¢)=——; is a basis of H°
+(4n)*
+3\t + i
+Y10,@)=— (=) sin Oexpig = — (=) ( 7 *)
+3 \3
+Yh(6, o-(2) cos 0 is a basis of H?
+3\t.. . 3 \F/x-i
+74,0.0=(5) sin 0 exp -i6-(2) ( )
+etc. Then every f¢L7(S?) has an expansion in ‘spherical harmonics’
+f=agyg+alYi+aiYgt+ay'Yiy+....
+Equation (4.8) says that L?(S?) decomposes into a direct sum of irreducibles, with
+each irreducible of SO(3) occurring exactly once. Now
+S?=G/K (4.9)
+where G = SO(3) and K = SO(2) = rotations about the z axis, say. The representation
+of G on L?(S?) can be thought of as an induced representation — induced from the
+trivial representation of K. We should therefore expect (4.8) from the reciprocity
+theorem: for this we must ask how many times the trivial representation of K occurs
+in each irreducible of G. But we know that for integer s, the eigenvalue 1, i.e. the
+trivial representation, occurs with multiplicity 1. Thus
+dim Hom,(V,12(S)) = dim Hom,(V,, C) (4.10)
+where C denotes the trivial representation, and both sides equal 1. Notice we could
+take G = SU(2) and
+is (4.8). Then again (4.10) would hold for all s, but both sides would be zero for
+non-integral s and one for integer s. We shall present a general formulation and proof
+of the Frobenius reciprocity theorem for compact groups in Appendix E.

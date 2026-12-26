@@ -1,0 +1,46 @@
+A history of 19th century spectroscopy 395
+absence of various elements, but to obtain information about the very constitution of
+atoms and molecules. Thus the name of the subject should no longer be spectrum
+analysis but rather spectroscopy. He writes
+‘It is the ambitious object of spectroscopy to study the vibrations of
+atoms and molecules in order to obtain what information we can
+about the nature of the forces which bind them together. But we must
+not too soon expect the discovery of any grand and very general law,
+for the constitution of what we call a molecule is no doubt a very
+complicated one, and the difficulty of the problem is so great that were
+it not for the primary importance of the result which we may finally
+hope to obtain, all but the most sanguine might be well discouraged to
+engage in an enquiry which, even after many years of work, may turn
+out to have been fruitless. We know a great deal more about the forces
+which produce the vibrations of sound than about those which
+produce vibrations of light. To find out the different tunes sent out by
+a vibrating system is a problem which may or may not be solvable in
+certain special cases, but it would baffle the most skillful mathema-
+tician to solve the inverse problem and to find out the shape of a bell
+by means of the sounds which it is capable of giving out. And this is
+the problem which ultimately spectroscopy hopes to solve in the case
+of light. In the meantime we must welcome with delight even the
+smallest step in the desired direction.
+(It should be remarked that the physical understanding of the structure of atoms and
+molecules on the basis of spectroscopy and other tools came quite rapidly in the years
+following Schuster’s formulation of his program. The mathematical problem that he
+posed, that of determining the geometry of an object from its vibrations, is a
+mathematical problem which has only recently seen substantial progress towards its
+solution.)
+In a series of fundamental contributions from 1879-83, the Cambridge scientists
+Liveing and Dewar began to notice some patterns in the spectra of the alkali metals in
+the visible and ultra-violet range. Certain lines seem to fall into natural groupings or
+‘series’ according to appearance and wave number patterns. They write
+“We have already, in describing the visible spectra of the alkali metals
+and that of magnesium, called attention to probable harmonic
+relations between the lines. This relation manifests itself in three
+ways — first, by the repetition of similar groups of lines, secondly by a
+law of sequence in distance, producing a diminishing distance
+between successive repetitions of the same group as they decrease in
+wave length; and thirdly, a law of sequence as regards quality, an
+alternation of sharper and more diffuse groups, with a gradually
+increasing diffuseness and diminishing intensity of all the related
+groups as the wave length diminishes. The first relationship has long
+since been noticed in the case of the sodium lines which recur in pairs,
+and we have noticed that the potassium lines between the extreme red
+and the violet pairs are repetitions of a quadruple group.... We now

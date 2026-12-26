@@ -1,0 +1,44 @@
+49 Relativistic wave equations 229
+where y= 2Re[(expid)(x, +ix,)b]. So the vector x,e,+x2e, gets sent into
+Y(Co + &3) + Ryo(x1e; + Xz€2), where R5, denotes rotation through angle 20 about the
+e axis. But adding the term y(eg + e3) has no effect when we multiply by e9 +3; ie.
+e” b
+(5 2) sends (€9 + €3) A (x1@; +X2€2) into (9 + e3) A Rao(X1e, + X22). (9.18)
+Thus the vector bundle E is a two plane bundle corresponding to the two-dimensional
+representation
+io
+e b
+> Rog.
+0 e¥
+(In physics language this says that the electromagnetic field is a transverse vector field.)
+This representation is not irreducible (over the complex numbers). The matrix R29
+has the eigenvalues exp 210 and exp — 2i0 (The corresponding sub-bundles are called
+right-handed and left-handed circularly polarized light.) The vector bundles corre-
+sponding to the two eigenspaces are exactly the ones associated to the representations
+s=1ands=—1 of E(2),. Thus Maxwell’s equations, photons correspond to m=0,
+s=H+1.
+Let us now turn to the case m? > 0, s =}. Here, for variety, we will start with the
+momentum space description. We will construct a representation of the group SI(2, C)
+on C*. This will give us a trivial bundle V* x C*- V*. We shall use the results of the end
+of Section 3 of Chapter 3 to show that this vector bundle, when restricted to any ‘mass
+shell’ M,,, m? > 0, is equivalent to a direct sum of two copies of the vector bundle Ef
+corresponding to s = }. We will then write down an algebraic equation (involving m) for
+(generalized) reactions of this trivial bundle which has two effects: (1) it forces the
+section to be of the form (|| p ||? — m?) with f a section of the bundle restricted to M,,
+and (2) the section of Ey’ ® EY corresponding to f must lie in the diagonal sub-bundle.
+Thus the set of all (generalized) sections of V* x C* satisfying our equations will, in fact,
+be the same as the space of all (ordinary) sections of EY. Taking the Fourier transform
+will convert our algebraic equation into a partial differential equation ~ the Dirac
+equation.
+Recall that for any 2 x 2 matrix
+Zw
+x -( wom ”)
+—Z x
+xxt= dex i):
+we let X* denote the matrix
+so
+01
+If
+XgtX3  Xy +ix.
+X= 0 “3 1 2
+X1 ix, Xy9—X3

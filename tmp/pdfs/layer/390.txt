@@ -1,0 +1,38 @@
+376 Appendix E
+As our second group, consider the orthogonal group in two dimensions, O(2) = D,,.
+Itcontains C,, as a normal commutative subgroup of index 2, and O(2) is the semidirect
+product of C,, with Z,:let t denote any reflection in O(2), and let us denote rotation
+through angle 6 by ps. Then every element of the group is either of the form py (if it is a
+rotation) or of the form tp, (if it is a reflection), and we have the relations
+P=, tppt=p_y.
+If f is any continuous function on O(2) it is easy to check that
+2n 1 2m
+[ftose=ae [onda reoaae
+is invariant under left (and right) translations and hence gives the formula for the
+invariant integral. Let us construct irreducible representations of O(2) by analogy with
+our construction of the irreducible representations of the finite dihedral groups. We get
+two one-dimensional representations coming from the representations of Z,, regarded
+as the quotient group O(2)/O*(2). These have characters
+g':'\(g)=1
+and
+97:P(00) = 1, P(zp9) = — 1.
+We also have the two-dimensional irreducible representations, r*, k = 1, 2,..., given by
+he ek? 0)
+wo\Q  gniko
+0 en
+Tope = (cu 0 )
+(9) =2c0sk@ 74(zp,) =0.
+with character, 7, given by
+We claim that these are all the irreducible representations. To prove this it suffices to
+show that the characters listed above form an orthonormal basis for the space of central
+function in L7(G). Now if a function, f, is central, then f(p—9tp») = f(tP29) = f(t), so
+that f is a constant on elements of the form tp», while f(tp9t) = f(p—») so that f is an
+even function of 0. By a linear combination of ¢! and ¢? we can obtain all the constant
+functions of tp, and the cosines form an orthonormal basis for the even functions,
+proving that we have indeed found all the irreducible representations of D,,. We have
+@1:°%=% for any character, ~
+92°P2=%1, Pr h=t*
+and
+Mtat t+ eked, A= 7*+014+0n
+since 4 cos k0 cos 10 = 2 cos (k + 1) + 2. cos (k — 1). This gives us the decomposition of
+the tensor product of two representations.

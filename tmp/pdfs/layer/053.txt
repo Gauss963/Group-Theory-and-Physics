@@ -1,0 +1,14 @@
+19 Classification of finite subgroups of O(3) 39
+(a) C4y symmetry (b) Coy symmetry
+Fig. 1.16
+Fig, 1.18
+a
+objects attached to the other four vertices (Fig. 1.18). The elements of T,, with
+determinant +1 preserve each tetrahedron; those with determinant —1 interchange
+the two tetrahedra but also turn ‘R’ into ‘L’, thus preserving the figure. The notation
+T, indicates the presence of a horizontal reflection plane.
+By multiplying each element of the group O by —I, we obtain O,, the group of all
+symmetries of the cube, with 48 elements. By choosing T as a normal subgroup of O,
+and multiplying each of the 12 elements of O which is not in T by — J, we obtain T,, the
+group of all symmetries (including reflections) of the tetrahedron. We have already
+encountered this group, which is isomorphic to the permutation group S,.

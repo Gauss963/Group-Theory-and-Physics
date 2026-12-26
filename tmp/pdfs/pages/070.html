@@ -1,0 +1,60 @@
+<div data-bbox="27 12 62 30" data-label="Page-Header">56</div>
+<div data-bbox="267 12 727 32" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="27 49 201 67" data-label="Section-Header"><b>Proposition 3.1</b></div>
+<div data-bbox="27 68 973 110" data-label="Text">
+<p>Let <math>r^1</math> and <math>r^2</math> be irreducible representations of <math>G</math> on <math>V_1</math> and <math>V_2</math>. Let <math>S_0</math> be any element of <math>\text{Hom}(V_1, V_2)</math> and set</p>
+</div>
+<div data-bbox="308 119 684 191" data-label="Equation-Block">
+<math display="block">\begin{aligned} S &amp;= (1/\#G) \sum_{a \in G} r^2(a) S_0 r^1(a)^{-1} \\ &amp;= (1/\#G) \sum_{a \in G} [\text{Hom}(r^1, r^2)](a) S_0. \end{aligned}</math>
+</div>
+<div data-bbox="27 203 89 220" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="54 221 323 241" data-label="Text">
+<p>(i) If <math>r^1 \not\sim r^2</math>, then <math>S = 0</math>.</p>
+</div>
+<div data-bbox="54 241 970 263" data-label="Text">
+<p>(ii) If <math>r^1 = r^2</math> (so that <math>V_1 = V_2</math>), then <math>S = cI</math>, where <math>c = (1/n) \text{tr} S_0</math> with <math>n = \dim V_1</math>.</p>
+</div>
+<div data-bbox="27 282 973 362" data-label="Text">
+<p><i>Proof</i> The element, <math>S</math>, is invariant, and hence (i) follows from part (i) of Schur's lemma, while (ii) follows from part (ii) of Schur's lemma except for the evaluation of the constant. To evaluate <math>c</math>, observe that <math>\text{tr} S = \text{tr} S_0</math>. But <math>\text{tr} cI = nc</math>, finishing the proof of (ii).</p>
+</div>
+<div data-bbox="27 365 973 466" data-label="Text">
+<p>If we write out the assertions of Proposition 3.1 in matrix form, we obtain the so-called orthogonality relations for the matrix elements: choose bases in <math>V_1</math> and <math>V_2</math> so that <math>r^1(a)</math> has the matrix representation, <math>(r_{ij}^1(a))</math> and <math>r^2(a)</math> has the matrix representation <math>(r_{kl}^2(a))</math>. Suppose that <math>S_0</math> has the matrix representation <math>(s_{jk})</math>. Then the matrix of <math>S</math> has, as its entries,</p>
+</div>
+<div data-bbox="353 478 633 518" data-label="Equation-Block">
+<math display="block">(1/\#G) \sum_{a \in G} r_{kl}^2(a) s_{li} r_{ij}^1(a^{-1}).</math>
+</div>
+<div data-bbox="27 529 973 571" data-label="Text">
+<p>In case <math>r^1 \not\sim r^2</math>, this expression is to vanish identically, no matter what the values of the <math>s_{ii}</math> actually are. In other words, the coefficients of the <math>s_{ii}</math> must vanish identically. Thus,</p>
+</div>
+<div data-bbox="162 579 973 612" data-label="Equation-Block">
+<math display="block">\text{if } r^1 \not\sim r^2, \text{ then } (1/\#G) \sum_{a \in G} r_{kl}^2(a) r_{ij}^1(a^{-1}) = 0 \text{ for all } k, l, i, j. \quad (3.1)</math>
+</div>
+<div data-bbox="27 623 973 645" data-label="Text">
+<p>In case <math>r^1 = r^2</math>, let us denote the matrices by <math>r_{ij}</math> so that (ii) of Proposition 3.1 says that</p>
+</div>
+<div data-bbox="247 653 743 687" data-label="Equation-Block">
+<math display="block">(1/\#G) \sum_{l,i} \sum_{a \in G} r_{kl}(a) s_{li} r_{ij}(a^{-1}) = (1/n) (\sum s_{li}) \delta_{kj}.</math>
+</div>
+<div data-bbox="27 695 634 715" data-label="Text">
+<p>Comparing the coefficients of <math>s_{li}</math> on both sides, we get</p>
+</div>
+<div data-bbox="186 726 973 766" data-label="Equation-Block">
+<math display="block">(1/\#G) \sum_{a \in G} r_{kl}(a) r_{ij}(a^{-1}) = (1/n) \delta_{li} \delta_{kj} = \frac{(1/n) \text{if } l = i, k = j}{0 \text{ otherwise.}} \quad (3.2)</math>
+</div>
+<div data-bbox="27 780 973 820" data-label="Text">
+<p>Equations (3.1) and (3.2) take on a somewhat more pleasant form if we restrict attention to unitary representations, for which</p>
+</div>
+<div data-bbox="405 832 581 854" data-label="Equation-Block">
+<math display="block">r_{ij}(a^{-1}) = \overline{r_{ji}(a)}.</math>
+</div>
+<div data-bbox="27 865 973 886" data-label="Text">
+<p>For any two functions, <math>f_1</math> and <math>f_2</math> on <math>G</math>, let us define their scalar product by the formula</p>
+</div>
+<div data-bbox="324 896 664 929" data-label="Equation-Block">
+<math display="block">(f_1, f_2) = (1/\#G) \sum_{a \in G} f_1(a) \overline{f_2(a)}.</math>
+</div>
+<div data-bbox="27 939 973 961" data-label="Text">
+<p>Then, if we assume that we have chosen bases so that the matrices <math>(r_{ij}^1)</math> and <math>(r_{kl}^2)</math> are</p>
+</div>

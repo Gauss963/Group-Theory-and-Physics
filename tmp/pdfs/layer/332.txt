@@ -1,0 +1,28 @@
+318 Appendix A
+Table 47.
+Numberof arith-
+Number of lattices — Bravais metical crystal
+System Group in system lattices classes in system
+triclinic S, 1 P 2
+monoclinic Con 2 PLC 6
+orthorhombic Dy, 4 P,C,1,F 13
+tetragonal Day 2 Pil 16
+cubic Or 3 PiI,F 15
+trigonal D3a 1 P 5
+hexagonal Don 1 P 16
+one of the above six vectors. Any one of the six can serve as part of a basis so that there
+are two alternatives
+which solves to
+In the first case the lattice is invariant under the group D¢q and the lattice is called
+hexagonal (Fig. A.5(a)). In the second case the symmetry group is D4 and the lattice is
+called trigonal (Fig. A.5(b)).
+(6) Finally, suppose that the group of automorphisms of L contains T. Since T
+contains D, we can apply the analysis of case (4). Let u be the shortest of the three
+vectors, u, v and w. Since T contains rotations, r3, of order 3, we conclude that r3u # +u
+for a suitable choice of r;, and hence that r3u = + vandr3u= + w. Hence u, v and wall
+have the same length. Thus we are in the case of the orthorhombic situations except the
+rectangular parallelepiped is actually a cube. The base centered lattice is not invariant
+under the elements of order 3. There are thus three possibilities, simple (primitive) cubic
+(P) body centered cubic (J) and face centered cubic (F). The figures are the same as for
+(a) Hexagonal (b) Trigonal
+Fig. AS

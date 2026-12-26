@@ -1,0 +1,33 @@
+49 Relativistic wave equations 233
+Notice that in the 4 and —4 entirely decouple. We can in fact get separate wave
+equations for each: indeed, consider the space of generalized functions from V* to C?
+satisfying the equation
+P*u(p)=0 (9.29),
+( Po Ps ee (ine) =(6)
+—(Pi-ips) — Po + 3 )\ur(p) oy
+This equation can have non-trivial solutions if and only if
+ie.
+det P = ||p|?=0.
+As before
+u= f5(\\p lI?)
+with f:M,—>C? satisfying
+P*f =0.
+Consider the representation of Si(2,C) on C? given by
+14(A) =A.
+Then the corresponding action on functions to C? sends u(P) into
+u,(p) = Au(A~'pA*~*).
+If u satisfies (9.29), then so does u,(p) since
+P*u,(p) = P*u(A~ ' PA*~*)
+= A*-1(4* P*A)u(A~*PA*~4)
+=0
+since
+A‘=A™! for AcSK2,C)
+and
+(APA*)" = A*-* PAA},
+Taking P= Po= (0 0) in (9.29), shows that at Po, f must be of the form
+(°}):
+Let Y, denote the one-dimensional space of such vectors. Then
+So the restriction of ty to E(2),.9 acts as the $ representation of Y. Thus the set
+of functions from M¢ to C? satisfying (9.29), is the same as the set of all sections
+of E,. Taking the Fourier transform of (9.29), gives a partial differential equation
+known as the Weyl equation.

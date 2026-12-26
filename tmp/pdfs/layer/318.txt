@@ -1,0 +1,40 @@
+304 The irreducible representations of SU(n)
+In quantum field theory one starts from the ‘functional integral’
+[eva = [e LUg)dv0l Gg), (13.4)
+Of course, these functional integrals are not very well defined in a mathematical
+sense, but via perturbation theory they give rise to the Feynman rules of physics.
+However, even within the framework of perturbation theory there is a problem of
+interpretation due to the fact that the integrand in (13.4) is invariant under a very
+large group of symmetries. Indeed, let Gau(Px) denote the subgroup of Aut(Px)
+consisting of those automorphisms which induce the identity transformation on M.
+It is what the mathematicians call the gauge group, and what the physicists call the
+group of local gauge transformations. Then (13.3) is invariant under Gau(Px). One of
+the ideas of spontaneous symmetry breaking is to remove some of the redundancy
+in (13.4) by providing a partial cross section for the action of Gau(Px).
+In order to describe how this works, we first recall an alternative description of the
+group Gau(P,). Let K act on itself by conjugation. Then the associated bundle of
+Px relative to this conjugation action is a fiber bundle over M, each of whose fibers
+is a group. This makes the space of smooth sections of this associated bundle into
+a group. This group of sections can be identified with Gau(P,) as follows. A section
+of the bundle associated to the conjugation action can be thought of as a function
+t: Px >K, which satisfies the identity
+1(pb) = b~ '1(p)b. (13.5)
+To each such t one associates the diffeomorphism w, of Px defined by
+Wp) = pt(p). (13.6)
+It is easy to check that the map try, is a homomorphism from the group of sections
+t onto Gau(P,).
+Next, one singles out a particular space, U, on which K acts, a section of the
+associated bundle to the space U being called a Higgs field. (In the Weinberg-Salam
+model the group K is taken to be SU(2) x U(1) and the space U is then taken
+to be C?.)
+We assume the following about the action of K on U: that outside of a small G
+invariant singular set Sc U there is a cross section, I, for the K action. Thus we
+assume that
+U-S=1 x(K/H) (13.7)
+as K spaces, where H is the common isotropy group of all points of I. For example,
+in the case of the Weinberg-Salam model with K = SU(2) x U(1) and U=C? we
+could take $=0 and I to consist of all vectors of the form (°) with p real and
+p
+positive, and H is isomorphic to U(1).
+Let B(U) denote the space of all sections of the bundle associated to U which do
+not intersect the sub-bundle determined by S. Thus A(U) consists of those smooth

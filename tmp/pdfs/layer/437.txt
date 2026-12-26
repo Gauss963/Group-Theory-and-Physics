@@ -1,0 +1,10 @@
+Characters and fixed point formulas for Lie groups 423
+In the case of SL(n,R) the product decomposition is easily seen to be unique: if
+OAT =e, then O is both orthogonal and triangular with positive entries along the
+diagonal and hence O =e.
+Let us take H = AN so that G/H is compact. For any diagonal matrix De A with
+diagonal entries A,,...,4,, the matrix Ad D on TG,/TH, has eigenvalues 1,4; \j>i).
+Thus, if all the /’s are distinct, the transformation id — Ad D is invertible, and so
+regular elements exist. For example, formula (G.21) applies to x(D), where the
+denominator is Wa = A,A;*)|. The formula, in this case, was first given by Gel’fand
+and Neumark.

@@ -1,0 +1,35 @@
+3.11 The Mackey theorems 161
+So there are eight possibilities in all. It turns out that all these can occur for the
+Lorentz group exactly once. Thus there are eight double covers for the Poincaré group.
+Summary of the relation between the Pin groups and the discrete symmetries
+Facts common to Pin(3,1) and Pin(1,3) e9 covers the parity operator, P; u = ene; e2€3
+covers —id=P%T and pw? = — 1; e,e,e; covers J.
+Differences In Pin(1,3) e2 = 1, (e,e,e3)* = 1. The group is D, with being rotation
+through 90°, eo a bisector reflection, and e,e,e3 a diagonal reflection.
+In Pin(3, 1) e2 = —1, (e:e2e3)? = — 1. The group is G,, the quaternionic group.
+3.11 The Mackey theorems on induced representations,
+with applications to the symmetric group
+In this section we return to the general study of the representation sf G induced up to G
+from a representation s of a subgroup H on a vector space V. Thus, from the
+representation s we construct the vector bundle E > M, where M = G/H, and sf Gis the
+corresponding action of elements of G on I(E). Alll of this is described in Section 3.3. We
+let o denote the character of s and of G the character of st G. We recall the Frobenius
+fixed point character formula, equation (3.3)
+(ot G)(@=(1/#H) YL o(g‘ag). (11.1)
+g6G
+go” lageH
+We now want to consider the following situation. Let K be some other subgroup of G.
+We can consider the restriction of the representation stG to K. Let us denote it by
+(st G)| K. The subgroup K need not act transitively on M.
+If we let M; denote the orbits of M under K, and E; = x7 *(M,), then we can apply the
+decomposition (3.1) to the representation (st G) | K, where we are now considering E as
+a homogeneous vector bundle for the subgroup, K. To see what (3.1) actually says in
+this case, we describe the orbits M; more explicitly, and describe the vector bundles E;
+as being induced from certain representations s; of subgroups K; of K. Here are the
+details. Let us pick a point x; in each orbit, M;. We can write x; = g,H for some g,;eH.
+Then we can write
+M,= Koll, (11.2)
+ie. the orbits, M;, of M under K are precisely the distinct double cosets Kg,H. To
+identify E; as an induced vector bundle, we consider the isotropy group, K,, of the
+point, x;. For notational convenience, let us denote this subgroup by K;, so that
+K,=(g:Hgp )OK. (11.3)

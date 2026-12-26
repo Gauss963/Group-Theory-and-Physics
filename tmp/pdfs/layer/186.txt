@@ -1,0 +1,35 @@
+COMPACT GROUPS
+AND LIE GROUPS
+The theorems that we proved in Chapter 2 all had to do with finite groups. Many of
+them, however, carry over with little change to groups such as SO(3), SU(N), etc. The
+technique of averaging over the group becomes a process of integration with respect to
+an ‘invariant volume element’ or, more succinctly, ‘invariant integration’, a concept
+that we must explain. It will turn out that the ‘total volume’ of such groups is finite,
+which makes the averaging process work. We will also be interested in groups such as
+Si(d,C), the Poincaré groups, the Euclidean group, etc., for which the ‘total volume’ is
+not finite, and so no averaging process exists.
+In order to formulate the results in some generality, we will need to use some
+terminology and theorems with which some readers may be unfamiliar. Our advice to
+those readers is simply to stick to the examples we use and ignore the general
+formulation.
+For instance, we want to define a ‘topological group’ as a group G, which is also a
+‘topological space’ such that the map G x GG is continuous, and the mapa—a™! of
+G-G is continuous. Now the reader may or may not know what the words
+‘topological space’ and the attendant phrase ‘continuous map’ mean. For the reader
+who does not, we do not propose to make a large detour to explain the fundamental
+definitions and theorems of point set topology. All we will say is that ‘topological space’
+is a concept that axiomatically describes a space with a notion of ‘closeness’ between its
+points. For example, the group O(3) (and, in fact, almost all the groups we shall study) is
+explicitly given as a group of matrices. Two matrices are said to be close if all the
+corresponding matrix entries are close. If A is close to A’ and Bis close to B’, then ABis
+close to A’B’, and A~! is close to A’~'. This is what is meant by saying that 0(3) (or
+SU(N) or Sl(n, C), etc.) are all topological groups.
+A more restrictive notion than topological group is the notion of a Lie group. This
+depends on the concept of ‘differentiable manifold’. A differentiable manifold is a space
+on which it is possible to introduce coordinates near each point in a consistent manner.
+For example, we saw how to introduce local coordinates for the groups SO(3) and
+SU(2) in Chapter 1. For differentiable manifolds, the concept of a differentiable map
+makes sense. A group G is called a Lie group if it is a differentiable manifold and the
+multiplication map G x GG is differentiable, as is the inverse map G > G, sending a
+toa™}.
+If V=R’" is a real vector space, we have the group, Gi(n, R), of all invertible real

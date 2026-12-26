@@ -1,0 +1,43 @@
+342 Appendix C
+We now set out to prove (C.10). We have 1; = 4; for j <c, where c is the integer entering
+into the definition of a and r. Thus any sequence in S(7’, 4) has all the A, _ ,’s good. Now
+let us see what happens when we try to change a bad c to a c—1. There are two
+problems which might occur with rule (1). We might worry that in adding the c’s
+a bad c might be to the right of a good c in the same row. This cannot happen
+because a c immediately following a bad c must itself be bad. Thus we may change
+all the bad c’s to (c—1)’s in any term of O,,, provided that we do not worry about
+the second part of rule (1) which says that no two (c—1)’s can lie in the same column.
+We must show that this causes no trouble either. That is, we must show that no bad
+c can lie directly below a c—1. Suppose that a c lies below a c—1. So we have a
+situation like
+c-1 00000
+c 000
+at some position. We wish to prove that the c is good. Moving to the right along the row
+with the c, we will encounter a certain number of c’s, followed by either an empty space
+or some number larger than c. On the row immediately above, the numbers must be
+non-decreasing, so >c — 1 and <c as long as they lie above a c. So the picture looks
+like
+c-1 c—1--c-1 000
+c c. c 0
+t
+Now from the definition of good and bad it follows that at any position in any sequence,
+the number of preceding good (c — 1)’s is always > the number of preceding good c’s.
+Let us apply this to the position of the rightmost c — 1 sitting above the c, marked by an
+arrow. Since all the c — 1’s are good, and we are reading from right to left and down
+rows, all the (c — 1)’s are excess good (c — 1)’s over good c’s, hence all the c’s occurring
+immediately below in the next row must be good. Hence any c which lies below ac —1
+must be good. Thus, in the diagrams which occur in O,,,,4, we may change all bad c’s to
+(c — 1)’s and rules (1) and (2) will still be satisfied. But changing bad c’s to (c — 1)’s is
+precisely the bijection we described between S(i’,4)—S(a(d’,d)) and S(r(7’,d)).
+Grouping together all the diagrams whose sequence belongs to S(a(/’, 4)) and changing
+the bad c’s in the remaining diagrams to (c — 1)’s proves (C.10).
+If 4’ #2 then a(/’, 4) (is either empty or) has more good entries, and repeated
+application of r also increases the number of good entries since all the 1’s are good.
+Hence repeated application of r and a always ends up with some (x, 1) as was illustrated
+on p. 331. Hence, repeated application of (C.10) shows that
+0x.,= La,0,, where each y is a proper partition of mand thea, are (C.11)
+integers. The a, = 0 unless p > A. If A is proper then a, = 1. Otherwise
+a,=0.
+We may solve for O(o,,) (with 2 proper) in terms of O, with resulting coefficient
+a, = 1. Thus solving (C.11)
+we can write O, = ¥) bO(o,) with integer coefficients bh (C.12)

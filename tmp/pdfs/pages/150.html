@@ -1,0 +1,59 @@
+<div data-bbox="31 9 80 27" data-label="Page-Header">136</div>
+<div data-bbox="257 9 745 27" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="31 45 976 189" data-label="Text">
+<p>subgroup <math>H</math> such that every element of <math>G</math> can be written in a unique way as <math>hn</math>, where <math>h \in H</math> and <math>n \in N</math>. If <math>G</math> is finite, this implies that <math>\#G = \#H \cdot \#N</math> and <math>H \cap N = \{e\}</math>. Conversely, if these last two conditions hold, then every element of <math>G</math> can be written uniquely as <math>hn</math>; indeed, we cannot have <math>hn = e</math> unless <math>h = e</math> and <math>n = e</math>, since <math>hn = e</math> implies <math>h = n^{-1} \in H \cap N</math>. Therefore, <math>hn = h'n'</math> implies <math>h = h'</math> and <math>n = n'</math> and so there are <math>\#H \cdot \#N</math> distinct elements <math>hn</math>. Since <math>\#H \cdot \#N = \#G</math>, this implies that every element of <math>G</math> can be uniquely written in the desired form.</p>
+</div>
+<div data-bbox="31 212 145 230" data-label="Section-Header">
+<h3>Examples</h3>
+</div>
+<div data-bbox="277 242 723 262" data-label="Equation-Block">
+<math display="block">G = D_n, N = C_n, H = \{e, r\}, \text{ where } r \notin C_n.</math>
+</div>
+<div data-bbox="277 268 742 288" data-label="Equation-Block">
+<math display="block">G = S_4, N = \{e, a, b, c\}, \text{ where } a = (12)(34),</math>
+</div>
+<div data-bbox="282 294 601 313" data-label="Equation-Block">
+<math display="block">b = (13)(24), c = (14)(23) \text{ and}</math>
+</div>
+<div data-bbox="274 319 704 339" data-label="Equation-Block">
+<math display="block">H \sim S_3 = \{e, (12), (13), (23), (123), (132)\}.</math>
+</div>
+<div data-bbox="31 353 620 373" data-label="Text">
+<p>We say that <math>G</math> is the <i>semidirect product</i> of <math>H</math> and <math>N</math>.</p>
+</div>
+<div data-bbox="58 375 511 394" data-label="Text">
+<p>The group <math>H</math> acts on <math>N</math> by conjugation:</p>
+</div>
+<div data-bbox="359 404 640 423" data-label="Equation-Block">
+<math display="block">h \text{ sends } n \text{ into } hnh^{-1} \in N.</math>
+</div>
+<div data-bbox="31 436 973 518" data-label="Text">
+<p>For the case of the Euclidean group, (8.1) gives an explicit formula for this action. We can generalize the Euclidean example as follows: let <math>H</math> be any group and let us be given a representation <math>\tau</math> of <math>H</math> on a vector space <math>N</math>. We let <math>G</math> consist of all pairs <math>(h, n)</math> and define multiplication by</p>
+</div>
+<div data-bbox="301 529 973 550" data-label="Equation-Block">
+<math display="block">(h_1, n_1)(h_2, n_2) = (h_1 h_2, n_1 + \tau(h_1)n_2). \quad (8.2)</math>
+</div>
+<div data-bbox="31 561 973 581" data-label="Text">
+<p>(Of course, in writing (8.2) we are really writing the multiplication law for 'matrices'</p>
+</div>
+<div data-bbox="452 591 547 634" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} h &amp; n \\ 0 &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="31 645 404 665" data-label="Text">
+<p>with <math>h_1</math> acting on <math>n_2</math> via <math>\tau</math>. Then</p>
+</div>
+<div data-bbox="355 675 644 695" data-label="Equation-Block">
+<math display="block">(h, n)^{-1} = (h^{-1}, -\tau(h^{-1})n)</math>
+</div>
+<div data-bbox="31 708 79 725" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="339 738 973 758" data-label="Equation-Block">
+<math display="block">(h, m)(I, n)(h, m)^{-1} = (I, \tau(h)n). \quad (8.3)</math>
+</div>
+<div data-bbox="31 769 973 871" data-label="Text">
+<p>We can then identify <math>N</math> with the subgroup of <math>G</math> consisting of all <math>(I, n)</math>, <math>n \in N</math>. It becomes a normal subgroup. We can identify <math>H</math> with the subgroup of <math>G</math> consisting of all <math>(h, 0)</math>, <math>h \in H</math>. Then it is immediate that <math>G</math> is the semidirect product of <math>H</math> and <math>N</math>. In this case, taking <math>m = 0</math> in (8.3) shows that the conjugation action of <math>H</math> on <math>N</math> is just the representation <math>\tau</math>.</p>
+</div>
+<div data-bbox="31 872 973 934" data-label="Text">
+<p>A very important case for us is where <math>H = Sl(2, \mathbb{R})</math>, <math>N = \mathbb{R}^{1,3}</math> and <math>\tau</math> is the homomorphism from <math>Sl(2, \mathbb{R})</math> to the Lorentz group defined at the very beginning of this book. The resulting semidirect product is then the <i>Poincaré group</i>.</p>
+</div>

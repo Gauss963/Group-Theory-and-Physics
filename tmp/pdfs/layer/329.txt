@@ -1,0 +1,44 @@
+Bravais lattices and crystal classes 315
+some axis, which we might as well take to be the z axis. Let r be this rotation and let u’ be
+some vector in L. Then r(u’ — ru’) = —(u' — ru’)so that u = u' — ru’ is orthogonal to the z
+axis. Since we can always choose u’ to lie off the z axis, we can arrange that u 40. Wecan
+choose some v’e€L which is independent of u and the z direction. Then v = v' — rv’ is also
+orthogonal to the z axis and is independent of u. Thus u and v span the xy plane, P. We
+conclude that L4 P is a lattice which spans the plane P. We now modify our choice of u
+and v, if necessary, so that they form a basis for the two-dimensional lattice, L> P. Let w
+be some lattice vector not in the xy plane, whose z component is smallest in absolute
+value. There always exists such a w in view of the discreteness of the lattice. If w’ is
+any other lattice vector not in the xy plane we can subtract suitable multiples of w
+from w’, ie. consider w’ — kw, such that the z component of w’ — kw is smaller than
+the z component of w. Hence w’ — kweLoP and is hence an integral combination
+of uand v. We have thus established that u, v and w form a basis of L. Let us normalize
+our choice of w somewhat further. Let w be the projection of w onto the plane P.
+Notice that w — rw = 2W is a lattice vector. There are thus two possibilities:
+(i) Wis a lattice vector. In this case, by subtracting off suitable multiples of u and v, we
+can arrange that w lies on the z axis
+(ii) w is not a lattice vector. In this case there is no way of choosing a basis u, v, w’,
+with w’ on the z axis, since there is no way of writing w as an integral combination of
+such vectors. By subtracting off suitable multiples of u and v we can arrange that w is
+either 4u,4v or 3(u + v). Replacing the basis u, v by u, (u + v) or (u + v), v, ifnecessary, we
+can arrange that wW =4(u + v).
+Suppose that the group of automorphisms of L contains a rotation through 180°
+and that in the preceding analysis the lattice L7 P is the generic plane lattice. In
+particular, assume that we have chosen u and v to be a basis in L P where u is the vector
+of shortest length in LP and v is the vector of next shortest length, that the angle
+between u and v is not 7/2 or 2/4 and that u, v and w all have unequal lengths. Any
+automorphism of the lattice must then carry u> + u, v> + vand w> + w.A rotation
+sending w > — wis impossible, since the induced transformation in the xy plane would
+bea reflection about some axis in that plane, implying that the angle between u and v is
+either 2/2 or 2/4. Thus the only rotation is the original one we started with and the
+group in question is C,,. The lattice in this case is called monoclinic, since a single angle,
+that between u and », is at our disposal. The two cases, (i) and (ii) give rise to two
+Bravais lattices, the primitive monoclinic lattice (P) and the face centered monoclinic
+lattice (C) (Fig. A.2).
+(3) Suppose that F contains a rotation, r4, through 90°. We can apply the preceding
+analysis to the rotation rz, but now we can specify that u and v are orthogonal and have
+equal length. This limits our choice so that we must consider now four distinct
+alternatives for w, namely w =0, 4u, 40, or $(u+v). If W=4u, then
+w—rygw=4t(u—v)
+This vector lies in L7 P, but is shorter in length than u, which is impossible. Thus
+w=4u or $v cannot occur. There are thus two possibilities:
+Ww=0 orw=t(u+v)

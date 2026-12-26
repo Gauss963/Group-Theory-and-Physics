@@ -1,0 +1,35 @@
+96 Molecular vibrations and vector bundles
+Table 18.
+Eigenvalue Eigenvector Mode
+1
+0 1 uniform translation
+1
+k 1
+= 0 symmetric vibration
+m 1
+3k
+2 2 anti-symmetric vibration
+m -1
+action of G. Let us first look at the extreme case where the action of G on V is
+irreducible. Then by Schur’s lemma F must be a scalar multiple of the identity, i.e. F has
+just one eigenvalue. On the other hand, if we pick an operator F at ‘random’ on V, not
+requiring that it commute with G, then we would expect that F has n distinct
+eigenvalues, where n = dim V. As usual in science, we argue backwards: if we observe
+only one eigenfrequency, where there ‘should be’ n, we conclude that there must be
+some reason; most likely that there is a group G which acts irreducibly on the space and
+commutes with F, forcing all the eigenvalues of F to coincide. More generally, let us
+drop the requirement that V be irreducible. Let v be an eigenvector of F with eigenvalue
+A, so that
+Fv=dy.
+Then
+Fr(a)jv = r(a)Fv = Ar(a)v, for any aeG.
+In other words, the space of all eigenvectors of F corresponding to the same eigenvalue
+Ais invariant under G. Since F is self-adjoint, we can decompose V into a direct sum of
+eigenspaces corresponding to the various distinct eigenvalues of F;
+V=Z,0--®Z,.
+Each of the eigenspaces Z, is invariant under G. We can further decompose each Z; into
+irreducibles under G. Then
+V=V,0V,0-- Ov,
+is a decomposition of V into irreducibles, where each V; lies in some Z, and hence F has
+a constant eigenvalue on V;. Thus F has at most p distinct eigenvalues, where p is the
+number of irreducible components in the decomposition. But the number of irreducible

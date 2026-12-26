@@ -1,0 +1,43 @@
+<div data-bbox="487 28 512 53" data-label="Page-Header">1</div>
+<div data-bbox="335 104 666 159" data-label="Section-Header">
+<hr/>
+<h2 style="text-align: center;">BASIC DEFINITIONS<br/>AND EXAMPLES</h2>
+<hr/>
+</div>
+<div data-bbox="252 261 748 283" data-label="Section-Header">
+<h3 style="text-align: center;">1.1 Groups: definition and examples</h3>
+</div>
+<div data-bbox="27 304 971 427" data-label="Text">
+<p>In this chapter we will introduce the basic mathematical concepts associated with symmetry: the notion of a group and the action of a group on a set. A group <math>G</math> is a set on which we are given a binary operation which behaves much like ordinary multiplication; that is, we are given a map of <math>G \times G \rightarrow G</math> sending the pair <math>(p, q)</math> into <math>pq</math>, satisfying the associative law, the existence of an identity element <math>e</math>, and the existence of an inverse. That is, we assume that</p>
+</div>
+<div data-bbox="99 439 921 501" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>• <math>(pq)r = p(qr)</math> for any three elements <math>p, q, r</math> in <math>G</math>;</li>
+<li>• there exists an element, <math>e</math>, in <math>G</math> such that <math>ep = pe = p</math> for all <math>p</math> in <math>G</math>; and</li>
+<li>• for every <math>p</math> in <math>G</math> there is a <math>p^{-1}</math> in <math>G</math> such that <math>pp^{-1} = p^{-1}p = e</math>.</li>
+</ul>
+</div>
+<div data-bbox="27 513 151 531" data-label="Section-Header">
+<h4>Example 1</h4>
+</div>
+<div data-bbox="31 533 968 574" data-label="Text">
+<p>(a) Let <math>\mathbb{Z}_4</math> denote the additive group of the integers modulo 4. The elements of this group are equivalence classes which we shall call <math>e, a, b</math> and <math>c</math>:</p>
+</div>
+<div data-bbox="298 593 691 692" data-label="Equation-Block">
+<math display="block">\begin{aligned} e &amp;= \{0, 4, -4, 8, -8, \dots\} \\ a &amp;= \{1, 5, -3, 9, -7, \dots\} \\ b &amp;= \{2, 6, -2, 10, -6, \dots\} \\ c &amp;= \{3, 7, -1, 11, -5, \dots\}. \end{aligned}</math>
+</div>
+<div data-bbox="29 708 969 769" data-label="Text">
+<p>The binary operation is addition modulo 4; for example, since <math>1 + 3 = 4</math>, which equals 0 modulo 4, we have <math>ac = e</math>. The identity element is <math>e</math>. Since <math>ac = e</math>, <math>a^{-1} = c</math> and <math>c^{-1} = a</math>; since <math>bb = e, b^{-1} = b</math>.</p>
+</div>
+<div data-bbox="56 770 750 790" data-label="Text">
+<p>(b) Let <math>G</math> denote the following set of four <math>2 \times 2</math> real matrices:</p>
+</div>
+<div data-bbox="142 805 856 849" data-label="Equation-Block">
+<math display="block">e = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix} \quad a = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix} \quad b = \begin{pmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix} \quad c = \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="27 868 694 888" data-label="Text">
+<p>The binary operation is matrix multiplication; for example,</p>
+</div>
+<div data-bbox="269 896 727 940" data-label="Equation-Block">
+<math display="block">ac = \begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix} \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix} = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix} = e.</math>
+</div>

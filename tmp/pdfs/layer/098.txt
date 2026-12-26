@@ -1,0 +1,33 @@
+84 Representation theory of finite groups
+one e, and it is
+e= Y sen(mSxr
+eSn
+where we may take
+n
+The representation in this case is the one-dimensional sign representation. Also
+in this case S;,) = {e}, so we may identify M =S,/S;,, with S, and thus ¥(M) with
+F(S,). We know that the regular representation contains any irreducible represent-
+ation with multiplicity equal to its dimension and hence contains F(,,...,,, once. Also
+(1,..., 1) is the last diagram on our list. This supports the contention of the theorem.
+We now prove the following results about the Young tableaux and the represent-
+ations of S,,.
+(1) Let Zand y be diagrams and let t be a 4 tableau and s be a p tableau. Suppose
+that for every i, the numbers from the ith row of s belong to different columns of
+t. Then A> yp.
+Proof The numbers in the first row of s all lie in different columns of t. Hence, 2
+has at least 1, columns (i.e. A, > 1). Suppose 2, = p,. The numbers in the second row
+of s all lie in different columns of t. We see that 2; +2, >m, +p, etc. QED.
+(2) With the same notations as in (1), suppose that
+> sgn (76, #0.
+mele
+Then 2 > uy, and if A= then
+DX sen(msqi = ter= Y sgn(on)d,1n,
+eC; meCe
+where ceC, and {s} = o{t}.
+Proof Let
+A,= ¥. sgn(n)x
+nel;
+as an operator, so that, for example,
+Ad, = Y, sgn (m6
+mele
+nit) = Ore

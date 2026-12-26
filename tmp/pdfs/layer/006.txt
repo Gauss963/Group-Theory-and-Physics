@@ -1,0 +1,108 @@
+vi
+3.5
+3.6
+3.7
+3.8
+3.9
+3.10
+3.11
+3.12
+41
+4.2
+43
+44
+4.5
+4.6
+4.7
+48
+49
+4.10
+4.11
+5
+5.1
+5.2
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+5.9
+5.10
+5.11
+5.12
+5.13
+Contents
+Tensor products
+Representative operators and quantum mechanical selection
+rules
+The semiclassical theory of radiation
+Semidirect products and their representations
+Wigner’s classification of the irreducible representation of the
+Poincaré group
+Parity
+The Mackey theorems on induced representations, with
+applications to the symmetric group
+Exchange forces and induced representations
+Compact groups and Lie groups
+Haar measure
+The Peter-Weyl theorem
+The irreducible representations of SU(2)
+The irreducible representations of SO(3) and spherical
+harmonics
+The hydrogen atom
+The periodic table
+The shell model of the nucleus
+The Clebsch—Gordan coefficients and isospin
+Relativistic wave equations
+Lie algebras
+Representations of su(2)
+The irreducible representations of SU(n)
+The representation of GI(V) on the r-fold tensor product
+GI(V) spans Homsg, (T,V, T,V)
+Decomposition of T,V into irreducibles
+Computational rules
+Description of tensors belonging to W,
+Representations of Gi(V) and SIV) on U,
+Weight vectors
+Determination of the irreducible finite-dimensional repre-
+sentations of Si(d,C)
+Strangeness
+The eight-fold way
+Quarks
+Color and beyond
+Where do we stand?
+115
+116
+129
+135
+143
+150
+161
+168
+172
+173
+177
+181
+185
+190
+198
+208
+213
+225
+234
+238
+246
+246
+248
+250
+252
+254
+258
+263
+266
+275
+284
+288
+297
+300

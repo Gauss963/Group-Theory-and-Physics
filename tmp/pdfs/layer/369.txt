@@ -1,0 +1,39 @@
+Wigner’s theorem on quantum mechanical symmetries 355
+so that (D.6) determines x. Finally, given any unit vector, pe, and any unit vector
+geX’ with
+Py, =TP.
+@ 9
+we can always choose U so that
+Ug=q’.
+Having made such a choice, U is then completely determined. In particular, U is
+determined by T up to multiplication by a complex scalar of absolute value 1.
+In particular, if we assume that T is, in addition, a bijection of the states of H onto
+the states of #’ we conclude that in the theorem the map U is either unitary or
+anti-unitary according as x(A) =A or x(2) = 7. We thus get the version of Wigner’s
+theorem that we stated in Section 3.6.
+Proof. The fact that A is independent of the choice of representatives is pretty clear:
+changing representatives means multiplying each ~; by some a; with |a;| = 1, and each
+%; occurs along with its complex conjugate as a factor in the definition of A, and
+hence A is unchanged. If dim # > 2, let ¢ and w be orthogonal unit vectors and set
+01 = 9,02 = (p —)/24, and —; =(~ + (1 — )W)/3*. The corresponding value of A is
+i/6 as follows from a straightforward computation. Thus, if dim ¥ > 1 we can find a
+complex value of A so that « is determined by T. If dim # = 1, then any map U
+chosen as indicated clearly works. This shows that « is not determined in the
+one-dimensional case, and that there is no problem with proving the theorem for this
+case.
+We must therefore show that U exists and is uniquely determined by the choice
+of Ug under the assumption that dim # > 2. We adopt the following notation. For
+any vector, ¢¢#, the requirements (D.2) and (D.5) show that U€ is determined up
+to scalar multiple by a complex number of absolute value 1. We let ¢’ be any one of
+these candidates for UE. Thus, if
+c= Elle
+then ¢' denotes any vector of length ||é|| in the line determined by TP,. Thus, for
+instance, we have the equality
+Kem 1 =1<En| (D.7)
+for any pair of vectors € and n.
+Let 1,...,Qm be an orthonormal set of vectors in #. Then it follows from (D.1)
+that ¢,...,@), is an orthonormal set in #’. Suppose that
+E=Y Bp.
+We claim that
+F=LB,o, with |B;1=|Bpl- (D8)
+Indeed, take f,=<¢',@,>. Then it follows from (D.1) that |f;,|=|8,|, and it also

@@ -1,0 +1,39 @@
+422 Appendix G
+a proper subset of G. To establish the existence of at least one regular point in a given
+case, it is convenient to make use of the computation we have already done showing
+that
+df,=Adh on TG,/TH,.
+If we write
+Ad (exp sy) = id + sadn + O(s?)
+the element (exp sy, H) will be regular if, and only if, ady on TG,/TH, is invertible (since
+id — d fexpsn) Sady + O(s?)) at least for small values of s. Thus,
+if there exists an element 7 in TH, such that ady is invertible on
+TG,/TH,, then z is locally integrable.
+Let us give an illustration of this remark and of the fixed point formula for characters.
+Let us take G = SL(n, R). Now any matrix in G can be written as the product ODT,
+where O is orthogonal, D is diagonal with positive entries, and T is upper triangular
+with ones on the diagonal. If we let K = SO(n) and A the group of positive diagonal
+matrices and N the group of upper triangular matrices, we can rephrase the above
+matrix decomposition as G= KAN. We give the proof of this fact, which is a special
+case of what is known as the Iwasawa decomposition.
+It is clear from linear algebra that any matrix can be written as the sum of an anti-
+symmetric matrix, a diagonal matrix and an upper triangular matrix with zeros on the
+diagonal. Exponentiating gives the desired decomposition for matrices close to the
+identity. To get it globally, we use the following lemma about topological groups.
+Let G be a connected topological group with G, and G, subgroups
+with G, compact and G, connected. Suppose that there are neighbor-
+hoods, U, in G, and U, in G, such that U,U, is a neighborhood
+of e in G. Then G=G,G).
+Proof For any a in G,, we can find a neighborhood, W, of e in G,, so that
+aWa~' <U,U;, Such a W works for all b close to a, and thus, since G, is compact,
+we can find a W that works for all a in G,. Thus WG, < G,G,, and so
+(W-W)G, =W(WG,)-c WG,G, ¢G,G,
+and so on, so W*G, < G,G,. Since G, is connected, the powers of W exhaust all of
+G, so that
+G26, ¢ G,G).
+Now
+G\(G,G,)=G,G, and G,(G,G2)
+=(G2G6,)G,<G,Gz, s0(G,G,)(G,G2) < GG,
+and (G,G,)~!=G,G,¢G,G,. Thus G,G, is a subgroup and it is open, since it
+contains U,U,. Since G is connected this implies that G = G,G,. Of course, in general
+this product decomposition is not unique.

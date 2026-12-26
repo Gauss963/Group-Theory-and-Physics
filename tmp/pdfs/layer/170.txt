@@ -1,0 +1,45 @@
+156 Molecular vibrations and vector bundles
+some a priori grounds that parity was conserved. The conservation of parity was
+called into question by a bold suggestion of Lee and Yang to resolve the so-called
+‘0-t puzzle’ as follows. In the early 1950s, new particles were discovered which decay,
+with a lifetime of about 1071°s, into pions. Some of these particles decayed into
+two pions and were called 6-particles. Others decayed into three pions and were
+called t-particles. Now, previous work on the pions indicated that they were particles
+of spin 1 and negative intrinsic parity. Hence, two pions (the tensor product of two
+pions) would have positive intrinsic parity, while three would have negative intrinsic
+parity again. Thus, assuming conservation of parity, the 0-particle would have positive
+intrinsic parity while the t-particle would have negative intrinsic parity. However, in
+all other respects, the @ and t seemed exactly alike, in particular they had exactly the
+same mass. The bold suggestion of Lee and Yang was that perhaps they were the
+same particle, but that parity is not conserved in this type of decay. In fact, it is now
+generally believed that parity is not conserved in the ‘weak interactions’.
+Although parity is not conserved in f-decay, there is a discrete symmetry that is
+conserved. Classical electromagnetism is invariant under a change of sign of all
+electric charges. The fields reverse their signs, but there is a compensating change of
+sign in the Lorenz law so the forces are unchanged. Suppose there is an operation
+C which maps each type of particle into its anti-particle and which has the effect of
+changing the sign of all ‘internal quantum numbers’ such as electric charge. (The
+notion of an anti-particle was one of the more startling predictions of Dirac’s theory
+of the electron in the late 1920s.) Then symmetry is restored in the Wu experiment
+if we apply CP instead of P.
+Experiments done in 1964 by Fitch and Cronin seem to indicate that CP is not
+conserved. I do not fully understand the issues involved in the correct interpretation
+of this experiment, which clearly shows that CP and CPT are not both conserved.
+According to a 1955 result of Bell and Pauli, quantum field theory implies that CPT
+is a symmetry of nature, and hence that CP is violated in the Fitch—Cronin experiment.
+But other, group theoretical, hypotheses might favor CP. I have my own views on
+the subject, which I will not expand on in this book.
+Perhaps we should pause here to introduce some terminology. There are four
+fundamental types of forces or ‘interactions’.
+(i) The ‘nuclear force’ or strong interaction is the force that binds the atomic nucleus
+together. It is obviously much stronger than the electromagnetic force because it
+overcomes the mutual electrical repulsion of the protons. In fact, it is about 100 times
+as strong as the electromagnetic force. It is also of short range, acting only over
+distances of order 1073 cm. This accounts for the instability of larger nuclei, since the
+nuclear force acts only on nearest neighbors while the electrical repulsion acts between
+all pairs of protons. The time scale of a strong interaction is, roughly, the time it takes to
+traverse 10~'3cm with the speed of light, ie. about 10774s.
+(ii) Electromagnetic forces.
+(iii) The weak interaction responsible for radioactive B-decay. They are 107 '? times
+as strong as the electromagnetic interaction. They are also short range and their typical
+time scale is about 107'°s.

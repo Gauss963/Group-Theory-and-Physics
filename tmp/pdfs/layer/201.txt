@@ -1,0 +1,34 @@
+44 The irreducible representations of SO(3) 187
+where p; is homogeneous of degree i in x and y. The space of p; has dimension i+ 1 so
+(k+ Ik +2)
+dim P¥=1+4+2+4+--+k+1= 2
+(4.3)
+The space P* is clearly invariant under the o(R) for ReSO(3). It is not irreducible:
+let H* < P* be defined by
+Ht=kerA
+where A is the Laplace operator
+A: Pk Pk-?,
+The space H* is known as the space of harmonic ploynomials of degree k. It is clearly
+invariant under SO(3). We will show that it is irreducible, and, in fact, equivalent as
+a representation space of SO(3) to (o,, V;).
+For this purpose, observe that the map A: P*-— P*~? is surjective as can easily be
+checked by looking at monomials and using induction. Thus
+dim H* = dim P* — dim P*~? = 2k +1. (4.4)
+BP (8 aoe
+dx? "dy? \ax ay /\ ax "dy
+(+12) cctint=merint'(2+i2)ecrin=o
+On the other hand,
+and
+so
+(x + iy)teH*.
+e” 0
+0 e#
+maps into R3,, rotation through angle 26 about the z axis and hence multiplies (x + iy)*
+by exp 2ik0. Thus (x + iy)* is an eigenvector with eigenvalue exp 2i9. The conditions
+of our lemma are satisfied. Hence
+Also, we know that
+H* is equivalent to V,.
+Thus
+H° = P° = constants
+H’ = P' = linear functions
+H? = {ax? + by? +z? + exy + fxz t+ gyzlat+b+c=0}.

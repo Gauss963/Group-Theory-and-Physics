@@ -1,0 +1,38 @@
+2.6 The regular representations 67
+This is a representation because
+r(aby*~* = (r(a)r(b))*~*
+= (r(b)*r(ay*)*
+= r(a)*~ 1 r(by~*
+= F(a)F(b).
+We thus get a representation of G x G on W@ W*. If the representation of G on W is
+irreducible, then so is the representation of G x G on W@W*.
+Now let us go back to the proof of (6.1). We have seen how to attach a function f!, on
+G to each pair (w, |) with we W and le W*. Since f!, depends linearly on w for | fixed, and
+linearly on / for w fixed, we have thus defined a map
+W@W*>F(G)
+w @lfi.
+Now the group G x G acts on G by right and left multiplication:
+(a, b)c = acb~*
+and hence we get a corresponding representation #* on F(G)
+[F9(a,b) f1(c) = f(a cb).
+Notice that
+Fitew(0) = <r(c)” 'r(ayw, r(b)*~ 11
+= Cr(b)~*r(c)" tr(@w, 1)
+= <r(a~‘cb)~'w,1>
+= fi(a~*cb).
+In other words, the map from W @ W* to F(G) is a morphism for the action of G x G.
+Now decompose A(G) into irreducibles under the action of G x G: For each
+irreducible representation W, of G, we know that W,@ W* occurs as an irreducible
+component under G x G on A(G). Under G, the space W;@ W* decomposes into a
+direct sum of n; copies of W;. In particular, no W;@ W# has any component in common
+with W,@W*# for i#j. A fortiori, W.@W* and W;@W* are inequivalent as
+irreducible representations of Gx G. Thus W, @W{@---@W,@W;¢ occurs as a
+summand of F(G), where W,,..., W, are all the irreducible representations of G. But
+the dimension of this summand is Sn? = dim ¥(G). Thus
+F(G=W,@Wt®--OW,@ We
+gives the decomposition of A(G) into irreducibles of G x G, where each summand
+occurs once.
+Thus
+dim Hom,,, ¢(F(G), F(G) = 2 + + P =k
+k times
+We know that this dimension must equal the number of orbits of G x G acting on

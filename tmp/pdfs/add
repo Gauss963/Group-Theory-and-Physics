@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -e
+Q=tmp/pdfs
+file=$Q/c$1.py
+if [[ ! -f $file ]]; then echo "from base import *" >$file; fi
+sed -i '' '/^save()$/d' $file
+cat >>$file
+echo 'save()' >>$file
+zsh $Q/build $1

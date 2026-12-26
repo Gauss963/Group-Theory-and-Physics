@@ -1,0 +1,37 @@
+5.7 Weight vectors 265
+If(p, W) is a finite-dimensional representation of Si(d, C), choose a subspace W, which
+is irreducible under B, . Since B., is solvable, by Lie’s theorem, this is one dimensional.
+Thus we have proved
+every finite-dimensional representation of Si(d,C) has a maximal
+weight vector.
+We will now show that an irreducible representation (o, W) of Si(d, C) possesses a
+unique maximal weight vector (up to multiples); in other words, that there is a unique
+one-dimensional subspace of vectors w in W satisfying
+o(5C, jv = w(d)v
+for all deH,C,¢N,. Furthermore, we will prove that the function » completely
+determines the representation (c, W) up to equivalence.
+For this we recall from Chapter 2 that we have an Si(d,C) morphism from
+W@W*-A(SI(d, C)) sending w@] into f!,, where
+Sila) = <p(aé*)w, 1
+for we W, le W and aeSi(d, C). Fix some le W*. Let F|, denote the space of functions f',
+as w ranges over W. We know that F', is a subspace of ¥(Si(d, C)) which is invariant,
+and the representation of Si(d,C) on F', is equivalent to its representation on W.
+Furthermore, each of the functions f!, is continuous, and hence determined by its
+values on elements a of the form a= C_6C,.
+Now choose /e W* to be a ‘minimal weight vector’ for the representation on W*,
+ie.
+p**(C_64)l = (5) = v(6)1
+for C_eN_ and deH. By Lie’s theorem, we know that such an / #0 exists. Then
+FI (C45C_) = Ca(C.5C_) *w, 1 = C (Cz *w, p* (C_8)>
+= Wo) fi(C,).
+If we choose w = v to be a maximal weight vector, we have
+S(C+5C_) = (p(C 5) *v, f(C_)* 1) = WS“*)< 0,1.
+The function f! cannot vanish on all C,5C_ for then it would vanish on all of Si(d, C)
+by continuity, contradicting the fact that f}, #0. So ¢v, 1) #0. We may choose v so that
+<v,1> = 1. Then
+SS) = W(d~*) = v6).
+This shows that the function y is completely determined — having chosen a minimal
+weight vector /, with corresponding function v, we must have (5) = v(5~ 1) which also
+shows that v is unique. Now consider the function fle F',. It is completely determined
+by the formula
+Si(C+5C-) = wld").

@@ -1,0 +1,40 @@
+18 Classification of finite subgroups of SO(3) 29
+the orthogonal group. The older notation, due to Schoenflies, describes the above
+group as C,. The Hermann—Mauguin (H—M) notation describes it simply by n.
+Now suppose r = 3. Then
+1 1 1 2
+—+—+—=145.
+ny nm Ny n
+We may assume that we have chosen our notation so that n, <n, <n3. We must have
+n, = 2, for otherwise the left-hand side of the above equation would be < 1. Similarly,
+n, > 4is impossible. Ifn, = 3, then 1/n3 = 1/6 + 2/n =(1 + (12/n))/6and son; < 6. Thus
+the possibilities for (n,,n2,n3) and n are
+(2,2,k) n=2k,k >2, arbitrary
+(2,3,3) n=12
+(2,3,4) n=24
+(2,3,5) n=60.
+Each of these possiblities actually occurs and represents exactly one group. We proceed
+down the list.
+(2,2,k) Since n; = n/2, the orbit M, consists of two elements, and thus G,, = C,. For
+any q belonging to M, or M;, the isotropy group G, is of order two, and thus consists of
+the identity and a rotation through 180°. The subgroup C, rotates the various poles of
+each orbit amongst themselves, and acts transitively on each orbit, since #C, =k =
+#M, =#M), and only the identity in C, fixes any pole in M, or M3. All the points of
+M, lie in a plane (and on a circle) and are rotated into one another by rotations of
+angles 2z/k. They therefore form the vertices of a regular k-polygon. If we consider this
+as a polygon in space having two sides, then we can consider the 180° rotations also as
+symmetries, which have the effect of turning the figure over. We can consider such a
+two-sided polygon as a (degenerate) polyhedron having two sides, a ‘dihedron’. Its
+group of symmetries does have all the desired properties and is known as the dihedral
+group of order k. (The case k = 2 is still further degenerate; in this case the group
+consists of the 180° rotations about each of the three coordinate axes.) There is a slight
+difference between the case k even and the case k odd. For k even there are two families
+of axes — those which pass through the vertices and those which bisect the sides. For k
+odd, there is one family of axes, but two families of poles. Cases k = 3 and k= 4 are
+illustrated in Fig. 1.11.
+The Schoenflies notation for the dihedral groups is D,. The H—-M notation for D, is
+222 since there are three two-fold axes of rotation. The group D, (for k > 2) is denoted
+by k2 since there is a k-fold principal axis of rotation plus two-fold axes.
+(2,3,3) withn=12 Then #M, =6 and #M,=#M, =4. There are thus six poles
+corresponding to three axes of 180° rotation, i.e. diad axes and two systems of triad axes.
+If we examine the group of rotations which preserve the regular tetrahedron, we see that

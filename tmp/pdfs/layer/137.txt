@@ -1,0 +1,41 @@
+3.6 Representative operators and selection rules 123
+radiation is a ‘vector operator’, i.e. A transforms like an element of R? under a given
+action of G on R°. (The operator A is associated with the electric dipole moment of the
+system, and the dipole moment is a vector in R°.)
+In a given situation, we must also determine the eigenvalues, Eo, E,,... of Ho. In
+principal, any allowed transition from E, to E, can occur. But the system must be in
+state E,, and it must be given enough energy (or be able to give up enough energy to the
+oscillating perturbation) to get to E,. In practice, of course, we observe many copies of
+the same system, not one; we shine light on a sample of a given substance, not ona single
+molecule. At certain temperatures, most of the copies may be in a given energy state.
+For instance, at low temperatures most of the molecules might be expected to be in the
+‘ground state’, Ey. Thus we would be primarily interested in the Ey > E, transitions.
+In the case of a (harmonic) oscillator, the eigenvalues of Hy were worked out at the
+very beginning of quantum mechanics. For a one-dimensional oscillator whose
+classical frequency is wo, the quantum energy levels are
+4h, (Oo +4)h, (209 +4)h,...-
+More generally, if we are given a finite-dimensional space V for the classical oscillator,
+then the Hilbert space for the quantum system can be written as the (Hilbert space)
+direct sum
+c ©@ v ® s*(V) ® SV) Qe.
+ground fundamental first harmonic three-phonon
+state or one-phonon or two-phonon states
+states states
+where S*(V) denotes the kth symmetric power (the space of symmetric k-tensors) of V.
+Suppose that
+V=V,0--Oh
+where the V; are eigenspaces of the classical oscillator with eigenvalues @,,...,@,- Then
+SV) = SV) ® + OSV) @Vi @V2+-
+and the eigenvalues of the quantum oscillator are 2,,2m ,... 2@,,@; + @2, etc.
+Similarly the eigenvalues of the quantum oscillator on S"(V) are w;, +--+ + @;,.
+For the case of a vibrating molecule at laboratory temperatures, the most important
+transitions are those from the ground state (of lowest energy) to a ‘fundamental state’,
+where the change in energy is (proportional to) an eigenfrequency of the classical
+vibrating system. Now the ground state is invariant under the group, ie. transforms
+according to the trivial representation, while each of the fundamental states transforms
+according to the representation associated to the given eigenvalue of the vibrating
+system. So, if ¢y denotes the ground state, then Ad, transforms according to R*, while a
+fundamental state ¢, transforms according to an appropriate irreducible represent-
+ation W, occurring in the decomposition of the classical vibrating system. The
+fundamental transition ¢o — ¢, will be allowed if W, occurs in the decomposition of R®
+(or rather, its complexification, C*) under the group G, and will be forbidden otherwise.

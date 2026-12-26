@@ -1,0 +1,37 @@
+2.8 The representations of the symmetric group 77
+element of S; would be written as
+(15423)
+since 1 goes to 5, 5 goes to 4, etc. Similarly the element
+12345
+31254
+would be written in terms of two cycles as
+(132)(45).
+It is the product of (45) with (132).
+Let s =(132)(45) and let t be some other element of S;. Then
+(tse *)(0(1)) = t(s(1)) = 103),
+(tst~ *)(t(3)) = t((3)) = t(2), ete.
+The general rule is that tst~ ‘(t(i)) = ¢(s(i)), so we may write tst~' in terms of cycles as
+tst~* = (1(1)e(3)e(2))(0(4)e(5)).
+The same argument shows that, in general, for a permutations seS, which is written
+in cycle form, the element tst~' is obtained by replacing each integer i in the cycle
+form of s by ¢(i). Conversely, if s, and s, have the same cycle structure, so that there
+is a permutation ¢ relating the entry i in s, to ¢(i) in s2, then s, =ts,t~'. Thus, two
+elements of S,, are conjugate if and only if they have the same cycle structure. Thus, for
+example, the five conjugacy classes of S, are
+{e}
+(ab) } = {(12), (13), (14), (23), (24), (34)}
+(ab)(cd) } = {(12)(34), (13)(24), (14)(23)}
+(abc)} = {(123), (124), (132),(134), (142), (143), (234), (243)}
+(abed)} = {(1234), (1243), (1324), (1342), (1423), (1432) }.
+Notice that any cyclic permutation of the entries of a cycle does not change the
+permutation: (123) and (231) are the same permutation, as follows from the definition
+of cycle. Also, interchanging two disjoint cycles gives the same permutation. (12)(34)
+and (34)(12) are the same. A conjugacy class of S, is thus determined by [v,,...,¥,J,
+where v, is the number of one-cycles, v, is the number of two-cycles, etc. Of course,
+the v’s are constrained by
+Vy + 2vg ++ + nv, =n.
+The number of elements in a conjugacy class is given by #S,/#H, where H is the
+isotropy subgroup of some element s in the conjugacy class, ie. H = {t\tst™' =s}.
+Suppose s has the cycle structure [v,,...,v,]. Then t cannot interchange entries coming
+from cycles of different length. Within the set of cycles of a fixed length, t can act as
+a cyclic permutation within each cycle and can permute cycles as a whole. Thus,

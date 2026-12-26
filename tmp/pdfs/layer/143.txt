@@ -1,0 +1,39 @@
+3.7 The semiclassical theory of radiation 129
+that the complexification of $?(IR*) transforms, under I, like 1* @5*. (The 5*
+corresponds to traceless tensors and the 1* corresponds to multiples of the identity.
+The reason for the + is that the parity operator, P, has no effect on tensors of even
+degree.) Let us examine these two components separately. Notice that 1* does not
+occur at all on the right-hand side of (6.10), and occurs once on the right-hand side
+of (6.9). Hence we conclude from (6.8) and Frobenius reciprocity that
+dim Hom,,(1*, Vib) = 2. (6.11)
+In other words there should be two Raman lines corresponding to the 1* representa-
+tion of I,. The 5* occurs twice on the right-hand side of (6.10), and three times on the
+right-hand side of (6.9). Hence we conclude from (6.8) and Frobenius reciprocity that
+dim Hom,,(5*, Vib) =2+343=8. (6.12)
+So there should be eight lines corresponding to 5*. All ten lines have been observed.
+In fact that 1* lines can be distinguished, experimentally, from the 5* lines through
+the use of polarized light.
+We should point out that decompositions such as (6.9) and (6.10) together with
+Schur’s lemma offer a powerful tool for the location of the eigenvalues of invariant
+operators and not merely for counting the number of distinct eigenvalues, which is the
+use we have made so far. For example, the 60-dimensional space, 1*, plays a central
+role in the electronic structure of the buckyball, and, hopefully, in understanding the
+high temperature superconductivity of doped buckyball crystals. So it will be
+important to analyze invariant operators, R, on this space, that is matrices, R, which
+lie in Hom,,(1*, 1*). Such a matrix has size 60 x 60. But Schur’s lemma implies that
+there cannot be any interaction between inequivalent components. In other words,
+R must have a block decomposition corresponding to the right-hand side of (6.9),
+where the size of the blocks is given by the multiplicities of the various irreducible
+representations, i.e. by the various coefficients occurring on the right-hand side of
+(6.9). The largest such coefficient is 3. So, although R is a 60 x 60 matrix, in searching
+for the eigenvalues of R, the worst computation that we have to do is diagonalizing
+a 3x3 matrix, and this can be done analytically.
+3.7 The semiclassical theory of radiation
+In this section we regard the ambient radiation as giving a periodic perturbation of the
+quantum mechanical system describing the atom or molecule, as described in the
+preceding section. In particular, we will be concerned with describing the ‘first order
+transition operator’, A, which arises from first order perturbation theory. The main
+result of this section is that, for absorption or emission spectra, the operator A
+transforms as an element of R? (ie. is a ‘vector operator’). The reader may want to
+accept this assertion on faith and immediately proceed to the next section.
+According to Lorentz, the force F acting on a (spinless) particle of charge q in an

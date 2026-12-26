@@ -1,0 +1,66 @@
+<div data-bbox="21 9 62 27" data-label="Page-Header">3.3</div>
+<div data-bbox="345 9 636 29" data-label="Page-Header">Induced representations</div>
+<div data-bbox="915 9 964 27" data-label="Page-Header">105</div>
+<div data-bbox="21 44 962 85" data-label="Text">
+<p>outside of <math>N</math>, i.e those <math>f</math> for which <math>f(y) = 0</math> for <math>y \notin N</math>. If <math>M = \cup M_i</math> is a disjoint union, then we have the direct sum decomposition</p>
+</div>
+<div data-bbox="322 97 652 116" data-label="Equation-Block">
+<math display="block">\Gamma(E) = \Gamma(E_{M_1}) \oplus \cdots \oplus \Gamma(E_{M_k}).</math>
+</div>
+<div data-bbox="21 127 960 167" data-label="Text">
+<p>If the <math>M_i</math> are invariant, in particular if they are orbits, we obtain the Mackey decomposition formula:</p>
+</div>
+<div data-bbox="376 171 962 193" data-label="Equation-Block">
+<math display="block">r_E = r_{E_{M_1}} \oplus \cdots \oplus r_{E_{M_k}} \quad (3.1)_r</math>
+</div>
+<div data-bbox="21 201 561 220" data-label="Text">
+<p>and the corresponding character decomposition</p>
+</div>
+<div data-bbox="369 231 962 254" data-label="Equation-Block">
+<math display="block">\chi_E = \chi_{E_{M_1}} + \cdots + \chi_{E_{M_k}}. \quad (3.1)_x</math>
+</div>
+<div data-bbox="21 263 963 363" data-label="Text">
+<p>So we might as well look at the case where <math>G</math> acts transitively on <math>M</math>. Let <math>m</math> be a point of <math>M</math> and <math>H = G_m</math>, the isotropy group of <math>m</math>. Each element of <math>H</math> maps <math>E_m</math> into <math>E_m</math> and acts linearly. In other words, we get a representation of <math>H</math> on <math>E_m</math>. Let us denote this representation by <math>s</math>. Let <math>n</math> be some other point of <math>M</math>. Since <math>G</math> acts transitively, we can write</p>
+</div>
+<div data-bbox="449 378 530 393" data-label="Equation-Block">
+<math display="block">n = am</math>
+</div>
+<div data-bbox="21 403 963 444" data-label="Text">
+<p>for some <math>a \in G</math>, and if <math>n = bm</math>, then <math>b = ah</math> for some <math>h \in H</math>. Any vector in <math>E_n</math> is the image of some vector in <math>E_m</math> under the action of <math>a</math>. In other words, we can write any vector in <math>E_n</math> as</p>
+</div>
+<div data-bbox="405 457 576 475" data-label="Equation-Block">
+<math display="block">\mathbf{w} = a\mathbf{u} \quad \mathbf{u} \in E_m.</math>
+</div>
+<div data-bbox="21 478 97 495" data-label="Text">
+<p>If also</p>
+</div>
+<div data-bbox="453 500 530 515" data-label="Equation-Block">
+<math display="block">\mathbf{w} = b\mathbf{v}</math>
+</div>
+<div data-bbox="21 527 352 546" data-label="Text">
+<p>then <math>b\mathbf{v} = a\mathbf{u}</math> or <math>a^{-1}b\mathbf{v} = \mathbf{u}</math> or</p>
+</div>
+<div data-bbox="437 554 543 571" data-label="Equation-Block">
+<math display="block">\mathbf{u} = s(h)\mathbf{v}.</math>
+</div>
+<div data-bbox="21 583 962 624" data-label="Text">
+<p>This shows that the representation <math>s</math> determines the vector bundle <math>E</math>. We now show how to construct a homogeneous vector bundle from a representation of a subgroup.</p>
+</div>
+<div data-bbox="21 625 964 706" data-label="Text">
+<p>So suppose we start with <math>G</math> and a subgroup <math>H</math>. We can reconstruct <math>M</math> as the coset space <math>G/H</math>: a point of <math>M = G/H</math> is a coset <math>aH</math>. Suppose that <math>s</math> is a representation of the subgroup <math>H</math> on a vector space <math>V</math>. On the space <math>G \times V</math> we introduce the equivalence relation</p>
+</div>
+<div data-bbox="396 718 587 737" data-label="Equation-Block">
+<math display="block">(gh, \mathbf{v}) \sim (g, s(h)\mathbf{v})</math>
+</div>
+<div data-bbox="21 748 963 789" data-label="Text">
+<p>and let <math>E</math> denote the set of all equivalence classes. We denote the equivalence class of <math>(g, \mathbf{v}) \in G \times V</math> by <math>[(g, \mathbf{v})]</math>. We write</p>
+</div>
+<div data-bbox="428 799 556 830" data-label="Equation-Block">
+<math display="block">E = G \times V_H</math>
+</div>
+<div data-bbox="21 842 964 924" data-label="Text">
+<p>The map sending <math>(g, \mathbf{v}) \rightsquigarrow gH \in M</math> is clearly constant on equivalence classes, and hence defines a map from <math>E \rightarrow M</math>. Suppose that <math>x = gH</math>. Let <math>E_x</math> consist of all equivalence classes of elements <math>(g, \mathbf{v})</math> as <math>\mathbf{v}</math> ranges over <math>V</math>. We have an identification of the set <math>E_x</math> with the vector space <math>V</math>, which depends on the choice of <math>g</math>:</p>
+</div>
+<div data-bbox="335 935 651 955" data-label="Equation-Block">
+<math display="block">\phi_g: V \rightarrow E_x, \quad \phi_g(\mathbf{v}) = [(g, \mathbf{v})].</math>
+</div>

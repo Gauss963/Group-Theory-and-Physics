@@ -1,0 +1,37 @@
+5.13 Where do we stand? 305
+maps f: Px —>U which satisfy the equivariance condition
+S(pa)=a"'f(p), VaeK, pePx (13.8)
+and such that
+f(Py) CUS. (13.9)
+In view of the decomposition (13.7), condition (13.9) implies that we can write f as
+f=@0),
+where g: Px >T and r: Px > K/H, where each of the components g and r satisfies
+the equivariance condition (13.8). Since the action of K on T is trivial, condition
+(13.8) simply says that g is a T-valued function on M. For r, condition (13.8) says
+that r is a section of the bundle associated to the homogeneous space K/H. Now a
+section of this bundle is the same as a reduction of the principal bundle, Px, to an
+H sub-bundle. Indeed, define the sub-bundle Py by
+Pt, =r7"(H) = {pePx|r(p)eHeK/H}. (13.10)
+Note that Px = Py X qK. This explains why we say that we have reduced the structure
+group of Px to H. This observation is the starting point of the theory of ‘Cartan
+connections’. The group Gau(Px) acts on all geometric objects, in particular on the
+space of all smooth sections of the bundle associated to K/H, i.e. on the space of all
+reductions to an H sub-bundle. We will assume that this space is non-empty, and
+that Gau(P,) acts transitively on it. For example, in the case that H =e is the trivial
+subgroup, this action is always transitive. Indeed, let r;, i= 1,2, be two maps r;:
+Px->K satisfying (13.8). If we then define t: Pk > K by
+1(p) = r(p)r2(p)*
+then t satisfies (13.5) and hence defines an element of Gau(P,). Also
+r4(pt(p)) = r2(p)r(p) *r1(P) = r2(P)
+and so y, carries r; into r.
+Under our assumptions of the existence of a cross section, r, and the transitivity
+of the action of Gau(P,), all of the bundles Pj, are carried into one another by an
+element of Gau(P,). In particular, they define the same abstract principal H bundle
+which we will denote by Py. From this point of view, the choice of an fe@(U) and
+the decomposition f =(g,r) then determines a specific embedding
+1: Py Px (13.11)
+with r(Py) = P¥,. If F is any representation space of K, it becomes a representation
+space of H by restriction. Hence r determines a pullback map
+1*: *Px > *Py, (13.12)
+which is consistent with the various geometrical Lagrangians, so that, for example,
+Ir*o7@) = lo 7("(@)), ge Pu. (13.13)

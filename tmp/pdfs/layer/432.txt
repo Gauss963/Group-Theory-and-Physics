@@ -1,0 +1,39 @@
+418 Appendix G
+G, ice. if g is a regular value for this map, and we can evaluate by applying (G.4). So we
+must investigate which g are regular values. We claim that g is a regular value for
+itgtitW—>G if and only if the map
+fuXX, f= fgx=g bx
+is a Lefschetz map. Indeed, g is a regular value means that at all points (g~', x)e W, the
+tangent space to W maps onto the tangent space to G. The tangent space to W consists
+of all (7, €) such that
+df(t Y= E
+We can write this equation as
+dfy-tyn =o —df,-16.
+By transitivity, the left-hand side is all of TX ,; hence we can solve this equation for all 7
+if and only if the map id — d/f,-1 is surjective, ic. an isomorphism. Since this has to hold
+at all fixed points of f,-1, we conclude that g is a regular value if and only if f,-1 is
+Lefschetz. Now (G.9) says that we can evaluate 4 at such regular g by ordinary
+integration over the fibre, and this integration has already been carried out in (G.7) with
+h playing the role of f,-1. We conclude:
+if g is a point such that f,-1 is a Lefschetz map then the generalized
+function, z, given by (G.8) is smooth near g and
+w= ¥ '
+ox [det (id — df,-1)|" (G.16)
+Formula (G.16) is the analogue of formula (5.1), Chapter 2, when a discrete set is
+replaced by a compact smooth manifold. We now discuss the analogue of the
+Frobenius fixed point formula, (G.12). All that is involved in getting such an analogue is
+a slight extension of the formalism, where we must consider ‘generalized sections’ of
+vector bundles instead of just generalized functions or generalized densities. We now
+describe the set up.
+Let s be a smooth section of a vector bundle E— M. Let E* denote the dual vector
+bundle (whose fibers are just the dual spaces to the fibers of E) and let E’=
+E*@(TM obtained by tensoring E* with the line bundle of densities. Then s
+defines a linear functional on C?(E’), the space of smooth sections of compact support
+of E’. Indeed, if t@ p is such a section, then s pairs with ¢ to give a function, which we
+may denote by ¢s,t>, and
+(st@p= | (8,0) p.
+M
+A generalized section of E is then any continuous linear functional on C?(E’). If E> M
+is a smooth vector bundle, we get a smooth vector bundle Hom(E, E) over M x M
+whose fiber over (x,y) is Hom(E,,E,). A kernel is a generalized section of
+Hom(E, E)® (TM, and it is clear that any kernel determines a continuous linear map

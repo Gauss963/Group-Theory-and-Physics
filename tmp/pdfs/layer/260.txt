@@ -1,0 +1,30 @@
+THE IRREDUCIBLE
+REPRESENTATIONS OF SU(n)
+In this chapter we will construct all the irreducible representations of the groups
+SU(n) for any n, and also describe the Clebsch-Gordan decomposition for the tensor
+product of two such irreducibles. In the course of doing so, we will call on a large
+variety of techniques and describe many applications. Before embarking on the details,
+it is best to describe in outline how we intend to proceed.
+We will begin by establishing the remarkable connection between the irreducible
+representations of the symmetric group, described at the end of Chapter 2, and certain
+(actually all polynomial) irreducible representations of the general linear group, Gl(n).
+This connection was first discovered by Issai Schur and exploited by Hermann Weyl,
+and the methods involved are purely algebraic. Since SU(n) < SI(n, C) < Gl(n, C), we
+will have constructed representations of the groups SU(n). We will see that these
+representations are irreducible, and, in fact, are all the irreducible representations
+of SU(n). To prove this fact, we will need some detailed information about the structure
+of the group Si(n,C), a little bit of complex analysis and some information about
+representations of Lie algebras. Many of the theorems have a broad range of validity.
+We shall try to adhere to the policy of formulating the results as theorems about
+general Lie groups, but proving them in the special cases needed. Having collected
+our results, we will then describe some of the applications to nuclear and elementary
+particle physics.
+5.1 The representation of GI(V) on the r-fold tensor product
+Let V be a finite-dimensional vector space. The vector space V@V is spanned
+by decomposable tensors of the forms x@y, where x and y are vectors in V. The
+symmetric group on two letters, S,, acts on V@V by the formula
+(12)x@y =y@x
+on decomposable tensors and extending linearly to all tensors. The group S, has two
+irreducible (one-dimensional) representations: the trivial representation and the sgn
+representation in which (12) is sent into —1. Correspondingly, the space V@V
+decomposes into the direct sum V@V=S?(V)® A?V where S?V consists of

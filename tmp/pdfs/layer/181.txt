@@ -1,0 +1,39 @@
+3.11 The Mackey theorems 167
+diagram, A, and zeros elsewhere in the matrix. Thus there is only one such matrix and
+dim Homg,(F(M,), F(M;)) = 1. (11.15)
+Thus F(M ,) and F(M;) have exactly one irreducible representation in common. Now in
+Section 2.8 we saw that there was a distinguished irreducible representation, F*, that
+occurs with multiplicity one in F(M,). Let t be a tableau for the diagram /, and C, the
+corresponding group of column permutations. Then the space F(M;) can be considered
+as being induced from the sign representation of C,, that is C, is the isotropy group ofa
+point of Mj. But the element e, of F? determines a one-dimensional subspace of F* which
+transforms under C, as the sign representation. Hence dim Hom,,(F%, sign) > 1. But,
+by the Frobenius reciprocity theorem
+Home(F4, sign) = Homs,(F*, F(M;)).
+Thus F* occurs with multiplicity at least one in F(M;). Hence it occurs with multiplicity
+exactly one there, and can be identified with the unique irreducible representation that
+F(M,) and F(M;) have in common. In short we have proved the following.
+The representation of S, on F(M,) and F(M;) have exactly one (11.16)
+irreducible representation in common, and that representation is
+(equivalent to) the irreducible representation, F*, that we have
+associated to the diagram A in Section 2.
+Before proceeding let us state a general fact about induced representations
+which is interesting in its own right. Let (r, V) be a representation of a group G and
+let (s, W) be a representation of a subgroup, H, of G. We can restrict the representation
+r to H so as to obtain the representation r| H of H. We can then form the tensor
+product (r| H)®s of H and then form the induced representation [(r | H)@s]1G.
+We claim that
+r@(stG)~ [lH @s]1G (11.17)
+as representations of G. To prove this, it is convenient to use the description of the space
+of the induced representations as a space of functions on G. Thus the underlying space
+of the right-hand side of (11.17) consists of all functions F from G to V@W which
+satisfy
+F(ah) = (r(h)~* @ s(h)~")F(a) heH
+while the left-hand side has as its underlying space linear combinations of expressions
+of the form v @f, where f is a function from G to W satisfying f(ah) = s(h)~ 'f(a). We can
+define a map ¢ from the left-hand side to the right-hand side by
+Gv @f)(a) = a)" 'v@f(a).
+It is easy to check that this does define a linear map which is a G morphism and is in fact
+an isomorphism, proving (11.17). For the case of the trivial representation of H this is
+the isomorphism introduced at the end of Section 3.3. Let us apply (11.17) taking r= A
+to be the sign representation of S, = G and H to be the subgroup S, with s either the sign

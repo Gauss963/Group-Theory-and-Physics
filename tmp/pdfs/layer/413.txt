@@ -1,0 +1,46 @@
+A history of 19th century spectroscopy 399
+could not be appreciated for another 30 years. Rayleigh pointed out that if the
+explanation of the spectral lines was to lie in a mechanical system oscillating about
+equilibrium, as suggested by Stokes, one should expect formulas relating the squares of
+the frequencies, rather than the frequencies themselves, as is the case in Balmer’s
+formula and the discoveries of Rydberg and Schuster. (The fact that acoustical
+oscillations involve the squares of the frequencies is, of course, due to the fact that the
+wave equation is second order in space and time. The idea that one should consider a
+partial differential equation which is first order in time and second order in the space
+variables, the Schrodinger equation, was a step that would not be taken until 1926.)
+We recall that the search for formulas for spectral lines was given a great amount of
+impetus by Stokes’s suggestion that the emission or absorption of radiation was due to
+the vibrations of the ‘ultimate molecules’ of a substance. For line spectra, this meant
+that each atom would be vibrating at all the frequencies observed in its line spectrum.
+The first key step to get away from this idea was again taken by Schuster. Although J. J.
+Thomson (who was Schuster’s student) did not publish the results of his conclusive
+experiments demonstrating the existence of the electron until 1897, the idea of a
+fundamental unit of charge had been around for a long time due to electrochemistry
+and the idea of its possible existence as a ‘subatomic’ particle (even though this seemed
+to many as a contradiction in terms) was in the air. In 1895, Schuster pointed out the
+consequences for spectroscopy of the existence of such a subatomic particle:
+‘Most of us, I believe, now accept a definite atomic charge of
+electricity, and if each charge is imagined to be capable of moving
+along the surface of an atom, it would represent two degrees of
+freedom. If a molecule is capable of sending out a homogeneous
+vibration, it means that there must be a definite position of
+equilibrium of the ‘electron’. If there are several such positions, the
+vibrations may take place in several such periods. Any one molecule
+may perform for a certain time a simple periodic oscillation about one
+position of equilibrium, and owing to some impact the electron may
+be knocked over into a new position. The vibrations under these
+circumstances would not be quite homogeneous, but if the electron
+oscillates about any one position sufficiently long to perform a few
+thousand oscillations, we would hardly notice the want of homogene-
+ity. Each electron at a given time would only send out vibrations
+which in our instruments would appear as homogeneous. Each
+molecule would thus succesively give rise to a number of spectral rays,
+and at any one time the electrons in the different molecules would, by
+the law of probability, be distributed over all possible positions of
+equilibrium so that we should always see all the vibrations which any
+one molecule of the gas is capable of giving out. The probability of an
+electron oscillating about one of its positions of equilibrium need not
+be the same in all cases. Hence a line may be weak not because the
+vibration has a smaller amplitude, but because fewer molecules give
+rise to it.”
+In 1897 Zeeman discovered that the presence of a magnetic field caused the splitting

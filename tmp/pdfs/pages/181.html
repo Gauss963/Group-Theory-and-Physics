@@ -1,0 +1,42 @@
+<div data-bbox="25 11 80 30" data-label="Page-Header">3.11</div>
+<div data-bbox="357 11 632 31" data-label="Page-Header">The Mackey theorems</div>
+<div data-bbox="922 11 972 30" data-label="Page-Header">167</div>
+<div data-bbox="27 49 972 68" data-label="Text">
+<p>diagram, <math>\lambda</math>, and zeros elsewhere in the matrix. Thus there is only one such matrix and</p>
+</div>
+<div data-bbox="328 79 972 100" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_{S_n}(F(M_\lambda), \tilde{F}(M_{\lambda})) = 1. \quad (11.15)</math>
+</div>
+<div data-bbox="27 110 974 277" data-label="Text">
+<p>Thus <math>F(M_\lambda)</math> and <math>\tilde{F}(M_{\lambda})</math> have exactly one irreducible representation in common. Now in Section 2.8 we saw that there was a distinguished irreducible representation, <math>F^\lambda</math>, that occurs with multiplicity one in <math>F(M_\lambda)</math>. Let <math>t</math> be a tableau for the diagram <math>\lambda</math>, and <math>C_t</math> the corresponding group of column permutations. Then the space <math>\tilde{F}(M_{\lambda})</math> can be considered as being induced from the sign representation of <math>C_t</math>, that is <math>C_t</math> is the isotropy group of a point of <math>M_{\lambda}</math>. But the element <math>e_t</math> of <math>F^\lambda</math> determines a one-dimensional subspace of <math>F^\lambda</math> which transforms under <math>C_t</math> as the sign representation. Hence <math>\dim \text{Hom}_{C_t}(F^\lambda, \text{sign}) \geq 1</math>. But, by the Frobenius reciprocity theorem</p>
+</div>
+<div data-bbox="296 287 700 308" data-label="Equation-Block">
+<math display="block">\text{Hom}_{C_t}(F^\lambda, \text{sign}) = \text{Hom}_{S_n}(F^\lambda, \tilde{F}(M_{\lambda})).</math>
+</div>
+<div data-bbox="29 316 974 380" data-label="Text">
+<p>Thus <math>F^\lambda</math> occurs with multiplicity at least one in <math>\tilde{F}(M_{\lambda})</math>. Hence it occurs with multiplicity exactly one there, and can be identified with the unique irreducible representation that <math>F(M_\lambda)</math> and <math>\tilde{F}(M_{\lambda})</math> have in common. In short we have proved the following.</p>
+</div>
+<div data-bbox="122 389 974 472" data-label="Text">
+<p>The representation of <math>S_n</math> on <math>F(M_\lambda)</math> and <math>\tilde{F}(M_{\lambda})</math> have exactly one (11.16) irreducible representation in common, and that representation is (equivalent to) the irreducible representation, <math>F^\lambda</math>, that we have associated to the diagram <math>\lambda</math> in Section 2.</p>
+</div>
+<div data-bbox="31 484 974 604" data-label="Text">
+<p>Before proceeding let us state a general fact about induced representations which is interesting in its own right. Let <math>(r, V)</math> be a representation of a group <math>G</math> and let <math>(s, W)</math> be a representation of a subgroup, <math>H</math>, of <math>G</math>. We can restrict the representation <math>r</math> to <math>H</math> so as to obtain the representation <math>r \downarrow H</math> of <math>H</math>. We can then form the tensor product <math>(r \downarrow H) \otimes s</math> of <math>H</math> and then form the induced representation <math>[(r \downarrow H) \otimes s] \uparrow G</math>. We claim that</p>
+</div>
+<div data-bbox="348 617 974 637" data-label="Equation-Block">
+<math display="block">r \otimes (s \uparrow G) \sim [(r \downarrow H) \otimes s] \uparrow G \quad (11.17)</math>
+</div>
+<div data-bbox="31 648 974 729" data-label="Text">
+<p>as representations of <math>G</math>. To prove this, it is convenient to use the description of the space of the induced representations as a space of functions on <math>G</math>. Thus the underlying space of the right-hand side of (11.17) consists of all functions <math>F</math> from <math>G</math> to <math>V \otimes W</math> which satisfy</p>
+</div>
+<div data-bbox="291 734 706 754" data-label="Equation-Block">
+<math display="block">F(ah) = (r(h)^{-1} \otimes s(h)^{-1})F(a) \quad h \in H</math>
+</div>
+<div data-bbox="31 765 974 827" data-label="Text">
+<p>while the left-hand side has as its underlying space linear combinations of expressions of the form <math>v \otimes f</math>, where <math>f</math> is a function from <math>G</math> to <math>W</math> satisfying <math>f(ah) = s(h)^{-1}f(a)</math>. We can define a map <math>\varphi</math> from the left-hand side to the right-hand side by</p>
+</div>
+<div data-bbox="348 837 650 857" data-label="Equation-Block">
+<math display="block">\varphi(v \otimes f)(a) = r(a)^{-1}v \otimes f(a).</math>
+</div>
+<div data-bbox="31 868 974 951" data-label="Text">
+<p>It is easy to check that this does define a linear map which is a <math>G</math> morphism and is in fact an isomorphism, proving (11.17). For the case of the trivial representation of <math>H</math> this is the isomorphism introduced at the end of Section 3.3. Let us apply (11.17) taking <math>r = A</math> to be the sign representation of <math>S_n = G</math> and <math>H</math> to be the subgroup <math>S_t</math> with <math>s</math> either the sign</p>
+</div>

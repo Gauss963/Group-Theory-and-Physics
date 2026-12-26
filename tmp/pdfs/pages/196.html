@@ -1,0 +1,65 @@
+<div data-bbox="21 6 71 24" data-label="Page-Header">182</div>
+<div data-bbox="295 6 686 26" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="23 43 970 84" data-label="Text">
+<p>irreducible, and by the results of the preceding section, we know that these are <i>all</i> the irreducible representations of <math>SU(2)</math>.</p>
+</div>
+<div data-bbox="23 85 970 126" data-label="Text">
+<p>Let us write out the matrix of this representation for the monomial basis <math>z_1, z_2</math> for the simplest case, <math>s = \frac{1}{2}</math>: If</p>
+</div>
+<div data-bbox="264 134 726 179" data-label="Equation-Block">
+<math display="block">A = \begin{pmatrix} \bar{a} &amp; -b \\ \bar{b} &amp; a \end{pmatrix} \quad \text{then} \quad A^{-1} = \begin{pmatrix} a &amp; b \\ -\bar{b} &amp; \bar{a} \end{pmatrix}</math>
+</div>
+<div data-bbox="25 186 57 200" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="334 200 656 244" data-label="Equation-Block">
+<math display="block">A^{-1} \begin{pmatrix} z_1 \\ z_2 \end{pmatrix} = \begin{pmatrix} az_1 + bz_2 \\ -\bar{b}z_2 + \bar{a}z_2 \end{pmatrix}.</math>
+</div>
+<div data-bbox="25 248 91 265" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="375 268 585 287" data-label="Equation-Block">
+<math display="block">\rho(A)z_1 = az_1 + bz_2</math>
+</div>
+<div data-bbox="375 290 613 310" data-label="Equation-Block">
+<math display="block">\rho(A)z_2 = -\bar{b}z_1 + \bar{a}z_2</math>
+</div>
+<div data-bbox="23 321 374 341" data-label="Text">
+<p>so the matrix representing <math>A</math> is</p>
+</div>
+<div data-bbox="400 352 579 396" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} a &amp; -\bar{b} \\ b &amp; \bar{a} \end{pmatrix} = \bar{A}.</math>
+</div>
+<div data-bbox="23 405 967 446" data-label="Text">
+<p>It is conventional to take the matrix representing <math>A</math> in the <math>\frac{1}{2}</math> representation to be <math>A</math> and not <math>\bar{A}</math>, that is to define</p>
+</div>
+<div data-bbox="401 458 967 479" data-label="Equation-Block">
+<math display="block">\rho_{\frac{1}{2}}(A) = \rho(\bar{A})|_{V_s}. \quad (3.3)</math>
+</div>
+<div data-bbox="23 489 157 507" data-label="Text">
+<p>Notice that</p>
+</div>
+<div data-bbox="241 517 750 562" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{pmatrix} \begin{pmatrix} \bar{a} &amp; -b \\ \bar{b} &amp; a \end{pmatrix} \begin{pmatrix} 0 &amp; 1 \\ -1 &amp; 0 \end{pmatrix} = \begin{pmatrix} a &amp; -\bar{b} \\ b &amp; \bar{a} \end{pmatrix};</math>
+</div>
+<div data-bbox="23 571 967 612" data-label="Text">
+<p>in other words, <math>A</math> is conjugate to <math>\bar{A}</math>. Thus <math>\rho(\bar{A})|_{V_s}</math> is equivalent to <math>\rho(A)|_{V_s}</math> (as we know they must be since they have the same characters).</p>
+</div>
+<div data-bbox="49 614 964 635" data-label="Text">
+<p>(This conjugacy between <math>A</math> and <math>\bar{A}</math> is not true for <math>SU(n)</math> when <math>n &gt; 2</math>. The matrices</p>
+</div>
+<div data-bbox="230 646 747 712" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; 0 &amp; 0 \\ 0 &amp; e^{i\theta} &amp; 0 \\ 0 &amp; 0 &amp; e^{-2i\theta} \end{pmatrix} \quad \text{and} \quad \begin{pmatrix} e^{-i\theta} &amp; 0 &amp; 0 \\ 0 &amp; e^{-i\theta} &amp; 0 \\ 0 &amp; 0 &amp; e^{2i\theta} \end{pmatrix}</math>
+</div>
+<div data-bbox="23 728 967 789" data-label="Text">
+<p>have different eigenvalues and so cannot be conjugate. In the next chapter, we will show how to construct all the irreducible representations of <math>SU(n)</math> and will find two inequivalent <math>n</math>-dimensional representations given by <math>A</math> and <math>\bar{A}</math>.)</p>
+</div>
+<div data-bbox="23 790 967 829" data-label="Text">
+<p>The basis (3.2) of <math>V_s</math> is orthogonal. For many purposes, we would like to have an orthonormal basis. We claim that the functions</p>
+</div>
+<div data-bbox="194 840 977 881" data-label="Equation-Block">
+<math display="block">e^m(z) = e_s^m(z) = \frac{z_1^{s+m} z_2^{s-m}}{[(s+m)!(s-m)!]^{1/2}} \quad m = s, s-1, \dots, -s \quad (3.4)</math>
+</div>
+<div data-bbox="23 893 967 954" data-label="Text">
+<p>all have the same length relative to the unique (up to scale) <math>SU(2)</math> invariant scalar product on <math>V_s</math>. Hence if we choose the arbitrary scale factor so that they have length one, they form an orthonormal basis of <math>V_s</math>.</p>
+</div>

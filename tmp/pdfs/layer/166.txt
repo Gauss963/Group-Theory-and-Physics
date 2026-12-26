@@ -1,0 +1,42 @@
+152 Molecular vibrations and vector bundles
+Similarly, are the laws of physics invariant under the time reversal transformation
+TZ given by
+Xo —Xo
+x x
+os ‘yo
+X2 X2
+x3 x3
+If the laws of nature are invariant under both parity and time reversal, then they are
+also invariant under their product PZ. This would mean that we would be replacing
+the connected component of the Lorentz group by all four components. So we are
+taking up the question raised in the preceding section as to the number of connected
+components of the Lorentz group that occur as symmetries of the laws of physics.
+If we include more components in the Lorentz group, this means that the group
+H in our semidirect product, H@ N, must be enlarged from S/(2,C) to a group whose
+action on space time includes various components of the Lorentz group. We would
+then be interested in the representations of H®N. So our first question should
+be — what are the possibilities for H? This is a rather subtle question. We shall return
+to it at the end of this section. For the moment we will investigate some consequences
+of an H whose action on space time includes # and explain how this led to the
+remarkable discovery in 1956 that parity is not a symmetry of nature.
+Since at the moment we are interested only in P, we may restrict to a subgroup
+if necessary and assume that the action of H on Minkowski space has exactly two
+components. That is, if we let x denote the homomorphism
+nm: H > Lor
+of H into the Lorentz group, we are assuming that x(H) has two components, the
+non-identity component containing Y. We also assume that x is two-to-one, so the
+identity component of H is SI(2,C). Let 2 be an element of H such that
+nQ=P.
+It follows from (10.1) that
+n(QA2~) =n(A*})
+so either
+AQ" =A"!
+or
+9AQ71 = — Ae?
+for all AeSI(2,C). Since SI(2,C) is connected and conjugation in any group leaves
+the identity fixed, we conclude that
+QAQ-* = A*-?, for all AeSI(2,C). (10.2)
+Since 1(2?) = ? = id we conclude that either
+Pal (10.3a)
+or
+==. (10.36)

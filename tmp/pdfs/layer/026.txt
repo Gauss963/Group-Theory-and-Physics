@@ -1,0 +1,36 @@
+12 Basic definitions and examples
+rotates the vector x to the positive z axis, so
+Xo
+0
+0
+|x!)
+SBey =
+The self-adjoint matrix that corresponds to SBeg is thus
+(rin 0 )
+9 Xo— Ix)”
+Now choose r so that r? = (x9 + ||x|])~! = x9 — ||x||. (Remember that
+(Xo + XIN) Go — xl) = x9 — Ix]? = 1)
+Then applying M, gives ¢(M,)SBeo = eo. Thus ¢(M,)SB is a rotation; call it R,. We
+thus have
+9(M,)SB = R,
+or
+B=S~'[9(M,)]"'Ry.
+This is the desired decomposition with R, =S~* and L? =[4(M,)]~?.
+In Section 1.6 we will prove a theorem due to Euler which asserts that every
+rotation R in three-dimensional space can be written as a product
+R=R3RAR;
+that is, as a rotation about the z axis, followed by a rotation about the y axis, followed
+by a rotation about the z axis again. (The angles 0, @, y are called the Euler angles
+of the rotation R.) Combined with the above lemma, we conclude that every element
+of the proper Lorentz group can be written as a product of elements of the form L?,
+Rj and Rj. But each of these is in the image of ¢. So, granted Euler’s theorem, we
+conclude that $(SL(2,C)) is all of the proper Lorentz group.
+1.3 The action of a group on a set
+We now return to some general definitions. Let G be a group and let M bea set. We say
+that we have an action of G on M if we are given a mapping of G x M—>M sending
+(a,m) into am which satisfies the associative law
+a(bm) = (ab)m
+and
+em=m_ for any min M,
+where ¢ is the identity element of the group. Thus, an action of a group G ona set M is
+nothing other than a homomorphism from G into the group of all one-to-one

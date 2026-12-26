@@ -1,0 +1,42 @@
+194 Compact groups and Lie groups
+exactly the polynomial solutions of (5.8) that we were looking for. Thus the solution
+of (5.7) is given by
+817 ue?
+R(r) = cx'(exp — x/2)L?4* (x), x =
+nh?
+n+l
+r
+where the constant c is determined so that the corresponding wave in R? have unit
+norm, i.e. so that
+0
+[ R(r)?r? dr = 1,
+0
+and can be determined in a straightforward manner. It is customary to write
+h?
+Ag = 3
+4n? we?
+(it is the radius of the ‘first Bohr orbit’, see Appendix F). Then, putting in all the
+numerical factors gives
+_ 2 \3 @—1-1)! ]P/ 2r \! -r aif 2r
+RO)= -|(2) Cen | (=) ex0( = \sati(2), (6.13)
+Let us now consider (5.5) with E > 0. In this case we make the substitutions
+2n*ye*
+ES eR
+kh?
+r= *-
+827 ye”
+Equation (5.6) then becomes
+d?R 2dR 1 ok l+
+a bere xe [Rao
+(5.14)
+For very large values of x this is approximately
+dR 1
+ae tak
+which has the solutions cexp +ix/2. At the origin we expand
+R= aox" + ayxbth +o.
+and get the indicial equation
+L(L—1)+2L—Kl+1)=0
+so
+L=I or L=-(I+1).
+The solution with L = Lis therefore smooth at all x and behaves as a ‘plane wave’
+at oo. It represents a ‘scattering state’, corresponding to the ionization of the hydrogen

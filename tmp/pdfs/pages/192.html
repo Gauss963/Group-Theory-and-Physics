@@ -1,0 +1,59 @@
+<div data-bbox="33 11 83 30" data-label="Page-Header">178</div>
+<div data-bbox="307 11 697 32" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="30 44 973 109" data-label="Text">
+<p>this definition is unambiguous. In case <math>V</math> is an infinite topological vector space, the topology on <math>\text{Hom}(V, V)</math> must be specified. The weakest notion of continuity we would want to consider is the following:</p>
+</div>
+<div data-bbox="123 120 877 140" data-label="Text">
+<p>for each <math>x \in V</math> and each continuous linear function <math>l</math> on <math>V</math>, the function</p>
+</div>
+<div data-bbox="383 150 973 172" data-label="Equation-Block">
+<math display="block">f_x^l(a) = \langle \rho(a)^{-1}x, l \rangle \quad (2.1)</math>
+</div>
+<div data-bbox="123 183 281 199" data-label="Text">
+<p>is continuous.</p>
+</div>
+<div data-bbox="30 212 973 273" data-label="Text">
+<p>The cases of most interest to us will be where <math>V</math> is a Hilbert space and <math>\rho</math> a unitary representation. In that case, standard theorems in Hilbert space theory guarantee that the various definitions of continuity coincide. We will not press this point here.</p>
+</div>
+<div data-bbox="30 274 973 314" data-label="Text">
+<p>If <math>\mathcal{F}(G)</math> denotes the space of continuous functions on <math>G</math>, we have, as before, the regular representation, <math>r</math>, of <math>G</math> on <math>\mathcal{F}(G)</math>:</p>
+</div>
+<div data-bbox="385 325 610 345" data-label="Equation-Block">
+<math display="block">(r(b)f)(a) = f(b^{-1}a).</math>
+</div>
+<div data-bbox="30 357 970 377" data-label="Text">
+<p>The above definition of (weak) continuity implies that any <math>l \in V^*</math> defines a <math>G</math> morphism</p>
+</div>
+<div data-bbox="424 389 970 434" data-label="Equation-Block">
+<math display="block">\begin{aligned} \phi_l: V &amp;\rightarrow \mathcal{F}(G) \\ \phi_l(x) &amp;= f_x^l, \end{aligned} \quad (2.2)</math>
+</div>
+<div data-bbox="30 446 369 465" data-label="Text">
+<p>as in the case of finite groups.</p>
+</div>
+<div data-bbox="30 467 973 527" data-label="Text">
+<p>We say that <math>V</math> is topologically irreducible if the only closed invariant subspaces of <math>V</math> are <math>V</math> itself and <math>\{0\}</math>. Thus, if <math>V</math> is finite dimensional, it is topologically irreducible if and only if it is irreducible in the old fashioned sense.</p>
+</div>
+<div data-bbox="30 528 970 569" data-label="Text">
+<p>Now ker <math>\phi_l</math> is clearly a closed invariant subspace of <math>V</math>. So if <math>V</math> is topologically irreducible, then <math>\phi_l</math> must be injective. Thus <math>\phi_l(V) \subset \mathcal{F}(G)</math> is equivalent to <math>V</math>.</p>
+</div>
+<div data-bbox="30 570 970 632" data-label="Text">
+<p>If <math>V</math> is finite dimensional and irreducible, then <math>G \times G</math> acts irreducibly on <math>V \otimes V^*</math>. (We proved this theorem using characters in Chapter 2. See Appendix E for a more general proof.) Hence</p>
+</div>
+<div data-bbox="398 637 970 682" data-label="Equation-Block">
+<math display="block">\begin{aligned} \phi: V \otimes V^* &amp;\rightarrow \mathcal{F}(G) \\ \phi(x \otimes l) &amp;= f_x^l \end{aligned} \quad (2.3)</math>
+</div>
+<div data-bbox="30 693 970 754" data-label="Text">
+<p>is injective. Thus each finite-dimensional irreducible representation of <math>G</math> occurs as a subrepresentation of the regular representation of <math>G</math> on <math>\mathcal{F}(G)</math>, with a multiplicity at least equal to its dimension.</p>
+</div>
+<div data-bbox="30 756 970 838" data-label="Text">
+<p>Suppose we pick some function <math>f \in \phi_l(V)</math>. Then <math>r(a)f \in \phi_l(V)</math> and the linear combinations of all the <math>r(a)f</math> span an invariant subspace of <math>\phi_l(V)</math>. If <math>V</math> is finite dimensional, then this is some finite-dimensional subspace of <math>\phi_l(V)</math>. If <math>V</math> is irreducible (and <math>f \neq 0</math>), then this will be all of <math>\phi_l(V)</math>.</p>
+</div>
+<div data-bbox="30 839 970 880" data-label="Text">
+<p>If we pick some <math>f \in \mathcal{F}(G)</math>, there is no reason to expect that set of all <math>r(a)f</math> should lie in a finite-dimensional space. If they do, then <math>f</math> is called a <i>representative</i> function.</p>
+</div>
+<div data-bbox="30 880 970 921" data-label="Text">
+<p>So far we have managed without the technique of averaging over the group. If we want to apply this technique, we must assume that the total volume of this group, i.e.</p>
+</div>
+<div data-bbox="472 932 524 976" data-label="Equation-Block">
+<math display="block">\int_G 1</math>
+</div>

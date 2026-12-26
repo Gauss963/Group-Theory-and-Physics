@@ -1,0 +1,32 @@
+1.2 Homomorphisms 7
+Thus, M is the ordinary Minkowski space of special relativity, where we have chosen
+units in which the speed of light is unity. A Lorentz transformation, B, is a linear
+transformation of M into itself which preserves the Lorentz metric, i.e. which satisfies
+|| Bx ||? =||x|?, for all x in M.
+We let L denote the group of all Lorentz transformations; L is called the Lorentz group.
+We now describe a homomorphism from the group SL(2, C) to the group L. For this
+purpose we shall identify every point x in M with a two-by-two self-adjoint matrix, as
+follows:
+Xo
+XotX3 X,—ix2 xy
+= . represents x =
+X,+ixX, Xo—X3 xX
+x3
+Notice that
+x*= x'=x,
+and that
+det x = || x ||? = x3 — x? — x3 — x3.
+Indeed, the most general self-adjoint 2 x 2 matrix can be written in this form: if x = x*
+is a self-adjoint matrix, then its diagonal entries must be real. We can let xp = 5trx =
+4(the sum of the diagonal entries of x) and similarly x3 =} (the difference of the diagonal
+entries of x). Also, we can write the entry in the lower left-hand corner of x as x, + ix.
+Then the entry in the upper right-hand corner will be x, — ix,. In effect, what we have
+done is to note that the collection of 2 x 2 self-adjoint matrices is a four-dimensional
+real vector space, for which a convenient basis consists of the identity matrix I =
+(( 1) and the three so-called ‘Pauli matrices’
+We have identified the vector
+with the matrix
+X =X + XyO, +X202 + X303.
+Now let A be any 2 x 2 matrix. We define the action of the matrix A on the self-
+adjoint matrix x by
+x AxA*

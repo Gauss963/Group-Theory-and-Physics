@@ -1,0 +1,40 @@
+414 Appendix G
+for any ueC7(X), thus
+WP = ly Op. (G8)
+If f: X > Y is a proper map, it follows from (G.3) that
+Salo) = fale Fwp = (LDF wp- (G9)
+If the map fv is a submersion, then we can conclude that the generalized density f,(wp)
+is actually smooth. For example, suppose that f: X > Yis a submersion and that W
+intersects each fiber transversally. Then f7 is a submersion, and we conclude that any
+6 density along W pushes forward to a smooth density on Y given by (G.9).
+So far we have been considering (generalized) functions and densities. On a product
+manifold, Z x X, it is convenient to consider objects which transform as functions in
+one of the variables and as densities in the other, for instance, an object whose local
+expression would be k(w, x)dx. If k is smooth, we shall call such an object a smooth
+section of ()X over Z x X. Similarly, one can talk of generalized sections of DX
+over Z x X. (A little later on we shall define the notion of generalized section of any
+vector bundle over a manifold.) If « is such a generalized section, it defines a linear
+transformation K:C?(X)—C~ *(Z) by the formula
+<Ku,p>=<«,puy for any peCo(QZ)
+where pu is the obvious smooth section of compact support of [JZ over Z x X. We
+say that x is the kernel of K. (The Schwartz kernel theorem, which we shall not need,
+asserts that any continuous linear map, K:C}(X)—>C~ *(Z) has a kernel.) If x is
+smooth, and is given by x = kdx, where k is a smooth function on Z x X and dx a
+smooth density on X, then it is easy to check that KueC%(Z) and is given by
+(Ku)(w) = [ K(z, x)u(x)dx.
+x
+We can write the same formula in the general case if we interpret integration over
+X as the push forward 7z., where 2z denotes the projection of Z x X onto Z:
+Ku=nz,(ku).
+Suppose we are given a smooth map h: ZX. This defines a continuous linear
+map h*: C?(X)— C®(Z), and we can look for the kernel corresponding to this map.
+We claim that the kernel exists and is in fact a 6 section of (1)X associated to the
+submanifold of Z x X consisting of graph h. To prove this fact, it is clearly sufficient
+to verify that h* is given by such a 6 section when operating on smooth functions u
+of small support. Let x,,...,x, be local coordinates on some neighborhood, U, of
+X, and let z,,...,2, be local coordinates on some open subset of h~'U c W. Then
+X —Ay(2,..-4Zg)p- ++ 5% — A(Z1,-.-,2,) are local normal coordinates to graph h. We
+shall write these coordinates as x — h(z). Then h*u(z) = u(h(z)), which we can write
+symbolically as
+h*u(z) = 6(x — h(z))u(x)dx,
+x

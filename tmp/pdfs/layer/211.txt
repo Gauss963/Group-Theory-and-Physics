@@ -1,0 +1,34 @@
+45 The hydrogen atom 197
+The actual experimental energy levels have this general appearance, but show some
+remarkable deviation. For instance, we can consider the energy diagram for the
+‘outermost electron’ in a sodium atom. (We will explain in the next section what this
+means.) The nuclear charge is +11 while there are 10 inner electrons. To a first
+approximation the outermost electron feels a charge + 1, but this is not completely
+accurate as the inner electrons are distributed in space. Thus the potential is some
+perturbation of — e/r. The observed energy levels and transitions are given in Fig. 4.4.
+Sip Pay Pin Dsrspr Fan sy
+Ss d
+5.12 Py P2 f
+5.0 4
+sf 1
+5000 +
+4f 4
+4.0 J
+10 000 4
+4
+ds 15 000 7
+3.0 q
+T
+> 7 6
+a 20000} =
+| Fi
+2 1¢
+4 | 2
+cy] nn 25 000 4 g
+30 000 4
+1.0 4
+35 000 4
+40 000 4
+ob 3s 4
+45 0004
+Fig. 4.4

@@ -1,0 +1,39 @@
+164 Molecular vibrations and vector bundles
+(Notice that keH’, and so acts on V’ via s’, and g; ‘kg,;¢H", and so acts on V” via s",so
+that (11.8) makes sense.)
+Putting the various identifications together into (11.6) we obtain the following
+formula (due to Mackey):
+the representation of G on Hom(I(E’),I'(E”)) is equivalent to the (11.9)
+direct sum of the induced representations:
+(s'1G)® -- @(s"G)
+where the sum is taken over all H’, H” double cosets in G, and where
+the si are the representations given by (11.8) on the subgroups, G;,
+defined by (11.7)
+Let us be given two representations, r! and r?, of the group G on the vector spaces W,
+and W,. We denoted by Hom,(W,, W,) the subspace of Hom(W,, W,) consisting of
+those T which satisfy
+rT =Trz forall geG.
+Thus Hom,(W,, W,) consists of all invariant elements of Hom(W,, W,) under the
+action of G given by the representation Hom(r',r?). We wish to use (11.9) to compute
+Hom,(I(E), P(E")). Now (11.9) identifies the representation space Hom(I(E’), P(E") as
+a direct sum. The space of invariants in a direct sum is the direct sum of the invariant
+elements in each summand. So to apply (11.9) we need a little lemma telling us how to
+compute the invariant elements in an induced representation.
+Let s be a representation of a subgroup H of the group G. Then there is a vector space
+identification
+Inv, (st G) = Invys, (11.10)
+where the left-hand side is the space of invariant elements in the induced representation,
+T(E) under the action of the group, G, and the right-hand side denotes the invariant
+elements under H of the representation s.
+Proof Let f be an element of I'(E). To say that f is invariant means that
+af(a~*x) =f(x)
+or
+flax) = af (x)
+for all aeG. Since G acts transitively on M = G/H, this shows that an invariant f is
+determined by its values at one point, say the point x = H. Taking aeH shows that f(x)
+must be invariant. We thus have a map, f~» f(x) of Invg(st G)~»Invys, and it is easy
+to see this is a bijection.
+If we now plug (11.10) into (11.9), we get the Mackey formula for invariants:
+Homg(T(E’), P(E") ~ Homg,(V', V")@ + ® Hom, (V’, V"), (11.11)
+where the subgroup G; is given by (11.7), and where keG, acts on V’
+via s, and on V" via s"(g; ‘kg)).

@@ -1,0 +1,32 @@
+16 The topology of SU(2) and SO(3) 21
+1.6 The topology of SU(2) and SO(3)
+An important result about isotropy subgroups will enable us to learn more about the
+structure of the group SO(3). Let m be a point of M and let a be an element of G. We
+claim that
+Gam = AG na}. (6.1)
+By this we mean that a group element c lies in G,,, if and only if c = aba” *, where b is in
+Gn Indeed, if b is in G,, so that bm = m, then c(am) = (aba~ ') am = abm = am, so that
+cis in G,,,. Conversely, if cam = am, then a~'ca=b lies in G,, so c = aba™'.
+We will have many occasions to use this important formula. As our first application,
+we will explain the concept of Euler angles and use them to prove that the mapping ¢ of
+Section 1.2 sends SU(2) onto all of SO(3). Euler’s description of an arbitrary element R
+of SO(3) is that any such element can be written as the product of three rotations
+R= R5R3R;.
+Here Rj, denotes a rotation through angle y about the z axis, Rj denotes rotation
+through angle # about the y axis, and Rj, is another rotation through angle ¢ about the z
+axis. The angles p, 0 and ¢ are known as the Euler angles of R. Observe that once we
+know that any R has such a decomposition, then, in fact, we know that R can be
+represented by a matrix in SU(2). Indeed, we have already constructed, in Section 1.2,
+matrices which map onto any rotation about the z axis and any rotation about the y
+axis, So we can construct a matrix in SU(2) which maps onto any product of such
+rotations. To prove Euler’s theorem, let n be the north pole of the unit sphere (Fig. 1.8).
+The rotation R is completely determined by a knowledge of the image Rn of n, and of
+the image of any unit tangent vector to the sphere passing through n.
+If Bis some other rotation with Bn = Rn, then R = CB, where C is some rotation with
+CBn = Bn. In other words, C is in the isotropy group SO(3)g, and thus is a rotation
+about the axis through Rn. Now we can get from n to any point on the unit sphere
+(in particular to p= Rn) by first applying a rotation about the y axis to move n to a
+point on the same latitude as p, then rotating about the z axis to move this point
+into p (Figs. 1.9(a)-(c)). Taking p=Rn, we thus see that we can write Rn= R4Rpn.
+(a) (b)
+Fig. 18

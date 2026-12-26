@@ -1,0 +1,24 @@
+2.8 The representations of the symmetric group 91
+are the only skew 5-hooks so
+495,43, 1) = 789(4,3, I) — 18°, 3D.
+Applying the rule again we see that
+are the only skew 4-hooks in (3, 3, 2) so
+2 92(4,3,1) = 72-1) — 243.1)
+and
+is the only skew 4-hook in (5, 3) so
+1°04, 3,1) = 7773, 1).
+Now there is no skew 3-hook in (2, 1, 1) (since
+does not yield an admissible diagram as it has 0 boxes in the first two rows) and
+similarly there is no skew 3-hook in (3, 1). Therefore
+7°19(3,1)=0= 771, 1).
+As
+|
+is the only skew 3-hook in (2, 2) we see that
+73,1) = —74(1)
+and
+xe ()=1,
+So finally
+7445, 4,3, = —1
+by repeated application of the Murnaghan—Nakayama rule.
+Since there is no skew 8-hook in (5,4, 4), we conclude that 7+) vanishes on any
+conjugate class containing an 8-cycle.

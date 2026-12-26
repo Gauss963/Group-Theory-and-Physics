@@ -1,0 +1,35 @@
+2.7 Character tables 15
+Table 13.
+12D34 Ce] fra] 3fr2] [-1] 2fs6] 30a)
+hu 1 1 1 1 1 1
+La 2 -1 0 2  =-1 0
+% 1 1-1 1 1-1
+ta 1 1 1 o-f -1 =
+Is 2 -1 0 -2 1 0
+ts 1 1-1 -1 -1 1
+Proposition 7.1
+Let r' and r? be irreducible representations of the groups G, and G, on the vector
+spaces V, and V,. Then the representation r! @r? of G, x G, on V, @V, given by
+1 2
+(F @rNg,,g2)(01 @ 2) = 74,01 OrG.V2
+is irreducible and has character 7'(g,)z7(g2), where z! is the character of r' on G;.
+Furthermore, every irreducible representation of G, x G, is such a tensor product.
+We have already proved the first two assertions. The last follows from the fact that
+the sums of the squares of the degrees of these representations equals #(G, x G,) and
+hence these are all the irreducibles.
+Thus the character tables for the groups in the second column of Table 4 are
+obtained by ‘doubling’ the character table for the corresponding group in the first
+column. For instance, the character table for D3, is given by Table 13, where the
+upper left-hand corner is the character table for D3.
+The character tables are useful in the explicit computation of the reduction of a
+reducible representation into its irreducible components. If ¢ is the character of the
+representation then, letting ¢(k) denote the value of ¢ on any element in the kth
+conjugacy class, we have
+(6.1) = V/HGVHC, O(1)z(1) + + #C,O(P)zAP)),
+and the values of the 7,(j) can be read from the table. We shall make use of this
+technique in the study of molecular vibrations in the next chapter.
+As an application, we determine the reduction of the representation of D, obtained
+by letting it act on the space of functions on the vectors of a hexagon. The character
+¢ of this six-dimensional representation is easily determined from (5.1): it is six for
+the identity, which has six fixed points, two for the three 180° rotations about axes
+through opposite vertices, zero for all other elements. Using the character table for

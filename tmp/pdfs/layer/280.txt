@@ -1,0 +1,35 @@
+266 The irreducible representations of SU(n)
+Let r denote the regular representation of G = Si(d,C) on A(G). Thus
+(r(b) f(a) = f(b *a).
+The set of all linear combinations of elements of the form
+pO)St
+is an invariant subspace of ¥', and hence must coincide with ¥', as |, is irreducible.
+It is also equivalent to W. Since any maximal weight vector gives rise to a function
+which must be a multiple of f!, we see that there is a unique one-dimensional space of
+maximal weight vectors. We have thus proved the following.
+Let (p, W) be an irreducible finite-dimensional representation of the group G = Si(d,C).
+Then it has a unique one-dimensional space of maximal weight vectors and a
+corresponding function y. Define the function f¢F(G) by the formula
+S(C45C_) = w(5~*)
+and extend by continuity to all of G. The space ¥* of linear combinations of the
+r(a)f forms a finite-dimensional subspace of #(G) and the representation of G on
+F" is equivalent to (p, W). In particular, every irreducible representation of G is
+determined, up to equivalence, by its function p.
+5.8 Determination of the irreducible finite-dimensional
+representations of Si(d, C)
+We have seen that any finite-dimensional irreducible representation of Si(d,C) is
+completely determined by its function
+(6) = OT" 6a" (8.1)
+where the m; are integers, determined up to replacing the m; by m,; +r, i.e. by
+m=(m,,...,mg)>m+r(1,..., 1).
+A Young diagram gives rise to an irreducible representation with m satisfying
+m,>m,>--->m. (8.2)
+Here the m; are the number of boxes in the ith row of the Young diagram. (Since we are
+allowed to subtract m,(1,..., 1) from m without changing the representation, we may
+assume that m,=0, i.e. that the Young diagram has at most d—1 rows.)
+If we can show that any m occurring in the y of an irreducible representation must
+satisfy (8.2), then we will have proved that the representations associated to Young
+diagrams give all the irreducible finite-dimensional representations of Si(d, C). This
+is precisely what we shall prove in this section. It will be convenient and instructive
+to prove this by passing to the Lie algebra.
+The Lie algebra, si(d,C) of Si(d,C), consists of all complex d x d matrices of trace

@@ -1,0 +1,33 @@
+110 Molecular vibrations and vector bundles
+We can thus think of the induced representation either way. The section point of view
+is geometrical and convenient for certain computations. The function point of view is
+useful for certain proofs.
+The Frobenius reciprocity theorem
+Let u be an element of F. Define cel by
+if a¢H
+9) = aN if acl
+The map sending u to c, is a map from F to f and, in fact, ceHom, (F,f) since
+0 if a¢H
+Carel = a-thyy it acH Hh) = EMCI)
+Now let (t, W) be any representation of G. Then, by restriction, we can think of W asa
+representation space of H. Let S:F > W be an element of Hom, (F, W). Define
+Ts: Faw
+by
+Tsf f-a4%, (a) f(a)
+Then
+(b)Tsf == ¥ ba)S fia)
+#H oe
+=" yuosfo 9 27>
+#H cee
+=Tsh(b)f
+so .
+TseHom,(I, W).
+Also
+1 -1
+Tse > t(aSs~*(aju
+acH
+“aad Y Ss(a)s~ (au = Su.
+Given SeHom, (F, W), we thus get a TseHom,(f, W) with
+Tsec=S.
+This gives an injection of Hom, (F, W) into Hom, (f, W) which is an isomorphism,
+since we already know that the dimensions are the same.

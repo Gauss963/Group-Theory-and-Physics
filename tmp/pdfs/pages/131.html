@@ -1,0 +1,36 @@
+<div data-bbox="21 14 64 33" data-label="Page-Header">3.6</div>
+<div data-bbox="227 14 760 35" data-label="Page-Header">Representative operators and selection rules</div>
+<div data-bbox="918 14 969 33" data-label="Page-Header">117</div>
+<div data-bbox="21 51 969 112" data-label="Text">
+<p>is interpreted as the probability of being in the set <math>B</math> when in the state <math>\phi</math>. Notice that if <math>G</math> is any group of Euclidean motions, then <math>G</math> acts as a group of unitary operators on <math>L^2(\mathbb{R}^3)</math>, where, as usual, <math>(a\phi)(x) = \phi(a^{-1}x)</math>.</p>
+</div>
+<div data-bbox="21 113 969 175" data-label="Text">
+<p>More generally, let <math>\mathcal{H}</math> be the Hilbert space of a quantum system. We say that <math>G</math> acts as a group of automorphisms if <math>G</math> acts on the pure states, and, for any two unit vectors, <math>\phi</math> and <math>\psi</math>, we have</p>
+</div>
+<div data-bbox="352 186 628 206" data-label="Equation-Block">
+<math display="block">|\langle g\phi, g\psi \rangle|^2 = |\langle \phi, \psi \rangle|^2.</math>
+</div>
+<div data-bbox="21 217 969 424" data-label="Text">
+<p>The meaning of this equation is the following. Each state <math>\phi</math> defines an observable, <math>P_\phi</math>. The self-adjoint operator, <math>P_\phi</math>, can be thought of as the observable asserting that the system is in the state <math>\phi</math>. Then <math>\langle P_\phi \psi, \psi \rangle = |\langle \phi, \psi \rangle|^2 = \text{tr } P_\phi P_\psi</math> is thought of as the probability of observing the system in the state <math>\phi</math> when it is known to be in the state <math>\psi</math>. The equation <math>|\langle g\phi, g\psi \rangle|^2 = |\langle \phi, \psi \rangle|^2</math> asserts that these probabilities are unchanged. It is a theorem due to Wigner (see Appendix D) that any such transformation of the states actually arises from either a unitary or an anti-unitary transformation of <math>\mathcal{H}</math>. That is, there exists either a unitary operator, <math>U_g</math>, of <math>\mathcal{H}</math> such that <math>g\phi = U_g\phi</math>, or there exists an anti-unitary operator, <math>V_g</math> such that <math>g\phi = V_g\phi</math>. (To say that <math>V_g</math> is anti-unitary means that <math>V_g</math> is an anti-linear map, i.e. that</p>
+</div>
+<div data-bbox="335 434 647 455" data-label="Equation-Block">
+<math display="block">V_g(\alpha\phi + \beta\psi) = \bar{\alpha}V_g\phi + \bar{\beta}V_g\psi</math>
+</div>
+<div data-bbox="21 465 969 486" data-label="Text">
+<p>for any complex numbers <math>\alpha</math> and <math>\beta</math> and any vectors <math>\phi</math> and <math>\psi</math>, that <math>V_g</math> is invertible, and that</p>
+</div>
+<div data-bbox="309 495 669 517" data-label="Equation-Block">
+<math display="block">\langle V_g\phi, V_g\psi \rangle = \langle \psi, \phi \rangle = \overline{\langle \phi, \psi \rangle}.</math>
+</div>
+<div data-bbox="21 526 969 693" data-label="Text">
+<p>The operator <math>U_g</math> (or <math>V_g</math>) is not completely determined, since the vector <math>\phi</math> itself is not quite determined by the state it defines. It turns out that <math>U_g</math> (or <math>V_g</math>) is determined up to scalar factor (the scalar being of absolute value one). The product of two anti-unitary transformations is a unitary transformation, and hence the subgroup <math>G_U</math> consisting of those <math>U</math> which correspond to unitary transformations is of index two in <math>G</math>. Let us restrict attention to this subgroup. The unitary operator <math>U_g</math> which is associated to <math>g \in G</math> is only determined up to multiplication by a complex number of absolute value one. So all we can say, in general, is that, if we take any two elements <math>g_1</math> and <math>g_2</math> in <math>G</math>,</p>
+</div>
+<div data-bbox="361 704 619 725" data-label="Equation-Block">
+<math display="block">U_{g_1g_2} = c(g_1, g_2)U_{g_1}U_{g_2}</math>
+</div>
+<div data-bbox="21 734 969 962" data-label="Text">
+<p>where <math>c(g_1, g_2)</math> is some complex number of absolute value one depending on <math>g_1</math> and <math>g_2</math>. If we could choose the <math>U_g</math> (by multiplying by an appropriate factor of absolute value one depending on <math>g</math>) so that <math>c(g_1, g_2) = 1</math> for all <math>g_1</math> and <math>g_2</math>, then we would get a unitary representation of <math>G</math> on <math>\mathcal{H}</math>. For many groups it is possible to prove that one can always make such a choice, and in many situations one is actually given a unitary representation. (In general the map <math>g \rightsquigarrow U_g</math> is called a projective representation of <math>G</math>. It is always possible to enlarge the group <math>G</math> to a group <math>G'</math> so that a projective representation of <math>G</math> corresponds to an ordinary representation of <math>G'</math>. We do not want to go into these points here, although both anti-unitary operators (which arise in the study of time reversal) and projective representations (which arise in the study of the Galilean group) have important physical applications.)</p>
+</div>
+<div data-bbox="53 962 969 982" data-label="Text">
+<p>With the above remarks in mind, we shall assume, for the rest of the discussion, that</p>
+</div>

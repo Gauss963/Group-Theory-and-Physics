@@ -1,0 +1,35 @@
+48 The Clebsch-Gordan coefficients and isospin 223
+Table 34. j, = j, =}
+Jo4 1 0 1
+M 1 0 -1
+my mM,
+1/2 1/2 1
+1/2 -1/2 (1/2)* = (4/2)
+-1/2 1/2 (1/2)* = —(1/2)*
+-1/2 -1/2 1
+Table 35. jy =1, j2=4
+J 32-32 1/2 3/2 1/2 3/2
+M 32 1/2 1/2 —1/2 1/2 3/2
+my, m,
+1 1/2 1
+1 -1/2 (1/3)* (2/3)*
+0 1/2 (2/3) = —(1/3)*
+0 1/2 (2/3)* = (4/3)*
+-1 1/2 (a3) = — (2/3)
+-1 -1/2 1
+Comparing coefficients of various powers of (— cy) and a we see that the vector y’ in
+V., +s. ; corresponds to the vector
+(2-VY LPC rr AMV in Vi. @Ve,
+CIC)
++ \ Ts rp
+P(ris7 aj) = (Gane 2)
+Tr +12
+where
+is a quotient of binomial coefficients. To get the actual Clebsch-Gordan coefficients,
+we must still put in the appropriate normalization factors. For small values they are
+given below.
+Clebsch—Gordan coefficients
+J=s, (i,m) =|j,m>
+$(J,M)= YY C(,M, js my, j2,m2)b(j1, m1) Pj, 12)
+mim
+For each pair of value of j, and j, Tables 34—37 give:

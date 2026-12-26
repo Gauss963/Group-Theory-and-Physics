@@ -1,0 +1,42 @@
+<div data-bbox="23 10 78 29" data-label="Page-Header">1.10</div>
+<div data-bbox="247 10 742 31" data-label="Page-Header">The icosahedral group and the fullerenes</div>
+<div data-bbox="931 10 967 28" data-label="Page-Header">45</div>
+<div data-bbox="23 47 967 88" data-label="Text">
+<p>dimensional) <i>vertices</i>. Let <math>f</math> denote the number of faces, <math>e</math> the number of edges, and <math>v</math> the number of vertices. Then Euler's formula says</p>
+</div>
+<div data-bbox="414 99 568 118" data-label="Equation-Block">
+<math display="block">f - e + v = 2.</math>
+</div>
+<div data-bbox="23 129 968 375" data-label="Text">
+<p>For example, the surface of a tetrahedron has four (triangular) faces, six edges (with three emanating from each vertex) and four vertices. And <math>4 - 6 + 4 = 2</math> in accordance with Euler's formula. The surface of a cube has six (square) faces, 12 edges, and eight vertices. Again <math>6 - 12 + 8 = 2</math>. The regular icosahedron has 12 vertices and 20 (triangular) faces. Five edges emanate from each vertex, but each edge impinges on two vertices. So there are 30 edges (<math>5 \times 12/2</math>). Once again, <math>20 - 30 + 12 = 2</math>. Suppose we truncate the icosahedron at one of its vertices. This has the effect of replacing the vertex by a hexagonal face. We have added one face, deleted one vertex, and added five new edges and five new vertices. This clearly does not change the value of <math>f - e + v</math>, so it remains two. If we do this in a symmetric fashion at all the vertices, we obtain the <i>buckyball</i>. It has 32 faces (12 pentagons and 20 hexagons), 90 edges and 60 vertices: <math>32 - 90 + 60 = 2</math>.</p>
+</div>
+<div data-bbox="23 378 967 439" data-label="Text">
+<p>A proof of Euler's formula can be found in every elementary text on topology or on graph theory. But Euler also derived a consequence of his formula if we make the additional assumption that exactly three edges emanate from each vertex.</p>
+</div>
+<div data-bbox="23 461 212 480" data-label="Section-Header">
+<h3>Theorem (Euler)</h3>
+</div>
+<div data-bbox="23 481 967 520" data-label="Text">
+<p>For any simple polyhedral surface with three edges emanating from each vertex we have</p>
+</div>
+<div data-bbox="399 525 587 548" data-label="Equation-Block">
+<math display="block">\sum (6-n)f_n = 12,</math>
+</div>
+<div data-bbox="23 558 475 578" data-label="Text">
+<p>where <math>f_n</math> denotes the number of <math>n</math>-gons.</p>
+</div>
+<div data-bbox="23 598 967 660" data-label="Text">
+<p><i>Proof</i> The condition on the edges says that <math>v = \frac{2}{3}e</math> since each edge impinges on two vertices and three edges emanate from each vertex. On the other hand, since each edge is on the boundary of two polygons,</p>
+</div>
+<div data-bbox="424 672 564 711" data-label="Equation-Block">
+<math display="block">e = \frac{1}{2} \sum nf_n.</math>
+</div>
+<div data-bbox="23 720 288 741" data-label="Text">
+<p>Since <math>f = \sum f_n</math> we have</p>
+</div>
+<div data-bbox="229 746 754 785" data-label="Equation-Block">
+<math display="block">2 = f - e + v = f - \frac{1}{3}e = \sum f_n - \frac{1}{6} \sum nf_n. \text{ QED}</math>
+</div>
+<div data-bbox="23 795 967 960" data-label="Text">
+<p>For example, if all the polygons are to have four sides, the theorem says that there must be exactly six of them as in the cube. The tetrahedron, with only triangles, has exactly four of them. The dodecahedron with only pentagons has exactly 12. For fullerenes, built entirely out of pentagons and hexagons, Euler's theorem places no restriction on the number of hexagons, and says that there are exactly 12 pentagons. For a beautiful discussion of the implementation of Euler's theorem in biological forms, see Chapters 8 and 9 of the classic <i>On growth and form</i> by D'Arcy Thompson. For the rest of this section we shall focus on the buckyball <math>C_{60}</math>.</p>
+</div>

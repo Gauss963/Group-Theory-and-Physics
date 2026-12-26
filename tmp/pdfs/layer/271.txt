@@ -1,0 +1,36 @@
+5.5 Description of tensors belonging to W, 257
+If dim V <p, this cannot happen unless E,z = 0. In fact, if v,,...,vq is a basis of V,
+every tensor in T,V is a linear combination of tensors of the form v,, @ --- @v;,, where
+the v,, are chosen from v,,...,Vg. So it suffices to show that E,z = 0 for a tensor of this
+form. But if p > d, then at least two of the p anti-symmetric positions, say i and j, must be
+occupied by the same v; = v,. Then (ij)z = z, since v, = v,, but (ij)z = — z, since z is anti-
+symmetric in this position. Thus z = 0.
+On the other hand, suppose that d > p. Choose z to be given as a product of the v;,
+where v, occurs at all positions given by the entries in the first row of t, where v, occurs
+at all positions corresponding to the entries in the second row of t, etc. Thus, for
+example, if
+il
+Wn w
+ae
+choose
+Z=V1 @V2@V OV, @vz3 OV.
+Then mz =z for any zéR, and hence B,-z is a positive multiple of z. But then E,Z = A, B,z
+is a positive multiple of A,z #0, since v, A --- A v, #0.
+Thus the non-zero W, are those that correspond to Young diagrams having at most d
+rows, where d= dim V.
+Let 4 be a Young diagram. Let us choose a single Young tableau t with this diagram.
+We have just proved that the space E(T,V) gives one copy of the irreducible
+representation U,. In particular the elements
+E{y;, @ + @v,,)
+will span the space E,(T,V) when v,,...,V, is a basis of V and the i; range from 1 ton. Of
+course these elements will not be linearly independent. We must select from among
+them to get a basis of E,(T,V).
+Let us choose t to be the tableau given by writing the integers 1,...,n in natural order
+from left to right in successive rows of 4. Thus for
+J
+we take t to be
+1234
+56
+We then will express the element
+EX, ® + @v;,)
+by putting the v,, in order in the successive rows of 4. So, in the above example we

@@ -1,0 +1,43 @@
+302 The irreducible representations of SU(n)
+which is a local map from @ x o/°(M, E) to functions on M. For example, the
+Yang-Mills Lagrangian is given by
+L(A, s) = 3(|| F ||? + Das — ms, s)) (13.1)
+where F = F(A) denotes the curvature of the connection A, and where D,s denotes
+the Dirac operator associated to the connection A. The metric and scalar product
+on the right-hand side of (13.1) are determined by the Lorentzian metric on M, by
+an invariant metric on W and by an invariant bilinear form on the Lie algebra of
+K, and m denotes the mass matrix. The relation with the representation point of
+view is then the following. We consider the Lagrangian L in the neighborhood of
+the trivial connection on P and the zero section of E. Then the quadratic terms in
+(13.1) will give a quadratic Lagrangian,
+Lo = Los + Lo2- (13.2)
+The terms on the right-hand side of (13.2) correspond to the two terms on the right-
+hand side of (13.1). Here Loz does not involve the connection A and so it is a quadratic
+Lagrangian on E. The Euler-Lagrange equations of Lo, then define the representation
+space E. Upon restriction to the Poincaré group, E decomposes into a direct sum
+of spin-} representations with masses given by the eigenvalues of the mass matrix m.
+Similarly, Lo, does not involve s; it is purely a function of A. In fact, the space, @,
+of all connections is an affine space whose associated linear space is «/'(k) the space
+of one-forms on M with values in k, where k is the Lie algebra of K. Hence Lo, is
+a quadratic Lagrangian on ‘(k). The corresponding Euler-Lagrange equations define
+a subspace, C, of the space of connections, which is a representation space for G.
+Upon restriction to the Poincaré group this decomposes into a direct sum of dim k
+copies of the m = 0, s = + | representations. These are regarded as the ‘force carriers’
+in that the forces giving rise to bound states and to the scattering matrix are
+determined from the higher order terms in (13.1) according to the Feynman rules. A
+detailed discussion of the Feynman rules from the point of view of quantum field
+theory can be found in any text on the subject, for example [IZ]. For a clear and
+elementary presentation of these rules without invoking the entire machinery of
+quantum field theory (but essentially dealing with the lowest order in perturbation
+theory, the tree diagrams) see [G].
+The above described theory, although beautiful from a mathematical point of view,
+must be modified in order to conform to physical reality. The trouble is that it
+predicts too many (dim k) massless vector bosons, i.e. particles with m=0, s= +1.
+For example, in the theory of strong interactions, where k = su(3), the theory would
+predict 8=dimsu(3) such particles, and in electroweak interactions, where
+k = su(2) x u(1), it predicts four. But only the photon is observed. This problem is dealt
+with differently in the two domains. In the theory of strong interactions, it is believed
+that these particles are not observed as free particles because of ‘confinement’. In the
+electroweak theory, the three extra vector bosons are ‘given a mass’ by the Higgs
+mechanism of spontaneous symmetry breaking. In addition, the Higgs mechanism
+gives masses to some of the massless fermions. That is, one starts with a theory with

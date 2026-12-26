@@ -1,0 +1,27 @@
+48 The Clebsch-Gordan coefficients and isospin 213
+Table 33.
+Oscillator vor)
+levels levels Multiplicities 2 x levels up to this point
+3p 1 70
+4 ——— 4 5 68
+1g 9 58
+If 7 34
+2s 1 20
+or
+1d 5 18
+w
+All of this is posited on the assumption that there is no spin-orbit interaction; that
+the only function of the spin of the nucleon is to double the number of energy
+levels. Now let us assume that there is a spin-orbit interaction. Then each
+V,@ Vz =Visy + Vi-4 a8 a representation of SU(2). Let us assume that for given |, the
+energy of V,,, is lower than that for V;_, and that this difference becomes more
+pronounced as / increases. We can then expect energy levels as in Fig. 4.16, thus
+accounting for the magic numbers. Thus, the magic numbers tell us that the spin-orbit
+interaction is an important component of the nuclear force.
+4.8 The Clebsch—Gordan coefficients and isospin
+We know from Section 4.3 how V,,@V,, decomposes into irreducibles. For many
+applications we shall need more refined information: suppose we have chosen a
+standard orthonormal basis for V,. In particular, we will denote our basis as
+Is,s>,|s,s—1),...|s, —s>
+where |s,j> is an eigenvector of
+with eigenvalue exp 2ij0. (We shall, in fact, choose a specific model for V, and specific

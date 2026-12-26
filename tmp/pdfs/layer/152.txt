@@ -1,0 +1,30 @@
+138 Molecular vibrations and vector bundles
+¥,
+xy, Ye, v,
+Fig. 3.11
+Yue N*, we have constructed a vector bundle E over N¥ on which G acts (see Fig. 3.11).
+So we have
+E
+J
+NF
+and (p, V) is equivalent to the action of G on I'(E).
+Let G, be the isotropy group of x;¢N}. Then G; is the semidirect product of L;
+and N, where L; < H is the isotropy group of H acting on N* at y,. G; is represented
+on V,, and each element neN acts on V,, by x,(n)I. In order for G acting on I(E) to
+be irreducible, the group G; must act irreducibly on V,,. This means that L; must
+act irreducibly on V,,. We have thus shown that every irreducible representation of
+G is constructed as follows:
+(1) Decompose N* into orbits under G:
+N*=Nf¥u---UN¥
+and pick a x;€N# for each orbit.
+(2) Let L; <H be the subgroup fixing zy; and let G;=L; © NG. Choose an
+irreducible representation of L,, say (p;, V;) and consider it as a representation of G, by
+px(hinyo = z{m)plh)o.
+(3) Construct the corresponding vector bundle E and let G act on I'(E).
+(4) The space V; can be identified with the 5-sections concentrated at y; and can be
+characterized as those sections s which satisfy p(n)s = x,(n)s; in other words
+V,=(T(E)),,-
+If we start with an irreducible representation (,, V;) of L; and construct I(E), then T(E)
+must be irreducible. In fact, if P(E) = P(E)’ + T(E)", then we must have
+T(E), = T(E), + ME),
+as a decomposition into invariant subspaces under L;. But '(E),, = V; is irreducible.

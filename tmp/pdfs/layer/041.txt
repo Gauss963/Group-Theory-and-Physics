@@ -1,0 +1,33 @@
+1.8 Classification of finite subgroups of SO(3) 27
+number of elements of Y in two ways. Using the fibration over G we see that
+#Y = ¥ #FP(a).
+aFe
+On the other hand, let P denote the subset of M consisting of those me M which are left
+fixed by some a #e in G. Then using the fibration over M, we see that
+#Y = YG,—1).
+meP
+(The — 1 occurs because we removed e.) We can simplify this last expression as follows:
+suppose meP and aeG. Since
+Gam = aG,,a~*,
+we conclude that ameP and that
+HG ay, = #G py.
+Thus we can decompose P into orbits under G:
+P=P,uU--UP,.
+On each orbit the value #G,, is constant. The number of elements in each orbit is
+#G/#G,,, SO
+G
+Thus,
+¥ #FPa)= ¥ #2 (4G, —1,
+aFe orbits #G,,
+1.8 The classification of the finite subgroups of SO(3)
+The determination of the possible symmetry groups of crystals and of molecules
+depends on the classification of the finite subgroups of SO(3).
+We begin with another theorem of Euler which asserts that every a 4 e in SO(3) isa
+rotation about some axis. We must prove that there is some vector v in R> such that
+ay = v. Then a will carry the plane perpendicular to v into itself and, since det a = 1, we
+see that a is a rotation in this plane, i.e. a is a rotation about the axis through v.
+To prove the existence of such a y, we must prove that a — J has a non-trivial kernel,
+ie. that
+det (a — I) =0.
+We first note that
+a—I=a(I—a~')=a(I —a')

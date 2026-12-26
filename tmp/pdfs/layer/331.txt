@@ -1,0 +1,36 @@
+Bravais lattices and crystal classes 317
+Then n cannot be even, since }u' does not belong to the lattice. Subtracting off suitable
+multiples of v’ gives that u = 3(u’ + v’) and hence v = su = 3(u' + v’) belong to the lattice,
+and it is easy to see that they generate POL. This POL is diamond shaped in this
+case. QED.
+We return to the three-dimensional considerations. Suppose that u, v and w all have
+different lengths. Then D, contains all the rotations and the group is D,. Suppose that
+the lattice PL is rectangular. Then there are three possibilities:
+w=0, W=4u or W=}u+ v)
+(the case w = }v becomes w = }u upon interchanging the x and y axis.) Suppose that
+Po Lis diamond shaped. Then w = 4u is impossible because there is a rotation r” which
+interchanges u and v about an axis in the xy plane, yielding w + r’w = }(u + v) and this is
+not a lattice vector. Thus either w = 0 or w = {u + v). If w =0, then w is perpendicular
+tou and v, and hence u and w span a rectangular plane lattice and we are back into the
+previous case under a rotation of the axes. Thus the only new case is w = (u + v). The
+four alternatives are called primitive orthorhombic (P), base centered orthorhombic (C)
+(which is case (2), but usually drawn rotated so as to correspond to diamond shaped
+PL with w = 0) body centered orthorhombic (J) and face centered orthorhombic (F)
+(see Fig. A.4).
+(5) Suppose F contains a rotation, r3, through 27/3. We may assume the rotation is
+about the z axis. Choose some lattice vector w’ off the z axis. Then u’,r3u’ and r3u’ form
+an equilateral triangle in the plane P. The lattice Pn Lis a planar lattice invariant under
+rotations through 27/3. Let u be a vector of shortest length in this plane lattice. Then
+r3u has the same length as u, and we claim that the parallelogram spanned by u and
+r3u contains no other vector in PL. Indeed, the triangle whose vertices consist of the
+origin, u, and r3u is an equilateral triangle, and hence can contain no other lattice vector
+since such a lattice vector would have to be shorter than u. Similarly for the triangle.
+Thus wand r3u span PL. Let w bea lattice vector not in P, and wits projection onto P.
+As before, we may assume that w lies in the parallelogram spanned by u and v=r3u
+and has shorter length. Thus || || < ||u||. Now r3w—w lies in P and is a lattice
+vector. Furthermore,
+ir3w— wll = |lr3w — wl] = 34 |] wl] < 34 ful.
+Now the only lattice vectors in PAL whose length is <3+u are 0, u, u+v, v, —u,
+—u—vand u —, the last six all having the same length. Thus either r,w — w =0 or is
+(a) Orthorhombic(P) (b) Orthorhombic(C) (c) Orthorhombic (J) (d) Orthorhombic (F)
+Fig. A.4

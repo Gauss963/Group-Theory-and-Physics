@@ -1,0 +1,28 @@
+REPRESENTATION THEORY
+OF FINITE GROUPS
+In this chapter we present the classical theory of representations of finite groups as
+linear transformations on vector spaces over the complex numbers. As we have seen in
+Chapter 1, geometrical problems give rise to the study of the representation theory of
+groups over the real numbers and also over the integers. These kinds of questions are
+far more subtle than the theory of representations over the complex numbers. However,
+the complex representation theory has a beautiful structure and a highly developed
+theory, has an enormous range of applications in mathematics, physics, and chemistry,
+and is the starting point for any of the other representation theories.
+In all that follows in the present chapter, unless otherwise specified, all vector spaces
+will be finite-dimensional complex vector spaces and all groups will be finite. (In later
+chapters we will have something to say about infinite-dimensional vector spaces and
+certain kinds of non-finite groups.)
+2.1 Definitions, examples, irreducibility
+We recall that a representation of a group G ona vector space V is an action of G on V,
+in which each aéG acts as a linear transformation: the map
+r(a): V>V y~ora)y
+is a linear transformation for each a. When we denote a representation by r, the symbol
+ris meant to specify the group, G, the vector space, V, and the particular action of G on
+V. For reasons of convenience, we will frequently write av for the action of a on v in
+the representation r, so that
+r(a)v = av.
+If we choose a basis of V, then each linear transformation, r(a), has a matrix relative to
+the basis. We will denote the matrix associated to r(a) by (r;(a)). For example,
+(rife) = 6)
+is the identity matrix, where e is the identity element of the group. It is apparent that
+(rifa~) = (a)

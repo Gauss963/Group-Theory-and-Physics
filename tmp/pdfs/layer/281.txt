@@ -1,0 +1,40 @@
+5.8 Irreducible representations of Sl(d,C) 267
+zero. Let E;; denote the matrix which has 1 in the (i, j)th position and 0 elsewhere.
+Thus E,,esl(d, C) if i#j while
+&; = Ex — Eis 1,i41€sl(d, C).
+It is clear that the E,,, all i#j, and e; (i=1,...,d—1) form a basis of sl(d, C).
+Now matrix multiplication yields
+EyEu = 6 nEu
+so
+[Ei Er) = 5 Eu — OnE j- (8.3)
+ie
+In particular,
+(YX Eis Ex = (Xi. — X)Eu- (8.4)
+Let n,. denote the space of strictly upper triangular matrices, ie. matrices whose non-
+zero entries all lie above the main diagonal. It is clear that n, is a subalgebra of sl(d, C).
+If Xen,, then exp X =1+X+4X?-- is in N,. This sum is finite since X4=0.
+Conversely, suppose that C=1+LeN,. Then
+logC =L—4L? + ---(finite sum)
+isinn, and exp(log C) = C. Thus n,, is the Lie algebra of N ,. Similarly, we let h denote
+the set of diagonal matrices in si(d,C). It is the Lie algebra of H. Finally, we let n_
+consist of all lower triangular matrices. It is the Lie algebra of N_. Notice that h is a
+maximal commutative subalgebra of g = si(d,C), in the sense that any two elements
+of h commute and any X eg commuting with all elements of h must belong to h. Also,
+each of the spaces {E;;} is a one-dimensional simultaneous eigenspace under bracket
+by Xeh. This is the content of (8.4). The subalgebra h is called a Cartan subalgebra
+of g.
+Recall that a representation (R,V) of the Lie algebra g is a linear map
+R:g > Hom(V, V) such that
+R(X)R(Y) — R(Y)R(X) = R(LX, Y1)
+for all X and Y in g. Any representation (p, V) of G gives rise to a representation (6, V)
+of g by the formula
+£0) =F HexD) hao.
+Not every representation of g comes from a representation of G. A subspace W c V is
+called invariant if R(X)W < W for all X eg. The representation is called irreducible if it
+has no proper invariant subspaces.
+Suppose that (p, V) is a representation of G and W is an invariant subspace for p.
+Then clearly W is an invariant subspace for the representation of g. Conversely,
+suppose that W is an invariant subspace for #. In particular, p(L)W < W for all
+Len, and so p(C,)WcW for all C, eN,. Similarly, W is invariant under all of H
+and under all of N_. Hence p(C_5C,.)W < W and hence by continuity p(a)W< W
+for all aeG. Thus

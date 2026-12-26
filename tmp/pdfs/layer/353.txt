@@ -1,0 +1,40 @@
+Integral geometry and symmetric group 339
+where the ’s are (possibly empty, possibly nested) closed parentheses systems. Under
+the map, this configuration is changed to
+To(Ts(T2(T3,
+that is, the one extra) at the beginning has been changed to a(_ . In general, the
+initial configuration will have a certain number, 4), of closed parentheses systems, p
+right hand, ), parentheses followed by q — p left hand, (, parentheses. It will look like
+To)M1) ++ Mp1) p(Mp+ 1 (Mp 42°" (Eq
+where the 7; are (possibly empty) closed parentheses systems. Our mapping changes
+this to
+To(Ma( +++ Mpa (Mp(Mp+ (+ (Hye
+We now have a candidate for the inverse map from S(r(d’, A)) to S(1’, 4) — S(a(1’, 2)).
+Change the first p extra left-hand parentheses to right-hand parentheses; i.e. change the
+(c — 1)’s at these positions in the sequence to c’s. This is clearly an inverse map.
+What must be checked is that all the (c — 1)’s are good. Since no position other than
+the (c — 1)st and cth is affected, we then clearly get an element of S(1’, 4) — S(a(1’, A).
+Since all I’s are good we may assume that c > 2.
+Consider an element s in S(r(/’, 2)) and mark the positions corresponding to the first
+extra p left-hand parenthesis. In our example
+1121321242321
+Sublemma
+At any position x in seS(r(2’, 4)) the number of unmarked (c — 1)’s before x is < the
+number of good (c — 1)’s before x. The inequality is strict if x is a bad c — 1, which is
+unmarked.
+Proof Suppose that x is a marked c — 1. The number of unmarked (c — 1)’s before x
+equals the number of c’s before x by our procedure of marking. And this is < the
+number of good (c — 1)’s before x since all the c’s are good. This proves the lemma for
+the case when x is a marked c — 1, and the same proof works if we take x to be one stop
+past the end of the sequence, i.e. the proof shows that the total number of unmarked
+(c— 1)’s is < the total number of good (c—1)’s. Now start at the end of the sequence
+and work back. The only problem that can arise is when x is both a good and a marked
+c—1. But we know the lemma to be true when x is a marked c—1. Applying the
+sublemma to the position immediately after an unmarked bad c— 1 gives the strict
+inequality.
+We can now prove the main lemma, i.e. prove that the sequence s* obtained from s by
+changing all the marked (c—1)’s to c’s has the property that all the remaining
+(unmarked) (c — 1)’s are good. Since s belongs to S(r(4’, 4)) we know that s contains at
+most p =A, — 4. bad (c — 1)’s. So for any c—1 in s the number of preceding good
+(c — 2)'s is > (the number of preceding (c — 1)’s) — p. Thus every c — 1 in s* after the pth
+marked c — 1 in S* is good, since we have removed p of the (c — 1)’s and changed them

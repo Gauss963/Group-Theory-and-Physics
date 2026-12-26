@@ -1,0 +1,28 @@
+5.10 The eight-fold way 287
+Y
+kK? Kt 496
+e e
+ca 7° 549
+—e @ o— I;
+n ca 7138
+eye
+kK" Ike 496
+890
+w 784
+p 765
+890
+Fig. 5.16
+diagrams could be associated to particles. In particular, a scheme was derived which
+included the four A particles which correspond to the 3 representation of SU(2).
+Remember that we are considering SU(2) as the subgroup of SU(3) which fixes a
+vector, say
+so it sits as
+su(2) 0
+on 1
+in SU(3). Now the representation V3 is $°(C7), so the simplest representation of SU (3)
+which contains it is the ten-dimensional $3(C*). Known particles which fit part of this
+scheme were Z and & resonances at 1385 and 1530 MeV, respectively. Thus one
+obtained Fig. 5.17. Notice the difference of about 150 MeV between the two levels. This
+suggested that the apex of the triangle should be completed at about 1680 MeV. Notice
+that since B = 1 and Y = — 2, we would have to have S = — 3 for this particle. Now the
+only way this particle could decay via the strong interaction so as to preserve

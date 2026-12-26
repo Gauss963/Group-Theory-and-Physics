@@ -1,0 +1,25 @@
+34 Basic definitions and examples
+Reflection
+plane
+Fig, 1.12
+that any ae T, must permute the four vertices of the tetrahedron, and only the identity
+leaves all the vertices fixed. So we have an isomorphism of T, with a subgroup of S4.
+Since #8, = 24 =#Ty, we see that T, is isomorphic to S,.
+We can thus say that we have a homomorphism of S,— 0(3) which identifies S,
+with Ty, the group of all symmetries of the tetrahedron.
+Notice that —J does not lie in Ty. On the other hand, we can consider our
+tetrahedron as situated inside a cube, with its vertices at the diagonally opposite
+vertices of each face of the cube. For a given cube there are two such tetrahedra, as
+shown in Fig. 1.13. One tetrahedron is carried into the other by the inversion, — I. Now
+T <O. Suppose AcO and A¢T. Then A must carry one tetrahedron into the other and
+hence — AeT,. Conversely, if Be Ty and det B= —1, then B preserves the cube and
+hence so does — B, so — BeO and — B¢T.
+We conclude that we can decompose
+S4=Ty=TUT’
+where T is a subgroup and 7’ is the set of A with det A = — 1. We can then map S, into
+O by sending
+Av>A for AeT
+B>-—B for BeT’.
+This is a homomorphism:
+A,A,7A,A,
+A,B,€T’ so A,B, —(A,B,) = A,(—B,)

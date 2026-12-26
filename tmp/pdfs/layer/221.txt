@@ -1,0 +1,42 @@
+4.6 The periodic table 207
+(a) in the decomposition under SO(3) x SU(2), the lowest energy state will be one for
+which the SU(2) multiplicity is largest;
+(b) among components with a given SU(2) multiplicity, the subspace with a maximal
+SO(3) multiplicity will have the smallest energy level.
+Toa large degree, it is the ‘unpaired’ electrons in the outer shell which determine the
+chemical properties of the element. Thus, for nitrogen, we might use the symbol
+to indicate the element of eA fAg@T@t@T of AV) @S(V)S AV, @V3)
+(where e, f and g is a basis of V,). Thus the subspace A *(V,)@ S°(V,) is sometimes
+specified in more elementary chemistry books by saying that (we quote from Coulson)
+‘(i) electrons tend to avoid being in the same space orbit, or cell, so far as possible,
+and
+(ii) two electrons each singly occupying a given pair of equivalent orbitals (e.g.,
+2p,,2py) tend to have their spins parallel in states of lowest energy.’
+These rules show us at once that in nitrogen the 1s and 2s orbitals are doubly filled,
+and each of the 2p,, 2p,, 2p, orbitals singly filled, the three electrons concerned having
+parallel spins; and that oxygen, with one more p-electron, has one p-orbital (say 2p,)
+doubly filled, the other two being singly occupied, with parallel spins, as shown. (See
+Fig. 4.11.) It is the two ‘unpaired electrons’ in oxygen that are largely responsible for its
+chemical valence. Our computations above show that the valence of nitrogen is three.
+The L-S approximation is useful for the spectra of the lighter elements and for
+predicting chemical properties. More generally, one must take into account the effects
+of the electron spin on the Hamiltonian. The spinning electron, if thought of as a
+spinning extended body of electric charge, might be expected to have a magnetic
+moment. This magnetic moment would then interact with the electromagnetic field of
+the rest of the atom. This is known as spin-orbit coupling. If we include these forces,
+and so modify H, then our new Hamiltonian will no longer be invariant under the full
+group SO(3) x SU(2), for we can no longer ‘rotate’ the electron (about its center)
+independently of the rest of the atom without changing the energy. We can still apply an
+element of the form t(A) x A (AeSU(2)) without changing the new Hamiltonian.
+Thus, when including the spin dependent forces, we will apply a perturbation which
+is only invariant under the diagonal SU(2) subgroup of SO(3) x SU(2) — that is, the
+2Px 2Py 2p,
+ooo ooo oOoOoOoOooOonnm
+20 oO im] ® @
+1s wa & fc2) 1c]
+H He Li Be B
+Hono boo wow (ca C29 ta] 12 2S]
+c3] cx 67]
+& & wa
+Cc N fe} F Ne
+Fig. 4.11

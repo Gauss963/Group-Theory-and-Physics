@@ -1,0 +1,40 @@
+204 Compact groups and Lie groups
+outer shell. This electron is attached by a charge of about + e, the nuclear charge + lle
+‘screened’ by the ten electrons in the n = 1 and n = 2 shells. Thus the chemical properties
+of sodium are very similar to those of lithium. Similarly Argon, '*Ar, has its 3s and 3p
+subshells filled, and its properties are very similar to those of neon. The point is that
+chemical behavior is determined by what happens in the outermost shell, or sometimes
+outside an s, p subshell. This accounts for the periodicity of the elements, which had
+been discovered in 1868 by Mendeleev some 60 years before its quantum mechanical
+explanation. We will not enter further into the details of the periodic table, which are
+presented in any elementary chemistry text. The point is that the ‘magic numbers’
+2,6=23, 10=25, 14=27
+that enter all come from the representations of the group SO(3).
+We now explain briefly how group theory enters into the determination of the
+chemical properties of nitrogen. This involves studying the break up of the 20-fold
+degeneracy under the more refined Hamiltonian.
+We may consider H — Hy as a ‘perturbation’ where H is given by (6.1), Ho by (6.2).
+Then apply perturbation theory to get a better approximation to values of H. This
+involves finding the eigenvalues of T = P(H — H))P, where P denotes projection of
+the Hilbert space of all states onto the 20-dimensional space we are studying. Now H
+commutes with SO(3). Also, it does not involve the spins so commutes with the SU(2)
+acting on V,. Thus T commutes with SO(3) x SU(2) acting on A3(V; @ V,). We claim
+that under SO(3) x SU(2) we have the decomposition
+MV, @V;)= (Vo @ WO(V, @V{)OWV2@ Vs)
+and hence T has three (possibly) distinct eigenvalues.
+The general method of decomposing tensor products under the symmetric group will
+be described in Chapter 5. Here we will illustrate the procedure ‘by hand’. Let Vand W
+be vector spaces. We may identify (V@ W)@(V@ W)@(V@ W) with
+V@V@VYeWEWEW).
+We are looking for completely anti-symmetric tensors in this space. One way of finding
+such a tensor is to take a tensor in V@ V @ V which is completely anti-symmetric, and
+multiply it by a tensor in W@ W® W which is completely symmetric. The linear span
+of such tensors is just A3(V)@ S3(W). In other words,
+MV) @S3(W) < A(V@W)
+and is clearly an invariant subspace. In our present example, with V = V, and W = V,,
+A3(V) = A3(V,) is clearly the trivial representation of SO(3), ie. A?(V,) = Vo. If we
+identify V, as the space of linear polynomials on C?, then S3(V;) is clearly the space
+of cubic polynomials, so
+MV) @ SVs) ~ Vo Vs
+as a representation space of SO(3) x SU(2). This space is four dimensional. Now in
+general we should also consider the space S3(V) @ A3(W). In our case, with W = V, two

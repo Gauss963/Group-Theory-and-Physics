@@ -1,0 +1,37 @@
+5.12 Color and beyond 297
+so, in terms of the nuclear magneton pu, = 1/2m,, we have
+1 9
+=—[444]= =3
+Hp 3m, { +2] 32m, ~ HN
+and
+1
+=,—[-44-1]=-2
+Hn 3m, L 2-1] HN,
+which compares reasonably well with the observed values of
+Mp = 2.79 Uy
+and
+Hy = — 1.9un-
+We have taken the mass of the u and d quarks to be § of the proton mass — and so
+equal to about 313 MeV. The observed magnetic moment of the A° is about — 0.614
+nuclear magnetons. If we take
+A°= [ulfd
+8
+then the computation using the expression for z given about yields u(A°) = y,. This
+gives the mass of the strange quark at about 500 MeV.
+Another way of getting an estimate for the quark masses is to assume that the binding
+energies in the formation of baryons are small in comparison with the quark masses.
+Assuming m, = mg, we would have
+m, = gm, + mg) = §(938 + 1232) ~ 360 MeV
+and
+mM, = 3Mg- = 41672 = 557.
+These do not differ too much from the masses as estimated from the magnetic moment
+calculations. Furthermore,
+my 115,6(2°) © My o0(Z) © M1 3g0(E*) © 2m, + m, = 1280 MeV
+and
+m,314(E) © Mm, 532(E*) © m, + 2m, = 1480 MeV
+are not too far from the mark.
+5.12 Color and beyond
+Despite the successes of the quark model — only some of which were described in the
+preceding section — a number of puzzling features were recognized. Immediately after
+the proposal of the quark model in 1964, an intensive search was begun for the quarks.
+Various procedures were attempted all over the world. The number of ions produced

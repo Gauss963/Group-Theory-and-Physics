@@ -1,0 +1,57 @@
+<div data-bbox="25 11 66 30" data-label="Page-Header">2.8</div>
+<div data-bbox="232 11 760 32" data-label="Page-Header">The representations of the symmetric group</div>
+<div data-bbox="933 13 967 30" data-label="Page-Header">81</div>
+<div data-bbox="25 48 967 89" data-label="Text">
+<p>where <math>F_{n-1,1}</math> is an irreducible space of dimension <math>n-1</math>. Notice that the first component, the constant functions, is just <math>\mathcal{F}(M_{(n)})</math>.</p>
+</div>
+<div data-bbox="25 89 969 318" data-label="Text">
+<p>The set <math>M_{(n-2,2)}</math> (<math>n &gt; 3</math>) can be identified with the space of all two-element subsets of <math>\{1, \dots, n\}</math>, where we look at the entries in the second subset, so that <math>\{1, \dots, \hat{k}, \dots, \hat{l}, \dots, n\}</math>, <math>\{k, l\}</math> is identified with <math>\{k, l\}</math>. For example, if <math>n=5</math>, <math>M_{(n-2,2)}</math> has ten elements. The element <math>\{3, 4, 5\}</math>, <math>\{1, 2\}</math> is associated with <math>\{1, 2\}</math>, the element <math>\{2, 4, 5\}</math>, <math>\{1, 3\}</math> with <math>\{1, 3\}</math>, and so on. A pair of two-element subsets may have either zero, one or two elements in common. Thus, <math>S_n</math> has three orbits when acting on <math>M_{(n-2,2)} \times M_{(n-2,2)}</math>, and so <math>\mathcal{F}(M_{(n-2,2)})</math> breaks up into three irreducible components. We claim that two of these components are <math>\mathcal{F}(M_{(n)})</math> and <math>\mathcal{F}(M_{(n-1,1)})</math>. Indeed, we now describe a map from <math>\mathcal{F}(M_{(n-1,1)})</math> to <math>\mathcal{F}(M_{(n-2,2)})</math> which commutes with the action of <math>S_n</math> and is injective: we must find a map, <math>T</math>, which goes from functions, <math>f</math>, on <math>\{1, \dots, n\}</math> to functions on two-element subsets. Take <math>T</math> to be given by</p>
+</div>
+<div data-bbox="345 329 641 350" data-label="Equation-Block">
+<math display="block">(Tf)(\{a, b\}) = f(a) + f(b).</math>
+</div>
+<div data-bbox="25 360 967 422" data-label="Text">
+<p>It is clear that <math>T</math> commutes with the action of <math>S_n</math>. Also <math>T</math> (constant) = constant and <math>T\delta_a</math> is not a constant (and, in particular, not zero). Thus <math>T</math> is not zero when restricted to each of the irreducible components of <math>\mathcal{F}(M_{(n-1,1)})</math> and hence is injective. Thus</p>
+</div>
+<div data-bbox="264 433 720 496" data-label="Equation-Block">
+<math display="block">\mathcal{F}(M_{(n-2,2)}) = \mathbb{C} + T(F_{(n-1,1)}) + F_{(n-2,2)} \\ 1 \quad n-1 \quad \frac{n(n-3)}{2}.</math>
+</div>
+<div data-bbox="25 512 623 533" data-label="Text">
+<p>The dimension of <math>F_{(n-2,2)}</math> is obtained by subtracting:</p>
+</div>
+<div data-bbox="279 544 710 584" data-label="Equation-Block">
+<math display="block">\dim F_{(n-2,2)} = \frac{n!}{(n-2)!2!} - n = \frac{n(n-3)}{2}.</math>
+</div>
+<div data-bbox="25 597 969 699" data-label="Text">
+<p>We wish to prove the following: to each <math>\lambda</math> there corresponds a unique ‘new’ irreducible subrepresentation <math>F_\lambda</math> of <math>\mathcal{F}(M_\lambda)</math>. The space <math>\mathcal{F}(M_\lambda)</math> decomposes into a direct sum of irreducible subrepresentations isomorphic to certain of the <math>F_\mu</math> with <math>\mu \geq \lambda</math> (and these may occur with multiplicity) together with the one unique new subrepresentation <math>F_\lambda</math>. Thus each Young diagram determines an irreducible representation of <math>S_n</math>.</p>
+</div>
+<div data-bbox="25 700 969 760" data-label="Text">
+<p>By a Young tableau corresponding to <math>\lambda</math> we mean an assignment of the numbers <math>\{1, \dots, n\}</math> to each of the boxes of <math>\lambda</math>, one number to each box. In a tableau, the order in each row matters. Thus</p>
+</div>
+<div data-bbox="437 770 549 864" data-label="Table">
+<table border="1">
+<tr>
+<td>3</td>
+<td>5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>1</td>
+<td>7</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td></td>
+<td></td>
+</tr>
+</table>
+</div>
+<div data-bbox="25 880 967 940" data-label="Text">
+<p>is a <math>(3, 2, 1, 1)</math> tableau. Each tableau gives rise to a tabloid, by letting the entries in the first row belong to the first set, the entries of the second row correspond to the second set, etc. Two different tableaux, which differ by a permutation of the entries</p>
+</div>

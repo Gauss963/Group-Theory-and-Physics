@@ -1,0 +1,39 @@
+80 Representation theory of finite groups
+contains A, elements, the second set contains 4, elements, etc. Thus
+3} 5] 2
+{3,5,2}{1, 7{4}{6} or 2 LALIT
+4
+6
+is a Young tabloid corresponding to the Young diagram (3,2, 1,1). The individual
+subsets are unordered so
+{2, 3, 5} {7, 1} {4} {6} or
+2
+1
+4
+6
+is the same tabloid. However, the order of the subsets is important,
+BEE
+{3, 5,2} {1,7} {6} {4} or
+1
+6
+4
+is a different tabloid. We can think of a tabloid as a way of putting the number
+{1,2,...,n} into the boxes of a Young diagram, where the order of numbers within
+each row does not matter.
+We let M, denote the set of all tabloids corresponding to a Young diagram A. If
+{t} is a fixed tabloid corresponding to A, the isotropy group of {t} is clearly isomorphic
+to S,, x S,, x ++ x S;,, the subgroup which permutes elements within each row of
+the diagram. Since S, acts transitively on M,, we see that
+#M,= nt ,
+Ate dy!
+Since S, acts on the set M,, we get a representation of S, on #(M,). For example,
+Mn contains only one element,
+{l,....n} or {[1]2]3 ]---[ a}.
+All permutations carry this tabloid into itself, so the representation of S, on F(M,») is
+the trivial representation. An element of the set Mq— 1,1) is of the form {Ayko} uf{k,
+where the symbol & means that k is missing. So Mj- 1,1) can be identified with the
+set {1,...,n}, where ke{1,...,n} corresponds to the missing {k}. For example, if n =3
+there are three tabloids, {23}, {1}; {13}, {2}; and {12}, {3}, which may be identified with
+1, 2, and 3, respectively. We have seen that S,, acting on Mq— 1,1) X M—1,1) has two
+orbits, so that
+F(Mon-1,1) = C® For 1,1»

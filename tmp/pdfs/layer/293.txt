@@ -1,0 +1,32 @@
+5.9 Strangeness 279
+Fig. 5.7
+there is a new quantum number (unfortunately) called strangeness, S, which is
+conserved in strong interactions. Thus, the familiar particles were assigned S =0.
+Assigning S = —1 to A° and S = 1 to K° explains why the reaction
+nm +p7A°+K°
+could take place. The decays A° +p + x” and K°-+x* + 27 could not take place via
+the strong interaction. They do proceed via the weak interaction with |AS| = 1. The &
+particles (there are two of them, 2° and © (with their anti-particles)) do not decay,
+even via the weak interaction, directly into nucleons and pions. Rather, they decay viaa
+‘cascade’
+EB” AP +27 or B° AP + 77°
+and
+ptz
+oo or
+n+7°
+This could be explained if we assume that | AS| < 1 in the weak interaction. That is, that
+although the weak interaction does not preserve strangeness, the change in strangeness
+is at most one unit at a time. Recall that we were led to a similar hypothesis concerning
+isospin at the end of Section 4.8. The list of known hadrons in 1957 was as in Table 44,
+and, of course, their anti-particles with the values of S, B and Q reversed.
+Before we give the corresponding table for the mesons, we have to discuss the neutral
+kaon, K°, a little more closely. As we have already indicated in our discussion of parity,
+as far as decay modes are concerned, there seem to be two types of kaons, one which
+decays into two pions and one which decays into three. Those which decay into two
+pions have a relatively short lifetime of 8.9 x 107! and those which decay into three
+pions have a longer lifetime of about 5.2 x 10~®s. This effect can be readily observed
+since a beam consisting of a mixture of the two types will exhibit the two pion decay
+mode within a distance of at most c-(5.2 x 107*s)=2.59cm, from the source. All
+decays at a further distance will be into three pions. A careful experiment showed that
+there was a minute mass difference: the ‘long lived’ kaon K? was about 3.6 x
+10-1? MeV heavier than the ‘short lived’ kaon K$. Thus K? and K are not the anti-

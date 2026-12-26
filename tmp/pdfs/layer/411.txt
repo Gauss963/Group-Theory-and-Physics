@@ -1,0 +1,42 @@
+A history of 19th century spectroscopy 397
+The main contributors to the elucidation of the structure of the line spectra over the
+20 year period following Balmer’s discovery were Rydberg, Schuster, Kayser and
+Runge, and Ritz. The key work was done by Rydberg, whose first step was to elucidate
+the notion of series which had previously been introduced by Liveing and Dewar, by
+not only using the physical appearance of the lines but also numerical relations
+involving the wave numbers. In this way, he distinguished three types of series, the
+‘sharp’ series, in which the lines were comparatively sharp, a ‘principal’ series lying
+mostly in the ultra-violet, but whose first lines lying in the visible spectrum were usually
+the most intense, and a ‘diffuse’ series. (A fourth series, lying usually in the infrared, was
+introduced in 1908 by Bergmann, and has become known as the ‘fundamental’ series,
+even though there is nothing fundamental about this series.) Using wave numbers
+(number of waves per centimeter, so with units cm™ '), Rydberg discovered that all lines
+in a given series have wave numbers of the form
+= R 2, 3,4,
+Vn = Von tp” n=2,3,4,....,
+where v,,,, the wave number of the limit of the series of lines, and the constant, 1, depend
+on the particular series and element under investigation, but the constant R = 109721.6
+is independent of the series and of the element. (Setting 1 = 0 gives Balmer’s formula for
+hydrogen.) Thus, for example, lithium has three main series, the sharp, principal and
+diffuse, whose wave numbers are given by
+109721.6
+* = 2601.6 -———
+Yn (n+ 0.5951)?
+109721.6
+P = 43487.7 ——_
+vn (n+ 0.9596)
+109721.6
+id = a
+vf = 285985 pognaye
+Rydberg observed that if we set n=1 in the right-hand fraction occurring in the
+expression for v;, we obtain
+109721.6
+398172 = 431237
+which is approximately equal to 43487.7=v®,, the limit of the principal series.
+Similarly, if n is set equal to one in the running fraction for the principal series, we
+obtain
+109721.6
+(195962 ~ 785731
+which is approximately the limit of both the sharp series and the diffuse series. Rydberg
+concluded that the small differences were due to experimental error, and that, indeed,
+the limits of the sharp and diffuse series should coincide and be equal to the value

@@ -1,0 +1,34 @@
+5.11 Quarks 289
+Table 46.
+Name of quark Symbol J I I, B S Y @Q
+up u + 4 F F O 4 3
+down qd 4 $ -2 f 0 4-4
+strange s 4 0 0 4-1 ~—% -$
+(anti) up a of 4 § -$ 0 -§ -3
+(anti) down d 4 4 -$ -$ 0 -$ 4
+(anti) strange 5 4 4 o -4 1 z Pa
+quarks. As the baryons have half integral spin, so must the quarks. Thus the simplest
+assumption is that the quarks have spin 3 and that the baryons are built up out of three
+quarks. Then since
+TV) = S3(V) + 2T ho
+27 = 10 + 2x8 + 1
+(V)+ AV) V=C3
+we can understand why only 10’s, 8’s and 1’s occur in the number of elements in baryon
+multiplets. This suggests that the quarks be assigned spin 4 and baryon number 4. We
+would then identify the anti-particles of the quarks with the dual space V* ~ A2(V),
+corresponding to the diagram
+Oo
+aie
+Then
+V@V* =si(V) + trivial
+Qg
+_oo
+o 75
+8+.
+Thus, if we assume that mesons are built out of a quark—anti-quark pair, we can
+understand why only octets and singlets of mesons were observed. We also understand
+why the mesons all have spin 0 or spin 1. Also, as explained at the end of Section 5.9, we
+understand why some neutral mesons are their own anti-particles while this does not
+occur for baryons. Thus, we can construct Table 46 of the quarks and anti-quarks.
+Then, for example, the baryon octet containing the nucleons would be given (in terms of
+the basis we have indicated in Section 5.10) as in Fig. 5.18, and the mesons would

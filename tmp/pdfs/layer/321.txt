@@ -1,0 +1,38 @@
+5.13 Where do we stand? 307
+In this way the Gau(P,) redundancy inherent in L has been reduced to a Gau(Py)
+redundancy inherent in L’.
+The ‘mass acquisition’ occurs in Proposition 13.1 as follows. Consider the function
+@(Px) x f°(U) > C*(M)
+given by
+(A, friidaf 7.
+Suppose that f avoids S, so f¢A@(U) can be written as f =(g,r). Then
+rf =(g,H),
+where the second component, H, is constant, and g: M +T. Thus along the sub-bundle
+r(P) we can identify df with dg: TM > TT. Since h acts trivially on T(K/H)y, we have
+A-f(p) =O FET Ogm)»
+where meM is the image of p under the projection of Px to M and Om) denotes the
+K orbit through the point g(m)eT in U. Suppose that U carries a K invariant Riemann
+metric and that the cross section, I’, has been chosen so that the tangent space TT gm)
+and TO,m) are perpendicular. For example, in the Weinberg-Salam model, T is a
+radial ray passing through the ‘north pole’ of the three spheres O,(,) for all m. Then
+the orthogonal decomposition
+TU gem = TT gm ® T(Ogemy)gimy
+gives
+Idaf 17) = lda(p)|I? + | 81 gem) 7.
+Now the action of K gives us an identification of / with the tangent space T(Ogim)im)
+and hence the metric on T(Og(m))g¢m) Pulls back to a metric on L (depending on the
+point g(m)). Let us denote this metric by || -|| dim): Then we can write the preceding
+equation as
+I def 2) = 49(0) 1? + 110112 9 (13.20)
+Let us assume that h and / are perpendicular for the scalar product on k. Then
+substituting into (13.18) gives
+Fall? = WldAg |? + | d0,|? + --- (13.21)
+along r(Py), where --- consist of terms cubic or higher in the fields. Let us combine
+(13.20) with (13.21). Suppose that our original Lagrangian on Px contains (as a
+summand) a term of the form
+L=|\Fall? +alldf i? +VP), (13.22)
+where V is some K invariant function defined on U. (Here a is some constant.) If we
+expand (13.22) about zero in f and A (about a flat connection and the zero section of
+U), then the quadratic terms in A decouple as dim k copies of the Lagrangian for
+Maxwell’s equations. In other words, we get dim k particles of mass 0 and spin +1.
+But suppose that V takes on a minimum along some non-zero orbit O,i,, where

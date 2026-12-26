@@ -1,0 +1,24 @@
+Contents vii
+Appendix A The Bravais lattices and the arithmetical crystal
+classes 309
+A.1 The lattice basis and the primitive cell 309
+A.2 The 14 Bravais lattices 311
+Appendix B Tensor product 320
+Appendix C Integral geometry and the representations of the
+symmetric group 327
+C.l Partition pairs 330
+C.2 Proof of the main combinatorial lemma 338
+C.3 The Littlewood—Richardson rule and Young’s rule 340
+C4 The ring of virtual representation of all the S, 344
+C.5 Dimension formulas 348
+C.6 The Murnaghan—Nakayama rule 350
+C7 Characters of GI(V) 351
+Appendix D Wigner’s theorem on quantum mechanical
+symmetries 354
+Appendix E Compact groups, Haar measure, and the
+Peter-Weyl theorem 359
+Appendix F A history of 19th century spectroscopy 382
+Appendix G Characters and fixed point formulas for Lie
+groups 407
+Further reading 424
+Index 428

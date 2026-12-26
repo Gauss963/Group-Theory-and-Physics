@@ -1,0 +1,33 @@
+2.7 Character tables 73
+Table 9.
+240° [el fra) 30r2] 8Er3] 6Lr2]
+al 1 1 1 1 1
+h 2 0 2 -1 0
+on 1 -1 1 1-1
+La 3 1 -1 0 -1
+Us 3 Soa -1 0 1
+Table 10.
+4D, [e]) EX) GO) rl
+X 1 1 1 1
+he 1 1 -1 -1
+ves 1 -1 1 1
+da 1 -1 -1 1
+Table 11.
+8D, fe] re] ] Era +] 202 x]
+uM 1 1 1 1 1
+% 1 1 1-1 =I
+G 1 -1 1-1
+la 1 =1 1 1-1
+ds 2 0 -2
+To complete our discussion of character tables for the crystallographic rotation
+groups, we need only consider the dihedral groups D,,D, and Dg.
+D, is Abelian: it has four elements, four conjugacy classes, and four one-dimensional
+representations. In each representation, other than the trivial representation, one of
+the 180° rotations is represented by +1, the other two by — 1. The character table
+is therefore as in Table 10.
+We have worked out the irreducible representations of D, in Section 2.5; there are
+four one-dimensional representations and one two-dimensional representation. The
+characters of the two-dimensional representation may be found from the traces of
+the 2 x 2 matrices which describe rotation and reflection symmetries of the square:
+0 for the 90° and 270° rotations and for all the reflections, 2 for the identity, — 2 for
+the 180° rotation. The complete character table is therefore as in Table 11.

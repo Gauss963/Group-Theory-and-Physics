@@ -1,0 +1,38 @@
+410 Appendix G
+if W is a subspace of V then we have the natural identification
+OV=OW@ LT(V/W). (G.5)
+Let M be a differentiable manifold and let TM denote its tangent bundle. That is,
+TM, is the tangent space to M at x for any xeM. Then [(TM), is a one-dimensional
+vector space attached to each x, and it is easy to see that these vector spaces fit together
+to form a smooth line bundle over M, which we denote by (JTM. Let p be a smooth
+section of this line bundle. If x',...,x" are local coordinates on a coordinate chart,
+U, of M, then we get n vector fields, (0/@x'),...,(8/0x") on U, and we define the
+function py by
+Pu = o((0/dx"),...,(6/0x").
+It is easy to see that the transition law for a density is satisfied, and thus p can be
+regarded as a density on M. Conversely, starting with a smooth density, we get a
+section of (] TM. Thus the space of smooth densities can be identified with the space
+of smooth sections of the line bundle, OTM.
+Let M and N be smooth manifolds. A smooth map, f:M — N is called a submersion
+ifits differential, df,: TM, — TN sx) is surjective for all xe M. Then the implicit function
+theorem guarantees that f~ '(y) is a submanifold of M for each yeN. We denote this
+manifold by M”. Then, for each xe M” the map df, induces an isomorphism
+TM,
+Ny,
+(TM), ,
+since the kernel of the map df: TM,— TN, is precisely (TM”),. We can now use
+(G.5) to write
+OTM, ~ OTN, ® OTM.
+In this way, a density p on M can be written as p = py@ p’, where py is a density
+on N and, for each yeM, we get a density p{ on f~'(y). If p has compact support,
+then each p/ has compact support and we can integrate it over f~*(y). In this way,
+by the process of ‘integration over the fiber’ we pass from a smooth density on M to
+a smooth density on N. Suppose that (z, y) are local coordinates on M with y local
+coordinates on N, so that f(z, y) = y, and thus z can be used as local coordinates on
+each fiber. If p is supported in such a neighborhood then we can write
+p = plz, y)dz dy
+(where, of course, z = (z;,...,2,),dz = dz, ---dz,,dy = dy, ---dy,). Then integration over
+the fiber assigns to p the density
+(ae vide ay
+on N. If uw is any smooth function on N with support in such a neighborhood, then
+we can write f*u as u(y). Then, by (G.1),

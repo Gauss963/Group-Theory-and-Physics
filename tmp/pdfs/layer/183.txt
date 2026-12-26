@@ -1,0 +1,42 @@
+3.12 Exchange forces and induced representations 169
+and
+X— y= z2(e)t(e) + x2((12))e((12)).
+This section is devoted to deriving a generalization of these facts to the general case of
+induced representations. The formulation and proofs presented here are due to
+Mackey.
+We begin with some generalities which could have been placed in the middle of
+Chapter 2. Let (p,N) be a representation of a (finite) group G whose irreducible
+characters are 7,,...,%,. Let
+W=W,®-- OW,
+be the canonical decomposition of W where each W, is a direct sum of m; copies of the
+ith irreducible representation of G. Let P; denote projection onto W;.
+Suppose that TeHom,(W, W). Then T carries each W, into itself so
+TP, =P;TP;
+and we wish to compute the eigenvalues of TP;. If these eigenvalues were A,,..., Am
+then
+te TP, = did, ++» +An,)s
+d; = y,(e) = dim of ith irreducible (12.1)
+where
+and similarly
+teT?P,=d(Aj + +22)
+etc. So knowing all the tr T*P; will determine the sums of the powers of the 2’s. From
+these sums of powers we can compute the /’s themselves. (We get the elementary
+symmetric functions which give the coefficients of the polynomial satisfied by the 7’s
+and hence by solving a polynomial equation we get the ’s. For example, knowing
+A, +A, and A} + 23 gives 4, +4, and A,A, =4[(A, + 22)? — 2? — 23] from which we
+can determine 4, and 4,.)
+Thus we would like a convenient group theoretical way of computing
+1
+a" TP;,
+without necessarily knowing the P; explicitly. By Schur’s lemma,
+tr Tp(a)P; = cxi(a)
+since the diagonal component of T lying in any irreducible is a constant times the
+identity matrix. Taking a=e gives
+tr TP; = cd;
+so
+tr Tp(a)P;= (i tr T°.) xa)
+and summing over i gives
+1
+d;
+i
+trTp= 5( tr TP.)

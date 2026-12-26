@@ -1,0 +1,45 @@
+400 Appendix F
+of certain spectral lines. He communicated this result to Lorentz, who explained the
+effect in terms of a classical theory of the electron, predicting that the original line
+should split into three and also predicted the separation between the split lines. On
+closer examination Zeeman found that Lorentz’s predictions were correct, giving
+strong evidence for the existence of the electron. This apparently stimulated J. J.
+Thomson to publish the results of his experiments on cathode rays which gave
+conclusive evidence of the existence of the electron and also gave an accurate
+measurement of e/m, where e is the electronic charge and m is the electronic mass.
+(However, within a few years Lorentz’s explanation of the Zeeman effect was refuted,
+when many discoveries were made of lines which split into more than three components
+in a magnetic field — the so-called ‘anomalous’ Zeeman effect.)
+Over the next 14 years, various models were proposed. For instance, Ritz proposed a
+magnetic model for the atom in which the electrons were spinning cylinders generating
+magnetic fields, and the atom was held together by magnetic forces. Various
+‘astronomical’ models with electrons moving as planets were proposed, all suffering
+from the defect that since the electrons were in motion, they must be constantly
+radiating, and hence the atom must be continuously losing energy. The most accepted
+model of the period was Thomson’s ‘plum pudding’ model, in which the atom was made
+of uniformly distributed positive electricity in which a number of electrons were
+embedded. In 1911, Rutherford published his famous paper in which he described his
+experiments bombarding matter with alpha particles, demonstrating the fact that the
+atom consisted of a positive nucleus occupying relatively small volume, surrounded by
+electrons. This set the stage for the Bohr model of the atom.
+As we have already mentioned, Schuster had proposed that each atom contributes
+just one line to the spectrum and that the line is connected with the motion of a single
+electron. The Rutherford atom had electrons surrounding a central nucleus, and the
+electrons were probably in motion. Indeed, in his article on spectroscopy in the 1911
+edition of the Encyclopaedia Britannica, Schuster writes, concerning possible physical
+explanations of the line spectra
+‘on the whole it seems probable that the system of moving electrons,
+which according to a modern theory constitute the atom, is not
+directly concerned in thermal radiation which would rather be due to
+a few more loosely connected electrons hanging on to the atom. The
+difficulty that a number of spectroscopic lines seem to involve at least
+an equal number of electrons may be got over by imagining that the
+atom may present several positions of equilibrium to the electron
+which it occupies in turn. A collision may be able to throw the
+electrons from one of these positions to another. According to this
+view the different lines are given out by different molecules, and we
+should have to take averages over a number of molecules to obtain
+the complete spectrum, just as we now take averages of energy to
+obtain the temperature.’
+(There can be no doubt that Schuster’s ideas were well known in Rutherford’s
+laboratory at Manchester at the time of Bohr’s visit there in 1913 when he wrote his

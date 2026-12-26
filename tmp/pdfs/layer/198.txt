@@ -1,0 +1,32 @@
+184 Compact groups and Lie groups
+Gordan decomposition. For example,
+Xoks=1%s= Ks
+so
+V@V,=V,.
+Similarly,
+Xa Uy = (exp —i8 + exp i6)(exp — iO + exp i)
+=exp —2i0+ 1+ exp2i0+1
+=hitXo
+so
+Vi @ Vz =VoOV}.
+We now consider the general problem of analyzing the tensor product V,, @ V,,. Let
+us set ¢ = exp 2i0 so that
+gtt_g-s
+yl) = CS +0 E + +05
+so that for s; <s, we have
+gatt_go
+Hs: (8) X5,(8) = (C08 + 0%): t1
+sitseti _yosims2 s2-sitl _ ¢-(s2-81)
+_¢ ¢ fon 4 ¢
+t-1 ¢-1
+so
+Usy'dsa = Usa—si + Asa—sitt to + dsats2° (3.5)
+Thus, for any values of s, and s,, we have
+Vs. @ Ven = Vis2—sy| + Viso-siia +07 + Vox sy (3.6)
+For example,
+Vi @V,=VotV;
+Vi@V,=Vi+Vy
+V,@V,;=Vot Vi, +V2
+V,@V,=V,+V,+V3
+V2 @V2,=Vo+V, + V2 +V3 4+ Vz, ete.
+These formulas are the Clebsch-Gordan decomposition formulas for SU(2).

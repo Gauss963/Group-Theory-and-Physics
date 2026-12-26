@@ -1,0 +1,36 @@
+416 Appendix G
+Now suppose that G is a Lie group which acts on the compact manifold, X, so
+that we are given a smooth map.
+f:GxX>xX.
+We assume that the action is locally transitive, which means
+fie) TG. X TX, > TX,
+maps TG, x {0} surjectively into TX,. From the fact that f defines a group action,
+it is clear that this implies that
+dfig.x: TG, x TX, > TX,
+(where, as usual, we write gx for f(g,x)) maps TG, x {0} surjectively onto TX,,.
+Consider the submanifold, graph f < G x X x X, consisting of all points of the
+form (g, x, f(g, x)). We define the diagonal map, A:G x X >G x X x X by the formula
+AG, x) = (9, x; x)
+and observe that the transitivity implies that A is transversal to graph f. Thus A~!
+(graph f) is a submanifold, W, of G x X which we shall call the isotropy bundle. As a set
+W={(g,x)|g-x =x}.
+The tangent space to W at (g,x)eW consists of those (y, €) such that dfi.(m, &) = é.
+The transitivity implies that for any € we can find an y such that df(,,.y =¢. Thus
+fiw: WX is a submersion.
+The map f*: C%(X) > C%(G x X) has a kernel, x, which is a 6 section of 1X along
+graph f. We can form
+Atk
+which is a 6 section of 1X along W. We can then form
+L7G Atk figlg,x)= 9"! (G.13)
+which is a well defined generalized function on G. We want to think of x as the
+character of the action of G on C%(X), and we now examine in what sense this
+interpretation is valid. Suppose, for the moment, that « was a smooth kernel,
+k(g, x, y)dy. (Of course this could never be the case for a kernel arising form f* unless
+X was discrete.) Then the right-hand side of (G.8) would be the function y(g) =
+Jxk(g7',x,x)dx =trK,, where K, is the operator whose kernel is k,(x, y)dy=
+k(g~', x, y)dy. So in a very formal sense, (G.8) gives the trace of the action of g on
+C*(X). Of course such a trace will not exist in the ordinary sense, since C*(X) is
+not finite dimensional (unless X is discrete) and g will not be of trace class (since, for
+example, e acts as the identity). On the other hand, let p be a smooth density of
+compact support on G, and let us evaluate ¢ y, p>. Let us write (to conform to standard
+usage) p = udg, where u is a C® function on G of compact support and dg is Haar

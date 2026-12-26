@@ -1,0 +1,44 @@
+3.10 Parity 157
+(iv) Gravitational forces. These are long range but only 107 >5 times as strong as the
+electromagnetic interactions. Due to the cancellation of positive and negative charges,
+and the absence of such cancellation in gravity, it is the cumulative effect of gravity that
+we experience in everyday life. But, on the scale of elementary particles, it can be ignored.
+Not all particles participate in all forces. Particles which participate in the strong
+interactions are called hadrons. Those hadrons which have half integral spin, s = 4, 3,...
+are called baryons. Those with integer spin s = 0, 1,2,... are called mesons. Thus the
+nucleons p and n are baryons while the pions x*, x°, x~ are mesons. The hadrons also
+engage in the electromagnetic and weak interactions. Particles of spin 4 which have
+weak but not strong interactions are called leptons. Examples are the electron and the
+neutrino. The photon is a mass 0, s= +1 particle.
+Let us now return to the discussion of some of the issues involved in considering the
+discrete symmetry groups of space time. Wigner’s theorem, as we explained in
+Section 3.6, asserts that every symmetry of a quantum system can be realized by a
+unitary or an anti-unitary operator, and that this operator is determined only up to
+multiplication by a scalar phase factor. The product of two anti-unitaries is a unitary.
+So as long as we considered connected groups, where every element is the square of
+some other, no anti-unitaries can arise. In fact, Wigner chose to represent the time
+reversal symmetry by an anti-unitary transformation, and this choice has been
+accepted in the physics literature for the past 60 years. The mathematical reasons
+for this choice are quite persuasive: Z carries the forward mass shell’, the orbit
+m? > 0, po > 0, onto the ‘backward mass shell’ m? > 0, po < 0, and vice versa. Hence,
+if Z were represented by a unitary operator, we would have to include representations
+corresponding to both mass shells if we want to get an irreducible representation
+of the enlarged group. Although this is not an insuperable difficulty, it can be avoided
+if we represent 7 by an anti-unitary transformation. This is because the representation
+of spin s corresponding to the backward mass shell is anti-unitarily equivalent to
+the forward one.
+A second problem relates to the issue of ordinary versus projective transformations.
+Even if we only had to deal with unitary transformations, Wigner’s theorem only
+guarantees that we have a projective representation of the group. That is, we can
+assign to each group element a an operator p(a) which is only determined up to
+phase, and
+p(ab) = c(a, b)p(a)p(b).
+The function c is called a multiplier of the representation. It depends, to some extent,
+on how we choose p. If we replace p(a) by f(a)p(a), where f is some complex-valued
+function on the group with | f|=1, then clearly c will be replaced by d, where
+(a, b) = c(a, b) f(a) f(b)/ f (ab).
+Now it is a theorem that for the group Si(2,C)@ R'? we can choose the operators
+in any projective representation so that the c is identically one, i.e. every projective
+representation is given by an ordinary representation. Hence our classification of the
+ordinary irreducible unitary representations of SI(2,C)@® R'is, in fact, a classification
+of its projective irreducible representations as well. In fact, in Wigner’s paper on the

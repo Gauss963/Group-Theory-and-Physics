@@ -1,0 +1,27 @@
+3.8 Semidirect products and their representations 139
+Table 21.
+e R, Ry Rs
+to 1 1 1 1
+um il i -1 -i
+wm 1 -1 1-1
+~B 1 -i -1l i
+Hence I'(E);, = {0} and hence T(E); =0 for all yeN} so T(E)" =0. Thus T(E) is
+irreducible.
+Example The irreducible representation of D,
+Step 1. D,=H@N, where H = {e,a,} and N = {e,R,,R2,R3}.
+Step 2 Form N*, the set of characters of N (= C,) (see Table 21).
+Step 3 Let H act on N* by hyn) = y{h7 ‘nh) (see Table 22). The action breaks up N*
+into three orbits as in Fig. 3.12.
+Step 4 Pick an orbit and a point in the orbit. Find L;, the isotropy subgroup, which
+fixed the point. For the single-element orbits L;= H. For the double-element orbit
+L,= {e}.
+Step 5 Consider the two-element orbit and choose x, to be identified with the coset N.
+Then x; is identified with the coset «,N. Construct a vector bundle over the two points
+by taking as basis elements e, = [(e, v9)] and e, =[(a, vo) ].
+Step 6 Calculate representation matrices by letting G = D, act on basis elements. Use
+the rule [(b, v)] ~[(b, o()vo)], where o(l) = x,(n)p(h) and 1=hn. Since H = {e},
+p(h) = 1. So
+RAL(e, 0) ] = [(Ri.%0)] = [(eR1, ¥0)] = Le, (Riv)
+= [0 x1(R1)e0)] = [(@ ivo)] = iL, v0) ] = ie
+Oo © ©»
+Fig, 3.12

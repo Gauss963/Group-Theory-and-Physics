@@ -1,0 +1,40 @@
+216 Compact groups and Lie groups
+while
+3
+Ww)
+13,3) = 63/3 (0) = ee
+Since |3,3) = p@z*, it follows that
+(A)|3,3 = Lo4(4)p] ® [oy(A)n*].
+Now recall that p,(A)e"(z) =e"(A~*z), where 2=( e 2)(2) All we have
+- z.
+to do is to multiply out both sides and equate the coefficients of a°, ab, ab? and b, thus
+identifying |3,3), 13,4), 3, —4) and |3, —3) as linear combinations of tensor products
+such as p@72°,n@z*, etc. Then choose |4,4) to be a linear combination of p@x°
+and n@zx* which is orthogonal to |3,4}, choosing the phase by making the
+coefficient of p@z° as real and positive. Finally, transform |3,5> to determine
+13, -4>.
+We first carrry out the expansion of p;(A)|},3>. Since |},3 = €3/3(w) = w3/6*, we
+have
+3
+3352 e32( ait bw.) _ (ams + bwa)”
+pA)lz3> =e (gti @
+aw} b3w3
+=6 ++ (3)ta?bwiw, + (3)8ab?wyw3 + Ta
+Recalling that ¢3/3(w) = (w{w,)/24, we see that
+P1312) $> = 153) + 3407/34 > + 34 ab?|3 — 3) + B15 — 3).
+On the other hand,
+az, + bz.
+Pca)(A)p = cial : 2 )- az, + bz,
+—bz,+4z,
+while
+ay, + by, (ay, + by2) apt 292
+‘A te + 2taby,y2 +b
+pi(A)n* =e ( nth F 3 Vida bese
+Expressing these results in terms of p=z,,n =z), 2* = y3/2!,n° =yyy2,m> = y3/24,
+we have
+[p(A)p] ® [p,(A)n*] = (ap + bn) @ (a?x* + 24abn° + b?x-)
+=ap@x* +a7b(2*p@x°+n@x*)+ab*(p@x +2'n@n°)+b*n@n.
+Equating coefficients of the various monomials in a and b, we find
+33> =p@x*
+1
+134) =372*P@x° +n@x*)

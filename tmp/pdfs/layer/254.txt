@@ -1,0 +1,40 @@
+240 Compact groups and Lie groups
+the group S/(2, R) is not compact and its representation theory is considerably more
+complicated. For instance, none of its non-trivial finite-dimensional representations
+is unitary, and it has a continuous family of infinite-dimensional irreducible unitary
+representations.
+The key use of the bracket relations (11.2) is via the following simple observation.
+Let r be a representation of si(2,C) on some vector space, V.
+Let v,€V be an eigenvector of r(H) with eigenvalue 2. Then r(E,)v,is (11.3)
+an eigenvector of r(H) with eigenvalue 4+ 1 and r(E_)v, is an
+eigenvector of r(H) with eigenvalue A — 1.
+Proof By (11.2) we know that r(H)r(E,)=r(E,)r(H) + r(LH, E4]) =r(E,)r(H) +
+7(E,). Applying this to the vector v, shows that r(E,)v, is an eigenvector of r(H) with
+eigenvalue 4 + 1, and a similar argument works for r(E_)v.
+Let V be a finite-dimensional complex vector space on which we are given a
+representation of the Lie algebra su(2). Then H has at least one eigenvalue. Let v,,
+be an eigenvector corresponding to the maximum eigenvalue, m. Then we must have
+HE ,)Up = 0. Let us set 0p, — 1 =7(E—Um Um—2 =ME—m—1, ete. So that vp, = (E_)*d_,.
+By the finite dimensionality of V, there will be some value of k such that r(E_)*v,, #0
+but r(E_)**!v,,=0. The set of vectors U_, Um—15+++,Um—x iS Clearly stable under H
+and E_. Also r(E4)Um—i-1 ="(Es)(E~)0_—; = (E_)r(E 4)Um—; + 2H0_—-j, which
+proves, by induction, that r(E,)v,,-;—, is a multiple of v,,_;. In particular, the space
+spanned by the p,, _ ; is an invariant subspace for su(2). If we assume that V is irreducible,
+this must be all of V.
+Relative to this basis we know that
+HE -)oq=i=Ymaint O<7<K (E_)q-4=0
+1(H)q =: = (tm — Pq
+HEL) m i= Oy Dm ivr OK<E<K r(E4)>_ = 0. (11.4)
+We must determine the possible values of m and k and of the a,,_;, and this will fix
+the possible representations. For this purpose, it is convenient to introduce the ‘Casimir
+operator’
+A=4(E_E, +E,E_)+H?.
+When we write such an expression involving products of elements of a Lie algebra,
+the rules for commuting a product are given by the bracket relations; for example,
+E_E, =E,E_—([E,,E-_] and so on. In any representation, r, of the algebra, the
+expression r(A) is obtained by forming the corresponding product and sum of the
+r(x) occurring on the right, so that, for example,
+r(A)=3(r(E- (Ex) + (Ex )(E_)) + (H)?.
+The general theory of such expressions is treated in texts on Lie algebras. They are
+elements of the ‘universal enveloping algebra’ of a Lie algebra. For the present, it is
+clear enough how to compute with the specific operator, A:

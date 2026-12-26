@@ -1,0 +1,40 @@
+5.9 Strangeness 281
+and
+CK° = expiK®
+where exp id is some phase factor. The convention in the choice of this phase factor
+is 1 so that
+CPK® = K®
+and
+CPK° =K°.
+Thus K° and K® are not eigenstates of CP but
+1 —
+sy (K° + K®)
+23
+and
+1 =.
+—(K°—K°
+Pa ( )
+are, with eigenvalues + 1 and — 1, respectively.
+For the pions, let us assume that Cxn° = 2° and Cn* =2~, Cn” = x*. Thus (with
+all the pions eigenvectors of P with eigenvalue — 1) we have
+CP(n°@2°)=2°@r°
+and
+CP(xn* @n- +27 @n*)=n* @n +n @n*
+while
+CP(n° @x° @ n°) = — 1° @r° @x®
+and
+CP(x* @n” @x° +27 @* @n°)
+=—(n*@n @r°+n @n* On).
+Thus we can assume that
+1 =.
+K,=—(K°+K®
+ai )
+and
+K, = (kK)
+23
+Then, assuming CP is conserved in weak interaction, K$ can decay into two pions but
+not into three, while K? can decompose into three pions, but not into two. The two
+seemingly different particles K, and K, are just (quantum mechanical) superpositions
+of the K° and K®. As far as the strong interaction is concerned, where S is a conserved
+quantum number, the K® and K° arise differently. As far as the weak decay is
+concerned, it is the operator CP which controls. This was strikingly confirmed by the

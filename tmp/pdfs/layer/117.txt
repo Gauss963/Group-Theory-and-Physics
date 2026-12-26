@@ -1,0 +1,30 @@
+3.2 Molecular displacements and vector bundles 103
+times each irreducible representation occurs in the decomposition of the representation
+of T(E).
+(Xe X41) = (1/24)(1-15 + 0 + 3(— 1) + 6(— 1) + 63) =1
+(es X2) = (1/24)(2:15 + 0+ 3:2(— 1) +04+0)=1
+(Xe Xs) = (1/24)(15 — 3 + 6 — 18) =0
+(Xe Za) = (1/24)(45 + 3 —6 — 18) =1
+(Xe Xs) = (1/24)(45 + 3 +6 + 18) =3
+so that
+ke=tit kot tat 34s,
+which can be checked by adding up the columns with the appropriate multiplicity.
+It is informative to visualize the subspaces corresponding to this decomposition as
+actual subspaces of the space of displacements of the molecule. Since x,, 7, and x4 each
+occur with multiplicity one, each corresponds to a unique subspace. For x5, there is no
+unique way to pick out any three-dimensional subspace with character 75, although, as
+we know, the nine-dimensional space consisting of the direct sum of any three
+independent 7,-type three-dimensional subspaces is invariantly defined. The repres-
+entation with character x, is the trivial representation. If we do not move the carbon
+atom at all, and move the chlorine atoms out along the axes joining them to the carbon
+atom, moving each chlorine atom the same amount, we get a configuration that is
+clearly invariant under T,, and there is a one-dimensional space of such possible
+motions, cf. Fig. 3.7.
+The space of displacements in which the carbon atom is fixed and the chlorine atoms
+move along the axes is an invariant four-dimensional space which contains the above
+space as a one-dimensional invariant subspace. It therefore contains as an invariant
+complement, a three-dimensional subspace.
+The space of displacements in which the carbon atom is fixed and the chlorine atoms
+are displaced perpendicularly to the axes forms an eight-dimensional invariant
+subspace, which must therefore split into a two, a three and a three. One of these three-
+Fig. 3.7

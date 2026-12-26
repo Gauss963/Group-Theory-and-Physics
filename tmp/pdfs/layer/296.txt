@@ -1,0 +1,24 @@
+282 The irreducible representations of SU(n)
+|
+beam —————*+
+----—-
+es
+——n
+————
+-- }- — —-} ~~
+Target —-Regenerated K? beam
+Fig. 59
+following type of experiment. Consider a beam of K° particles produced by the reaction
+p+n>p+7°+K°
+Half the beam decays quickly as K$ into two pions. The other half travels further to
+decay into three pions as shown in Fig. 5.8. However, if we place a target in the
+remaining K? beam (Fig. 5.9), the K° and K° components will interact differently
+because of the conservation of S in strong interactions. As a result, when the beam
+emerges from the target the relative amplitudes of the K° and K° components will have
+changed. The emerging beam will no longer be pure K?. Some K@ particles will
+reappear and two pion decays will have been ‘regenerated’.
+The mesons known in 1957 are given in Table 45. The K* and K° have been
+grouped into a single J =4 representation of the isospin SU(3), while K° and K~,
+their anti-particles, form another SU(2) representation with 1 =4. The anti-particle
+of the x* is the 2~ and 7° is its own anti-particle. The three pions group together
+to form an I = 1 representation of SU(2). There are several important lessons to be

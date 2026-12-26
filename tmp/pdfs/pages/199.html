@@ -1,0 +1,69 @@
+<div data-bbox="25 7 67 26" data-label="Page-Header">4.4</div>
+<div data-bbox="245 7 744 27" data-label="Page-Header">The irreducible representations of <math>SO(3)</math></div>
+<div data-bbox="915 7 964 25" data-label="Page-Header">185</div>
+<div data-bbox="29 43 964 66" data-label="Section-Header">
+<h2>4.4 The irreducible representations of <math>SO(3)</math> and spherical harmonics</h2>
+</div>
+<div data-bbox="29 87 968 147" data-label="Text">
+<p>We can now also determine all the irreducible representations of <math>SO(3)</math>. Recall from Chapter 1 that we have a surjective homomorphism of <math>SU(2)</math> onto <math>SO(3)</math> that we will now denote by <math>\tau</math>:</p>
+</div>
+<div data-bbox="413 151 577 173" data-label="Equation-Block">
+<math display="block">SU(2) \xrightarrow{\tau} SO(3),</math>
+</div>
+<div data-bbox="295 185 694 204" data-label="Equation-Block">
+<math display="block">\tau(A) = \tau(B) \quad \text{if and only if } A = \pm B.</math>
+</div>
+<div data-bbox="27 216 968 317" data-label="Text">
+<p>If <math>(\sigma, W)</math> is a representation of <math>SO(3)</math>, then <math>\sigma \circ \tau</math> sending <math>A</math> into <math>\sigma(\tau(A))</math> is a representation of <math>SU(2)</math> on <math>W</math>. If <math>\sigma</math> is irreducible, then so is <math>\sigma \circ \tau</math>. Thus, if <math>\sigma</math> is an irreducible representation of <math>SO(3)</math>, then <math>\sigma \circ \tau</math> must be (equivalent to) one of the <math>\rho_s</math>. So our question becomes: which of the <math>\rho_s</math> give rise to representations of <math>SO(3)</math>. Clearly, a necessary condition is that</p>
+</div>
+<div data-bbox="428 326 563 345" data-label="Equation-Block">
+<math display="block">\rho_s(-I) = \text{id}.</math>
+</div>
+<div data-bbox="29 357 587 376" data-label="Text">
+<p>But this is also sufficient since we can then define</p>
+</div>
+<div data-bbox="410 389 583 408" data-label="Equation-Block">
+<math display="block">\sigma_s(\tau(A)) = \rho_s(A)</math>
+</div>
+<div data-bbox="29 419 751 439" data-label="Text">
+<p>without ambiguity, to get an irreducible representation of <math>SO(3)</math>.</p>
+</div>
+<div data-bbox="55 441 114 458" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="322 469 673 491" data-label="Equation-Block">
+<math display="block">\rho_s(-I)z_1^{2s-k}z_2^k = (-1)^{2s}z_1^{2s-k}z_2^k</math>
+</div>
+<div data-bbox="27 506 57 521" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="260 533 730 553" data-label="Equation-Block">
+<math display="block">\rho_s(-I) = \text{id} \quad \text{if and only if } s \text{ is an integer.}</math>
+</div>
+<div data-bbox="27 565 594 585" data-label="Text">
+<p>Thus the representations <math>\sigma_s, s = 0, 1, 2, \dots</math>, given by</p>
+</div>
+<div data-bbox="395 596 596 615" data-label="Equation-Block">
+<math display="block">\sigma_s(R) = \rho_s(\tau^{-1}(R))</math>
+</div>
+<div data-bbox="27 627 560 646" data-label="Text">
+<p>give all the irreducible representations of <math>SO(3)</math></p>
+</div>
+<div data-bbox="27 646 964 688" data-label="Text">
+<p>For historical reasons to be explained in Appendix F the various low values of <math>s</math> are given letter names according to</p>
+</div>
+<div data-bbox="371 699 625 737" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccccc} 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 \\ S &amp; P &amp; D &amp; F &amp; G &amp; H \end{array}</math>
+</div>
+<div data-bbox="27 751 967 832" data-label="Text">
+<p>We would like to have a more direct description of these representations in terms of ordinary three-dimensional Euclidean space. For this purpose, we give a method of identifying the representation <math>(\rho_s, V_s)</math> – a method for which we will have further use later on.</p>
+</div>
+<div data-bbox="25 866 158 884" data-label="Section-Header">
+<h3>Lemma 4.1</h3>
+</div>
+<div data-bbox="25 886 804 906" data-label="Text">
+<p>Let <math>(\rho, V)</math> be any finite-dimensional representation of <math>SU(2)</math> such that</p>
+</div>
+<div data-bbox="410 917 577 935" data-label="Equation-Block">
+<math display="block">\dim V = 2s + 1</math>
+</div>

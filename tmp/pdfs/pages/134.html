@@ -1,0 +1,74 @@
+<div data-bbox="28 12 78 31" data-label="Page-Header">120</div>
+<div data-bbox="256 13 743 32" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="30 49 586 68" data-label="Text">
+<p>formations which satisfy the differential equation</p>
+</div>
+<div data-bbox="412 80 586 99" data-label="Equation-Block">
+<math display="block">i\hbar V'(t) = HV(t).</math>
+</div>
+<div data-bbox="30 111 972 150" data-label="Text">
+<p>Let us proceed formally to try to solve this equation by the method of variation of constants. That is, we set</p>
+</div>
+<div data-bbox="415 161 580 180" data-label="Equation-Block">
+<math display="block">V(t) = U(t)B(t)</math>
+</div>
+<div data-bbox="26 183 110 199" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="368 202 670 221" data-label="Equation-Block">
+<math display="block">V'(t) = U'(t)B(t) + U(t)B'(t)</math>
+</div>
+<div data-bbox="28 223 147 240" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="340 243 675 262" data-label="Equation-Block">
+<math display="block">i\hbar V'(t) = H_0V(t) + i\hbar U(t)B'(t).</math>
+</div>
+<div data-bbox="28 274 530 293" data-label="Text">
+<p>Thus <math>B</math> must satisfy the differential equation</p>
+</div>
+<div data-bbox="361 305 631 324" data-label="Equation-Block">
+<math display="block">i\hbar B'(t) = (U^{-1}H_1U)B(t).</math>
+</div>
+<div data-bbox="26 336 947 357" data-label="Text">
+<p>Suppose that <math>H_0</math> has a complete set of eigenstates <math>\phi_n</math> with eigenvalues <math>E_n</math>, so that</p>
+</div>
+<div data-bbox="474 368 623 387" data-label="Equation-Block">
+<math display="block">H_0\phi_n = E_n\phi_n</math>
+</div>
+<div data-bbox="26 389 182 406" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="456 409 744 429" data-label="Equation-Block">
+<math display="block">U(t)\phi_n = \exp(-itE_n/\hbar)\phi_n.</math>
+</div>
+<div data-bbox="26 439 966 478" data-label="Text">
+<p>For any <math>\xi \in \mathcal{H}</math>, we can write <math>B(t)\xi = \sum_n c_n(t)\phi_n</math> and the above differential equation becomes</p>
+</div>
+<div data-bbox="297 485 693 507" data-label="Equation-Block">
+<math display="block">i\hbar \sum_n c'_n(t)\phi_n = (U^{-1}H_1U)(\sum_n c_n(t)\phi_n).</math>
+</div>
+<div data-bbox="24 517 965 599" data-label="Text">
+<p>Take the scalar product of both sides with <math>\phi_m</math>. On the left we get <math>i\hbar c'_m(t)</math>, when the <math>\phi_n</math> are chosen to the orthonormal. On the right we get <math>\sum_n \langle U^{-1}H_1U\phi_n, \phi_m \rangle = \sum_n \langle H_1U(t)\phi_n, U(t)\phi_m \rangle = \sum \exp[i(E_m - E_n)t/\hbar] \langle H_1\phi_n, \phi_m \rangle</math>. So we obtain the differential equations</p>
+</div>
+<div data-bbox="232 603 963 626" data-label="Equation-Block">
+<math display="block">i\hbar c'_m(t) = \sum \exp[i(E_m - E_n)t/\hbar] \langle H_1\phi_n, \phi_m \rangle c_n(t). \quad (6.2)</math>
+</div>
+<div data-bbox="22 636 963 740" data-label="Text">
+<p>Let us assume that we start with the state <math>\phi_k</math> at time 0, so that we have the initial conditions <math>c_k(0) = 1</math>, <math>c_j(0) = 0</math> for <math>j \neq k</math>. We are assuming that <math>H_1</math> is 'small' so that a first approximation to the solution can be obtained by regarding the <math>c</math>'s on the right as taking on their constant initial values. We write <math>c_m(t) = \delta_{km} + c_m^{(1)}(t) + \dots</math>, where the approximation <math>c_m^{(1)}(t)</math> is given by</p>
+</div>
+<div data-bbox="243 750 963 794" data-label="Equation-Block">
+<math display="block">i\hbar c_m^{(1)}(t) = \int_0^t \exp[i(E_m - E_k)t/\hbar] \langle H_1\phi_m, \phi_k \rangle. \quad (6.3)</math>
+</div>
+<div data-bbox="22 805 963 865" data-label="Text">
+<p>There are now several types of <math>H_1(t)</math>'s that arise in applications of (6.3). In the case of radiation, for example, it is reasonable to assume that <math>H_1</math> is a periodic function of the time as a sum or integral of operators of the form:</p>
+</div>
+<div data-bbox="311 877 683 897" data-label="Equation-Block">
+<math display="block">H_1(t) = Ae^{-i\omega t} + Be^{i\omega t}, \quad \omega = 2\pi v.</math>
+</div>
+<div data-bbox="26 909 743 929" data-label="Text">
+<p>The fact that <math>H_1</math> is to be Hermitian requires <math>B = A^*</math>. Let us set</p>
+</div>
+<div data-bbox="395 941 599 960" data-label="Equation-Block">
+<math display="block">\omega_{mk} = (E_m - E_k)/\hbar.</math>
+</div>

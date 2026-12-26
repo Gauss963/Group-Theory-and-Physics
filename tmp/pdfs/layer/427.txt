@@ -1,0 +1,43 @@
+Characters and fixed point formulas for Lie groups 413
+of ways, the most general being a characterization of f*w in terms of a limit process.
+We shall confine attention to 6 functions associated to submanifolds, and in this
+case we can give an explicit definition of f*w which does not depend on the local
+representation. Indeed, let w be a 6 function associated to the submanifold W = g~ 1(0),
+where g: Y > R' is a submersion. Let f: X > Y be a smooth map. Then the composite
+map, g° f will have 0 as a regular value (i.e. be a submersion on some neighborhood
+of f~1W) if and only if for each xe f~1W, the image of df,:TX,— TY px) projects
+surjectively onto NWy..) = TY s(.)/T Wy). Under these circumstances we say that the
+map f is transversal to the submanifold W, and it is clear that f ~+W is a submanifold
+of codimension | in X, and that we have an isomorphism, given by df,, of N(f~!W),
+with N(W),,.. In particular, we get an isomorphism of ]N(f~'W), with OW,,.).
+If w is a section of IJNW over W, then this isomorphism allows us to define the
+section f*w of L)N(f~') by setting (f*w)(x) = w(f(x)), where we have identified
+ON(f~‘W), with ONW,,. via the above isomorphism. If y,,..., y, are local, normal
+coordinates to W, and if s,,...,8,,X1,--.,X;, are local coordinates on X with the xs
+normal coordinates on f~'w, then we can write w locally as w=a@dy~? in which
+case the local expression for f*w is clearly
+S*w=y(s,0)|" *a( f(s, 0))5(x)@ dx? (G7)
+where, as usual, y’ denotes the Jacobian determinant of the y’s with respect to the
+x’s. Notice that our definition of f*w is consistent with the previous definition of
+{*6. Notice also the definition makes sense for a 6 function associated to any properly
+immersed submanifold. Finally, observe that if f:X + Y and g:Y—Z are smooth
+maps, and if v is any 6 function associated to a submanifold, S, of Z, and if g is
+transversal to S and f transversal to g~1(S), then the map ge/f is transversal to S
+and the formula
+(go ftv = f*g*o
+holds.
+Let us now examine the push forward of a 6 function. Of course, we push forward
+generalized densities and not generalized functions, so we must define the notion
+of a 6 density. Let w be a 6 function associated with the submanifold, W, of X, and
+let p be a smooth density on X. Then wp defines a generalized density on X by the
+formula
+<wp, uy = Cup, >
+for any uéC*(X). Such a wo is called a 5 density associated with W. Notice that at
+each point, x, of W, the density p defines an element of OTX,= OTW,®@ONW,,
+while w defines an element of 1.7 !NW,. Their product defines an element of J7W,,
+and thus wp defines a smooth density on W which we shall denote by o,,,. Let 1: W— X
+denote the immersion of W into X, so that r*u denotes the restriction of u to W, if u
+is any smooth function on X. Then it is clear from the above definition of the 6
+density, wp, that
+C wp, Uy = (Oyp, lu) = [ (HU)O ps
+w

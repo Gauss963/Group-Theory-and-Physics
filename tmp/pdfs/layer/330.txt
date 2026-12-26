@@ -1,0 +1,29 @@
+316 Appendix A
+Ce Ap
+(a) Monoclinic (P) (b) Monoclinic (C)
+Fig. A.2
+(a) Tetragonal (P) (b) Tetragonal (/)
+Fig. A.3
+In either case, the group of the lattice clearly contains rotations about the x and y axes,
+ie. the group contains D, (so that C,, cannot arise as the group of all automorphisms of
+a lattice). If w has a different length from u and », then these, together with powers of r4,
+are clearly the only rotations and the group of automorphisms is D4, The two cases
+above give rise to two Bravais lattices, the primitive tetragonal lattice (P) and the body
+centered tetragonal lattice (I) (Fig. A.3).
+(4) Suppose that F contains D,. We can apply the above analysis to one of the non-
+trivial rotations, with the additional conclusion that the plane lattice, POL is
+invariant under reflection about some line in the plane. We need a lemma about plane
+lattices.
+Lemma
+If the plane lattice PL is invariant under reflection through a line, then the lattice is
+either rectangular or diamond shaped, i.e. we can choose basis vectors so that the
+fundamental cell is either a rectangle or a rhombus.
+Proof Wemay assume that the x axis is the axis of the reflection, s. If u” is any lattice
+vector, then u” + su" lies on the x axis and u” —su” lies on the y axis. By linear
+independence we conclude that there exist non-zero lattice vectors on both the x and y
+axes. Let u’ be a shortest lattice vector on the x axis and v’ be a shortest lattice vector on
+the y axis. Then for any le PL we have / + sl = mu’ and | — sl = nv’, where mand nare
+integers; thus 2/ = mu’ + nv’, i.e. every / can be written as a half integral combination of
+u’ and v’. There are now two possibilities: u’ and v’ form a basis, i.e. all the m’s and n’s are
+even. In this case the lattice is rectangular. If not, an element of the form 4u’ + (n/2)v' is
+in the lattice (or (m/2)u’ +40’, interchanging w’ and v’ reduces one case to the other).

@@ -1,0 +1,35 @@
+3.8 Semidirect products and their representations 137
+Let us return to the finite case. Since N is Abelian, all of its irreducible representations
+are one dimensional. Let N* denote the space of all one-dimensional characters on N.
+Now N* is a set of functions on N. Since H acts on N, it also acts on the space of all
+functions, F(N) by the rule
+where n’ is the image of n under h7',
+ie.
+hf (n) =f (h7 ‘nh).
+In particular, if ye¢N* is a character, so is hy, where
+hy{n) = y(h- *nh). (8.4)
+We will now show how to find all the irreducible representations of a semidirect
+product.
+Suppose that G is the semidirect product of H and N. Let (p, V) be an irreducible
+representation of G. Decompose V under N:
+V=V,, +--+ Vy,
+where
+V,,= mW;
+and (0, W)) is the irreducible (one-dimensional) representation of N with character y;.
+Thus V,, consists of those vectors veV which satisfy
+Ano = zn)».
+For any aeG and veV,,
+(a)p(a)~ *p(n)p(ayv
+(
+p(a)p(a~ *na)v
+p(a)xa~ ‘na)v
+p(n)pla)v
+(ax;)(n)p(ajv
+so
+PIV, , = Vazs-
+Thus, if V,, # {0} and if N¥ denotes the orbit of G acting on N* containing y, then the
+subspace
+Vato t Vy, u,€NF
+is an invariant subspace of V. Since V is irreducible, we conclude that
+VaVyt+Vy, — aueNF-
+In other words m; = 0 unless y;¢N}. If we think of V,, as a vector space situated over

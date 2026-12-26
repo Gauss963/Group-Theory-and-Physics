@@ -1,0 +1,36 @@
+43 The irreducible representations of SU(2) 181
+equal 1 only ifa = 0 and b =n — 1. The fact that the c;s are symmetric about the origin
+implies that the c; are given as
+{-n+1,—n+3,...,.n—3,n—1}. (2.4)
+It is conventional to label these characters (and the representations which we shall see
+exist) by s =(n — 1)/2,
+x(8) = 1
+x(0) = exp — i + expid
+4(0) = exp — 210 + 1 + exp 2i0
+x(9) = exp — 3i0 + exp — i + expid + exp 310
+anne
+oad
+i
+Ne Re Oo
+etc.
+4.3. The irreducible representations of SU(2)
+We still must show that each of the functions
+xo=l
+Xaja = exp — 18 + expid
+Ya = exp — 210 + 1 + exp 2i0
+Us = exp — 2si0 + exp(— 2s + 2)i0 + --- + exp 2si0 (3.1)
+are indeed characters of (irreducible) representations of SU(2). We do so by explicitly
+exhibiting the representation. The group SU(2) acts on C?. Hence, it has a
+representation on the space of all functions on C?. Let V, denote the space of
+homogeneous polynomials of degree s. Thus, a basis for the space V, are the monomial
+functions
+2s ,2s-1 2s-2,2 2s
+ZZ Zay ZA OG eee 29h (3.2)
+If A is any invertible 2 x 2 matrix and if f eV,, then clearly p(A)f = f(A™ ':) is again a
+homogeneous polynomial of degree s. We thus get a representation of SU(2) on V,. The
+diagonal matrix
+ee” 0
+U_y= (5 )
+clearly has each monomial as eigenvector:
+p(U _9)z35~*zk = [exp i(2s — 2k)O]z78~*2,
+and hence has trace 7,(0). Since (7,, 7.) = 1, we conclude that the restriction of p to V, is

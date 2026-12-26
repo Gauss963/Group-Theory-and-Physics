@@ -1,0 +1,30 @@
+98 Molecular vibrations and vector bundles
+Fig. 3.3
+Ec, E,,E3,E3 and E4. A displacement of the molecule as a whole moves each of the
+atoms, and so is a function f such that
+f(QjeEc and feE,, i=1,2,3,4,
+which tells how each atom has been displaced from its equilibrium.
+Now we study how the group S, acts on the set of displacements. Consider, for
+example, the action of the element (1, 2,3)eS,. On the molecule itself, at equilibrium,
+(1, 2, 3) leaves C fixed, rotates the chlorine atoms 1,2 and 3 and leaves 4 fixed (Fig. 3.3).
+It carries a small displacement of 1 (a vector in E,) into a rotated displacement of 2 (a
+vector in E,). Thus
+E,>E,
+E,>E,;
+(1,2, 3): E,>E,
+E,>E,
+Ec Ec.
+Although the carbon atom is carried into itself, the transformation determined by
+(1, 2, 3) on Ec is not the identity transformation, but a rotation. We can now begin to see
+how the group S,, or the particular element (1,2,3), acts on displacements of the
+molecule as a whole: the new, rotated, displacement at atom 2 depends on the old,
+original, displacement at atom 1. There are two things happening: the atoms are
+interchanged and the displacements themselves are rotated. In order to describe what is
+going on, it is simpler to pass to a more abstract setting, the notion of a vector bundle
+over a finite set.
+Let M be a finite set. A vector bundle over M consists of a collection of vector spaces
+E,, one vector space for each point x of M. We let E = (),<rEx (union, not direct sum)
+and sometimes talk of E as being the vector bundle. E is not a vector space. We define
+the map m:E—M by setting 2(v) = x if veE,. That is, any veE belongs to one of the
+vector spaces E,, and we let z(v) be this particular x. The space E, =~ '(x) is
+sometimes called the fiber over x, Fig. 3.4(a).

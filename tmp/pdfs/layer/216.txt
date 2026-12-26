@@ -1,0 +1,38 @@
+202 Compact groups and Lie groups
+fOOoOOoOoOoOoo
+sePOOO
+sO aqmooon
+rO0maw
+a0 s370OOO0
+2
+a 70OO
+{ 30
+pOOO
+230
+ist
+Fig. 4.8
+product, y, A --- A w, is a eigenvector for the hamiltonian of the system of all electrons
+of the atom. The corresponding energy level is the sum of the levels of the y;. We can let a
+typical such element be given by putting f or | in the appropriate boxes. Thus, Fig. 4.8
+might be used to describe an electronic state of a three-electron atom (lithium). Its
+energy would be 2E(4p) + E(4d), where E(n,) denotes the energy of the orbitals (n, |).
+The Pauli exclusion principle says that each box can contain at most two arrows, one T
+and one |. Thus a lowest energy state, the ‘ground state’ for lithium would be obtained
+by putting two arrows in the 1s box and one in the 2s box. This would correspond to the
+totally anti-symmetric state w(1s,T) A (1, s, |) A (2,5, T). This state is labeled (15)?(2s)
+and can be indicated diagrammatically as in Fig. 4.9. The ground state energy is then
+(approximately) 2E(1s)+ E(2s), where E(n,l) is the energy of the orbital. In this
+approximation the states of nitrogen shown in Fig. 4.10 would have the same energy
+levels. That is, the operator Hy has a certain (20-fold) degeneracy. Explicitly, the space
+in question is
+N(Vo@ Vi) ® N°(Vo@Vs)@ (Vi @ V3).
+Here the V, is the spin space, the first Vo is the one-dimensional space of Is, the second
+Vo of 2s and the V, is the three-dimensional space of 2p states. Since A? of a two-
+dimensional space is one dimensional (and here with the trivial representation) all the
+multiplicity comes from A3(V, @ V,) which has dimension (6-5-4)/(1-2-3) = 20. (The
+reader can check that there are 20 ways of distributing three arrows among three boxes
+with the constraint that no two f or | lie in the same box.)
+We shall describe how this degeneracy is removed — by using a more exact
+Hamiltonian — at the end of this section. It turns out that the chemical properties of
+nitrogen are, in the main, determined by the eigenvectors in this 20-dimensional space
+under the more refined Hamiltonians.

@@ -1,0 +1,57 @@
+<div data-bbox="27 9 68 27" data-label="Page-Header">4.3</div>
+<div data-bbox="247 9 747 30" data-label="Page-Header">The irreducible representations of <math>SU(2)</math></div>
+<div data-bbox="920 9 970 28" data-label="Page-Header">183</div>
+<div data-bbox="54 46 360 64" data-label="Text">
+<p>To prove this, observe that</p>
+</div>
+<div data-bbox="191 75 774 173" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum_{m=-s}^s e^m(z) \overline{e^m(w)} &amp;= \sum \frac{z^{s+m} z_2^{s-m} \bar{w}_1^{s+m} \bar{w}_2^{s-m}}{(s+m)!(s-m)!} \\ &amp;= \frac{1}{(2s)!} (z_1 \bar{w}_1 + z_2 \bar{w}_2)^{2s} = \frac{1}{(2s)!} (z, w)^{2s} \end{aligned}</math>
+</div>
+<div data-bbox="27 184 967 224" data-label="Text">
+<p>where <math>(z, w)</math> denote the Hermitian scalar product in <math>\mathbb{C}^2</math>, <math>(z, w) = z_1 \bar{w}_1 + z_2 \bar{w}_2</math>. Now <math>A \in SU(2)</math> preserves <math>(\cdot, \cdot)</math> so</p>
+</div>
+<div data-bbox="209 236 777 311" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum [\rho_s(A) e^m](z) \overline{[\rho_s(A) e^m](w)} &amp;= \sum e^m(\bar{A}^{-1} z) \overline{e^m(\bar{A}^{-1} w)} \\ &amp;= \frac{1}{2s!} (\bar{A}^{-1} z, \bar{A}^{-1} w)^{2s} = \frac{1}{2s!} (z, w)^{2s} = \sum e^m(z) \overline{e^m(w)}. \end{aligned}</math>
+</div>
+<div data-bbox="22 323 630 343" data-label="Text">
+<p>If we work out the matrices <math>r(A)</math> relative to the <math>e^m</math>, i.e.</p>
+</div>
+<div data-bbox="381 354 600 376" data-label="Equation-Block">
+<math display="block">\rho_s(A) e^m = \sum r_j^m(A) e^j,</math>
+</div>
+<div data-bbox="22 387 337 406" data-label="Text">
+<p>the preceding equation says</p>
+</div>
+<div data-bbox="275 417 707 440" data-label="Equation-Block">
+<math display="block">\sum e^m(z) \overline{e^m(w)} = \sum r_j^m(A) e^j(z) \sum r_k^m(A) e^k(w)</math>
+</div>
+<div data-bbox="22 454 53 470" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="270 473 709 515" data-label="Equation-Block">
+<math display="block">\sum_{j,k} \left( \sum_{m=-s}^s r_j^m(A) \overline{r_k^m(A)} - \delta_{jk} \right) e^j(z) \overline{e^k(w)} = 0.</math>
+</div>
+<div data-bbox="22 527 965 569" data-label="Text">
+<p>Now the functions <math>e^j(z) \overline{e^k(w)}</math> are clearly linearly independent of one another for different values of <math>j</math> and <math>k</math>, when considered as functions on <math>\mathbb{C}^2 \times \mathbb{C}^2</math>. Thus</p>
+</div>
+<div data-bbox="383 583 600 606" data-label="Equation-Block">
+<math display="block">\sum r_j^m(A) \overline{r_k^m(A)} = \delta_{jk}.</math>
+</div>
+<div data-bbox="22 614 457 633" data-label="Text">
+<p>But this is precisely the condition that</p>
+</div>
+<div data-bbox="405 645 575 663" data-label="Equation-Block">
+<math display="block">r(A)(r(A))^* = I,</math>
+</div>
+<div data-bbox="22 676 964 715" data-label="Text">
+<p>i.e. the matrix of <math>\rho_s(A)</math> relative to the <math>e</math> basis is unitary. Thus we have an orthonormal basis.</p>
+</div>
+<div data-bbox="51 719 466 736" data-label="Text">
+<p>For the first few values of <math>s</math>, we have</p>
+</div>
+<div data-bbox="312 750 653 905" data-label="Equation-Block">
+<math display="block">\begin{aligned} s = 0 &amp; &amp; 1 \\ s = \frac{1}{2} &amp; &amp; z_1, \quad z_2 \\ s = 1 &amp; &amp; \frac{z_1^2}{2^{\frac{1}{2}}}, \quad z_1 z_2, \quad \frac{z_2^2}{2^{\frac{1}{2}}} \\ s = \frac{3}{2} &amp; &amp; \frac{z_1^3}{6^{\frac{1}{2}}}, \quad \frac{z_1^2 z_2}{2^{\frac{1}{2}}}, \quad \frac{z_1 z_2^2}{2^{\frac{1}{2}}}, \quad \frac{z_2^2}{6^{\frac{1}{2}}} \end{aligned}</math>
+</div>
+<div data-bbox="22 917 965 959" data-label="Text">
+<p>We can use our explicit formula for the characters <math>\chi_s</math> of the representations <math>(\rho_s, V_s)</math> to obtain the decomposition of <math>V_{s_1} \otimes V_{s_2}</math> into irreducibles, known as the Clebsch-</p>
+</div>

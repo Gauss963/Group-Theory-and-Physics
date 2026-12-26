@@ -1,0 +1,42 @@
+3.6 Representative operators and selection rules 127
+those conjugate to o”. Thus there are five conjugacy classes in all, and so five
+inequivalent irreducible representations.
+We now go back to Table 16 of Chapter 2 and see what happens when we restrict
+the irreducible representations of S; to As. Direct computation shows that the first
+three lines restrict to irreducibles of As. The fourth line, the six-dimensional
+representation of S;, does not remain irreducible; the character satisfies (y, 7) 4, = 2.
+So it splits into two irreducibles of dimensions, say, d, and d3. Since
+1+ 16+25+4d? +d} =60,
+we must have
+d, =d, =3.
+One of these three-dimensional representations we already know — the complexification
+of the representation identifying A, with J acting as rotational symmetries of the
+icosahedron. Since all elements are rotations, having trace 1 + 2cos 0, we see that,
+for this representation,
+xabc) = 0
+and
+y(ab)(cd))= — 1.
+If o corresponds to rotation through angle 27/5, then
+yo) =1+2c0s2n/5, x(o7)=1+2c084n/5.
+A direct check shows that this is an irreducible character, and interchanging the roles
+of o and o? in this last equation gives the character of the other three-dimensional
+representation, as can be checked by adding the two together to get the character
+of the reducible six-dimensional representation coming from S..
+We may label the irreducibles of J as 1, 4,5, 3, and 3’. Thus the regular representation
+of I decomposes into
+14+44+5+3+4+3=16
+irreducible representations.
+Let EB denote the vector bundle describing the displacements of the carbon
+atoms in the buckyball from their equilibrium positions. It is a homogeneous vector
+bundle with respect to the groups J and J,,. The group J has a trivial isotropy group
+at any point of B. Hence the space I'(E) transforms as the direct sum of three copies
+of the regular representation of J. It thus decomposes into 48 irreducibles. We remove
+two copies of 3 when we subtract off overall translations and overall rotations. Hence
+there are (at most) 46 distinct vibrational modes.
+Let X be a vertex of the buckyball and let H be the isotropy group of X in J. So
+H consists of two elements, the identity and the reflection, ry, in the plane passing
+through X and bisecting the buckyball. The representation of J, given by (the
+complexification of) its action on three-dimensional space is labeled as 3~, since the
+inversion operator (the generator of the Z, component) acts as — Jd. The vector
+bundle E is induced from the restriction of this representation to H. The group H
+has only two irreducible representations, both one-dimensional: the trivial

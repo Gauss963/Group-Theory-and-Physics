@@ -1,0 +1,40 @@
+378 Appendix E
+means that for any ¢ > 0 we can find a finite set, {a,,...,a,} of elements if G such that
+mind,(a,a;)<e aeG.
+i
+It follows that the same is true if we replace d, by dy, and thus the group G; is uniformly
+bounded. (We could, if we like, complete it relative to the metric dp and obtain a
+compact group, G,). We can now apply our theorem concerning the existence and
+uniqueness of Haar measure to conclude the following result due to von-Neumann.
+Proposition E.6
+Let A denote the space of almost periodic functions on the group G. There is a unique
+linear functional, 1, on A which satisfies
+w(1) = 1
+wf)>0 if f>0
+and
+Hf.) =u(f), where f,(a)=f(g~ *a).
+We can use the functional y to introduce a scalar product, (f;, f2) = Hf, fz) on the
+space of almost periodic functions, A, and complete it to get a Hilbert space, talk about
+almost periodic representative functions, apply the Peter-Weyl theorem and so on. We
+refer the reader to any standard modern text on almost periodic functions for the
+details. As an illustration of the scope of the results proved so far, we examine the
+classical case of almost periodic functions on the (commutative) group R. For any real
+number, 4, the exponential function x,(x)=expidx is clearly almost periodic, and
+satisfies
+(aly) = (exp — iy)xa
+Thus p(y,) = (exp idy)u(x,) and therefore
+0 ifA40
+Mad= 1 igaao
+Notice that this same set of equalities holds for
+T
+vo) = lim *f g(t) dt
+tooT Jo
+with d = y,.
+Now let f be any almost periodic function on R, and let F = { f}. It is then clear that
+the d,(a, b) = Oifand only if f, = f,, where f,(x) = f,(x) and so we can identify the group
+G, with the set of all f, and the map of RR, sends a into f,. The group R, is
+commutative, and each (uniformly) continuous character on R- induces a continuous
+character on R which must then be of the form x,. Now suppose that the function f, in
+addition to being almost periodic, is also continuous as a function on R. Then the
+function on R; sending f, into f,(0) = f(a) is a continuous function on R;. Hence, by
+Proposition E.4, we can find, for any ¢>0, characters y,,,...,%,, and constants

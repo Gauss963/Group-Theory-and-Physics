@@ -1,0 +1,35 @@
+46 The periodic table 205
+dimensional, A*(V,) = {0} so this space does not make its appearance. We must still
+look for a 16-dimensional complement to the four-dimensional subspace Vo @ Vs of
+AV, @ Vs). ;
+Let e and f be elements of V and let u and v be elements of W. Consider the element
+t=e@e@f@u@vO@u.
+Let us completely anti-symmetrize t — that is, construct the element
+A(t) =} ¥ (sgn z)(nt).
+neS3
+Explicitly,
+6A(t) =e@e@f@Qu@vOu+ f@e@e@u@u@v
++e@ f@e@v@u@u—eSe@f@v@u@u
+— f @e@eQu@v@u—e@f@eQu@u@v.
+Clearly A(t) is completely anti-symmetric. Suppose we take ¢ to be the eigenvector of
+i0 0
+with eigenvalue exp 2i9 — the ‘maximal eigenvalue’ in V, — and take f to be the
+eigenvector with eigenvalue 1. Similarly, take u = ¢ the ‘maximal eigenvector’ in V, and
+v= |, the minimal eigenvector. Then the element t — and hence also A(t) — is an
+eigenvalue of
+e” 0 e* 0
+with eigenvalue exp 4i0-expi¢. As far as the 0 dependence is concerned, this 4 is the
+highest exponent we can achieve. (We might try to take e = f = maximal eigenvector
+for R3.Then t would be an eigenvector with eigenvalue exp 610-expid. But because t is
+completely symmetric in its V, component, when we apply the anti-symmetrization, A
+to t, the effect is to completely anti-symmetrize the V, component:
+t=e@e@e@A(u@v@ujeS*(V,)@ A(Vj).
+But since Vy, is two dimensional, At = 0.)
+Thus, as far as the SO(3) factor is concerned, the space A3(V, @ V,) contains at least
+one copy of V>. As far as the SU(2) (the second factor in our group SO(3) x SU(2)) is
+concerned, we have
+V,@V,=V,+Vo
+hence
+Vi@Vj@V,HaVtVy, + Vy.
+The Vz = S°(V5) is completely symmetric and hence only occurs as a factor in
+A3(V,)@ S3(V,). Thus, the space spanned by all linear combinations of p(a x b)A(t)

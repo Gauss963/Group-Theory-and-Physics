@@ -1,0 +1,35 @@
+188 Compact groups and Lie groups
+Notice that
+P?=H@{r}
+where r? = x? + y? +27. We can prove inductively that
+PK=H@r? pk?
+Indeed, let Q: PX? — P* be the operation of multiplication by r?. Then Q is clearly
+an injection and an SO(3) morphism. Thus, by induction, the image of Q contains no
+component equivalent to H*. Hence, decomposing P* into irreducibles, we find that
+Pk= H'@ H*
+where H*+ contains all the irreducibles in P* not equivalent to H*. Since dim H*+ =
+dim P*~? = dimim Q, we conclude that
+P= H'@imQ
+so
+PK = Hk @r2Pk-2,
+Thus
+PkK= H'@r’?H* 7 @rtH' *@--. (4.5)
+The functions in H* are all homogeneous of degree k. They are thus all determined
+by their values on the unit sphere: in terms of polar coordinates, we can write an
+element of H* as
+S(r,8, 0) =r" ¥(0, 4) (4.6)
+where Y is a function on S?. We let A* denote the space of all such Y’s, ie. the
+restriction of the elements of H* to the unit sphere. The elements of H* are called the
+spherical harmonics of degree k. Notice that
+onaf=(S 42 oe ae) ety
+= (K(k = 1) + 2k + Aga)r*~?Y.
+Thus
+Ag: Y= —k(k+1)Y¥ YeAt, (47)
+Thus each of the spaces A* < L7(S?) is an eigenspace for the operator Ag: with
+eigenvalue —k(k + 1) and with multiplicity 2k + 1. Since the operator A, is symmetric,
+we conclude that the spaces A* and Al' are orthogonal in L?(S?). We claim that
+L(S) = @ H* (4.8)
+(Hilbert space direct sum). Indeed, it is enough to show that the direct sum of the Ak
+is dense in the space of continuous functions on S?. But we can approximate any
+continuous function on S? by a polynomial in R*. We can write any polynomial as
+a sum of its homogeneous components, and we can write each homogeneous

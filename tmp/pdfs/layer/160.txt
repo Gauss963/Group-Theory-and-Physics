@@ -1,0 +1,38 @@
+146 Molecular vibrations and vector bundles
+The product of two such matrices is given by
+el” pb el” oD e+) Gilhy 4 He i0"
+0 elo eit }lo e040)
+and we have the conjugation
+el? 0 1 b\/e# 0) _ (1 ber?
+0 e*/\o 1/\o  e#) lo 1 .
+If we write b = x + iy, we see that the isotropy group in question is just the semidirect
+product of the circle SO(2) and the plane, with @ acting as rotation through angle 20.
+Thus the group in question is the double cover (on account of the factor 2) of the group
+of Euclidean motions. Let us denote this group by E(2). The same computation gives
+E(2) as the isotropy group of the point “s 0): The isotropy group of (5 0) is
+0 .
+clearly the whole of S1(2, C). So the remaining case (iii) is ( imli "".
+—|mli
+(iii) The set of A satisfying
+a( 0 Imi r=( 0 [mii
+—|mji 0 —|mli 0
+is clearly the same as the set of A satisfying
+01\, (01
+a(t o)4 -(_ 0):
+Let a=(j ‘) denote the transpose ota-(2 i): Then
+01 0 ad — be 01
+A t= =
+(1 o)4 (tea bo 0 ) (.; a):
+Thus we must have
+01 01
+x t
+a(t g)at=a(_{ 0)4
+which can happen if and only if
+A*=A',
+ie. all the entries of A are real. Thus the isotropy group in this case is SI(2.R).
+In the physics literature, the isotropy group of a representative point on an orbit is
+called the ‘little group’ (of the point or of the orbit). We can thus complete Table 27 to
+obtain Table 28.
+For the next step, we must classify the irreducible representations of the little
+groups. We will compute all the irreducible representations of SU(2) in the next
+chapter. We will find that they are parametrized by a number s which can take on

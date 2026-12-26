@@ -1,0 +1,33 @@
+140 Molecular vibrations and vector bundles
+Table 22.
+Xo ki Xz ks
+e Xo kr Xan ds
+% Xo Xs k2 ty
+and
+RL, P)] = [(Riass Po) ] = [a1 R3, ¥0)] = [(a1,6(Rs)v0) ]
+= [1 %1(Rs)¥0)] = L(@1, — ivo)] = — ie.
+Thus R, is represented by (; ’):
+~i
+For a, we have
+[(€, Po)] = L(41, %)] = en
+and
+2,[(%1,¥0)] = [(@, ¥0)] = es.
+01
+So a, is represented by (‘ a}
+Since R,«,;=, we can, with these two matrices, recover all of the matrix
+representations of the group. So this orbit gave the two-dimensional representation of
+D,.
+Step 6' Weapply Step 6 to each of the two remaining orbits. Suppose we consider the
+orbit with y,. Now L, = H is not trivial and there are two representations of the little
+group as shown in Table 23.
+The choice of using either p, or p, in o(!) = x,(n)p,(h) will give two distinct one-
+dimensional representations.
+There is only one basis element now, [(e, v9) ].
+RAL, ¥0)] = CeR1, Po) ] = le, x2(R1)pi(e)) ]
+= -[(@%)]
+for both representations, since pe) = 1 for i= 1, 2. However,
+%[(e, ¥o)] = [(eas V0) ] = Le, %2(€)P:(%1)¥0)]
+=L(e,¥)]
+since p,(%,)=1 but p,(a%,)= — 1. Hence our two representations are as shown in
+Table 24.
+Again, these will generate the whole group, so we are done.

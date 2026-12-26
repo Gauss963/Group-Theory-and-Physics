@@ -1,0 +1,36 @@
+136 Molecular vibrations and vector bundles
+subgroup H such that every element of G can be written in a unique way as hn, where
+heH and neN. If G is finite, this implies that #G =#H-#N and HON = {e}.
+Conversely, if these last two conditions hold, then every element of G can be written
+uniquely as hn; indeed, we cannot have hn=e unless h=e and n=e, since hn=e
+implies h=n7~'eHAN. Therefore, hn =h'n' implies h = h’ and n =n’ and so there are
+#H-#N distinct elements hn. Since #H'#N = #G, this implies that every element of G
+can be uniquely written in the desired form.
+Examples
+G=D,,N=C,, H = {e,r}, where r¢C,.
+G=S,,N = {e,a,b,c}, where a = (12)(34),
+b =(13)(24), c = (14)(23) and
+H ~S; = {e, (12), (13), (23), (123), (132)}.
+We say that G is the semidirect product of H and N.
+The group H acts on N by conjugation:
+h sends n into hnh~‘eN.
+For the case of the Euclidean group, (8.1) gives an explicit formula for this action.
+We can generalize the Euclidean example as follows: let H be any group and let us
+be given a representation t of H on a vector space N. We let G consist of all pairs
+(h,n) and define multiplication by
+(hy, my)(hz M2) = (hyhg,ny + t(hy)n2). (8.2)
+(Of course, in writing (8.2) we are really writing the multiplication law for ‘matrices’
+(0 4)
+01
+with h, acting on n, via t.) Then
+(hyn)~* =(h7*, — (hn)
+and
+(h, m)(, n)(h,m)~* = (, 2(h)n). (8.3)
+We can then identify N with the subgroup of G consisting of all (I,n), ne N. It becomes
+a normal subgroup. We can identify H with the subgroup of G consisting of all (h, 0),
+heH. Then it is immediate that G is the semidirect product of H and N. In this case,
+taking m=O in (8.3) shows that the conjugation action of H on N is just the
+representation t.
+A very important case for us is where H =S/(2,R), N=R?° and t is the
+homomorphism from S/(2, R) to the Lorentz group defined at the very beginning of this
+book. The resulting semidirect product is then the Poincaré group.

@@ -1,0 +1,36 @@
+Tensor product
+above diagram, we get
+Vx Woz
+\ A
+U'
+so 1,:Z—>Z’ with
+b'=lyob.
+Similarly we get a linear map/,:Z’ > Z with
+b=l,°b'.
+But then
+b=(Iyoly)ob.
+But
+VxW*Z
+| id poly.
+Z
+then id and I,°1, both satisfy the equation
+b=Ieb.
+By the uniqueness, we conclude that
+lye ly = id
+similarly
+Ly oly =id.
+321
+Thus J, gives an isomorphism of Z with Z’ and b'=1,,°b. So, up to isomorphism,
+(b, Z) are unique.
+Our problem is thus to show that such a (b, Z) actually exists. We shall give two,
+rather different looking, constructions. Of course, we know by uniqueness that they
+must give the same final answer.
+Let Y denote the space of all scalar valued bilinear functions on V x W. Thus we Yisa
+bilinear map of V x WC. It is clear that the set of all bilinear functions, a, forms a
+vector space and this is Y. Now take
+Z=Y*.
+So a vector in Z is a linear function on Y. Define the map b:V x WZ by
+[d(v, w) (ce) = ac(v, w).
+That is, b(v, w) is that linear function which assigns to each bilinear function « its
+value of « at (v, w). It is clear that b(v, w) is a linear function of « and that it depends
+bilinearly on v and w. We claim that b and Z give a solution to our universal problem.

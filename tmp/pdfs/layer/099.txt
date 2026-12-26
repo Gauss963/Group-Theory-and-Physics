@@ -1,0 +1,38 @@
+2.8 The representations of the symmetric group 85
+Thus we can rewrite (2) as saying that
+Abi, =0 if wea
+and if y= then
+Ady = 0. if{s} #o{t} forsomeceC,
+at sgn(a)e, if {s} =o{t} for ceEC,.
+Suppose that
+Abs, #0.
+Under this hypothesis, we claim that two numbers x and y which lie in the same row
+of s cannot lie in the same column of t. For to say that x and y lie in the same row
+of s implies that (xy){s} = {s}. If x and y lie in the same column of t, then (xy)eC, and,
+since sgn (xy) = — 1, we could have
+A= YX sgn (x) = x sgn (n-(xy))n-(xy) = — Y sgn (x)n(xy) = — A,(xy).
+meCe neCe
+Thus
+Abs = — Axy)0(3) = — Adeenis) = — Adis}
+contradicting the assumption that A,6;,, #0.
+This implies that 2 > yw. If 2 = y, all numbers in the first row of s occur in different
+columns of t. So we can find some zeC, such that xt has the same first row as s. All
+elements of the second row of s occur in different columns of xt and below the first
+row. So we can find a 7’eC,, = C,, leaving the numbers in the first row of s fixed
+with z’nt having the same first two rows, as s, etc. This shows that {s} = {ot} for
+some ceC,. But then A,d, =sgn(a)e,. Thus we have proved (2). We conclude that
+for any {s} whatsoever in M,, we have
+e, if {s}=o{t}  sgn(o)=1
+Abi = 0 if {s} #o{t}
+—e, if {s}=o{t}  sgn(o)=—1.
+Now every feF(M,) is a linear combination of the 6;,; as {s} ranges over the 2
+tabloids. Hence (3).
+(3) For any feF(M,),
+A,f = Cre,
+where cy is a scalar, ie. A,f is a multiple of e, for any f.
+Let us put a scalar product (,) on F(M,) by taking the 5; as an orthonormal
+basis. This is clearly S, invariant. Now for any u, ve ¥(M,),
+(A,u,v) = ¥, (sgn(n)zu, v)
+neCe
+= ¥ (u,sgn(x7!)x7*v), since sgn(m) = sgn(n~*)
+meCe

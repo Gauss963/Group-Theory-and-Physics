@@ -1,0 +1,41 @@
+48 The Clebsch-Gordan coefficients and isospin 221
+The first of these has electric charge +1 so is unavailable as a decay product. The
+squares of the coefficients of |3,—4) give the right decay percentages. Thus, we get
+the correct answer if we assume that the change, AJ, in the isospin is } under a weak
+interaction.
+We now return to mathematics and illustrate a technique which allows the
+computation of the Clebsch-Gordan coefficients in general. The reader might not be
+interested in following all the details of the computation. But he should look at the
+general discussion of the method, since we shall have occasion to use it again in a
+more general context in Chapter 5 when we study the irreducible representation of
+general SU(d).
+The first observation is that the representations V, are in fact representations of
+the group Gl(2,C) or Si(2,C), as can be seen from its very construction. In terms of
+Si(2,C) we can give an abstract characterization of the ‘maximal weight vectors’ v,.
+1b
+Indeed, let T, = ( 01
+in V, as consisting of the only vectors which are left invariant under p,(T;,) (for all b).
+The elements in V, on this line are also eigenvectors of p,(U,) with eigenvalue exp 2is0.
+Thus the line through », in V,, ® V,, can be characterized as consisting of those vectors
+which satisfy the two sets of equations
+(05, Ps,)(Tyv=v and (ps, ® Ps,)(Us)(v) = (exp 2isO)v (all 6 alll b).
+A possible v, must satisfy these equations and also || v,|| = 1 (and so is determined up
+to phase). In order to make a convenient choice of the v,, it is convenient for us to
+have still another model of the spaces V,. Any homogeneous polynomial f(z, w) =
+ayz* + a,z*~!w + -- + a,w* corresponds to the inhomogeneous polynomial F(y) =
+Ay + ++ + ayy* by
+est, C). Then the line through |s,s> can be characterized
+FQ)=f(1,y) and fia =2F(*).
+cd
+f of degree 2s. The corresponding action on F is described by
+IfA= (¢ 1 est, ©), then (p,(A) f)(z, w) = f (dz — bw, —cz + aw) for any polynomial
+dy—b
+(A =(- 2sF{ —-_____],
+(AF) = (ey + a) (2 ~)
+In this representation, the line through the element |s,s> clearly consists of the
+constants. In fact, it is clear that we have
+Is,j>=d(s,)y°4, where d(s,j)=((s—J\s+j)-4.
+Once we have identified V, with the space of polynomials (of degree at most 2s) in one
+variable under the above action, it is clear that we can identify V,, ® V,, with the space
+of all polynomials in two variables y, and y, of degree at most s, in y, ands,iny, — we
+simply identify the element yj © y$ with the polynomial yj y$. Under this identification,

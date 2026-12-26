@@ -1,0 +1,33 @@
+3.3 Induced representations 107
+u w
+x »
+Ey Ey
+e e
+x »
+Fig. 3.9
+fy =u f(y) =0
+and
+Sul) =0,  fw(y) = w.
+To compute further, we observe that the multiplication in G gives
+gaig-'=a~' g¢H.
+Now
+aiu=a'[(e,v)] = [(a’,v)] = Cle, s(a')v)] = Le e'v)]
+=eu
+so
+af.=ef,
+while
+aw = a'[(g,¥)] = [(a'g, 9) = Liga-'.v)]
+=(G,s(a~W)] =£G,e7'V)]
+=e 'w.
+so
+aif, =e fy.
+Notice that a’ fixes both points x and y. Thus the matrix of a‘ on I(E) with respect to the
+basis fy, fy is
+é 0
+oes
+For the element ga‘, we have (ga')x = y and (ga')y = x and
+ga'u = ga'[(e, v)] = (ga, v)] = L(g, (a'v)] = LG, 2'V)]
+=elw
+and
+ga'w = ga'[(g,¥)] = L(ga'g, »)] = (a) ] = Le, (a WW) ]
+=[(ee vW]=eu

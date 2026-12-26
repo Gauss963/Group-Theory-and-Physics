@@ -1,0 +1,30 @@
+MOLECULAR VIBRATIONS
+AND HOMOGENEOUS VECTOR BUNDLES
+Asa physical problem to guide us through the mathematics of this chapter, consider the
+following situation. Suppose we have a system of point masses held together by forces
+which keep the system fairly rigid. We may think of this system as a model of a
+molecule. (We say ‘model’ because, for the moment, we want to treat the problem as one
+in classical mechanics. Of course, we are interested in actual molecules, and hence
+should really use quantum mechanics. We shall discuss the quantum version later in
+this chapter.)
+3.1 Small oscillations and group theory
+We assume that we know the number of point masses but not the shape of the system at
+equilibrium. The system is in a ‘black box’ which we can shake at various frequencies
+and so determine the resonant frequencies of the system, which are the same as its
+frequencies of free oscillation about equilibrium. We want to show how to use this
+information, together with group theory, to determine the shape of the ‘molecule’ at
+equilibrium.
+Let q be the vector which describes the deviation of the system from equilibrium by
+specifying the displacement ofeach ‘atom’. Thus, if there are N ‘atoms’, q will be a vector
+in a 3N-dimensional space, since each atom can move independently in three
+dimensions. (It is sometimes convenient to take out overall translational and rotational
+motion, i.e. remove six degrees of freedom so q varies in a (3N — 6)-dimensional space.)
+From the theory of small oscillations we know that the behaviour of the system near
+equilibrium is described by a second-order differential equation of the form
+2
+“4 +Fq=0
+where F is a self-adjoint operator. The eigenvalues of F determine the vibrational
+frequencies, and the eigenvectors determine the associated ‘normal mode
+configuration’.
+Asan example, suppose that the ‘molecule’ consists of three identical ‘atoms’, each of
+mass m arranged in a line and joined by identical springs of force constant k (see

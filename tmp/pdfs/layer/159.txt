@@ -1,0 +1,38 @@
+3.9 Wigner’s classification
+Table 27.
+Orbit Representative point
+2 m 0
+m? >0, po >0 0 m
+m? > 0, po <0 (3 i)
+0 -m
+20
+2 = 0,
+m Po > 0 (5 0)
+—2 0
+? =0, 0
+m Po< ( 0 0)
+00
+0
+0) (0 0)
+m<0 ( 0 ; mr)
+—|mli O
+145
+For each of these types, let us compute the isotropy group of the representative point.
+. m 0 (mm 9
+@ 4( Ata Ad (3 m)
+so the condition that
+m 0 m 0
+A At=
+( 0 ») ( 0 »)
+is the same as AA* = I so the isotropy group for the first two cases is SU(2). Let us now
+turn to case (ii).
+a b\(2 0\/a @\_(2lal? 2az
+i) (: lo OB a)7\ 2a 2c?
+so
+2 0\,,_(2 0
+lo o)e*=(6 0)
+ja|?=1 and c=0.
+holds if and only if
+We are thus dealing with the group of all matrices of the form
+eb
+0 ee)

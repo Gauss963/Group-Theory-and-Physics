@@ -1,0 +1,123 @@
+% Group Theory and Physics (S. Sternberg), cover recreated in TikZ.
+% Compile with XeLaTeX (run twice for the page-anchored overlay).  Page size: A4.
+% Positions are in mm from the top-left corner of the page, measured from cover.jpg
+% scaled to the full page width.  A4 is taller than the original, so the page
+% continues 23 mm below the original bottom edge (y = 273.56).
+\documentclass{article}
+\usepackage[a4paper,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{tikz}
+\pagestyle{empty}
+
+% TeX Gyre Heros (Helvetica clone, part of TeX Live / MacTeX), widened as on the cover
+\newfontfamily\coverfont{texgyreheros-regular.otf}[FakeStretch=1.104]
+
+\definecolor{ground}{RGB}{0,74,77}
+\definecolor{gold}{RGB}{138,115,40}
+
+% \setline{colour}{baseline y}{x/letter, ...}: x is the origin of each letter
+\newcommand\setline[3]{\foreach \x/\c in {#3}
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=#1] at (\x,#2)
+    {\fontsize{38pt}{0pt}\coverfont \c};}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm,
+    shift={(current page.north west)},
+    edge/.style={draw=gold,line width=0.29mm,line join=round,line cap=round}]
+
+  \fill[ground] (-1,-1) rectangle (211,298);
+
+  % ---------- truncated octahedron, left ----------
+  \coordinate (L1) at (32.69,53.49);
+  \coordinate (L2) at (62.92,61.53);
+  \coordinate (L3) at (81.71,73.28);
+  \coordinate (L4) at (46.69,63.97);
+  \coordinate (L5) at (22.25,94.86);
+  \coordinate (L6) at (38.36,127.39);
+  \coordinate (L7) at (81.49,138.83);
+  \coordinate (L8) at (100.66,116.63);
+  \coordinate (L9) at (101.52,140.08);
+  \coordinate (L10) at (79.37,166.61);
+  \coordinate (L11) at (40.73,181.96);
+  \coordinate (L12) at (0.22,142.29);
+  \coordinate (L13) at (-3.92,68.27);
+  \coordinate (L14) at (-3.92,105.02);
+  \coordinate (L15) at (-3.92,169.83);
+  \coordinate (L16) at (-0.34,170.07);
+  \coordinate (L17) at (-3.92,133.66);
+  \draw[edge]
+    (L13) -- (L1) -- (L2) -- (L3) -- (L4) -- (L1)
+    (L14) -- (L5) -- (L4)
+    (L5) -- (L6) -- (L7) -- (L8) -- (L3)
+    (L8) -- (L9) -- (L10) -- (L7)
+    (L10) -- (L11) -- (L15)
+    (L6) -- (L12) -- (L16)
+    (L12) -- (L17);
+
+  % ---------- truncated octahedron, right ----------
+  \coordinate (R1) at (133.56,89.27);
+  \coordinate (R2) at (185.28,85.83);
+  \coordinate (R3) at (204.65,94.70);
+  \coordinate (R4) at (210.20,109.32);
+  \coordinate (R5) at (191.11,142.96);
+  \coordinate (R6) at (150.92,144.10);
+  \coordinate (R7) at (120.51,114.68);
+  \coordinate (R8) at (109.93,98.76);
+  \coordinate (R9) at (94.28,128.78);
+  \coordinate (R10) at (96.67,166.53);
+  \coordinate (R11) at (125.64,194.77);
+  \coordinate (R12) at (153.34,181.36);
+  \coordinate (R13) at (193.45,178.02);
+  \coordinate (R14) at (143.08,203.68);
+  \coordinate (R15) at (189.99,201.57);
+  \coordinate (R16) at (214.12,103.79);
+  \coordinate (R17) at (214.12,188.34);
+  \coordinate (R18) at (214.12,188.94);
+  \draw[edge]
+    (R1) -- (R2) -- (R3) -- (R16)
+    (R2) -- (R4) -- (R5) -- (R6) -- (R7) -- (R1)
+    (R1) -- (R8) -- (R9) -- (R10) -- (R11) -- (R12) -- (R6)
+    (R12) -- (R13) -- (R5)
+    (R13) -- (R17)
+    (R11) -- (R14) -- (R15) -- (R18);
+
+  % ---------- truncated octahedron, bottom ----------
+  \coordinate (B1) at (120.83,176.65);
+  \coordinate (B2) at (140.48,174.18);
+  \coordinate (B3) at (180.93,191.92);
+  \coordinate (B4) at (200.47,212.82);
+  \coordinate (B5) at (201.61,243.81);
+  \coordinate (B6) at (175.70,215.03);
+  \coordinate (B7) at (140.30,198.39);
+  \coordinate (B8) at (122.82,231.86);
+  \coordinate (B9) at (158.99,246.97);
+  \coordinate (B10) at (81.06,249.41);
+  \coordinate (B11) at (63.30,227.72);
+  \coordinate (B12) at (81.55,192.94);
+  \coordinate (B13) at (65.51,260.07);
+  \coordinate (B14) at (83.56,278.29);
+  \coordinate (B15) at (162.83,283.72);
+  \coordinate (B16) at (181.54,285.13);
+  \coordinate (B17) at (123.81,300.42);
+  \coordinate (B18) at (143.12,305.45);
+  \draw[edge]
+    (B1) -- (B2) -- (B3) -- (B4) -- (B5)
+    (B4) -- (B6) -- (B7) -- (B1)
+    (B7) -- (B8) -- (B9) -- (B6)
+    (B8) -- (B10) -- (B11) -- (B12) -- (B1)
+    (B11) -- (B13);
+  % lower part: B14 to B18 lie below the original picture and complete the solid
+  \draw[edge]
+    (B13) -- (B14) -- (B10)
+    (B9) -- (B15) -- (B16) -- (B5)
+    (B14) -- (B17) -- (B15)
+    (B16) -- (B18) -- (B17);
+
+  % ---------- author ----------
+  \setline{gold}{26.75}{62.92/S, 72.75/., 81.07/S, 90.98/t, 95.05/e, 103.37/r, 108.19/n, 116.39/b, 124.71/e, 133.04/r, 138.02/g}
+
+  % ---------- title ----------
+  \setline{white}{44.17}{60.91/G, 72.45/r, 77.62/o, 85.71/u, 93.80/p, 106.17/t, 110.26/h, 118.48/e, 126.80/o, 135.05/r, 139.94/y}
+  \setline{white}{59.54}{64.91/a, 73.25/n, 81.67/d, 93.86/p, 102.11/h, 110.36/y, 117.75/s, 125.09/i, 128.39/c, 135.86/s}
+\end{tikzpicture}
+\end{document}

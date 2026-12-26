@@ -1,0 +1,13 @@
+326 Appendix B
+mV, x-++xV,>V,@V2---@V;, just as in the case. It follows from the universal
+properties that there is an isomorphism of
+Vi @ + QV )@Vi+1@ OVs0)
+with
+Vi@--OVesr
+since they both satisfy the universal property for (k + /)-linear maps.
+Asin the case k = 2, if we are given linear maps A,:V, > W,, A,: V. > W2, etc., we get
+a linear map
+A, @ OAV, @- OK W, BOM.
+The generalization of the rule for composition holds as well. Also, under the
+identification of (V;@--- @V,)@Vir1@- OVie+) with Vi®---O@Vis1, we get an
+identification of (A, @ ++: @ Ay) @ (Ag+ 1 @ ++ @ Ags) with A, @ ++ @ Agar

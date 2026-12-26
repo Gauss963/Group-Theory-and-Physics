@@ -1,0 +1,45 @@
+Integral geometry and symmetric group 331
+a partition of some n’ <n such that.
+Ve <A;
+and
+42> Aja, for all i.
+If we draw our partition 2 as rows of boxes or X’s we can draw a partition pair by
+enclosing a boundary around the first 2; boxes or X’s in each row. Thus
+xX X X X
+X X/|X
+if
+X[X
+is how we would draw the partition pair ((4, 2, 1, 1);(4,3,2,2)). We will be proving
+theorems by a kind of induction on partition pairs. For this purpose it will be
+convenient to introduce the following two operators a and r on the space of all
+partition pairs. Let c be the largest number such that for all i<c 4; = A,. Assume that
+c>l1 and that 2’#4. The operator a acts on 2’ by changing 4, into 2,+1 (unless
+4,_, = 2, in which case we would not get a partition pair —in this case we let the
+operator a send (/’, 4) into (0,0)). The operator r acts on / by changing 4, to 2, and
+A, to A,_, +4,— 4, Intuitively speaking, a encloses an additional node on the cth
+row, while r moves all the unenclosed nodes from the cth row to the (c— 1)st row. So
+a((3, 1); (3, 3) = ((3, 2); (3, 3)) and r((3, 1); (3,3)) =((3, Ds (5, 1);
+X X Xa X X X
+XIX X xX X |X
+nl
+xX X X|X X
+xX
+It will be convenient in carrying out induction arguments to always automatically
+replace 2; by A,, that is automatically enclose all boxes on the first row. So we would
+replace the last partition pair ((3, 1); (5, 1)) by ((5, 1); (5, 1)) for example.
+We introduce an ordering on partitions by saying that y > 2 if and only if Y4u,>
+44; for all j. This is a partial order on the set of all partitions. We order the set
+of partition pairs by setting (u’, w) >(4’, ) if w> A, and, if w= A, then pj} > 4; for all
+i. The operations r and a increase the order of a partition pair (or map into (0; 0)).
+For example, starting with ((3,0);(3,3)) and applying the operations r and a
+successively we obtain
+a
+x X X aos xX xX} -> x x x} “45x x x
+xX xX X| a
+x x xX x Xx x x x X X
+nq
+X X K X X Xi
+mee KK
+ee
+X_X X X xX X X X
+xX X

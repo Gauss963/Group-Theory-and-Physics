@@ -1,0 +1,41 @@
+132 Molecular vibrations and vector bundles
+moderate strength, the last term in this expression is negligible in comparison with the
+first two. If we have a system of such charged particles, with an internal energy V in the
+presence of an electromagnetic field, the Hamiltonian can be written as H = Hy + Hy,
+where now
+h?
+Ho=-> 2m, Ajt+V
+and
+Wy =-Y arp,
+myc
+with A;-p; denoting the operator —ih(A,0/dx + A,d/dy + A,0/0z) for the jth
+particle. Let us first assume that we are dealing with an electromagnetic field given bya
+plane wave,
+A(v, t) =4|| A |luLexp i(wt — k-v) + exp i(k-v — wt)],
+where || A || is a constant, uv is a (constant) vector giving the polarization of the radiation,
+and k is the wave vector determining the direction of propagation and the wavelength
+of the radiation. Now the wavelengths of visible and ultra-violet radiation are of the
+order of magnitude 10~5cm at the least, while a rough estimate of molecular
+dimensions gives a diameter of about 107®cm. Thus |k-v| < 107° as v varies over a
+region of size 107, ie. in the expansion
+eal tikvp
+we can ignore all but the constant term. Thus, in the formula for H,, we may assume
+that the A;’s take on the same constant value. In equation (6.6), we must evaluate a sum
+of terms of the form
+<P) bm Pm> = 4X P/Pm» bn
+where, on the right, p; denotes the vector operator corresponding to the momentum of
+the jth particle. Now ¢,, and ¢,, are eigenvectors of Hy with eigenvalues E,, and E,,
+while we have the commutation relations
+ih
+r;Ho —Horj=P
+i
+i
+where r; denotes the position operator for the jth particle. Therefore,
+(( ot ) bm) =(he)*<(Eafrslo~ Hor bars)
+my
+= (ihe) "(Eq — En) (L437) Om bn?
+Now the expression f = Y1q,r; is the total dipole moment of the system, and is clearly a
+vector in R°, classically, and a vector operator quantum mechanically. Substituting
+into (6.6) of the preceding section gives, for the transition probability per unit time,
+22
+PE IAIP 4 Bbw ba)? 7)

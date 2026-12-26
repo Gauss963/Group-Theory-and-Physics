@@ -1,0 +1,42 @@
+3.10 Parity 159
+G* which must be of order eight:
+132Z,>G6,72,xZ,>1
+and
+13Z,>D,>Z,xZ,71
+where G, is the quaternionic group G, = {+1, +i, +j, +k} of unit quaternions and
+D, is the dihedral group of order eight. In a sense, the group G, is nicer, because
+M(G,) = {0} whereas M(D,) = Z3.
+Now, projective representations are very unpleasant objects. You cannot take
+direct sums of two projective representations unless the multipliers agree; when you
+take tensor products you have to multiply the multipliers, and so on. There is a lot
+of messy bookkeeping involved. The natural thing to do, and one that is done auto-
+matically and instinctively, is to pass from the group G to the group G*, and to
+forget about the above italicized condition. That is, we use G* instead of G as the
+group of physics. We then want to consider all honest unitary representations of G*.
+For the case of no discrete symmetries, this involved passing from the proper Lorentz
+group to SI(2,C) — there was no ambiguity in the choice of G*. However, for the full
+Lorentz group there are several choices (in fact eight in all). Let us describe two very
+natural choices arising from the study of Clifford algebras. (For details about Clifford
+algebras see the treatment in Greub, Multilinear algebra, or in Bamberg and Sternberg,
+vol. II.)
+Let V = R?" be real Cartesian p + q space with a non-degenerate quadratic form
+of signature p pluses and q minuses. We denote its orthogonal group by O(p,q). The
+corresponding Clifford algebra, denoted by C(p, q), is the associative algebra generated
+by the elements of V subject to the relations
+uv + vu = Au, v1
+where (,) denotes the scalar product associated to the bilinear form and 1 is the unit
+element in the algebra. The group Pin(p,q) is the group generated multiplicatively
+in C(p, q) by ‘unit’ vectors in V, that is by vectors e satisfying (e,e) = +1. There is a
+two-to-one homomorphism, ¢:Pin(p, q)— O(p,q) determined by
+o(e)v = eve! for all ‘unit’ vectors e and all veV.
+Notice that if we take v = e we get d(e)e = eee” ' = e, whereas if we take v orthogonal
+to e then the Clifford identities say that ev = —ve, so that o(e)v= —vee' = —v.
+Thus ¢(e) is the negative of the reflection through the hyperplane perpendicular to
+e. In particular, in ordinary space time, if we take e to be a time-like vector, then
+@(e) is just the parity operator Y. But this shows that the double covers
+Pin(1,3)+O(1,3) and Pin(3, 1)+0(3, 1)
+are different. In the first case e? = 1, whereas in the second case e = —1. Put another
+way, in each of these groups there will be two elements +2 covering the parity
+transformation, Y. But in Pin(1,3) 2? = id, whereas in Pin(3, 1) 2 is of order four, with
+2? = —IeSI(2,C). These are precisely the alternatives (a) and (b) discussed at the
+beginning of this section.

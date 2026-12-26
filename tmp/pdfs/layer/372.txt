@@ -1,0 +1,13 @@
+358 Appendix D
+and
+(UE, Un = 0(2)0(B,) + 0(%2)0(B2) = (0B, + %2B>) = O(< En).
+We have thus verified (D.2)-(D.5) with x = 6 for vectors in C’ and hence for all vectors
+in C.
+We have already seen that the map U was specified by
+Ue +)=Up+UE=9'+UE with Pyugig=TPore
+where €€C. The most general vector in H can be written as
+ap+n with neC.
+If «40, set €=(a7 'n) and
+U(aé + n) = U[a(e + 4] = K(@)(o' + UE), where k = 0.
+We now have defined U for all vectors in #. Equations (D.2), (D.3) and (D.5) clearly
+hold, and (D.4) is easily verified. This completes the proof of Wigner’s theorem.

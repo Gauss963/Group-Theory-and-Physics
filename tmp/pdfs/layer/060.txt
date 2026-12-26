@@ -1,0 +1,45 @@
+46 Basic definitions and examples
+Recall from Section 1.8 that the icosahedral group, I, contains 60 elements. It acts
+as symmetries of the icosahedron, and hence as symmetries of the (symmetrically)
+truncated icosahedron, which is our buckyball. The buckyball has 60 vertices. We
+claim that the 60-element group, J, acts transitively on these vertices. To see this,
+observe that every vertex of our original icosahedron corresponds to a pentagon of
+the buckyball. Consider two vertices, X and Y, of the buckyball. The vertex X lies
+on some pentagon, U, of the buckyball, which was obtained by truncating our original
+icosahedron at some vertex, u. Similarly, Y lies on some pentagon, W, corresponding
+to a vertex, w, of the original icosahedron. Now we can find a rotation, s, in J which
+carries u to w, and hence r acts on the buckyball by carrying the pentagon U to W.
+But then, by a further rotation about the axis joining w to its opposite, we can arrange
+to move X to Y. We have proved that, given any two vertices X and Y of the
+buckyball, there is an element, g, of I which rotates X into Y. But there are 60
+elements of J and 60 vertices of the buckyball. Hence there is a unique element of I
+which rotates X into Y.
+Although all the vertices of the buckyball are alike, in the sense that there is a
+symmetry carrying any one into any other, this is not true of the edges. For example,
+if we truncate the icosahedron close to the vertices, the edges of the pentagons will
+be shorter than the edges which are left-over portions of the original triangular edges.
+In one chemical model of the buckyball the pentagonal edges are thought of as single
+bonds, and the left-over triangular edges are thought of as double bonds. In more
+sophisticated models the fourth valence electron of each carbon atom is considered
+as delocalized; we shall, however, adopt the convenient terminology of single and
+double bonds. So emanating from each vertex there are two single bonds, lying on
+a pentagon, and one double bond, lying on a hexagon. All pentagonal edges are
+single bonds, whereas every other edge on a hexagon is double. All double bonds of
+the buckyball are alike, as are all the single bonds.
+These bond structures give us some insight into the nature of the group J. For
+example, if we pick a double bond, b, there will be a unique double bond, b’, opposite
+it, in the sense that b and b’ lie on a plane bisecting the buckyball. If we draw the
+line joining the midpoints of b and b’, then a 180° rotation having this line as axis
+is a symmetry of the buckyball. There are 30 double bonds, and hence 15 such pairs.
+Thus there are 15 elements of order two (i.e. satisfying r? =e, where e denotes the
+identity element) in J. There are ten pairs of opposite hexagons. If we join the midpoints
+of these hexagons to form an axis, rotations through angles 120° and 240° about this
+axis are elements of J. Thus J contains 20 elements satisfying t? = e. There are six
+pairs of opposite pentagons; each non-trivial rotation about the axis joining the
+midpoints of such a pair is an element, p, of I satisfying p> =e, and so there are 24
+such elements. Now 15+20+24=59. Together with the identity element, e, we have
+accounted for all 60 elements of J.
+We have seen that the group O is isomorphic to S4, thr group of all permutations
+of four objects, and that the group T is isomorphic to the group A, of even
+permutations of four objects. In the case of T, the four objects could be taken to be
+the vertices of the tetrahedron. In the case of the cube, the four objects can be taken

@@ -1,0 +1,41 @@
+40 Basic definitions and examples
+Table 4.
+Non-rotation groups Non-rotation groups
+Rotation groups containing —I not containing —I
+Ss H-M Ss H-M Ss H-M
+Cc, 1 CG 1
+C, 2 Con 2/m (on m
+C3 3 se 3
+Cy 4 Can 4/m st 4
+Ce 6 Con 6/m Can 3/m
+D2 222 Day, mmm Cry mm2
+D; 32 D3a 3m Cay 3m
+Ds 422 Dan 4/mmm Cay 4mm
+Dra 42m
+De 62 Den 6/mmm. Cov 6mm
+Dy 62m
+T 23 T, m3
+oO 432 0, m3m Ta 43m
+This exhausts the list of finite subgroups of O(3) which contain only two-fold, three-
+fold, four-fold and six-fold axes of rotation. We can summarize our results in Table 4,
+where we list all 32 groups both in Schoenflies (S) and in H—M notation. In the
+Schoenflies notation, a principal rotation axis is taken as vertical. If a horizontal
+reflection plane is also present, this is denoted by the subscript h and a vertical
+reflection plane by the subscript v. Diagonal vertical planes added to D,, are denoted by
+D,q and similarly for T. The presence of a vertical mirror plane is denoted in the H-M
+notation by m and a horizontal mirror plane by /m.
+Perhaps some words are in order about procedures that allow the determination of
+the actual symmetry groups of a given substance. Since the discovery of the X-ray
+diffraction technique by von Laue in 1912, X-ray methods have been developed which
+not only allow the determination of the symmetry group of the crystal as a whole, but
+also determine the underlying pattern. We refer the reader to the standard texts on X-
+ray crystallography for a description of these methods. Here we discuss methods
+available to 19th century crystallographers. For details, we refer to Phillips. If a
+substance crystallizes in the general form of a given group, then we know that its
+symmetry group is indeed the full group. Thus, for instance, if a substance sometimes
+crystallizes as a hexoctahedron, then we know that its symmetry group is all of O,. But
+if it always crystallizes as a cube, then we cannot tell from this fact alone which of the
+groups T, T;,, 0,0, or Ty is the correct symmetry group. One method is to attack the
+crystal with an acid, and to study the etch figures induced on the faces. The symmetry
+pattern of the etch figures may allow the determination of the correct group. The
+presence or absence of —J in the group may sometimes be deduced from piezo-

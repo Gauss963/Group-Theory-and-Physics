@@ -1,0 +1,36 @@
+3.3 Induced representations lil
+Te) ~fs,
+LA
+F
+This is the Frobenius reciprocity theorem:
+Homy (F, W) ~ Hom, (T(E), W). (3.7)
+The Frobenius reciprocity theorem says that, in a sense, the operations of restriction
+and induction are reciprocal to one another. (They are adjoint, in the language of
+category theory.) We can formulate (3.7) as, say, that the induced representation can be
+viewed as the solution of a ‘universal problem’: given an H morphism, S, from F to
+the G representation space, W, there is a unique G morphism, Ts, from I'(E) to W
+such that S = Tsec, where c is the map of FT (£) defined above.
+For many purposes it is convenient to be able to replace the space I'(E) by a space of
+functions from M to a fixed vector space V, i.e. to replace the vector bundle E by a
+‘trivial bundle’ M x V. Let us describe one situation where this is always possible.
+Suppose, as before, that G acts transitively on M, that H is the isotropy group of some
+point meM and that E is induced from some representation (p, V) of H. Thus, a typical
+point of E is an equivalence class
+[(a,0)]
+with
+(ah *, p(h)v) ~ (4,v)
+aeG, heH, veV. Now suppose that
+there is a representation, t, of G on V such that t(h) = p(h) for all heH.
+Then let us define the map ¢:E—> M x V by
+$L(a, v)] = (am, t(a)v).
+This is well defined since
+ah~*m=am
+and
+t(ah~*)p(h)v = c(a)e(h~ *)p(h)v
+= t(a)p(h~")p(hyv
+=t(a)v
+It is clear that @ is an isomorphism of vector bundles. Let us define the action of G on
+M x V by
+b(m, w) = (bm, t(b)w).
+Then
+(OL (4, v)]) = (L(ba, »)])

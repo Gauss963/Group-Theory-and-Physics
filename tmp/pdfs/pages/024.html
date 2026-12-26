@@ -1,0 +1,65 @@
+<div data-bbox="25 14 61 32" data-label="Page-Header">10</div>
+<div data-bbox="309 14 682 33" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="25 51 391 69" data-label="Text">
+<p>which corresponds to the vector</p>
+</div>
+<div data-bbox="422 81 552 162" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 \\ \sin 2\alpha \\ 0 \\ \cos 2\alpha \end{pmatrix}.</math>
+</div>
+<div data-bbox="25 175 229 192" data-label="Text">
+<p>We conclude that</p>
+</div>
+<div data-bbox="331 206 658 225" data-label="Equation-Block">
+<math display="block">\phi(V_\alpha)\mathbf{e}_3 = \mathbf{e}_3 \cos 2\alpha + \mathbf{e}_1 \sin 2\alpha</math>
+</div>
+<div data-bbox="25 237 768 257" data-label="Text">
+<p>so that <math>V_\alpha</math> represents rotation through angle <math>2\alpha</math> about the <math>x_2</math> axis.</p>
+</div>
+<div data-bbox="53 258 798 276" data-label="Text">
+<p>As a third example, consider the diagonal matrix with real entries</p>
+</div>
+<div data-bbox="397 286 593 329" data-label="Equation-Block">
+<math display="block">M_r = \begin{pmatrix} r &amp; 0 \\ 0 &amp; r^{-1} \end{pmatrix}.</math>
+</div>
+<div data-bbox="25 342 308 362" data-label="Text">
+<p>Since <math>M_r = M_r^*</math>, we have</p>
+</div>
+<div data-bbox="188 369 805 469" data-label="Equation-Block">
+<math display="block">\begin{aligned} M_r \times M_r^* &amp;= \begin{pmatrix} r &amp; 0 \\ 0 &amp; r^{-1} \end{pmatrix} \begin{pmatrix} x_0 + x_3 &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; x_0 - x_3 \end{pmatrix} \begin{pmatrix} r &amp; 0 \\ 0 &amp; r^{-1} \end{pmatrix} \\ &amp;= \begin{pmatrix} r^2(x_0 + x_3) &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; r^{-2}(x_0 - x_3) \end{pmatrix}. \end{aligned}</math>
+</div>
+<div data-bbox="27 479 970 520" data-label="Text">
+<p>Thus the Lorentz transformation <math>\phi(M_r)</math> leaves <math>x_1</math> and <math>x_2</math> alone whereas the <math>x_0</math> and the <math>x_3</math> coordinates are transformed into</p>
+</div>
+<div data-bbox="79 529 940 552" data-label="Equation-Block">
+<math display="block">x'_0 = \frac{1}{2}(r^2 + r^{-2})x_0 + \frac{1}{2}(r^2 - r^{-2})x_3 \quad \text{and} \quad x'_3 = \frac{1}{2}(r^2 - r^{-2})x_0 + \frac{1}{2}(r^2 + r^{-2})x_3.</math>
+</div>
+<div data-bbox="27 561 614 581" data-label="Text">
+<p>We recall the definition of the hyperbolic functions:</p>
+</div>
+<div data-bbox="235 590 761 612" data-label="Equation-Block">
+<math display="block">\cosh u = \frac{1}{2}(e^u + e^{-u}) \quad \text{and} \quad \sinh u = \frac{1}{2}(e^u - e^{-u}).</math>
+</div>
+<div data-bbox="27 621 970 662" data-label="Text">
+<p>The <i>Lorentz boost</i> in the <math>z</math> direction with parameter <math>t</math>, denoted by <math>L_t</math>, is defined as the transformation given by</p>
+</div>
+<div data-bbox="54 674 942 694" data-label="Equation-Block">
+<math display="block">x'_1 = x_1, \quad x'_2 = x_2, \quad x'_0 = (\cosh t)x_0 + (\sinh t)x_3 \quad \text{and} \quad x'_3 = (\sinh t)x_0 + (\cosh t)x_3.</math>
+</div>
+<div data-bbox="27 703 813 725" data-label="Text">
+<p>In other words, <math>L_t^z</math> is the Lorentz transformation given by the matrix</p>
+</div>
+<div data-bbox="318 734 678 820" data-label="Equation-Block">
+<math display="block">L_t^z = \begin{pmatrix} \cosh t &amp; 0 &amp; 0 &amp; \sinh t \\ 0 &amp; 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ \sinh t &amp; 0 &amp; 0 &amp; \cosh t \end{pmatrix}.</math>
+</div>
+<div data-bbox="27 831 697 851" data-label="Text">
+<p>If we set <math>r = e^t</math> then our preceding computation shows that</p>
+</div>
+<div data-bbox="422 861 573 882" data-label="Equation-Block">
+<math display="block">\phi(M_{e^t}) = L_{2t}^z.</math>
+</div>
+<div data-bbox="27 892 970 933" data-label="Text">
+<p>To summarize: let <math>R_\theta^z</math> denote rotation through angle <math>\theta</math> about the <math>z</math> axis, let <math>R_\theta^y</math> denote rotation through angle <math>\theta</math> about the <math>y</math> axis. We have shown that</p>
+</div>
+<div data-bbox="240 942 756 964" data-label="Equation-Block">
+<math display="block">\phi(U_\theta) = R_{2\theta}^z, \quad \phi(V_\theta) = R_{2\theta}^y \quad \text{and} \quad \phi(M_{e^t}) = L_{2t}^z.</math>
+</div>

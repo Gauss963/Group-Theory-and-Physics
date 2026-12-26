@@ -1,0 +1,28 @@
+294 The irreducible representations of SU(n)
+elements. Let P denote the projection of T,(C*@ C7) onto the subspace Bar corre-
+sponding to the 16-dimensional baryon subspace of S3(C*@ C7). Thus
+P=Re (« S08 Fp)
+where
+Eo is the projection of T;(C%) onto T,(C*)
+and
+Elo is the projection of T;(C?) onto Tyo(€?)
+(both corresponding to the character
+too
+of S3), and where R is the projection of
+TyalCV® TpalC’)
+onto the symmetric subspace under S, (in the decomposition
+O
+OOeOO=000e00+O
+Oo Qa Oo 0
+under S*). Thus R is given by complete symmetrizaton So assumption (i) says that
+Pp PeHom,,2)(su(2), Hom (Bar, Bar).
+Since
+Bar = Upa(C)® Upa(C?)
+=U (C)® Vi,
+we conclude that
+PuP=A@4J,
+where
+Aetiom(U ga! (C?) }@Uz(C)
+and J, is the vector operator which assigns to each €esu(2) its image in the
+representation of su(2) on Vj, ie.
+JQ) = 65 (0).

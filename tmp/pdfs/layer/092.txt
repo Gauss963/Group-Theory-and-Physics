@@ -1,0 +1,38 @@
+78 Representation theory of finite groups
+considering the cycles of different length independently, we see that
+#H = 1"'v,!2"y3!3v3!---n'y,!
+where. for example, 3°? is present because there are three cyclic permutations within
+each of the v, three-cycles and v3! is present because there are v3! permutations of
+these three-cycles among themselves. Thus,
+the number of elements ni
+in the conjugacy class. =— ~~.
+given by [¥,.-...%] 1¥y,!2%y!---ny,!
+So, for S4
+!
+4!
+#{e} = #[4,0,0,0] =a7 1
+4!
+#{(a,b)} = #[2, 1,0,0] => =6
+4!
+za?
+# {(a,b)(c, d)} = #[0, 2, 0,0] =
+1
+#{(abc)} = #[1,0, 1,0] -<- 8
+#{ (abcd )} = #[0,0,0, 1] -i- 6.
+We can also set
+Ay =Vytvg to + V_
+Ag =V2 + V3 +0 + V_
+dn = Vn
+Thus 4, >4,-+->4,, and it follows from
+Vy +2vy +0 +nv,=0
+that
+Ayton td, =n.
+For example, the permutation (1)(23)(45)(678)eSg has 1, = 4, 4, =3, 4; =1. The set
+A=(A,,-.1,4,) is called a partition of n. It is conveniently represented by a Young
+diagram.
+We draw the diagram as an array of boxes with 4, boxes in the first row, 4, boxes
+in the second row, etc. For example, if n =7 then 2 = (3,2, 1,1) is drawn as
+Oo0
+OO
+im
+oO

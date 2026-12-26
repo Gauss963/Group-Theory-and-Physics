@@ -1,0 +1,36 @@
+120 Molecular vibrations and vector bundles
+formations which satisfy the differential equation
+inV'(t) = HV(0).
+Let us proceed formally to try to solve this equation by the method of variation of
+constants. That is, we set
+V(t) = UDB)
+so that
+V'(t) = UB) + UB)
+and hence
+ihV'(t) = HyV(t) + ihUB(0).
+Thus B must satisfy the differential equation
+ihB'(t) =(U~1H, U)B().
+Suppose that Hy has a complete set of eigenstates ¢, with eigenvalues E,, so that
+Hoon = Enbn
+and therefore
+U()bn = exp(— it E,/h)b,.
+For any ¢€#, we can write B(t)§ =>,,c,(t)d, and the above differential equation
+becomes
+inY clt)bn = (U~ tH, UY c,() $y).
+Take the scalar product of both sides with @¢,,. On the left we get ihc’,(t), when the
+¢, are chosen to the orthonormal. On the right we get D¢U~'H, Udy, bm> =
+Y<H,U(t) by; U(tbm> = Xexp [(E, — E,)t/h]<H1¢,,m>. So we obtain the dif-
+ferential equations
+ihcin(t) = Y exp Li(Em — E,)t/A]<H 1 bm bm) Cnlt)- (6.2)
+Let us assume that we start with the state ¢, at time 0, so that we have the initial
+conditions c,(0) = 1, c,(0) = 0 for j Ak. We are assuming that H, is ‘small’ so that a first
+approximation to the solution can be obtained by regarding the c’s on the right as
+taking on their constant initial values. We write c,,(t) = jm + C(t) + ---, Where the
+approximation c{)(t) is given by
+inc (0) = [ exp [i(En — Ey)t/h} (Hi bms Pr (6.3)
+There are now several types of H, (t)’s that arise in applications of (6.3). In the case of
+radiation, for example, it is reasonable to assume that H, is a periodic function of the
+time as a sum or integral of operators of the form:
+H,(t) = Ae i" + Bel, @ = 2av.
+The fact that H, is to be Hermitian requires B= A*. Let us set
+On = (Em — Ey)/he

@@ -1,0 +1,33 @@
+3.9 Wigner’s classification 143
+3.9 Wigner’s classification of the irreducible
+representation of the Poincaré group
+Let us now see how to formulate the results of the preceding section for the case of
+groups like the Euclidean group or the Poincaré group. We first must decide how
+to define N* and then describe the action of H on N*. For the finite case, a character
+x must take on values of absolute value one. For the infinite case, we must add this
+as an additional condition in the definition. We also require that y be a continuous
+function. Thus N* consists of all continuous functions y:N > C such that |z| = 1 and
+x(nynz) = x(n, )x(n2). (9.1)
+Now
+where V is a finite-dimensional vector space on which H acts. So writing
+Iw
+i f
+x(w) instead o! (4 i)
+(9.1) becomes
+(wy + Wo) = x(1)x(W2)- (9.2)
+This implies that x must be of the form x, where, for leV*,
+ilQw)
+ww) =e
+It follows from (8.3) (with m= 0) that under the conjugation action of H on N, the
+element A~' sends
+_(I w int I 1(A71)w
+m=\o 1)'™\o 1
+So the action of H on N* is given by
+Ata = kya (9.3)
+Suppose that the t(A) preserve some non-degenerate scalar product on N. Then we
+can use this scalar product to identify N with N*. Thus (w) becomes |: w
+x(w) =e"
+and 1(A)*~ 1 = 1(A) so (9.3) simplifies to
+Agi = aay
+Up to now in this book we have only discussed representations of finite groups,
+not groups such as the Poincaré group. We will give some of the basic definitions

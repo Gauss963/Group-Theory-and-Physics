@@ -1,0 +1,37 @@
+48 The Clebsch—Gordan coefficients and isospin 215
+where I, is the 4 x 4 identity matrix and J, is the 2 x 2 identity matrix. We can choose
+the new basis as follows. Notice that p@ x* is an eigenvector of p(U,) with eigenvalue
+exp 3i0. Hence it must lie in the subspace equivalent to V, and, under any identification
+of this subspace with our standard space, V; must be some multiple of the element
+|3,4). Let us choose our identification so that p@x* is in fact identified with this
+element. (At this point we have fixed one arbitrary phase factor.) This then fixes a
+basis for the subspace (isomorphic to) V3, It is not hard to check that the element
+p®n° does not belong to the subspace V, . It therefore has non-trivial projection onto
+the subspace V,. On the other hand, p @7° is an eigenvector of p(U,) with eigenvalue
+exp iO; and hence each of the projections of p@z° onto the subspaces Vy and V, must
+be eigenvectors with the same eigenvalue (since the projections onto each component
+are SU(2) morphisms). Thus the projection of p®x° onto V, must be a multiple of
+[3,5 >. We will fix our identification of this subspace with our standard V, by requiring
+this multiple to be positive. Thus
+p@r=x/3,5>+yl5,5
+and we fix a basis of V, by requiring y to be positive. We now have a new basis of
+V consisting of
+13,39,13,3>.13, —2>.13, —3).12,2>.12, -2>-
+The first problem is to express the old basis in terms of the new basis. Thus, for example,
+and
+n@x* =(4)'/3,5)> + Glad.
+In general, it is clear from the behavior of the elements on the left under p(U,) that
+there can be at most two non-zero coefficients on the right-hand side, and the problem
+is to compute these coefficients. Another way of putting the problem is that we are
+being asked to compute values of various scalar products such as (p@7°,|3,5). By
+using group theory we can reduce the computation of these scalar products to those
+already given.
+To compute the coefficients, one way to proceed is to express all the basis elements
+in terms of homogeneous polynomials. To be explicit,
+pP=2;, N=2Z2
+and, similarly,
+2
+y
+*=n* (v1 y2) = =ei(y)
+7° = yyy. = es(y)
+=e *y)

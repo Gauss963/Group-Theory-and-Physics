@@ -1,0 +1,41 @@
+<div data-bbox="28 11 78 30" data-label="Page-Header">100</div>
+<div data-bbox="256 11 743 30" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="28 48 970 88" data-label="Text">
+<p>that <math>G</math> acts as a group of vector bundle morphisms on <math>E</math>, or that <math>E</math> is a <i>homogeneous vector bundle</i> under <math>G</math>, if</p>
+</div>
+<div data-bbox="56 101 924 141" data-label="List-Group">
+<ol style="list-style-type: none;">
+<li>(1) <math>G</math> acts on <math>E</math>;</li>
+<li>(2) the map <math>\pi: E \rightarrow M</math> is a <math>G</math> morphism, i.e. <math>a\pi(v) = \pi(av)</math> for all <math>a \in G</math> and <math>v \in E</math>.</li>
+</ol>
+</div>
+<div data-bbox="28 152 850 173" data-label="Text">
+<p>Condition (2) is the same as saying that <math>a: E_x \rightarrow E_{ax}</math>. We require also that</p>
+</div>
+<div data-bbox="56 185 686 203" data-label="List-Group">
+<ol style="list-style-type: none;">
+<li>(3) the map <math>a: E_x \rightarrow E_{ax}</math> is linear for each <math>a \in G</math> and <math>x \in M</math>.</li>
+</ol>
+</div>
+<div data-bbox="28 215 970 296" data-label="Text">
+<p>Thus, each <math>a</math> permutes the various vector spaces according to its action on <math>M</math>, and is a linear map from one vector space to another. Convince yourself that this action of <math>a</math> corresponds to the physical operation of performing a symmetry operation on a molecule whose atoms are displaced from equilibrium.</p>
+</div>
+<div data-bbox="56 298 635 317" data-label="Text">
+<p>We can now let the group <math>G</math> act on <math>\Gamma(E)</math> by setting</p>
+</div>
+<div data-bbox="370 327 970 348" data-label="Equation-Block">
+<math display="block">r(a)f(x) = a[f(a^{-1}x)]. \quad (2.1)</math>
+</div>
+<div data-bbox="28 358 970 503" data-label="Text">
+<p>Notice that <math>f(a^{-1}x) \in E_{a^{-1}x}</math> so that the right-hand side of (2.1) is an element of <math>E_x</math>, and thus <math>r(a)f</math> is indeed again a section of <math>E</math>. It is clear that the map <math>f \rightsquigarrow r(a)f</math> is a linear transformation, and so we obtain a linear representation of <math>G</math> on <math>\Gamma(E)</math>. In the case that <math>M</math> is the set of atoms of a molecule and <math>E_x</math> denotes the displacement of the atom <math>x</math> from its equilibrium position, <math>\Gamma(E)</math> is the space of displacements of the molecule as a whole, and the action of <math>G</math> on <math>\Gamma(E)</math> is our desired action of the symmetry group on the space of displacements.</p>
+</div>
+<div data-bbox="28 505 970 670" data-label="Text">
+<p>As an example, let <math>M</math> be the atoms of a square planar ‘molecule’, and let <math>f(x)</math>, an element of <math>\Gamma(E)</math>, be the function which assigns to each atom the displacement shown in Fig. 3.5(a). If <math>a</math> is counter-clockwise rotation through <math>90^\circ</math>, then <math>r(a)f(x) = a[f(a^{-1}x)]</math> tells us, for example, that <math>r(a)f(1) = af(4)</math> and <math>r(a)f(2) = af(1)</math>. We obtain the displacement assigned to atom 1 by <math>r(a)f</math> by performing a <math>90^\circ</math> counter-clockwise rotation on the displacement assigned to atom 4 by <math>f</math>, and so on. The net effect of this procedure is simply that Fig. 3.5(b) representing <math>r(a)f</math>, is obtained by rotating Fig. 3.5(a) representing <math>f</math>, counter-clockwise through <math>90^\circ</math>.</p>
+</div>
+<div data-bbox="28 672 970 732" data-label="Text">
+<p>As a second example, consider the case of the ‘trivial line bundle’ where <math>E = M \times \mathbb{C}</math>. Over each point we have a copy of <math>\mathbb{C}</math>: the points of <math>E_x</math> are pairs <math>(x, z)</math>, where <math>z</math> is a complex number, and <math>a \in G</math> sends <math>(x, z)</math> into <math>(ax, z)</math>. In other words, the group does not</p>
+</div>
+<div data-bbox="236 767 766 930" data-label="Image"><img/></div>
+<div data-bbox="451 940 536 959" data-label="Caption">
+<p>Fig. 3.5</p>
+</div>

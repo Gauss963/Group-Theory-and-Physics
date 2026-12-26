@@ -1,0 +1,43 @@
+Compact groups, Haar measure, Peter-Weyl theorem 379
+Cy,.+-5C SO that
+sup | f(a) — ) cjexpidja| <e.
+acR
+This is the content of the celebrated ‘Bohr approximation theorem’ which asserts that
+any continuous almost periodic function on R can be uniformly approximated by a
+linear combination of exponentials. Notice, among other things, that this implies that
+v(f) converges for any continuous almost periodic function and that, since v = p for
+exponentials,
+. 1?
+u(f)= tim fat
+for any continuous almost periodic function. For any 4 we can form the scalar product
+1 T
+a,(A)=(f, x4) = tim f(O(exp — ist) dt
+°
+and, by the second equation in (E.15), we know that
+lim url "| foPdt =D ]a,(ay?.
+0 A
+In particular, there are only countably many values of 4 for which the ‘Fourier
+coefficients’ a,(A) do not vanish, and these 7’s are called the ‘frequencies’ of the almost
+periodic function, f. The series Valder, converges to f in the L? sense (relative to the
+mean value, ) by (E.15). It is not difficult to show that in the Bohr approximation
+theorem we need only use those 4 which are frequencies of f, but, of course, the actual
+‘Fourier series’ need not converge. We leave the details to the reader.
+We now return to the general theory of compact groups and close this section with a
+brief discussion of homogeneous vector bundles and induced representations.
+Let G be a topological group and M a topological space. When we speak of an action
+of G on M, we now demand the additional requirement that the map G x MM be
+continuous. In the definition of a vector bundle, E over a topological space, M, we
+require, in addition to the previous requirements, that E be a topological space and that
+the projection 1: E > M be continuous. We can let C(E) denote the space of continuous
+sections of E and let Co(E) denote the space of continuous sections of compact support.
+It is clear that any geG acts as a linear transformation on C(E) and C,(E), sending the
+section s, into the section gs, where, as usual, (gs)(x) = g(s(x)). It is also clear that
+(9192) = 91(g25). In the main we will be interested in the situation where the fibers, E,,
+are finite-dimensional spaces, although much of what we shall say is valid in greater
+generality.
+Let H be a closed subgroup of G. Then G/H is a topological space on which G acts
+transitively. If r is a representation of H on some finite-dimensional vector space, V,
+then we can form the topological space E = G x V. As before, E consists of equivalence
+H
+classes of pairs (g, v), where (gh, v) = (g, r,v). The topology on E is the quotient topology
+inherited from the product topology on G x V. A section s:G/H = E gives a function,

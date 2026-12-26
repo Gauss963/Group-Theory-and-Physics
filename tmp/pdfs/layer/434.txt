@@ -1,0 +1,36 @@
+420 Appendix G
+that
+Fo =SoSy So
+so that
+det (id —df,-1) = det (id — f,), where h=g'a~'g,
+and we are computing df, acting on TM, = TG,/TH,. Let & be an element of TG, and
+let (exp t¢)-H be the curve on M that it generates. Then
+h(exp t)H = [h(exp té)h7 ']-H = (exp t[Adhé])-H
+so, differentiating,
+df,=Adh on TG,/TH,.
+Substituting into (G.19) gives
+o(g” ‘ag)
+= oe  __hN FF G.21
+Wa)= & jdet(id Ad ga" @roaradl (620)
+x=gH
+which is the Frobenius formula for induced characters.
+Let us now look at the case where G is compact, to see if we can get the Frobenius
+reciprocity formula for induced characters. Let x be the character induced from the
+representation of H with character, , and let y be the character of some irreducible
+(hence finite-dimensional) representation of G, so that y is a smooth function on G.
+We can evaluate
+Ch dg) = Cig tr A*K, i dg) = Ctr A*K, (ge) dg >,
+the last expression being an evaluation in G x M ofa 6 section of (| M along W witha
+smooth section of (JG to get a number. This last expression has a more transparent
+meaning if we write it as
+[fete 154 —g7'+x)dgdx.
+According to (G.7) we can evaluate the expression as an honest integral over W. Now W
+is fibered over M, and so we can evaluate the integral by first integrating over the fibers
+and then over M. The fiber over x = gH is G, = gHg~',and the integral over the fiber is’
+[ae *ag)da = [Peas *)o(a)da = } V(a)o(a)da,
+A
+which is a constant, independent of x. Since the total volume of G and of H are both one,
+we conclude that the volume of M is also one, and conclude that
+tor Vdg>e = {, Vynla)o(a) da. (G.22)
+The right-hand side is the integer giving the intertwining of the two finite-dimensional
+representations of H; if o is irreducible, it is just the number of times that o occurs in the

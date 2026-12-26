@@ -1,0 +1,36 @@
+296 The irreducible representations of SU(n)
+lie in S3(C? @ C?) and in
+Trp (C8 Tep(C?)
+and hence span the two-dimensional space spanned by A° and 2°. Similarly, any state
+of the form aab will have its spin +4 given by z of the form
+por @@2@b@21@1@1-181@1-1@181)+ cyclic permutation}.
+1 0
+Now for a state of type aab and € = (5 ~4
+. we have
+w(O2 = zor (2O28B(4[2191@1-18 101+ 19181]
+t+ul2T@T@lL+T@l@t—-l@tet]
+t+ul-2T@T@1-T@L@t—-L@Te@T])
++ cyclic permutations}
+1
+=z5y [2 @2@bOl4p,— 2) OTOL — m1 @L@1-mLOtOt]
++ cyclic permutations}.
+Thus
+<2,3(E)Z) = o'r" 3[8 pa — Ay + My + Hy]
+=M4u,— Ho).
+Thus we obtain
+Mp = 314M — Hal Hn =S14Ha Huds Met = 34a — Hs)
+Heo = $14. — Hy, Me =4[4n,— Hal, Me = H4Ma — H)-
+So far we have only used assumption (i), that the baryon magnetic moments are sums
+of the quark magnetic moments. Let us now assume that the individual quark magnetic
+moment coefficients are given by
+_ 4a)
+~ 2m,"
+Thus
+1 -1 -1
+=a a= d p= ——.
+Ma = F_oHa= Gq. and b= Ge
+Now, since the proton and neutron have approximately the same mass, it is reasonable
+to assume, to first approximation, that m, =m, = 4m, =4m,. Then
+1 -1
+=— and =>
+ba = MF,

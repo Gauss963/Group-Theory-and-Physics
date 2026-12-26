@@ -1,0 +1,33 @@
+3.2 Molecular displacements and vector bundles 101
+act on the z component at all. In this case, a section f is a function of the form f(x) =
+(x, g(x)), where g is an ordinary complex-valued function on M. We may simply
+identify f with g, so that (2.1) becomes r(a) f (x) = f (a7 'x). This is the representation of
+G on F(M) that we studied in detail in Chapter 2. Our immediate task is to generalize
+many of the theorems we proved about the representation of G on F(M) to the more
+general case of the representation of G on I'(E).
+We shall denote the representation of G on I'(E) by r, and its character by 7g. In
+order to evaluate x, we introduce a convenient basis of '(E), generalizing the 5 function
+basis we used for F(M). For each vector space, E,, we introduce a basis ¥.1,.-., Vk.
+where k, = dim E,. For any veE, we define the section f, by
+_v ify=x
+LO=9 ityex’
+Tt now follows, as for the case of F(M), that
+TE(@) fy = fav: (2.2)
+For example, if M is a triangular molecule and a is a 120° counter-clockwise rotation,
+typical diagrams representing f, and r(a)f, are as in Fig. 3.6.
+As x ranges over all of M and the v,; over a basis of each E,, the sections f,,, form
+a basis of I'(E): they simply assign independent displacements to each ‘atom’ in turn.
+If we use this basis, it is clear from (2.2) that the only non-zero entries on the diagonal
+of the matrix representing rg(a) can come from those v,; for which ax = x. For each
+x with ax = x, the element a maps E, into itself, and
+Now if (A,,;) is the matrix of the map a:E,— E, with respect to the basis y,;, then
+aj = YA sij¥xi
+T
+and hence
+af, = VAs, Vi"
+Thus, for each fixed x the sum of the diagonal elements of the linear transformation
+f~-af coming from the v,; is 0); A,;;, which is just the trace of the linear transformation
+a:E,—E,. Summing over all the fixed points, x, of M, we obtain the celebrated
+17 le
+(a) (b)
+Fig. 3.6

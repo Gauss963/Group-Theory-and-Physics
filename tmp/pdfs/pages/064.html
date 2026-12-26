@@ -1,0 +1,38 @@
+<div data-bbox="33 17 68 36" data-label="Page-Header">50</div>
+<div data-bbox="273 17 733 39" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="33 54 976 114" data-label="Text">
+<p>that these are all the irreducible representations of <math>C_n</math>. (Here the 1's represent the dimension of the irreducible representations, and we are summing the squares of the dimensions.)</p>
+</div>
+<div data-bbox="33 116 977 281" data-label="Text">
+<p>Let us prove that if <math>G</math> is a finite <i>commutative</i> group, then any finite-dimensional irreducible representation of <math>G</math> over the complex numbers must, in fact, be one dimensional: Choose any <math>a \in G</math>. The operator <math>r(a)</math>, being a linear transformation on a finite-dimensional complex vector space, has at least one eigenvector <math>\mathbf{v}</math> with eigenvalue <math>\lambda_a</math>. (Here is where we use the fact that we are over the complex numbers and that the vector space is finite dimensional.) Let <math>W_1</math> be the subspace consisting of <i>all</i> <math>\mathbf{w}</math> satisfying <math>r(a) = \lambda_a \mathbf{w}</math>. Then <math>W_1 \neq \{0\}</math> since <math>\mathbf{v} \in W_1</math>. We claim that <math>W_1</math> is invariant: that is, if <math>\mathbf{w} \in W_1</math>, <math>r(b)\mathbf{w} \in W_1</math> for any <math>b</math> in <math>G</math>. The proof is straightforward:</p>
+</div>
+<div data-bbox="127 288 879 392" data-label="Equation-Block">
+<math display="block">\begin{aligned} r(a)(r(b)\mathbf{w}) &amp;= [r(a)r(b)]\mathbf{w} \\ &amp;= r(ab)\mathbf{w} \\ &amp;= r(ba)\mathbf{w} \quad (\text{here is where we use the commutativity of } G) \\ &amp;= r(b)r(a)\mathbf{w} \\ &amp;= r(b)(\lambda_a \mathbf{w}) = \lambda_a r(b)\mathbf{w}. \end{aligned}</math>
+</div>
+<div data-bbox="33 401 976 484" data-label="Text">
+<p>Now choose some other element <math>c</math> in <math>G</math>. Inside <math>W_1</math> we can find some eigenvector, <math>\mathbf{u}</math>, of <math>r(c)</math>, with eigenvalue <math>\lambda_c</math>. Let <math>W_2</math> be the subspace of <math>W_1</math> consisting of all vectors <math>\mathbf{z}</math> satisfying <math>r(c)\mathbf{z} = \lambda_c \mathbf{z}</math>. Then <math>W_2</math> is a non-zero invariant subspace of <math>W_1</math> and every vector in <math>W_2</math> satisfies</p>
+</div>
+<div data-bbox="335 493 658 512" data-label="Equation-Block">
+<math display="block">r(a)\mathbf{z} = \lambda_a \mathbf{z} \quad \text{and} \quad r(c)\mathbf{z} = \lambda_c \mathbf{z}.</math>
+</div>
+<div data-bbox="30 523 973 646" data-label="Text">
+<p>Continuing this way, using all the group elements, we find a subspace <math>W \neq \{0\}</math> and eigenvalues <math>\lambda_a</math> for every group element <math>a</math> such that every vector <math>\mathbf{v}</math> in <math>W</math> satisfies <math>r(b)\mathbf{v} = \lambda_b \mathbf{v}</math> for every <math>b</math> in <math>G</math>. This clearly implies that <i>any</i> one-dimensional subspace of <math>W</math> is invariant under <math>G</math>. If our original vector space <math>V</math> were irreducible, this one-dimensional subspace would have to be <math>V</math> itself. Thus, any irreducible representation of a commutative group is one dimensional.</p>
+</div>
+<div data-bbox="30 647 973 750" data-label="Text">
+<p>If the group <math>G</math> is not commutative, it is rather hard for it to have many one-dimensional representations. In fact, we shall prove later on that if all the irreducible representations of <math>G</math> are one dimensional, then <math>G</math> must be commutative. For the moment, let us indicate partial results in this direction. If <math>\kappa</math> is any function on <math>G</math> which satisfies <math>\kappa(ab) = \kappa(a)\kappa(b)</math>, then</p>
+</div>
+<div data-bbox="404 761 589 780" data-label="Equation-Block">
+<math display="block">\kappa(bab^{-1}a^{-1}) = 1</math>
+</div>
+<div data-bbox="30 793 973 854" data-label="Text">
+<p>for any <math>a</math> and <math>b</math> in <math>G</math>. Let us use this identity to determine the possible one-dimensional representations of <math>S_3</math>. We think of <math>S_3</math> as symmetries of the triangle. If <math>b</math> is a reflection, then <math>b^2 = e</math> so that <math>\kappa(b)^2 = 1</math>, i.e.</p>
+</div>
+<div data-bbox="348 865 648 885" data-label="Equation-Block">
+<math display="block">\kappa(b) = \pm 1 \quad \text{for reflections.}</math>
+</div>
+<div data-bbox="30 892 973 934" data-label="Text">
+<p>If <math>a</math> is a rotation and <math>b</math> is a reflection, then <math>bab^{-1} = a^{-1}</math> so <math>bab^{-1}a^{-1} = a^{-2}</math>. But every rotation in <math>S_3</math> is of the form <math>c = a^{-2}</math> so</p>
+</div>
+<div data-bbox="369 945 628 965" data-label="Equation-Block">
+<math display="block">\kappa(c) = 1 \quad \text{for rotations.}</math>
+</div>

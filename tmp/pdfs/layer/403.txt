@@ -1,0 +1,44 @@
+A history of 19th century spectroscopy 389
+get about 17 grams of the mixed chlorides of the two substances. With about one-third
+of that quantity of caesium chloride he was able to prepare the most important
+compounds of the element and determine their characteristics, even making goniome-
+tric measurement of their crystals.
+The possibility of the discovery of new elements captured the chemical imagination,
+and set many chemists on the road for the search of further elements, in the hope of
+achieving personal fame. This led to a rapid development of techniques and
+experiments leading very shortly to complications in the idea that spectra are
+characteristic of only the elements. But before describing these developments we
+should discuss an even more striking idea due to Kirchhoff, and that is his explanation
+of the Fraunhofer lines, and the consequent possible use of spectrum analysis to study
+the chemistry of the stars. This part of the story starts a few years earlier, some time
+prior to the summer of 1852, in a conversation that George Stokes had with William
+Thomson (Kelvin) at Cambridge. Stokes discussed the coincidence of the double dark
+D line in the solar spectrum with the bright yellow double line in many flames, and
+the fact that when salt is thrown onto an alcohol flame the flame turns bright yellow
+and consists almost solely of these two double lines. Stokes felt that light from any
+source was due, in the final analysis, to a ‘vibratory movement’ among the ‘ultimate
+molecules’ of the luminous body. Many years later, Stokes recounts the discussion:
+‘In conversation with Thomson I explained the connection of the
+bright and dark lines by the analogy of a set of piano strings tuned to
+the same note, which if struck would give out that note, and would
+also be ready to sound out, to take it up in fact, if it were sounded in
+air. This would imply absorbtion of the aerial vibrations. I told
+Thomson I believed there was vapour of sodium in the sun’s
+atmosphere.’
+Thomson was enthusiastic about the idea and began teaching it in his classes as early
+as the academic year 1852-3. In a letter to Thomson in February, 1854, Stokes
+mentions his own observations that the bright D lines were absent from a candle
+flame when the wick was snuffed clean so as not to project into the luminous envelope,
+and from an alcohol flame when the spirit was burned in a watch glass; which indicated
+that the substance responsible for the D lines was contained not in the alcohol but
+in the wick. Furthermore, he writes that he does not know of any other pure substance
+which gave these lines and that it
+‘would be extremely difficult to prove, except in the case of gases or
+substances volatile at a not very high temperature, that the bright line
+D, if observed in a flame, was not due to soda, such an infinitesimal
+quantity of soda would be competent to produce it.’
+Thus Stokes anticipated the experimental discovery of Swan. But Stokes was not
+aware of any experiment which justified his explanation. He was not aware of any
+vapor whose absorption lines coincide with the D lines of sodium. In 1855 Stokes
+had dinner with Leon Foucault, who had come to London to receive the Copley medal
+from the Royal Society. At dinner, Foucault told Stokes of an experiment he had

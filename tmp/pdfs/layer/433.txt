@@ -1,0 +1,39 @@
+Characters and fixed point formulas for Lie groups 419
+of C?(E) > C” *(E), where C~ *(E) denotes the space of generalized sections of E. If x is
+a smooth kernel and K is the corresponding linear map, then K is again compact, and it
+is easy to see that trK is now given by
+trK= i} trk(x, x) dx,
+M
+where k(x, x)¢Hom(E,, E,) and so its trace is defined. For a general kernel, we do
+essentially the same thing, replace (G.6) by
+trK =7, trA*x, (G.17)
+provided that A*x is defined. If A*x is defined, it will be a generalized section of the
+bundle Hom (E, E)@ C1 TM on the diagonal, where Hom (E, E) is now a bundle over M
+whose fiber over each point x is Hom (E,, E,). Now tr is a well defined bundle map from
+this bundle into the trivial bundle over M. If b:E— F is a bundle map between two
+vector bundles over M, and s is a generalized section of E, then it is clear how to
+define the generalized section bs of F. Since tr defines a bundle map from
+Hom(E,E)®@® (TM to ({TM, we see that trA*x is a generalized density on M,
+provided that A*x is well defined. In particular, suppose that h is an automorphism of
+the bundle E over M, and that the induced map of M into itself, which we shall also
+denote by h, is a Leschetz map. Then h induces a kernel which is a 6 section, and an
+operator, h*, where
+(h*s)(x) = r(h(x))~ *s(h(),
+where r(x):E,— Ey) is the linear map on the fibers given by h. We then obtain a
+formula similar to (G.12) except that the 1 occurring in the numerator must be replaced
+by trr(x)~'. Suppose that the group G acts as a group of automorphisms of E in sucha
+fashion that it acts transitively on M. The previous discussion again applies: we define
+the character of the induced action of G on the sections of E by
+= Tig tr A*K, (G.18)
+where x is the kernel on G x M x M corresponding to the induced action of G on
+sections of E. For any smooth function u on G of compact support the operator K,, is
+compact and
+<yudg> =trK,. (G.19)
+If aeG is such that the map f,-1:M > M is Lefschetz, then x is smooth near a and we
+have the Frobenius fixed point formula
+tra:E,— E,
+uO= & jaetid—df,-1 (20)
+Suppose that M = G/H, where H is a closed subgroup, and that the vector bundle E
+comes from a representation of H whose character is o. Then, as in the proof of (3.3),
+Chapter 3, we can write any x as gH, and x will be a fixed point of a if g” 'ageH, in
+which case the numerator is just o(g~ 'ag). To compute the denominator, we observe

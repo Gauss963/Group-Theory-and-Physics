@@ -1,0 +1,53 @@
+<div data-bbox="27 11 63 30" data-label="Page-Header">64</div>
+<div data-bbox="268 11 727 32" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="27 48 970 88" data-label="Text">
+<p>for all <math>a \in G</math>. In other words, the function <math>K</math> must be constant on orbits of <math>G</math> on <math>N \times M</math>. Thus</p>
+</div>
+<div data-bbox="205 101 970 120" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(\mathcal{F}(M), \mathcal{F}(N)) = \# \text{ of } G \text{ orbits on } N \times M. \quad (5.2)</math>
+</div>
+<div data-bbox="27 133 516 152" data-label="Text">
+<p>In particular, on taking <math>M = N</math> we see that</p>
+</div>
+<div data-bbox="204 163 970 209" data-label="Equation-Block">
+<math display="block">\begin{aligned} \dim \text{Hom}_G(\mathcal{F}(M), \mathcal{F}(M)) &amp;= \# \text{ of } G \text{ orbits on } M \times M \\ &amp;= p_1^2 + \cdots + p_k^2 \end{aligned} \quad (5.3)</math>
+</div>
+<div data-bbox="27 220 970 261" data-label="Text">
+<p>where <math>p_i</math> is the number of times that the <math>i</math>th irreducible representation of <math>G</math> occurs in <math>\mathcal{F}(M)</math>.</p>
+</div>
+<div data-bbox="27 283 133 302" data-label="Section-Header">
+<h3>Example</h3>
+</div>
+<div data-bbox="27 302 970 342" data-label="Text">
+<p>Consider the group <math>S_n</math> acting on the <math>n</math>-element set <math>M = \{1, \dots, n\}</math>. On <math>M \times M</math> there are two orbits</p>
+</div>
+<div data-bbox="332 355 662 376" data-label="Equation-Block">
+<math display="block">\{(x, y) | x \neq y\} \quad \text{and} \quad \{(x, x)\}.</math>
+</div>
+<div data-bbox="27 386 970 446" data-label="Text">
+<p>Indeed, if <math>x \neq y</math> and <math>z \neq w</math> we can find a permutation <math>\sigma</math> such that <math>\sigma(x) = z</math> and <math>\sigma(y) = w</math>. Thus, the set <math>\{(x, y) | x \neq y\}</math> is a single orbit in <math>M \times M</math>. Similarly the set <math>\{(x, x)\}</math> is a single orbit. Thus,</p>
+</div>
+<div data-bbox="247 457 744 479" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(\mathcal{F}(M), \mathcal{F}(M)) = 2 = p_1^2 + \cdots + p_k^2</math>
+</div>
+<div data-bbox="27 489 970 569" data-label="Text">
+<p>so <math>k = 2</math> and <math>p_1 = p_2 = 1</math>. Thus, <math>\mathcal{F}(M)</math> is the direct sum of two irreducible representations. We already know one of them – the trivial one-dimensional representation, corresponding to the constant functions. The other must then be <math>n - 1</math> dimensional. Thus</p>
+</div>
+<div data-bbox="307 582 678 657" data-label="Equation-Block">
+<math display="block">\mathcal{F}(M) = \begin{array}{ccccc} V_1 &amp; + &amp; V_2 &amp; &amp; \\ \uparrow &amp; &amp; \uparrow &amp; &amp; \\ \text{one} &amp; &amp; n - 1 &amp; &amp; \\ \text{dimensional} &amp; &amp; \text{dimensional} &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="274 711 704 733" data-label="Section-Header">
+<h2>2.6 The regular representation</h2>
+</div>
+<div data-bbox="27 755 970 816" data-label="Text">
+<p>We apply the results of the preceding section to the special case where <math>M = G</math> and <math>G</math> acts on itself by left multiplication. The corresponding representation, <math>r^G</math>, of <math>G</math> on <math>\mathcal{F}(G)</math> is called the <i>regular</i> representation. It is defined by <math>[r^G(a)f](b) = f(a^{-1}b)</math>. We have</p>
+</div>
+<div data-bbox="356 826 633 848" data-label="Equation-Block">
+<math display="block">\#G = \dim \mathcal{F}(G) = \sum p_i n_i</math>
+</div>
+<div data-bbox="27 858 970 899" data-label="Text">
+<p>where <math>p_i</math> is the number of times that the <math>i</math>th irreducible representation occurs in <math>\mathcal{F}(G)</math>, while <math>n_i</math> is the dimension of the <math>i</math>th irreducible representation. Also</p>
+</div>
+<div data-bbox="247 908 811 959" data-label="Equation-Block">
+<math display="block">\begin{aligned} \dim \text{Hom}_G(\mathcal{F}(G), \mathcal{F}(G)) &amp;= \sum p_i^2 \\ &amp;= \# \text{ of } G \text{ orbits on } G \times G. \end{aligned}</math>
+</div>

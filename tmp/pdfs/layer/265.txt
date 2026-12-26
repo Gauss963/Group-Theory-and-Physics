@@ -1,0 +1,42 @@
+5.3 Decomposition of T,V into irreducibles 251
+projection operator of F onto the subspace spanned by f; given by x,(f;)=0,j #1,
+m(f1) = fi. Then ([@m)(u® f,)=u® fy, so the condition (I @,)L=LU@m)
+implies that
+Lu®firy=Lyu@f,
+and similarly L(u@ f,) = Lu @ f; for each i. Let 1,,f, = fj, if; = fi. Then we see that
+Lj; = Lj; is the same operator, say P. Thus L= P@I.
+We thus see that Hom, (W, W) ~ Hom(U, U). We thus write
+Hom, (T,V, T,V) = ® Hom(U,, Uj).
+Now suppose that ReHom(T,V, T,V) commutes with all elements of Homs,(T,V, T,V).
+In terms of the decomposition
+TV) = @W,= @U,@F,
+let us write R in ‘block form’ as
+R= (Rij)
+where R,¢Hom(W;,W;). The assumption that R commutes with all of
+Hom,s,(T,V, T,V) says that
+Ry = (Pj ODN =(Pi@DRiy,
+where the P; and P, can be chosen independently for i # j. Taking P; =I and P;=0
+shows that R,;=0 if i#j and R,; commutes with all the P;®J on W;, But then the
+argument that we gave above, this time with the roles of U and F interchanged,
+shows that R must be of the form R= R, + +--+ R, with R;=1@Q; on W;. But all
+such operators are linear combinations of elements coming from S,. We thus have
+proved that
+if R is a linear transformation which commutes with all of
+Homg,(T,V, T,V), then R is a linear combination of elements coming
+from S,.
+Each AeGI(V) determines T,A which then gives a linear operator on each Uj. Since
+T, AB = T,AT,B, we see that we get a linear representation, p;, of Gi(V) on U;,. Since the
+linear combinations of the T,A span all of Homs (T,V, T,V), we see that the p(A) span
+all of Hom(U;, U,). In particular, the representation p; of GV) on U; is irreducible.
+We claim that all the different (p;,,U,) are inequivalent. Indeed, if L:U;>U,
+commutes with all of GI(V), then for any BeHom (F;, F;), L@ B: W; > W; commutes
+with Homs(T,V,T,V). But, by the preceding, this implies that L@B is a linear
+combination of the elements of S,. But each such element leaves the spaces W;
+invariant. Hence L = 0. To summarize:
+There exist distinct irrducible representations (p;,U;) of GI(V), each associated
+with a different representation of (o;, F;) of S,. We have the decomposition
+TV =U,@F,@-:-@U,@F,.
+If f,=dim F; and s,= dim U,, we see that each T,V decomposes, under Gi(V) into a
+direct sum of f; copies of each U; and that T,V decomposes under S, into a direct sum of
+5; copies of each F;. Some of the s; may equal zero, meaning that the corresponding
+U, do not occur.

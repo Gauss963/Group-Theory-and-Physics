@@ -1,0 +1,36 @@
+130 Molecular vibrations and vector bundles
+electromagnetic field is given by
+1
+Faqe+to x |
+where E is the electric field, B is the magnetic field, and x denotes vector product.
+(Later on we shall discuss how this equation is to be modified for particles which
+possess an intrinsic angular momentum, i.e. a spin.) We can treat E as a differential form
+of degree one: E = E,, dx + E,dy + E, dz on (x, y, z, t) space and B as a differential form
+of degree two: B= B,dy ~ dz— B,dx a dz +B,dx a dy. We can then write the
+electromagnetic field as a two-form
+Q=Encdt+B
+=c(E,dx A dt + E,dy a dt + E,dz a dt)
++ B,dy a dz— B,dx a dz + b, dx A dy.
+Then the Lorentz force, F, is the space component of
+—4iwa
+c
+where w is the four-vector
+w=v+ (0/00)
+= (vx, Vy, 02, 1).
+The Maxwell equations for the electromagnetic field without sources are
+dQ=0, d®¥Q=0,
+where * denotes the star operator relative to the Lorentz metric in which
+(dx, dx) = (dy, dy) = (dz, dz) = — 1,
+(dx, dy) =0, ete. (dx,dt)=0, ete. and (cdt,cdt)=1
+so that, explicitly,
+dx = —dyadzacdt
+x dy =dx a dz acdt
+% dz=—dx adyacdt
+x cdt=dx a dy adz
+and
+(dx a dy) = —dz a edt, ete.
+(dx A cdt) =dy a dz, ete.
+The first of the Maxwell equations, dQ = 0, implies that we can write
+Q=dE
+for some form
+E=A,dx + Aydy + A,dz—codt,

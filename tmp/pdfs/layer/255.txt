@@ -1,0 +1,36 @@
+411 Representations of su(2) 241
+A=4(E_E, +E,E_)+H?*
+=E_E,+H(H+1)
+=E,E_+H(H—-1})
+and
+AH=HA, AE,=E,Aand AE_=E_A.
+The last three equations say that r(A) commutes with all the operators r(X) for X in
+su(2). If V is irreducible, this implies that r(A) must be a scalar matrix. (If we go back and
+examine the proof of Schur’s lemma, we see that it works just as well for irreducible
+representations of a Lie algebra as for irreducible representations ofa Lie group. In fact,
+all we needed was some family of operators acting irreducibly on a finite-dimensional
+vector space V, which commute with some linear transformation, @, to conclude that ¢
+must be a scalar matrix, if we are over the complex numbers.) Now
+1(A)Um = [7(E -)r(E4) + rH) (r(H) + 1)]o = mm + 1)0m
+showing that
+1(A) = m(m + IL.
+On the other hand,
+E,E.=A—H(H-1)
+so that
+(E 4 )Um—i-1 = (Es) r(E_)vm—; = [m(m + 1) — (m—i)(m—i— 1) ] dm -j-
+If we take i=k in the above equation, so that r(E_)v,,-,=0, we see that
+2m=k
+so the possible values of m are half integers:
+m=0,4,1,32....
+We shall now drop the r’s and write Ev instead of r(E,)v;. Also to obtain a more
+symmetrical form for the operators E, and E_, it is more convenient to replace the
+vectors v; by w;, where the w, are scalar multiples of the v, (so that we still have
+Hv, = jv;, j =m,m—1,m—2,...,—m) and where the w; are so chosen that
+E_w)=(m+ jWj-1,
+so that we may take
+Wye = Oms Wnt = (211) "Dy 49 @t6.
+Then
+E,wj=(m4+j+ lB, E_wy41 =(m+jt 1) LA— HH = ND dy4
+= (m+ jt 1 * Emm t DY —-jG + IY Ij41
+=(m—jWjs1-
+To summarize, we have proved:

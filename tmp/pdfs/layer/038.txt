@@ -1,0 +1,36 @@
+24 Basic definitions and examples
+Math Mthly, Vol. 80, No. 9. A simpler, but less convincing, experiment is the following:
+hold a cup of water in your hand. Try, without changing your grip on the cup or spilling
+the water, to rotate the cup (do not move your legs). You will find that you can make a
+720° rotation but not 360°.
+1.7 Morphisms
+Let the group G act on two different sets M, and M,. Suppose that we are given a
+mapping f from M, to M2. We say that f is equivariant with respect to the actions of G,
+or that f is a G-morphism if, for all a in G and all m,yeM,, we have
+f(am,) = af (m,).
+In other words, it does not matter whether we first apply a group element and then the
+mapping f, or first apply f and then the group element. The notion of morphism will be
+very important in all that follows.
+Asa first example, suppose that the action of G on Mj is trivial. That is, we suppose
+that m, = am, for alla in G and m, in M,. Then the requirement of equivariance is that
+f(am,) = f(m,) for all m, in M,. In other words, f must be constant on the various
+orbits in M ,. This trivial example is of great importance in practical applications where
+we use measurements to deduce the existence of a group action. For example, suppose
+we measure the values of some function on a set with five elements. For a function
+‘chosen at random’ we would expect to get five different values. Suppose we consistently
+observe only two values. We are then led to believe that there is a group acting on a set
+with two orbits and the function f is equivariant (for the trivial action, this is called
+invariant) under the action of G.
+As a second example, let M, be an arbitrary set on which G acts. Let M, = Subg(G)
+be the set of all subgroups of G. We let G act on M, by conjugation: that is, if H is a
+subgroup of G, then a sends H into aHa™'. It is easy to check that this does indeed
+define an action of G on Subg(G). Now define the mapping, f, from M, into M, by
+Sf(m) =G,,. In other words, f assigns to each point of M its isotropy subgroup G,,. The
+assertion that f be a morphism reads
+S(am) = Gam = 2G ya *
+which we know to be true.
+Here is a closely related example: let G x M denote the Cartesian product of G and
+M, so that G x M consists of all pairs (b, m), where b is in G and mis in M. Let G act on
+Gx M by
+a(b,m) = (aba™!, am).
+Relative to this action, we can define two simple morphisms

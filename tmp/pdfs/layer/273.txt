@@ -1,0 +1,31 @@
+5.6 Representations of GI(V ) and SI(V ) on U, 259
+dimensional representations of SI(V). To prove this, we need some structural facts
+about SIV). We may take V = C4 and so we study the groups
+Gia, C) = GI(C*) = all invertible d x d matrices
+and
+Sl(d, C) = SUC4) = all d x d matrices of determinant 1.
+We let N , denote the subgroup consisting of all upper triangular matrices with ones
+on the diagonal. So
+0 1
+Strictly speaking, we should write N ,(d) if we wish to be precise. But d will be held fixed
+throughout this section, so we will not need to make it explicit. Similarly, we let N_
+denote the group of lower triangular matrices wth ones on the diagonal:
+| 0
+-1
+2
++
+i]
+1
+'
+'
+Finally, let A denote the subgroup of all non-singular diagonal matrices, so dé A looks
+like
+6,
+5a
+For any matrix A, let A; (A) denote the determinant of the i x i submatrix in the upper
+left corner, so if
+yy A243
+43, 422 423
+43; 432 433
+then
+Ay(A) = ait

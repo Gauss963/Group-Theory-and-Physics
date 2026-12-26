@@ -1,0 +1,34 @@
+356 Appendix D
+follows from (D.1) that
+WE -LBpwpll? = El? LK?
+=(E? -YIXSo, >?
+=I1€-Y<E0,>@pll?
+=€-Y Bp ll?
+=0.
+We now proceed to the construction of U. Let C = ¢* be the subspace of ¥ consisting
+of all vectors orthogonal to gy. Let n be any vector in C, and let = 9 + ». It follows
+that from (D.8) that every ¢’ is of the form (’=a'g’+n’ with |a|=1, and with
+<g'sn'>=0 and |\n'|| = In|.
+There is thus a unique ¢’ with a’ = 1, ie. a unique ¢’ of the form
+Cag +m.
+This defines a unique n’ for each nEC. We thus set
+Un =the above 7’ for nEC,
+and so we have some map U defined on C. Our strategy is to first show that U
+satisfies all the requirements of the theorem for vectors in C, and then to extend U
+to all of # and show that it fulfils the requirements of the theorem.
+Let € and 7 be vectors in C. We know from (D.1) that
+|< UE, Un>|=|<En>I-
+We also know that
+[1+ (UE, Un>? =|Ko' + UE, 9' + UP =KKo +E o4+mP=l1+ <EM>.
+Now for any complex number, B, we have |1 + 8|? =1+|B|? +2 Ref. It thus follows
+from the two preceding equations that
+Re<UE,Un> =Re<&n> for all &,n in C.
+For any vector €€C we know that both AUé and U(Aé) lie in the same line and have
+the same length. They thus differ by some complex number of absolute value 1, and
+we can write
+U(Ag) = O{AUE
+where
+|0{A)| =|4|, Re O{A) = Re
+and thus
+O4A)=4 if Lis real.
+We now propose to show that for any two vectors, € and y in C, that 0,=6,, that

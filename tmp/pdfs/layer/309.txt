@@ -1,0 +1,38 @@
+5.11 Quarks 295
+The baryons form a basis, p, n, £*, £°. £7, A®, 2°, 37 of gale). We can write the
+operator A as a matrix relative to this basis. For any one of the baryons, y, the
+corresponding diagonal entry A,, will give the magnetic moment coefficient. In other
+words, the magnetic moment coefficient of the proton for example will be
+Hp = App
+so that the magnetic dipole moment of the proton in a definite spin state « will be the
+vector fy,,€R°* given by
+Mp,al6) = App <a, by(6)a>.
+The non-zero weight vectors, that is p,n, 2*, £~, 2° and S~ are determined (up toa
+phase factor), because these weight spaces are one dimensional. The zero weight space
+is two dimensional and there is no preferred way of choosing a basis. So further
+information will be needed to specify the magnetic moments of £° and A°.
+To compute the coefficient A,, (and similar coefficients), we can proceed as follows.
+Choose the element « in some definite spin state, say in the eigenstate +4 for the
+operator f,(¢), where
+4 0
+_(2
+(5 4)
+Then choose the z¢T3(C*)® T;(C?) which corresponds to this element (and has unit
+length). Then
+App = App (% Hy (2a) = Cz, S3(€)2>-
+Our problem, therefore, is to find the elements z corresponding to the different baryons.
+There will be two types of baryons: an
+a][b]| type: 2°,A°= [u]f d] and] ull s
+c s d
+and the
+aab type: p= fulfu] , n= fuld] , 2*=fuly
+d d s
+E°= fufs] , 2 = |d]s| , 2 =]d]id
+5 [s| s
+It is immediate to check that
+a
+2:34
+and
+1 :
+Zar (u@s@d —s@u@d@(t@l@t—|@t@t)+cyclic permutation}
+{(u@d@s—d@u@s)@(t @1@t — | @t@t) + cyclic permutation}

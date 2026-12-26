@@ -1,0 +1,28 @@
+19 Classification of finite subgroups of O(3) 37
+(b)
+© OAS
+(ad)
+Fig. 1.14
+rotations through 0°, 120° and 240°, each one with or without reflection in a horizontal
+plane. Fig. 1.14(d) has C3, symmetry.
+We now construct non-rotation subgroups of O(3) which include the dihedral groups
+as subgroups. We begin with D,, whose four elements consist of the identity and
+rotations about the x, y and z axes. Multiplying each of these elements by the inversion
+—I, we obtain, in addition to —J, reflections in the three coordinate planes. The
+resulting eight-element group is called D,; it is the complete symmetry group of a
+rectangular ‘dihedron’. Note that there are two elements of D,, which interchange
+vertices 1 and 3 and interchange vertices 2 and 4; one a rotation about the dotted line
+shown in Fig. 1.15(a), the other a reflection in a vertical plane containing this line.
+The group D, contains three equivalent normal subgroups of index 2. We choose as
+G,, the one consisting of J and the 180° rotation about the vertical (z) axis. Multiplying
+the 180° rotations about the x and y axes by — I, we obtain reflections in the xz and yz
+planes. The resulting four-element non-rotation group is called C,,, where the
+subscript v indicates the presence of vertical reflection planes. The rectangle shown in
+Fig. 1.15(b), which has a vector into the page attached to each corner, has C3, as its
+symmetry group.
+From D, we may similarly obtain two non-rotation groups. One is found by
+multiplying each element of D; by —J. From the 0°, 120° and 240° rotations we obtain
+elements which are most easily described as rotations through 60°, 180° and 300°
+multiplied by reflection in the horizontal plane. Each rotation about an axis in the
+plane of the page, when multiplied by —J, gives a reflection in a vertical plane
+perpendicular to that axis. The resulting group is called D3; it is the symmetry group of

@@ -1,0 +1,31 @@
+5.10 The eight-fold way 285
+mass of the A** is
+m(A* +) =(E? — P?)s
+= {(0.14 + 0.94 + 0.18)? — (0.288)?}# = 1.23.
+An analysis of the various angles of scattering — the differential scattering cross
+section together with the principle of conservation of angular momentum — can be
+used to determine the spin of the short lived particle. (We refer to any text on
+elementary particle physics for details.) For the A particles, the spin was found to be 3.
+(ii) Detection by energy momentum correlations
+Very few particles live long enough to serve as targets in scattering experiments. So the
+number of different resonances detected in scattering experiments was rather limited.
+We now go on to describe the simplest version of another procedure, although the idea
+extends to more complicated interactions. Suppose a particle A decays at rest into two
+known particles B and C and we only choose to measure the kinetic energy of B. This
+kinetic energy is completely determined by the (known) rest masses of A, B and C via
+the law of conservation of energy-momentum. Indeed, an elementary computation will
+show that the kinetic energy Ty is given by
+(m(A) = m(B))? — m(C)?
+2m(A) :
+Thus the distribution of the observed value of the kinetic energy will be a sharp spike at
+this value of Ty. If particle A decays into three particles
+A>B+D+E,
+then the kinetic energy of B is not uniquely determined by the law conservation of
+energy-momentum. In fact, it can take any value on the interval
+(m(A) = m(B))? = (mp + mg)?
+O<T< 2m,
+A
+Furthermore, quantum statistics predicts a definite probability distribution for T, in
+this range. Thus we expect a probability curve of the shape shown in Fig. 5.12.
+Now if, on occasion, we have
+Fig. 5.12

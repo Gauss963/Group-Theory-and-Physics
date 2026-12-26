@@ -1,0 +1,37 @@
+26 Basic definitions and examples
+belongs to the fixed point set of a:
+a” ‘(a) = {a} x FP(a) = {(a,m)|meF P(a)}.
+We can thus think of our diagram (*) as saying that Z is ‘fibered’ over M, the fiber over
+an individual point m being its isotropy group, and also is fibered over G, the fiber over
+each group element being its fixed point set.
+Notice that eeG,, for every m, that is {e} x M < Z. For an application in the next
+section, it is convenient to remove this subset from Z. Let
+Y=Z-—{e} x M={(a,m)|am=m,a#e}.
+Welet p, and a, denote the restrictions of p and a to Y. So p,(a,m) = mand o,(a,m) = a.
+As before, a; '(a) = {a} x FP(a), while
+Pr () = (Gm — {e}) x {m} = {(a,m)|am = m, a # e}.
+As a simple example, let G be the group of symmetries of the equilateral triangle; let
+M be the set of three vertices of the triangle. Then Z consists of six elements:
+(e, 1), ((23), 1)
+(e, 2), (13), 2)
+(e, 3), (12), 3).
+The mapping p~' assigns to each vertex of the triangle the pairs of elements involving
+that vertex: e.g.
+p-*(1)= {(e 1), ((23), 1}.
+The mapping a”! assigns to each group element its fixed point set, so
+a '(e) = {(e, 1), (2, 2), (e,3)}
+a *((23)) = {((23), 1)}, ete.
+a *((123)) and o~ '((132)) are the empty set, since these rotations have no fixed points.
+To construct Yin these examples, we delete (e, 1), (e, 2) and (e, 3) from Z, leaving just
+three elements. Then p; '(1) is the single element ((23), 1), for example, and a; '(e) is
+empty.
+Suppose that G is a finite group, and that each a #e has only finitely many fixed
+points. (For example, we might take G to be a finite subgroup of the group SO(3) and
+take M to be the unit sphere S? in R°. Ifa point meS? is fixed by aeG, then s = —mis
+also left fixed by a. But if any other point is left fixed, then a leaves two linearly
+independent vectors fixed, and hence must leave the entire plane through these vectors
+pointwise fixed. Since a is orthogonal, it must carry the line perpendicular to this plane
+into itself, and since the determinant of a is 1, it must be the identity on this line, i.e.
+a=e. Thus, any a #e in G can have at most two fixed points. (In the next section we
+shall see that each a #e in SO(3) has exactly two fixed points on M.))
+In any event, under our hypothesis it is clear that Y is a finite set. We can count the

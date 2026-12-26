@@ -1,0 +1,29 @@
+Appendix D
+WIGNER’S THEOREM
+ON QUANTUM MECHANICAL SYMMETRIES
+In this appendix we present a proof of Wigner’s theorem concerning quantum
+mechanical symmetry operators. We follow Bargmann’s exposition of Wigner’s
+original proof. We restate the problem here. A quantum mechanical state is a
+projection, P, onto a one-dimensional subspace. If ¢ is a unit vector in #, then P,
+denotes the projection onto the one-dimensional space spanned by 9. If P and Q are
+states, we define their transition probability P-Q by
+P-Q=trPQ.
+A quantum mechanical map, T, from the states of a Hilbert space ¥ to the states of
+a Hilbert space #’ is a map which assigns, to each state P of #, a state TP of
+H' so that
+(TP)(TQ)=P-Q (D.1)
+for any pair of states, P and Q of #. Then Wigner’s theorem says:
+Let T be a quantum mechanical map from the states of # to the states of #’. Then
+there exists a map, U, from vectors of # to vectors of #’ such that
+Pug =TPys (D.2)
+U(E+n)=UE+Un forany ¢,nex, (D.3)
+«UE, Un> =K(<E,n>) (D4)
+where either «(2) =A or x(2) =2 for all complex numbers 4, and
+UAE =K(A)UE for the same function, x. (D.5)
+If dim ¥ > 1 then the alternative x(A) = 4 or k(2) =7 is determined by T, indeed the
+expression
+A(P1,P2,P3) = 1,92>< 2s P3><P3»P1>
+where P;=P,, and ||@;|| =1 does not depend on the choice of the unit vectors 9,
+and we have
+A(TP,, TP2, TP3) = (A(P;, P2, P3)). (D.6)
+If dim H > 1 we can find three states P,,P,,P3 for which A(P,,P,P3) is not real

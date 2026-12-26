@@ -1,0 +1,42 @@
+426 Further reading
+Lecture Notes in Mathematics 52, Springer-Verlag, Heidelberg (1968). A thorough
+treatment of tensor products can be found in W. Greub, Multilinear Algebra, Springer-
+Verlag, Heidelberg (1978). The extension of the fixed point formulas in this chapter
+culminates in the Atiyah—Bott-Lefschetz fixed point formula. A self-contained,
+yet concise, treatment of this subject can be found in the notes by J. Roe, Elliptic
+Operators, Topology and Asymptotic Methods, Pitman Research Notes in Mathematics
+Series 179, Longman Scientific & Technical, Burnt Mill, Harlow (1988).
+CHAPTER 4
+A comprehensive text on representations of the compact Lie groups is D. P.
+Zhelobenko, Compact Lie Groups and Their Representations, Translations of
+Mathematical Monographs 40, The American Mathematical Society, Providence,
+RI (1973). For the chemical applications discussed in the text, see C. A. Coulson,
+Coulson’s Valence, updated by Roy McWeeny, Oxford University Press (1979)
+and also the text by Eyring et al. mentioned above. For group theory and nuclear
+structure, see Nuclear Shell Theory by A. de Shalit and I. Talmi, Academic Press,
+New York (1963) and A. Bohr and B. R. Mottelson, Benjamin, New York (1963).
+The classic text on Lie algebras is Lie Algebras by N. Jacobson, Interscience, New
+York (1962). Additional excellent texts are: J. P. Serre, Lie Algebras and Lie Groups,
+Benjamin, New York (1965) and his Complex Semi-Simple Lie Algebras, Springer-
+Verlag, Heidelberg (1987); J.E. Humphreys, Introduction to Lie Algebras and
+Representation Theory, Springer-Verlag, Heidelberg (1980); A.W. Knapp, Lie
+Groups, Lie Algebras and Cohomology, Mathematical Notes 34, Princeton University
+Press (1988); and the book by Fulton and Harris mentioned above.
+CHAPTERS
+The classic book on the relation between the symmetric and general linear groups
+(and much else) is H. Weyl, The Classical Groups, Princeton University Press (1946).
+For a modern treatment, see the book by Fulton and Harris. There are books at
+various levels of technicality on elementary particle physics. My favorite book written
+for the general scientific audience is Y. Ne’eman and Y. Kirsch, The Particle Hunters,
+Cambridge University Press (1986). See also J. C. Polkinghorne, The Particle Play,
+Freeman, London (1979). At a more technical level, see I. S. Hughes, Elementary
+Particles, Cambridge University Press (1985). The book by Sudbery mentioned above
+includes an account of the successful Weinberg-Salam model of electroweak
+unification (which we do not discuss in the text) and of the more speculative SU(5)
+grand unification models. Another text that includes a discussion of grand unification
+from the group theoretical point of view (and many of the other topics covered in
+the present text) is A Course on the Application of Group Theory to Quantum Mechanics
+by I. V. Schensted, NEO Press, Peaks Island, ME (1976). A brief sketch and model
+of quantum field theory can be found in the last chapter of the book by Sudbery.
+Two very readable texts that do Feynman diagram computations in elementary
+particle physics without going into the full details of quantum field theory are Quarks

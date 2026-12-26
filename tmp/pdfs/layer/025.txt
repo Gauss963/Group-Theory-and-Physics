@@ -1,0 +1,36 @@
+12 Homomorphisms il
+We might now ask what is the range of ¢: that is, which elements C in the Lorentz
+group L are actually of the form (A) for some A in SL(2, C)? We first show that every A
+in SL(2, C) can be continuously joined to the identity by a curve A, of matrices which all
+lie in SL(2, C). By a standard theorem of linear algebra we know that any A is conjugate
+to an upper triangular matrix, that is
+Now simply let a, be any curve of non-zero complex numbers with ay) = 1,a, =a, and
+let b, be any curve of complex numbers with by = 0 and b, = b. Then
+a,b,
+A=Bi/ '  \Bot
+is a curve of matrices in SL(2, C), with Ay = I and A, = A. This demonstrates explicitly
+that any A in SL(2,C) can be joined to the identity by a continuous curve.
+However, not every element of L can be joined to the identity element by a
+continuous curve. For instance, there exist elements in L which are 4 x 4 matrices with
+negative determinant. As the determinant is a continuous function, there can be no
+curve joining an element with a negative determinant to the identity. Furthermore,
+every element of L preserves the set of time-like vectors, that is those vectors with
+\|x |? > 0. The set of time-like vectors falls into two components according to whether
+Xo is positive or negative. An element of L can interchange these two components, but
+obviously any element of L which can be continuously joined to the identity must
+preserve each component. It follows that there are elements in L which cannot lie in the
+range of ¢.
+We shall denote by L° the proper Lorentz group, the subgroup of L consisting of
+those transformations which have positive determinant and which preserve the
+forward light cone, that is, which send each component of the set of time-like vectors
+into itself. It will emerge from discussions in the course of the next few sections that the
+mapping ¢ sends SL(2, C) onto L° and sends the subgroup SU(2) onto the group SO(3)
+of rotations in three-space.
+The proof goes as follows:
+Lemma
+Every proper Lorentz transformation, B, can be written as
+B=R,LiR2,
+where R, and R, are rotations, and L; is a suitable Lorentz boost in the z direction.
+x
+where x =x ,€; + X2¢, + x3e3 and x? —||x|/?=1. We can find a rotation S which
+Proof We can write

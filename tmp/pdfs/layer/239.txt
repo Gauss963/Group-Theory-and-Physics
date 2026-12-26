@@ -1,0 +1,37 @@
+49 Relativistic wave equations 225
+49 Relativistic wave equations
+In Section 3.9 we classified all the irreducible representations of the Poincaré group
+(assuming Mackey’s theorem about the irreducible representations of semidirect
+products of topological groups). The most familiar of these representations were
+known before Wigner’s general classification. They were realized on spaces of solutions
+of certain partial differential equations. We wish to explain these realizations. In this
+section we will make free use of the Fourier transform and of basic notions in the theory
+of distributions (generalized functions).
+Let us begin with the simplest case — the representations with m? > 0 and s = 0. The
+representation is on the space of all (complex-valued) functions on M,, where M;t is
+the ‘positive mass shell’ by
+Mz, = {pl lpi? >0, Po > 0}.
+The functions must be square integrable with respect to the invariant measure dy,,.
+If we use pj, pz, P3 as coordinates on M;*, then (up to an arbitrary multiplicative
+constant)
+1
+dpm =~ AP A dp, A dps. (9.1)
+0
+This can be intuitively seen as follows. Consider the small region between Mj, and
+M,,,. The four-dimensional volumes between these two mass shells over any small
+region is conserved. The height of such a region is given by
+| pl? = 2(P0 dpo — Pi dp: — P2 dp2 — p3 dps)
+so that the invariant three-dimensional volume will be given up to a constant by a
+three-form @ such that
+A (PodPo — P1 dp: — P2 dp2 — P34) = do A dp: A dp A dps.
+Clearly
+1
+@=—dp, A dp, A dp3
+Po
+does the job.
+In terms of the theory of distributions, we can rephrase the above argument by saying
+that we are looking at the 5-measure given by
+5(|p |? —m?). (9.2)
+(see Appendix G for a discussion of the notion of 5-measure.)
+The Hilbert space structure is given by
+fi f)= I. Si fod em: (9.3)

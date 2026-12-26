@@ -1,0 +1,38 @@
+Integral geometry and symmetric group 343
+We next claim that
+0,(0) = u for any proper partition p. (C.13)
+Indeed, let v be any diagram that appears in the expression for O,,(0). This means that
+we can fill out all the partitions of v with 1, 1’s, 1, 2’s etc., so that rules (1) and (2) hold.
+We must show that all the 1’s occur in the first row of v, all the 2’s in the second, etc.
+Indeed, since the numbers must be strictly increasing down columns, no i can appear in
+the kth row, where k > i. Suppose an i appeared in some jth row with j <i. Choose i to
+be the smallest integer for which this happens. No i — | can occur in a higher row than
+this j, by the minimality of i. Also no i— 1 can occur to the right of this i since the rows
+are not decreasing from left to right. But this means that reading from right to left and
+down rows, this i is not preceded by any i — 1 so it must be bad, contradicting rule (2)
+which requires, for O, = O,,,, that all the entries be good.
+Notice that (C.13) is the special case of (C.9) when J’ = 4. We can now use the exact
+sequence (C.1) and induction to prove (C.9) in general. Indeed we may assume it is true
+for all (u’, u) with p > A, and hence in particular for r(1’, 4) and we may assume that it is
+true for a(/’, J). But in the ring E,, the exact sequence (C.1) says that Fy, = Fay, +
+Fray and, by (C.10), O,, (0) = Ogy,4(0) + O,4,(0)- So (C.9), and, in particular,
+Young’s rule, (C.8) are true.
+Now to the Littlewood—Richardson rule. By (C.13)
+0,(v) = 0,0,(0)
+= Yb40.,p)}O0,(0) by (C.12)
+= LAP} p. Op, Op,970y_,°°O1,0)
+By Young’s rule, (C.8), applied to Sisns
+Op,°°° Op, 0-00) = F(M x ,)
+(where 8 x y is the corresponding partition of m + n) which is the representation of S,, +»
+induced from the trivial representation of the subgroup S, x S,<S,, x S, Of Sn+n- BY
+the transitivity of induction, this then implies that
+0.6, 0,0) = F(My) x F(M, tS,
+(0,8) mtn
+where we have used the symbol f for induction from S,, x S,, to S,,+,. Then
+0,v=> DED Fo.) X Foyt S,
+= [LG 0,9) X (DOF oy) 11 Sin
+= 1E 540 p0,)) x (L300, OTT Sn
+= [0,(0) x O,O)]TSn+n
+=F, x F)]1Smin
+which is the Littlewood—Richardson rule.
+m+n

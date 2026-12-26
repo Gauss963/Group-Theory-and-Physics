@@ -1,0 +1,72 @@
+<div data-bbox="27 13 68 32" data-label="Page-Header">3.3</div>
+<div data-bbox="352 12 643 33" data-label="Page-Header">Induced representations</div>
+<div data-bbox="924 12 973 30" data-label="Page-Header">109</div>
+<div data-bbox="310 50 606 147" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;= \frac{1}{\#G} \frac{1}{\#H} \sum_{\substack{h \in H \\ b \in G}} \sigma(h) \overline{\chi(bhb^{-1})} \\ &amp;= \frac{1}{\#H} \sum_{h \in H} \sigma(h) \overline{\chi(h)} \end{aligned}</math>
+</div>
+<div data-bbox="27 158 261 179" data-label="Text">
+<p>since <math>\chi(bhb^{-1}) = \chi(h)</math></p>
+</div>
+<div data-bbox="287 186 403 204" data-label="Equation-Block">
+<math display="block">= (\sigma, \chi_H)_H.</math>
+</div>
+<div data-bbox="24 215 650 235" data-label="Text">
+<p>Thus we have proved the <i>Frobenius reciprocity formula</i>:</p>
+</div>
+<div data-bbox="380 246 966 266" data-label="Equation-Block">
+<math display="block">(\sigma \uparrow G, \chi)_G = (\sigma, \chi|_H)_H. \quad (3.4)</math>
+</div>
+<div data-bbox="26 277 973 360" data-label="Text">
+<p>If <math>\chi</math> is the character of a representation of <math>G</math> on a vector space <math>W</math>, the left-hand side of (3.4) is just <math>\dim \text{Hom}_G(W, \Gamma(E))</math>. If <math>\sigma</math> is the character of a representation of <math>H</math> on a vector space <math>F</math> (so the fiber of <math>E</math> over <math>H</math> is <math>F</math>), the right-hand side of (3.4) is just <math>\dim \text{Hom}_H(W, F)</math>. Thus we can rewrite (3.4) as</p>
+</div>
+<div data-bbox="268 370 971 390" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(W, \Gamma(E)) = \dim \text{Hom}_H(W, F). \quad (3.5)</math>
+</div>
+<div data-bbox="24 401 970 462" data-label="Text">
+<p>In fact, we can say more: that there is a natural identification of the two vector spaces <math>\text{Hom}_G(W, \Gamma(E))</math> and <math>\text{Hom}_H(W, F)</math>. For this purpose it is convenient to have a different description of the space <math>\Gamma(E)</math> and the action of <math>G</math> on it.</p>
+</div>
+<div data-bbox="24 463 970 505" data-label="Text">
+<p>Let <math>x \in M = G/H</math>. Recall that for each <math>b \in G</math> such that <math>x = bH</math>, we have identified <math>E_x</math> with the set of all <math>(b, v)</math>, where <math>v \in F</math>. If <math>f \in \Gamma(E)</math>, then <math>f(x) \in E_x</math>, so we can write</p>
+</div>
+<div data-bbox="392 513 593 535" data-label="Equation-Block">
+<math display="block">f(x) = [(b, \hat{f}(b))],</math>
+</div>
+<div data-bbox="24 544 654 566" data-label="Text">
+<p>where <math>\hat{f}(b) \in F</math>. If <math>c \in H</math>, then <math>f(x) = f(bH) = f(bcH)</math>, and</p>
+</div>
+<div data-bbox="365 574 620 595" data-label="Equation-Block">
+<math display="block">f(bcH) = [(bc, \hat{f}(bc))].</math>
+</div>
+<div data-bbox="27 600 90 617" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="330 615 970 638" data-label="Equation-Block">
+<math display="block">\hat{f}(bc) = s(c)^{-1} \hat{f}(b) \quad \text{for } c \in H. \quad (3.6)</math>
+</div>
+<div data-bbox="24 646 970 732" data-label="Text">
+<p>Conversely, any function <math>\hat{f}: G \rightarrow F</math> satisfying (3.6) defines a section of <math>\Gamma(E)</math>. Thus we may identify <math>\Gamma(E)</math> with the space of all functions from <math>G</math> to <math>F</math> satisfying (3.6). Let us denote this space by <math>\hat{\Gamma}</math>. We now compare the action of <math>G</math> on both spaces. On <math>\Gamma(E)</math>, the representation <math>r_E</math> is given by</p>
+</div>
+<div data-bbox="368 737 619 757" data-label="Equation-Block">
+<math display="block">(r_E(a)f)(x) = af(a^{-1}x)</math>
+</div>
+<div data-bbox="24 769 735 789" data-label="Text">
+<p>while on the space of functions the representation <math>\hat{r}</math> is given by</p>
+</div>
+<div data-bbox="377 797 589 819" data-label="Equation-Block">
+<math display="block">\hat{r}(a)\hat{f}(g) = \hat{f}(a^{-1}g).</math>
+</div>
+<div data-bbox="24 821 200 841" data-label="Text">
+<p>If <math>x = bH</math>, then</p>
+</div>
+<div data-bbox="412 840 606 861" data-label="Equation-Block">
+<math display="block">f(x) = [(b, \hat{f}(b))]</math>
+</div>
+<div data-bbox="24 862 73 880" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="345 881 705 928" data-label="Equation-Block">
+<math display="block">\begin{aligned} (r_E(a)f)(x) &amp;= a[(a^{-1}b, \hat{f}(a^{-1}b))] \\ &amp;= [(b, \hat{f}(a^{-1}b))] \end{aligned}</math>
+</div>
+<div data-bbox="24 936 705 959" data-label="Text">
+<p>so the function corresponding to <math>r_E(a)f</math> is <math>\hat{r}(a)\hat{f}</math> as required.</p>
+</div>

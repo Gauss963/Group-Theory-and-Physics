@@ -1,0 +1,41 @@
+368 Appendix E
+the H,,; are finite dimensional for j #0. We claim that
+L*(G) is the closure of the subspace YY, Hy,
+i jet
+Indeed, if v is orthogonal to this subspace, then ve H,,; so that Rjv = 0 for all i,
+implying that v =0.
+For each j and i, let W; ; denote the intersection of all the closed invariant subspaces
+of L?(G) which contain H,, It, itself, is clearly a closed invariant subspace containing
+H;, and hence is the minimal such subspace. We claim that any closed invariant
+subspace of W; ; must have a non-zero intersection with H,,,. Indeed, suppose that U isa
+closed invariant subspace of W;; whose intersection with H,; were zero. Then the
+orthogonal complement of U in W; ; would be a closed invariant subspace containing
+H,,; and hence must coincide with W;;, implying that U=0. Consider all the
+intersections UM H,;, as U ranges over the closed invariant subspaces. The spaces
+UOH,, are all finite dimensional and non-zero. Let us pick such a subspace, H},,
+which has minimum dimension, and let us set
+Wj,=0U,
+where U ranges over closed invariant subspaces satisfying U c W, ,;and UN H,,; = H},.
+Thus Wj, is the smallest closed invariant subspace of W,,; whose intersection with
+H,, is H},;. But this implies that Wj, is irreducible. Indeed, any proper closed subspace
+of W},, would have to intersect H,,; in a proper subspace of Hj, contradicting our
+choice of Hj;. Let us now replace Hj, by H,;0(H},)" and W,; by W,;n(W},)’-
+Proceeding as before, we will find a collection, Hj, Hj... of mutually orthogonal
+Subspaces of H;,, and a collection W},, W?,,... of irreducible mutually orthogonal
+subspaces with Wi OH; = Hy. Since H,, is finite dimensional, there will be only
+finitely many such subspaces, Hy, and wi.
+Suppose that (Wi ;,W;,,)#{0}. Then the orthogonal projection onto W%, is
+non-trivial, when restricted to W! ,, and hence, by Schur’s lemma, these two irreducible
+subspaces give equivalent representations. It follows from the expresson for R; that
+it has the same eigenvalue on these two subspaces, so that wie has a non-trivial
+intersection with Hj, and hence W! ,c Wj.
+Let us relabel the W;,, as W,, W2, etc. and set
+U,=W,, U,=W,nUt,...,
+Uja1 =W;A(U,@- OU)...
+so that
+W,+--+W,;=U,@®---@U,;, (orthogonal direct sum).
+By the above remarks, each U;, is the direct sum of finitely many irreducibles (which
+we know to be finite dimensional) and, since L?(G) = ¥.H,; we conclude that L7(G) is
+the Hilbert space direct sum of the U,’s. This proves assertion (2) of the Peter—-Weyl
+theorem.
+We have actually proved a little more, namely that there are only finitely many

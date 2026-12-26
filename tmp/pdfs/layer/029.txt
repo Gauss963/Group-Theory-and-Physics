@@ -1,0 +1,41 @@
+14 Conjugation and conjugacy classes 15
+Correspondingly, the isotropy subgroup of each group element, G,, consists of the
+identity alone, since ab = b implies that a =e.
+There is another natural way for a group to act on itself which leads to less trivial
+orbits and isotropy subgroups. We say that G acts on itself by conjugation if a acting on
+bis aba~ '. Conjugation always defines a group action, since the action of ac on b yields
+(ac)b(ac)~ ! = acbe~1a~+ = a(ebe™!)a7',
+which is the same as the action (by conjugation) of c followed by the action of a.
+The orbits ofa group under conjugation are called the conjugacy classes of the group.
+Two elements b and c belong to the same conjugacy class if there exists an element
+a such that
+aba“! =c.
+From this equation follow two straightforward consequences:
+(1) The identity is always a one-element conjugacy class. Proof: aea~ ' = e for any a.
+(2) For an Abelian (commutative) group, every element is in a conjugacy class by
+itself. Proof: aba~* =aa~'b =b in this case.
+The isotropy group G, of an element b under conjugation consists of those elements a
+for which aba~ ! = b. One such element is a = e, another is b (if b 4 e), and a third is b~*
+(ifb~ ' # b). The number of elements in the subgroup G, of course obeys the general rule
+#G = #(G-b)-#G, for any finite group. It follows that the number of elements in any
+conjugacy class is always a divisor of the number of elements of the group.
+For any group of matrices, conjugate group elements B and C satisfy
+1
+ABA~'=C.
+It follows immediately that matrices B and C have the same eigenvalues, and hence the
+same determinant and trace.
+As an example, we list the conjugacy classes of the group $3. One class consists of the
+identity element e alone. The second class consists of the two elements (123) and (132)
+(note that (23)(123)(23)~ ' = (132).) Both these elements represent 120° rotations of an
+equilateral triangle. The third conjugacy class consists of the remaining three elements,
+(12), (13) and (23), which represent reflections of an equilateral triangle in the
+perpendicular bisector of a side.
+More generally, for any permutation group, one can show that elements with the
+same ‘cycle structure’ always belong to the same conjugacy class*. For example, the
+group S, has five conjugacy classes as follows:
+e the identity e (one element);
+e (123), (132), (124), etc. (eight elements);
+e (12), (13), etc. (six elements);
+@ (12)(34), (13)(24), (14)(23) (three elements);
+e (1234), (1243), etc. (six elements).
+* See Section 8, Chapter 2.

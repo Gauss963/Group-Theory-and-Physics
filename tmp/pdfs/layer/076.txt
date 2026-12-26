@@ -1,0 +1,42 @@
+62 Representation theory of finite groups
+Similarly, the reflection about the principal diagonal carries f; into f,, f, into f,,
+01
+and is represented by (; i): Thus, we obtain the two-dimensional representation
+of D4. Thus the four-dimensional space of functions in the vertices of the square
+breaks up into two one-dimensional and one two-dimensional representations.
+There are two one-dimensional representations of D, which are not obtained by this
+procedure. One is the representation in which + 1 is assigned to the four elements in the
+C, subgroup, — 1 to the other four elements. The last is a representation in which + 1 is
+assigned to the elements of the D, subgroup: the identity, and the 180° rotations about
+the x, y and z axes, while — 1 is assigned to the 90° and 270° rotations and the 180°
+rotations about the diagonals. In the next section we shall see that when we let a group
+act on functions on the group itself, the resulting representation contains all irreducible
+representations in its decomposition.
+Suppose that M decomposes into orbits under the action of G:
+M=M,vu--UM,.
+Then we have a corresponding decomposition
+rt =p @... Or,
+Indeed, we can identify r™ with the subrepresentation of r™ given by the action of G on
+functions which vanish outside of M;. Any function on M can be written uniquely as
+S =f, +++ fy, where each f; vanishes outside of M;. Let us compute the character of
+the representation r™. For this purpose we introduce a convenient basis into the space
+C™: Let 6, be the function on M defined by
+1 if y=x
+6,(y) = :
+30) 0 if yp#x
+Then
+1 if a-ty=x,ie. y=ax
+=6(a'y= >
+(@IOV= 3.0 =9 it a-ty zx ie. y Zax
+so that
+a6, = Sax.
+The functions 6, are clearly independent and they span F(M) since any function, f,can
+be written as f = Yew f(x)5,. For this basis, the diagonal elements of r™(a) will be one
+or zero according as ax = x or ax # x. Thus
+x'(a)= ¥, 1=H(fixed points of a)
+(5.1)
+=#FP(a).
+This formula is the prototype of all character formulas. In fact, all the character
+formulas that we shall present will, in a sense, be generalizations of (5.1) in one form or
+another. We shall return to this point later.
+Suppose that G acts on the two finite sets M and N. We wish to study the space

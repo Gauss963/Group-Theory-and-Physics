@@ -1,0 +1,35 @@
+268 The irreducible representations of SU(n)
+(p, V) is irreducible under G if and only if (f, V) is irreducible as a
+representation of g.
+Let ve V. The cyclic subspace of vis defined to be the set ofall linear combinations of v
+and all the vectors
+R(X,,)-- R(X ,)v (8.5)
+where the X,,..., X,, are arbitrary elements of g and where n= 1, 2, 3,.... This is an
+invariant subspace since R(X) applied to an element of the form (8.5) is an expression of
+the same form, with n replaced by n+ 1 and X,,;=X.
+A vector veV is called a weight vector for the representation R if it is a simultaneous
+eigenvector for all the elements of f, ie. if
+R(X)v = a X)v
+for all X eh. Here « is clearly a linear function on h called the weight of the vector v.
+If (p, V) is a representation of G and v is a weight vector for p, so
+p(6)v = u(6)v
+(6) = 3-874,
+then v is a weight vector for 6 with «=a, given by
+Om (X) = my X_ + ++ + MyGXy
+xX, 0
+if X= *, .
+0 Xa
+(Notice that the linear function «,, is unambiguously defined since tr X = 0; adding a
+constant to all the m, does not change «,,.)
+For example, consider the adjoint representation of G on g given by
+p(a)Y=aYa~*.
+The corresponding representation, f, of g on itself is denoted by ad and given by
+ad(X)¥ =[X, Y].
+Equation (8.4) says that each of the elements E,; is a weight vector for the adjoint
+representation with weight «,; given by
+%j(X) = x; — Xj.
+The weights of the adjoint representation are called roots and the corresponding
+eigenvectors, E;,, are called root vectors.
+Let (R, V) be a representation of g and suppose that veV is a weight vector with
+weight «. Then
+R(X)R(E,)v = R(X)R(E,)) — R(Ey)R(X) + R(Ey)R(X)o

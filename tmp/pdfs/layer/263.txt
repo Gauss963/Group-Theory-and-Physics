@@ -1,0 +1,40 @@
+5.2 Gl(V) spans Homs,(T,V,T,V) 249
+Indeed, let W denote the subspace spanned by all the v’. We must show that W = S'V.
+For this it suffices to show that all the elements e%'---e#" lie in W. But the limit of
+elements in W lie in W since W is a subspace. So if we apply the differential operator
+(8/da,)" ---(8/8a,)*" to the above formula for v’ we find that a non-zero multiple of
+eX...e% and hence ei! ---e& itself lies in W.
+We now turn to the question of describing all elements of Hom(T,V, T,V) which
+commute with S,. For this purpose it is convenient to make the following identification.
+The space Hom(V, V) of all linear transformations of V is itself a vector space so we can
+form its ‘tensor power’
+T(Hom(V, V)) = Hom(V, V)@ Hom(V, V)@-:-@Hom(V, V) (r times).
+We can define the map ¢: T,(Hom(V, V)) > Hom(T,V, T,V) by
+$(A1@ + @A,)(Vi @ - @v,) = Arv, @-- @A,¥,
+on decomposable elements, and extending by linearity (in the A’s and in the y's). It
+is clear that
+G(AiB, @ --- @A,B,) = $A; @-- @A,)G(B, ® + @B,)
+where the multiplications on the left are in Hom(V, V) and the multiplication on the
+right is in Hom(T,V, T,V). It is easy to see that the map ¢ is injective, and since
+Hom(T,V, T,V) and T,Hom(V, V) both have the same dimension, n", we see that
+is an isomorphism. The symmetric group acts on T,V. Thus each element of S, defines
+an element of Hom(T,V, T,V); and in particular each s in S, acts on Hom(T,V, T,V)
+by conjugation, sending YeHom(T,V, T,V) into sYs~'. The symmetric group also
+acts on T,Hom(V, V) when we regard Hom(V, V) as a vector space. We claim that
+$(sX) = so(X)s~! for any XeT,Hom(V, V) any seS,.
+To prove this, it suffices to check it on decomposable X = A, @ --- @A, and evaluate
+both sides on decomposable vy, ® ---@v,. Now
+SX = Ag-1(1)@ ++ @As-107
+so
+GP(SXV, @ + OV, = Ay-1(1yV1 @ + @As-1—H¥r
+while
+SV, @ ++ Ov,) = Vac) ® + @ Voy
+so
+G(X)s~ (V1 B+ @Y,) = Ary) @ ++ @ A Veer)
+so that
+Sh(X)s~ "V1, B+ OV) = Ag-1yVi + @As-1¢H¥r
+as was to be proved.
+Now an element Y of Hom(T,V,T,V) commutes with all seS,, ie. belongs to
+Homs,(T,V, T,V) if and only if s¥s~' = Y for all seS,. If Y = $(X) this means that
+sX =X for all seS,; in other words that X lies in S(Hom(V, V)). We thus see that
+Homs,(T,V, T,V) = $(S'(Hom(V, V))).

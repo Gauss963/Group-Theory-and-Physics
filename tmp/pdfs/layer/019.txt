@@ -1,0 +1,42 @@
+11 Groups: definition and examples 5
+3 3 3 2
+| (2) (123)
+! —-_ ————
+{ 4
+il
+1 r 2 2 1 1 2 3 4
+Fig. 1.1
+contains four elements, consisting of the identity, rotation through 7/2, rotation
+through z, and rotation through 37/2. We can now recognize that C, is a subgroup of
+SO(2), the group of all rotations in the plane. More generally, we can consider C,, as the
+group ofall rotations which preserve a regular polygon with n sides. It will consist of the
+identity and all rotations through angles of the form 2zk/n.
+Example 6
+Let us go back to the equilateral triangle. We can consider the group of all symmetries
+of the triangle, not only the rotations. That is, we can allow reflection about
+perpendicular bisectors as well. This group has six elements; we will denote it by S3.
+Notice that we can find some element in S3 which has the effect of making any desired
+permutation of the vertices of the triangle. Let us denote the vertices of the triangle by
+1,2 and 3 (Fig. 1.1). Suppose, for example, that (12) denotes the permutation which
+interchanges the vertices 1 and 2 but leaves a third vertex, 3, fixed. This permutation can
+be achieved by a reflection about the perpendicular bisector of the edge joining | to 2.
+Similarly, let (123) denote the permutation that sends 1 into 2, 2 into 3, and 3 into 1.
+This can be achieved by rotating the triangle through 120°. The permutation (132),
+which sends | into 3, 3 into 2, and 2 into 1, is achieved by rotating the triangle through
+240°. From this we see that the group of symmetries of an equilateral triangle is the
+same as the group of all permutations on three symbols.
+Suppose we consider four symbols 1, 2, 3, 4, instead of three. Let s be a one-to-one
+map of this four-element set onto itself. Thus, s is a permutation of this four-element set.
+There are four possibilities for s(1): it can be any of the numbers 1, 2, 3,4. Once we know
+what s(1) is, then there are three remaining possibilities for s(2), then two remaining
+possibilities for s(3). Finally, s(4) will be completely determined by being the last
+remaining number. Thus, there are 4-3-2-1 = 4! = 24 permutations on four letters. The
+group S, is the group of all these permutations. Similarly, we define the group S,, to be
+the group of all permutations; that is, all one-to-one transformations on a set with n
+elements.
+Example 7
+As a final example, we consider the group of all symmetries of the square, denoted by
+D4. D4 contains eight elements: four rotations, together with four reflections — the
+reflections about the two diagonals, and the reflections about the two perpendicular
+bisectors (see Fig. 1.2).
+Each element of D, permutes the vertices 1, 2, 3, 4 of the square. Thus, we may regard

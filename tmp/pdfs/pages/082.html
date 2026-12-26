@@ -1,0 +1,57 @@
+<div data-bbox="28 9 64 27" data-label="Page-Header">
+<p>68</p>
+</div>
+<div data-bbox="270 9 729 29" data-label="Page-Header">
+<p><i>Representation theory of finite groups</i></p>
+</div>
+<div data-bbox="28 46 232 64" data-label="Text">
+<p><math>G \times G</math> by the rule</p>
+</div>
+<div data-bbox="347 66 647 86" data-label="Equation-Block">
+<math display="block">(a, b)(c, d) = (acb^{-1}, adb^{-1}).</math>
+</div>
+<div data-bbox="28 99 970 158" data-label="Text">
+<p>As before, we can always find an element of the form <math>(e, d)</math> on any orbit. But now <math>(a, b)(e, d) = (ab^{-1}, adb^{-1})</math> will have the same form if <math>b = a</math>. Thus <math>(e, d)</math> and <math>(e, ada^{-1})</math> lie on the same orbit, and hence</p>
+</div>
+<div data-bbox="122 171 877 210" data-label="Text">
+<p>the number of orbits of <math>G \times G</math> on <math>G \times G</math> is equal to the number of conjugacy classes of <math>G</math>.</p>
+</div>
+<div data-bbox="28 223 713 243" data-label="Text">
+<p>Thus <math>\dim \text{Hom}_{G \times G}(\mathcal{F}(G), \mathcal{F}(G)) = k = \#</math> of conjugacy classes.</p>
+</div>
+<div data-bbox="56 244 298 263" data-label="Text">
+<p>We have proved that</p>
+</div>
+<div data-bbox="122 274 967 314" data-label="Text">
+<p>the number of distinct irreducible representations is equal to the (6.3) number of conjugacy classes.</p>
+</div>
+<div data-bbox="25 326 967 430" data-label="Text">
+<p>Let <math>C</math> denote the space of functions which are constant on conjugacy classes, and let <math>\chi_1, \dots, \chi_k</math> be the distinct irreducible characters. We already know that the functions <math>\chi_i \in C</math> are mutually orthogonal and have length one. Since <math>k = \#</math> of conjugacy classes <math>= \dim C</math>, they form an orthonormal basis of <math>C</math>. Any <math>f \in C</math> can be expanded in terms of the basis <math>\chi_1, \dots, \chi_p</math>:</p>
+</div>
+<div data-bbox="329 440 653 461" data-label="Equation-Block">
+<math display="block">f = (f, \chi_1)\chi_1 + \dots + (f, \chi_p)\chi_p.</math>
+</div>
+<div data-bbox="25 472 967 578" data-label="Text">
+<p>Let us apply this formula to the function <math>f_j</math>, which equals one on the <math>j</math>th conjugacy class and vanishes on all the others. Then <math>(f, \chi_i) = (\#C_j/\#G)\overline{\chi_i(j)}</math>, where <math>\#C_j</math> is the number of elements in the <math>j</math>th conjugacy class, <math>C_j</math>, and <math>\chi_i(j)</math> is the value of <math>\chi_i</math> on any element of this class. Substituting into the above formula and evaluating at a point in the <math>j</math>th conjugacy class, <math>C_j</math>, we get</p>
+</div>
+<div data-bbox="254 591 964 613" data-label="Equation-Block">
+<math display="block">1 = (\#C_j/\#G)(\chi_1(j)\overline{\chi_1(j)} + \dots + \chi_p(j)\overline{\chi_p(j)}). \quad (6.4)</math>
+</div>
+<div data-bbox="25 623 546 643" data-label="Text">
+<p>Evaluating at a different conjugacy class gives</p>
+</div>
+<div data-bbox="268 655 964 680" data-label="Equation-Block">
+<math display="block">0 = \chi_1(k)\overline{\chi_1(j)} + \dots + \chi_p(k)\overline{\chi_p(j)} \quad \text{if } j \neq k. \quad (6.5)</math>
+</div>
+<div data-bbox="25 695 967 860" data-label="Text">
+<p>There is one further useful piece of information that we can extract from the above analysis. We have proved that for any irreducible <math>W</math>, the map of <math>W \otimes W^* \rightarrow \mathcal{F}(G)</math> sending <math>u \otimes l \rightarrow f_u^l \in \mathcal{F}(G)</math> is injective. This means that the transpose of this map is surjective. Let us write down what this transpose is. Let us use the trace on <math>W \otimes W^* = \text{Hom}(W, W)</math> to identify any <math>A \in W \otimes W^*</math> with a linear function on <math>\text{Hom}(W, W)</math>. So we think of <math>A</math> as the linear function which assigns to every <math>B</math> the number tr <math>AB</math>. For each function <math>f</math> on <math>\mathcal{F}(G)</math>, and for a representation, <math>\rho</math>, of <math>G</math> on <math>W</math>, let us define <math>\hat{\rho}(f) \in \text{Hom}(W, W)</math> by</p>
+</div>
+<div data-bbox="375 868 617 901" data-label="Equation-Block">
+<math display="block">\hat{\rho}(f)u = \sum_{a \in G} f(a)\rho(a)u</math>
+</div>
+<div data-bbox="25 914 281 934" data-label="Text">
+<p>or, more symbolically,</p>
+</div>
+<div data-bbox="388 941 603 975" data-label="Equation-Block">
+<math display="block">\hat{\rho}(f) = \sum_{a \in G} f(a)\rho(a).</math>
+</div>

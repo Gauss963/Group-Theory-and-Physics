@@ -1,0 +1,39 @@
+Integral geometry and symmetric group 349
+Thus we can rewrite (C.16) as
+1 1 1
+(yy —k+ 0! (yy)! hy!
+(1/n!)dim F, = det : : :
+1 1 1
+Gyr —k+ 0! iD! ys!
+Ine lhtyy —Do(hgy + Doh, A
+det : i]. (C.17)
+Mnga(lgs — 1) (yp + Q)eeoIgy
+__ 1
+Now, we can manipulate this determinant in several ways. By adding columns
+successively from right to left we get the Vendermonde determinant
+nyt ™ My V
+det : Pott = [] Ga —Ay) (C.18)
+ne ™ Mes 1 —
+so
+mT] is — Ay)
+dim F, = —<L{___. (C.19)
+Tria!
+This expresses dim F, in terms of the first column hook lengths. We claim that further
+manipulation of the determinant in (C.17) will prove that
+nt
+[T] (hook lengths)’ (C20)
+dim F; =
+We will prove this by induction on the size of the diagram. Pulling out a factor of
+(1/h,) from each row, we can rewrite the middle expression in (C.17) as
+1 acta pat hy,-1 i)
+Fytetal gy Devt K+ De yy 1d
+1 (ys —B! (ty — 0!
+= det :
+yyy 1 41
+(ta =)! (yi =!
+By our induction hypothesis this last determinant is the reciprocal of the product of the
+hook lengths of the diagram obtained from 4 by removing all the entries in the first
+column, in other words, it is the reciprocal of the product of all the hook lengths except
+those of the first column. Taking into account the factor in front of the determinant,
+which is the reciprocal of the product of the first column hook lengths, we complete the
+proof of (C.19).

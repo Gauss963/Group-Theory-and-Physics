@@ -1,0 +1,32 @@
+5.7 Weight vectors 263
+eigenvectors, i.e. all v, such that
+p(b)v = A(b)v
+is an invariant subspace, hence all of V.
+Now p(b) = A(b)I so det p(b) = A(b)", where n = dim V. On the other hand,
+det p(ayaza; ‘az *) = det p(a;)p(ay)p(ay)" ‘p(az)"* = 1.
+Thus det p(b) = 1 for all be[G, G] and hence for all beG’. Thus A(b)" = 1. Since G’ is
+connected, this implies that A(b) = 1.
+Thus p(b)=I for all beG’. This implies that p gives a representation of the
+commutative group G/G’. By Schur’s lemma, V must be one dimensional.
+5.7 Weight vectors
+Let (p, V) be a finite-dimensional representation of the group Si(d, C). A vector veV is
+called a weight vector if it is a simultaneous eigenvector for all the elements of the
+subgroup H, where H denotes the subgroup of Af consisting of those elements with
+determinant 1, ie. 5,,---5, = 1. Thus v is a weight vector if there exists some complex-
+valued function » on H such that
+p(5)v = p(5)o
+for all €H. This implies that
+H(65*) = (5) n(5"). (7.1)
+6, 0
+b=].
+0 6
+Since 6, ---d; = 1, we can use 5,,...,6;—1 as coordinates on H and (7.1) clearly implies
+that
+Let us write
+H(6) = Of ---53} (72)
+where the exponents n,,..., 4-1 are integers. It is more convenient not to single out
+the last coordinate and to write
+HS) = Of" + 674 (7.3)
+where the vector m = (m,,...,™,) is only determined up to adding a vector r =(r,...,7),
+ie. m and m+r determine the same p. The relation between (7.2) and (7.3) is
+n,=m,—m, for i=1,...,d—1.

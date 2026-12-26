@@ -1,0 +1,53 @@
+<div data-bbox="27 9 77 28" data-label="Page-Header">174</div>
+<div data-bbox="302 11 693 31" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="25 49 55 64" data-label="Text">
+<p>as</p>
+</div>
+<div data-bbox="340 76 648 120" data-label="Equation-Block">
+<math display="block">\int_G f(b^{-1}a) da = \int_G f(a) da.</math>
+</div>
+<div data-bbox="25 131 970 213" data-label="Text">
+<p>It is a theorem that every compact group has a unique invariant integral (up to scalar multiple). It has the property that the total volume of <math>G</math>, i.e. <math>\int 1 da</math> is finite. It then becomes completely determined once we normalize the total volume of the group to be unity:</p>
+</div>
+<div data-bbox="428 222 563 267" data-label="Equation-Block">
+<math display="block">\int_G 1 da = 1.</math>
+</div>
+<div data-bbox="25 277 967 298" data-label="Text">
+<p>In this section we explain how one actually computes this integral in given cases.</p>
+</div>
+<div data-bbox="25 298 970 402" data-label="Text">
+<p>We recall some facts from the calculus on manifolds. (Again, the uninitiated reader can skip to the end of this discussion where the computational method is exhibited.) Let <math>M</math> and <math>N</math> be differentiable manifolds and <math>\phi: M \rightarrow N</math> a differentiable map. If <math>\omega</math> is a differential form on <math>N</math>, then <math>\phi^*\omega</math>, its 'pull back', is a differential form on <math>M</math>. The map <math>\phi^*</math> preserves all algebraic operations, in particular,</p>
+</div>
+<div data-bbox="328 413 660 433" data-label="Equation-Block">
+<math display="block">\phi^*(\omega_1 \wedge \omega_2) = \phi^*\omega_1 \wedge \phi^*\omega_2,</math>
+</div>
+<div data-bbox="25 444 966 484" data-label="Text">
+<p>where <math>\wedge</math> denotes exterior multiplications. If <math>\phi</math> is a diffeomorphism and <math>\Omega</math> is an <math>n</math>-form on <math>N</math> where <math>n = \dim N</math>, then</p>
+</div>
+<div data-bbox="400 495 588 539" data-label="Equation-Block">
+<math display="block">\int_M \phi^*\Omega = \int_N \Omega.</math>
+</div>
+<div data-bbox="25 550 967 611" data-label="Text">
+<p>Here we are assuming that <math>M</math> and <math>N</math> are oriented, <math>\phi</math> is orientation preserving and <math>\Omega</math> is of compact support so that the integrals make sense. If <math>\Omega</math> does not have compact support, we can multiply it by a function <math>f</math> of compact support and write</p>
+</div>
+<div data-bbox="368 620 620 665" data-label="Equation-Block">
+<math display="block">\int_M \phi^* f \phi^*\Omega = \int_N f \Omega.</math>
+</div>
+<div data-bbox="25 675 965 717" data-label="Text">
+<p>We will be interested in the case where <math>M = N = G</math> and <math>\phi = L_b</math> is left multiplication by <math>b^{-1}</math>. Then <math>\phi^* f = r(b)f</math> and the above equation then becomes</p>
+</div>
+<div data-bbox="359 727 629 770" data-label="Equation-Block">
+<math display="block">\int_G (r(b)f) L_b^*\Omega = \int_G f \Omega.</math>
+</div>
+<div data-bbox="25 781 466 800" data-label="Text">
+<p>If we could find an <math>n</math>-form <math>\Omega</math> such that</p>
+</div>
+<div data-bbox="442 811 547 832" data-label="Equation-Block">
+<math display="block">L_b^*\Omega = \Omega</math>
+</div>
+<div data-bbox="25 843 967 905" data-label="Text">
+<p>for all <math>b</math> in <math>G</math>, then <math>\int f\Omega</math> would be our invariant integral. We shall replace the problem of finding an invariant <math>n</math>-form by the harder-looking problem of finding <math>n</math> invariant one-forms. That is, we will look for <math>n</math> one-forms <math>\omega_1, \dots, \omega_n</math> on <math>G</math> such that</p>
+</div>
+<div data-bbox="437 916 554 936" data-label="Equation-Block">
+<math display="block">L_b^*\omega_i = \omega_i</math>
+</div>

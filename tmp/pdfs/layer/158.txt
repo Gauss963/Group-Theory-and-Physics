@@ -1,0 +1,31 @@
+144 Molecular vibrations and vector bundles
+and theorems in the next chapter. Suffice it to say that we will require all our
+representations to be unitary and to be continuous (in the appropriate sense). For
+groups such as the Poincaré group or the Euclidean group, it turns out that the
+typical irreducible representation will be infinite dimensional. Nevertheless, it is true
+that the method of the preceding section applies to give all irreducible representations
+of a semidirect product. This was proved by Wigner for the case of the Poincaré
+group and generalized to the case of a general semidirect product by Mackey.
+Of course, in order to describe the representations involved, we must replace the
+finite and discrete by the continuous. We give some indication of how to do this in
+the next chapter. For the moment, let us follow the prescription of the preceding
+section if we want to label the representations. We must
+(i) describe the orbits of SI(2, C) acting on R*;
+(ii) pick a point on each orbit and find its isotropy group;
+(iii) list all the representations of the groups in (ii).
+Recall from Chapter 1 that an AeSI(2,C) acts on
+pa (mtr +i)
+Pi—ip2 Po-Ps
+by
+1(A)P = APA*,
+and that
+m? = det P = pj — pi — pi — P3
+is preserved. Thus each orbit must be contained in a level set of m?. For m? > 0, the
+hyperboloid det P=m? has two sheets corresponding to pp>0 and po <0 (see
+Fig. 3.13). For m? = 0, we have the forward ‘light cone’ with po > 0, the backward light
+cone with po < 0 and the isolated point orbit consisting of the origin alone. For m? <0,
+the hyperboloids det P = m? are connected and are hence orbits. We therefore get the
+table of orbits, Table 27, where we have indicated a representative point on each orbit.
+m>0
+m<o
+Fig. 3.13

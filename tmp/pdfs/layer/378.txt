@@ -1,0 +1,40 @@
+364 Appendix E
+of the Haar integral. It is also useful to remark that it follows from our construction that
+if f is a uniformly continuous function satisfying f > 0, and if f(h) > 0 for some h, then
+Jo.f(g)dg > 0.
+Using the Haar integral, much of the theory of finite-dimensional representations
+goes through with little change. For a topological group, a representation will mean a
+continuous homomorphism of G into the group of continuous linear maps, End (V), of
+some topological vector space, V. Here End(V) is endowed with one of its suitable
+topologies (and the choice of topology might affect the notion of representation). For
+finite-dimensional vector spaces over C (or R) there is only one topology — the one we
+mentioned above for Gi(n). Thus there is no ambiguity in discussing finite-dimensional
+representations of topological groups, in particular in discussing compact groups. For
+two continuous functions, f; and fj, on the compact group, G (or two uniformly
+continuous functions on a totally bounded group) we define their scalar product by
+(fr fad= I, Sul) fala) 4g
+(which coincides with the definition given in Chapter 2 if the group happens to be finite).
+We now briefly indicate the minor changes to be made in redoing the results of Section
+2.3 for the case of compact groups: Schur’s lemma needs no change. In Proposition 3.1
+replace the definition of S by
+S= i} r2So(ri)7 1 da.
+G
+Replace (3.1), Section 2.3, by
+If ri tr? then i} ri(a)ri(a) da = 0 (E.8)
+G
+and replace (3.2) by
+1
+i} ry(@ri(a”') da = — 5154. (E9)
+¢ n
+The method of averaging over the group (with sum replaced by integral) still applies to
+show that any finite-dimensional representation is equivalent to a unitary represent-
+ation, and hence that every finite-dimensional representation is completely reducible.
+For finite-dimensional unitary representations (3.3), (3.4), and all of Section 2.4, hold
+without change. On the other hand, the regular representation, which we must define
+with slightly more care, will be infinite dimensional if G is not finite. For the purposes
+of the present section, we will take the regular representation to be the unitary
+representation of G on L(G). That is, we consider the action of G on the space of
+continuous functions on G, but complete this space (relative to the scalar product,
+(,)), to obtain the Hilbert space L?(G), and (E.1) implies that G acts as unitary
+transformations. Unless G is finite, the space L(G) will be infinite dimensional, and
+thus the character cannot be defined in the usual way as a function on G. (For

@@ -1,0 +1,34 @@
+328 Appendix C
+facts about the representations of the symmetric group can be derived from a careful
+study of the various Radon transforms associated to incidence relations between the
+various spaces M, where / is a Young diagram. To see what is involved, let us
+examine the representations of S,. Let us take
+Y= Moono = May
+so Y is a one-point set and
+X= Meo = Moar
+Let us take Z to be the trivial incidence relation, so all points (x, y) belong to Z. The
+R is just the operator
+RA(Y=L SO.
+We have seen in Sections 2.5 and 2.8 that the representation of S4 on F(3 ,, is exactly
+the kernel of R. In fact we proved the corresponding fact for all S,. Next let us take
+X=Maz and Y¥=Mayy
+(2,2)
+x={t ot
+and a point y of Mj, is a tabloid
+Let us say that x and y are incident if h=c or h=d; in other words, if the set on the
+second row of y is a subset of the set of the second row of x. In all of this appendix
+we shall use the shorthand t for the function 6,. Thus
+acaba? fae? 4p
+In particular, R carries constants into constants, and the above equation shows that
+the image of R contains non-constant elements. Since R is an S, morphism, the image
+of R must be an invariant subspace of F(M,, ,)) and hence all of F¥(M,,,,))-
+Since F(M, ,)) is six dimensional and ¥(M_, ,)) is four dimensional, we conclude
+that ker R is an invariant two-dimensional subspace of F(M,, ,,) and hence must
+coincide with F,2,.). (It is instructive to check directly from the definitions that the
+elements e,, which span F(z 2), for tableaux of type (2,2) do indeed lie in ker R.)
+Next we will consider the 12-dimensional space
+F(Moa.1,1))-
+A point, x, of Mo, is a tabloid
+Let us first take
+X=M and Y=M,».
+(21,1)

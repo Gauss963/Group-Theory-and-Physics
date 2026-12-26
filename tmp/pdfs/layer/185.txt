@@ -1,0 +1,39 @@
+3.12 Exchange forces and induced representations
+Now for TeHomg (I(E), P(E)) and seI'(E) we have
+[Tp(a)s\(x) = Y T(x, yas(aé ty)
+= YT (x, ay)as(y)
+where a:E,—E,, so T(x, ay)a:E, > E,. Thus
+tr Toa) = Y tr T(x, ax)a.
+If x =bH we have
+a:[(b, v)] > [(ab, v)]
+T(x, ax):[ (ab, v)] > [(b, t(b, ab)v)]
+so
+tr T(x, ax)a = tr t(b, ab)
+=trt(e,b~ tab)
+=tri(b~*ab).
+Summing over all b overcounts by a factor #H so
+tr Tp(a) = Gr trt(b~ ab).
+Substituting into (12.2) gives
+tr TP; =(tr Tp, xe
+1 —
+4G x tr Tp(a)xi(a)
+- 5048 A) ) tr t(b~ tab)
+1
+G
+Y ¥ x(bab~*) tr t(a)
+eG beG
+3
+1
+#Hé
+aq Luo tril.
+TD aeG
+171
+(12.7)
+(12.8)
+This is our final result: any TeHom(I(E),I'(E)) comes from a function t:G—>
+Hom (V, V) satisfying (12.6) and we have the formula
+trTP;= Fy Lo tret(a).
+A acG
+(12.9)
+This clearly generalizes the formulas for the case G = S, derived at the beginning of the
+section.

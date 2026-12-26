@@ -1,0 +1,39 @@
+Integral geometry and symmetric group 353
+which we have already evaluated in our proof of (C.20) as being equal to
+1
+T] (hook lengths)’
+We must check that the numerator in (C.27) divides P(d), or, what is the same, that ifa
+power of (d +r) divides the numerator in (C.27) then it also divides P(d). So let us
+examine what powers of (d +r) divide the numerator in (C.27).
+Let us distinguish between the cases r>0 and r<0. For r>0, the entries in the
+numerator of (C.27) giving rise to factors of (d + r) come from positions in the diagram
+which are on the diagonal r units to the right (or above) the main diagonal of the
+diagram. The number of such factors which occur is equal to the number of rows which
+contain this diagonal term. If the first p rows contain entries from this diagonal, then an
+examination of (C.28) shows that the first p rows of the matrix contains common factors
+of (d +r). This proves that the appropriate power of (d + r) divides P(d) for r >0. The
+proof for r <0 is a bit more tricky, and we follow James (1978). Let us first check what
+power of (d + r) divides the numerator in (C.27). Again, it is the number of rows in the
+diagram that contain the entries from the diagonal j — i=r. This diagonal now lies to
+the left (and below) the main diagonal, so the first — r rows do not contribute. Let q be
+the largest integer such that A, > q +r, then the entries giving (d +r) will occur in the
+rows from —r+ 1 through q, so the power of (d +r) that divides the numerator of
+(C.27) is p=q +r. We must show that the determinant on the right-hand side of (C.26)
+has a zero of order at least p at the value d = r, or, what amounts to the same thing, that
+the rank of the matrix occurring on the right is at most k + r, when we set d=r. To
+prove this, we prove the following fact inductively. For any integer 0<s<k we may
+replace the columns j = s,s + 1,...,k by the entries
+d+i,;+j—i-s
+d-s
+by performing elementary column operations. Indeed, for s = 1, we have our original
+matrix. So we may assume it true for s. But for any column to the right of s, subtracting
+the (j — 1)st column from the jth gives, by identity of binomial coefficients,
+4,+d+j—i-s A;td+j—1—-s\_(4+d+j—i-s-1
+d-s d—s 7 d—s-1
+proving our assertion. Now take s=r and d= —r. Then
+Aj-r+j-i-r\_(4j+j-i\_1 if 4,4+j-i20
+r-r - 0 0 if A;+j7-i<0
+so the matrix in (C.26) (with d = r) (is column equivalent to) a matrix with a block of all
+1’s in the upper right-hand corner, the block having q rows and k + 1 + rcolumns. Thus
+the rank of the matrix is at most —r—1+(k—q+1)=k—gq-—r so the nullity is
+p=q+r at least, which is what we had to prove. This completes the proof of (C.27)

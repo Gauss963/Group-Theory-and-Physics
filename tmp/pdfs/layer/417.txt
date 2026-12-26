@@ -1,0 +1,37 @@
+A history of 19th century spectroscopy 403
+(2) That the latter process is followed by the emission of a
+homogeneous radiation, for which the relation between the frequency
+and the amount of energy emitted is the one given by Planck’s theory.’
+For the hydrogen atom he assumes that the electron moves in circular orbits about the
+positively charged nucleus. Let m be the mass of the electron and ¢ its electric charge.
+Let Z be the charge on the nucleus, so that for the hydrogen atom Z = 1; the analysis
+applies equally well for any value of Z — thus for the He* ion, etc. The force attracting
+the electron to the nucleus is then
+Ze?
+re
+according to Coulomb’s law, where r is the radius of the atom. Suppose that the
+electron moves with velocity v, so that its angular momentum is
+mor.
+The acceleration of the electron is v?/r, and so, according to Newton’s law,
+mv? Ze”
+r r
+or
+Ze*
+mv? =—.
+r
+Multiplying this equation by mr? and using the quantization of angular momentum,
+mor = nh, we get
+n?h? = Ze?mr,
+yielding the discrete values for r,
+nh?
+r= .
+Zme?
+The potential energy is — Ze?/r and the kinetic energy is mv? =} Ze?/r as derived
+above. Thus the total energy is — 4 Ze/r. Substituting the above values ofr gives, as the
+nth energy level,
+b= _me*Z?
+"2h n?
+Applying the rule
+hv=E, — E,
+gives
+with

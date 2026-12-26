@@ -1,0 +1,17 @@
+20 Basic definitions and examples
+®olo®
+©°o| o%e
+069] 969
+MON MONO}
+269| 969
+321
+(g)
+Fig. 1.7 (cont.)
+the (x, y,z) are integers; and these turn out to be relatively small integers.) This is a
+special case of the celebrated law of rational indices, discovered by Haiiy in 1784. We
+shall discuss this law later on.
+We can now pose the following problem: what are the possible observed symmetry
+groups of crystals, and for each group what are the possible forms? Since a crystal has a
+finite number of faces, we can clearly tackle the first part of our problem by looking for
+all possible finite subgroups of the group of Euclidean motions in R*. We shall turn to
+this problem in Section 1.9.

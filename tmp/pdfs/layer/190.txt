@@ -1,0 +1,36 @@
+176 Compact groups and Lie groups
+as a complex 2 x 2 matrix
+a=(§ ma where |o|? + ||? =1.
+B a
+Then
+dz —dp
+aa=(45 is)
+and
+so _
+4 a p\(de “a -( adé+ pap aan)
+4 aan(5 alee da) \—faa+aaf +Bdp+ada)”
+(Notice that the matrix A~1dA is skew-adjoint. This is no accident, as we shall see.)
+Each of the real and imaginary parts of the entries is left invariant. But let us multiply
+these entries directly:
+(ida + BdB) A (—adB + Bda) a (—Bda+adB)
+=(—a&— BB)da a dB a (—Bda+adp)
+—da a dB a (—Bda+ adB)
+since |a|? + |B|? = 1. We can simplify this expression by differentiating the equation
+ad + BB =1
+to obtain
+ada + ada + pdp+ pap =0
+or, for B #0,
+dp= — eda + ada + Bap
+The terms involving da and df disappear when we multiply by da a df, so writing
+_ 1.
+— Bda as ~ PB aa
+we get
+1
+=da a dB a da,
+porn eh ade
+using a& + BB = 1 once again. So (1/8) da A dB A dais a left invariant form. Let us write
+this out in ‘polar coordinates’
+a=w+iz
+B=xtiy x+y+24+we=l
+w=cos@
+z=sinOcosy

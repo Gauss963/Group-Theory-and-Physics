@@ -1,0 +1,42 @@
+198 Compact groups and Lie groups
+Two things should be noticed. There are two sets of p levels instead of one. (In fact, the
+two 3s—3p transitions give the famous yellow D lines of sodium, which were so
+important in the last century, see Appendix F.) This is accounted for by the existence of
+the electron spin and its contribution to the energy. We shall not go into this point
+right now. Secondly, the energy levels start with the 3s state. The outermost electron
+cannot get into a state below 3s. This is a consequence of the Pauli exclusion principle
+which we shall discuss in the next section.
+4.6 The periodic table
+The Schrodinger equation that we wrote down and solved in the preceding section was
+for the motion of the electron relative to the center of mass of the atom. Suppose that we
+were to try to do the same for a more complicated atom having several electrons.
+The Hamiltonian is
+vo, Ze? e
+Py yah 6.1
+a Imai x r; + L,, (61)
+where r; is the distance of the ith electron to the center of mass which can be identified
+with the nucleus and r;; the interelectron distances. The potential energy now involves
+the mutual repulsion of all the electrons. The problem of finding an exact solution to the
+Schrodinger equation, like the corresponding n-body problem in celestial mechanics, is
+completely intractable. One must resort to a suitable approximation. The approxim-
+ation which is used most successfully is the so-called ‘self-consistent field’ method of
+Hartree. The idea is as follows: the true equation of motion of a single electron involves
+the repulsive forces of all the remaining electrons and these depend on their
+instantaneous positions. We try to replace these forces by a single electric field obtained
+by a suitable average over these instantaneous positions. We find this averaged field by
+a series of successive approximations. One begins by choosing as a first approximation
+an approximate wave function, w, for each of our n electrons each with some definite n, |
+value. Here is chosen as some modification of the hydrogen like wave function. Each
+such w determines a charge density e|y|?. Pick one electron. Compute the electrical
+field given by the charge distribution of all the other electrons and the nucleus. Average
+it with respect to SO(3) so as to obtain a spherically symmetric field. This electric
+field then gives a potential V. Solve (5.1) for the single electron. (Of course this will
+also involve some approximation method in one variable.) Use this solution as a new
+improved wave function in computing the average field for the second electron.
+Continue this way to get a new improved wave function for the second electron etc.
+One goes through the electrons cyclically in this manner until successive iteration
+does not lead to any significant change in the wave functions.
+One ends up with an approximate Ho of the form
+h?
+Ho= Y4? + PV) (6.2)
+°= Om

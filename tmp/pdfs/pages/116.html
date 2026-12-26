@@ -1,0 +1,86 @@
+<div data-bbox="20 9 70 27" data-label="Page-Header">102</div>
+<div data-bbox="248 9 737 29" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="228 56 593 76" data-label="Caption">Table 19. Character table of <math>T_d</math></div>
+<div data-bbox="228 87 755 248" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th><math>24T_d</math></th>
+<th><math>[e]</math></th>
+<th><math>8[r_3]</math></th>
+<th><math>3[r_2]</math></th>
+<th><math>6[s_4]</math></th>
+<th><math>6[\tau_d]</math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math>\chi_1</math></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td><math>\chi_2</math></td>
+<td>2</td>
+<td>-1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td><math>\chi_3</math></td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>-1</td>
+<td>-1</td>
+</tr>
+<tr>
+<td><math>\chi_4</math></td>
+<td>3</td>
+<td>0</td>
+<td>-1</td>
+<td>1</td>
+<td>-1</td>
+</tr>
+<tr>
+<td><math>\chi_5</math></td>
+<td>3</td>
+<td>0</td>
+<td>-1</td>
+<td>-1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div data-bbox="27 266 481 285" data-label="Text">
+<p>Frobenius fixed point character formula:</p>
+</div>
+<div data-bbox="339 295 966 326" data-label="Equation-Block">
+<math display="block">\chi_E(a) = \sum_{ax=x} [\text{tr}(a:E_x \rightarrow E_x)]. \quad (2.3)</math>
+</div>
+<div data-bbox="27 336 967 400" data-label="Text">
+<p>For the case of the trivial line bundle, where <math>\Gamma(E) = \mathcal{F}(M)</math>, the map <math>a:E_x \rightarrow E_x</math> is the identity, so the trace at each fixed point is one. Equation (2.3) then reduces to (5.1), Chapter 2.</p>
+</div>
+<div data-bbox="27 400 967 441" data-label="Text">
+<p>For the case of molecular vibrations, all the summands on the right of (2.3) are the same, and (2.3) reduces to Wigner's formula:</p>
+</div>
+<div data-bbox="294 452 966 473" data-label="Equation-Block">
+<math display="block">\chi_E(a) = [\# \text{ of fixed points of } a] \cdot \chi'(a). \quad (2.4)</math>
+</div>
+<div data-bbox="27 483 969 546" data-label="Text">
+<p>By combining Wigner's formula with the use of character tables, as described in Section 7, Chapter 2, we can find the decomposition of the space of displacements of any molecule into irreducibles.</p>
+</div>
+<div data-bbox="27 546 971 855" data-label="Text">
+<p>Let us illustrate this by considering the space of possible displacements of our molecule of <math>\text{CCl}_4</math>, which is assumed to have the symmetry of a tetrahedron, so that its symmetry group is <math>T_d</math>. The chlorine molecules are assumed to lie at the vertices of the tetrahedron, and the carbon atom at the center. All elements of <math>T_d</math> keep the carbon atom fixed and act on the chlorine atoms as <math>T_d</math> acts on the vertices of its tetrahedron. The character table of <math>T_d</math> is presented in Table 19. The character <math>\chi_5</math> corresponds to the action of <math>T_d</math> on <math>\mathbb{R}^3</math> as the symmetries of the tetrahedron, and so this is the <math>\chi'</math> that we want to use in the right-hand side of Wigner's formula (2.4). The number of fixed points is 5 for the identity <math>[e]</math>, 2 for any <math>120^\circ</math> rotation <math>[r_3]</math>, 1 for any <math>180^\circ</math> rotation <math>[r_2]</math>, which corresponds to a permutation like (12) (34) of the tetrahedron but holds the central carbon atom fixed, 1 for the elements of class <math>[s_4]</math>, which correspond to permutations like (1234) which hold only the carbon atom fixed, and 3 for any reflection <math>[\tau_d]</math>, which interchanges two chlorine atoms while holding the other two fixed, and also holds the carbon atom fixed. Using (2.4), we find that the character <math>\chi_E</math> is represented by the row</p>
+</div>
+<div data-bbox="365 866 617 884" data-label="Equation-Block">
+<math display="block">15 \quad 0 \quad -1 \quad -1 \quad 3.</math>
+</div>
+<div data-bbox="27 897 970 960" data-label="Text">
+<p>(The last entry, for example, arises because a reflection through a plane containing an edge leaves two vertices of the tetrahedron fixed. Together with the central atom, this gives three fixed points. Multiplying by the value of <math>\chi_5</math> gives 3.) We now find how many</p>
+</div>

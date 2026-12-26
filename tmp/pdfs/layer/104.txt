@@ -1,0 +1,31 @@
+90 Representation theory of finite groups
+. 4!
+4] dim Fey g544 7
+2
+1
+. 4!
+4 dim Pasay = a= b
+5 !
+2
+1
+For Sg the hook lengths of the entries of (4,3,1) and dim F,, , ,) are
+644] 3] 1 dim F.4,3,1) =~ 35 = 70.
+4]2q1
+1
+The Murnaghan—Nakayama rule
+This is a rule for calculating a single entry in the character table of S,; that is, for
+evaluating y* on the conjugacy class having cycle structure corresponding to the
+partition w= (Hy, M,...), where wy > pb, >-- SM, and py ++ +My =N.
+A skew hook is a connected part of the rim of a diagram which can be removed so that
+the remaining boxes form a (smaller) diagram. Thus
+show the only two skew 4-hooks in (4,4,3). Ifa skew hook starts on the ith row and ends
+on the jth row, then i — j = lis called the leg length of the skew hook. Thus, the leg length
+of the skew hooks are 1 and 2, respectively.
+To find the value of y* on 4 = (141,.-., 4p), proceed as follows: draw all possible ways
+of removing a skew 1, hook from / so as to obtain a diagram 7’. Then
+w= L(- VO
+where
+B= (Has H35-++sHp)s
+and / is the leg length of the skew hook. For example, if 4 = (5,4, 4) and w= (5, 4, 3, 1),
+then
+4 an and

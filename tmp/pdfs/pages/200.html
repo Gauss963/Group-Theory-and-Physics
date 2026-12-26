@@ -1,0 +1,71 @@
+<div data-bbox="18 9 78 29" data-label="Page-Header">186</div>
+<div data-bbox="302 9 693 31" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="31 48 80 65" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="260 78 742 98" data-label="Text">
+<p><math>\exp 2is\theta</math> occurs as an eigenvalue of <math>\rho(U_\theta)</math>.</p>
+</div>
+<div data-bbox="31 109 429 129" data-label="Text">
+<p>Then <math>(\rho, V)</math> is equivalent to <math>(\rho_s, V_s)</math>.</p>
+</div>
+<div data-bbox="31 151 476 171" data-label="Text">
+<p><i>Proof</i> Decompose <math>V</math> into irreducibles:</p>
+</div>
+<div data-bbox="392 184 607 204" data-label="Equation-Block">
+<math display="block">V = V_{s_1} \oplus \cdots \oplus V_{s_p}.</math>
+</div>
+<div data-bbox="31 212 976 275" data-label="Text">
+<p>No <math>s_p &gt; s</math> can occur since <math>\dim V_{s_p} = 2s_p + 1 &gt; 2s + 1</math>. If only <math>s_p &lt; s</math> occur, then all the eigenvalues of <math>\rho(U_\theta)</math> would be of the form <math>\exp im\theta</math> with <math>|m| &lt; s</math>. Thus one of the <math>s_p</math> must equal <math>s</math>. But <math>\dim V_s = 2s + 1 = \dim V</math>. So <math>V = V_s</math>, proving the lemma.</p>
+</div>
+<div data-bbox="59 275 454 294" data-label="Text">
+<p>Let <math>\Delta</math> denote the Laplace operator</p>
+</div>
+<div data-bbox="386 305 617 346" data-label="Equation-Block">
+<math display="block">\Delta = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2}</math>
+</div>
+<div data-bbox="31 358 973 400" data-label="Text">
+<p>acting on smooth functions on <math>\mathbb{R}^3</math>. Since <math>\Delta</math> is defined in terms of the Euclidean metric, it commutes with all Euclidean motions: for any Euclidean motion, <math>A</math>, we have</p>
+</div>
+<div data-bbox="404 411 603 430" data-label="Equation-Block">
+<math display="block">\Delta\sigma(A)f = \sigma(A)\Delta f</math>
+</div>
+<div data-bbox="31 443 214 462" data-label="Text">
+<p>where, as usual,</p>
+</div>
+<div data-bbox="392 474 610 493" data-label="Equation-Block">
+<math display="block">\sigma(A)f(v) = f(A^{-1}v).</math>
+</div>
+<div data-bbox="31 506 186 525" data-label="Text">
+<p>In particular,</p>
+</div>
+<div data-bbox="296 526 707 545" data-label="Equation-Block">
+<math display="block">\Delta\sigma(R)f = \sigma(R)\Delta f \quad \text{for any } R \in SO(3).</math>
+</div>
+<div data-bbox="31 558 522 577" data-label="Text">
+<p>In terms of polar coordinates, we can write</p>
+</div>
+<div data-bbox="372 588 973 627" data-label="Equation-Block">
+<math display="block">\Delta = \frac{\partial^2}{\partial r^2} + \frac{2}{r} \frac{\partial}{\partial r} + \frac{1}{r^2} \Delta s^2 \quad (4.1)</math>
+</div>
+<div data-bbox="31 643 104 660" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="313 673 973 713" data-label="Equation-Block">
+<math display="block">\Delta s^2 = \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \sin \theta \frac{\partial}{\partial \theta} + \frac{1}{\sin^2 \theta} \frac{\partial}{\partial \phi^2} \quad (4.2)</math>
+</div>
+<div data-bbox="31 727 973 767" data-label="Text">
+<p>is the ‘spherical Laplacian’. Each of the three terms in the (4.2) decomposition of <math>\Delta</math>, in particular the spherical Laplacian <math>\Delta s^2</math>, commutes with <math>\sigma(R)</math> for all <math>R \in SO(3)</math>.</p>
+</div>
+<div data-bbox="31 767 973 809" data-label="Text">
+<p>Let <math>P^k</math> denote the space of (complex-valued) polynomials on <math>\mathbb{R}^3</math> which are homogeneous of degree <math>k</math>. Thus</p>
+</div>
+<div data-bbox="292 819 710 882" data-label="Equation-Block">
+<math display="block">\begin{aligned} P^0 &amp;= \{1\} &amp;&amp; \dim P^0 &amp;= 1 \\ P^1 &amp;= \{x, y, z\} &amp;&amp; \dim P^1 &amp;= 3 \\ P^2 &amp;= \{z^2, xz, yz, xy, x^2, y^2\} &amp;&amp; \dim P^2 &amp;= 6 \end{aligned}</math>
+</div>
+<div data-bbox="31 892 906 913" data-label="Text">
+<p>In general, any homogeneous polynomial of degree <math>k</math> in <math>\mathbb{R}^3</math> can be written as</p>
+</div>
+<div data-bbox="362 923 640 963" data-label="Equation-Block">
+<math display="block">p(x, y, z) = \sum_{i=0}^k p_i(x, y) z^{k-i}</math>
+</div>

@@ -1,0 +1,37 @@
+260 The irreducible representations of SU(n)
+41 12
+A,(A) = 441492 — 442421 = aei(
+421 a2
+411 412 43
+A3(A)= det} a2, 422 423
+43, 432 433
+etc. The main fact we will need is the so-called ‘Gauss decomposition’: if A is a matrix
+with A,(A) #0, i=1,...,d, then there exist unique matrices
+C,eN,, C_eN_ and def,
+such that
+A=C_6C,.
+Proof The uniqueness is easy: if
+CSC, =A=C_8C,
+then
+Cr'1C_=85'C,C715'.
+But the left-hand side of this equation is a lower triangular matrix with ones on the
+diagonal, while the right-hand side is upper triangular. The only way this can happen is
+for both sides to equal the identity. Thus
+C_=C_ and 5'C',C,57'=1.
+This second equation implies that 6’~'6=C’,C 1. Again, the left-hand side is
+diagonal and the right-hand side is upper triangular with 1’s on the diagonal. This can
+only happen if 6 = 6’ and C, =C’,. This proves the uniqueness.
+To prove the existence, let us write a matrix CeN, as
+1oxy2 X13
+c=|0 1 X23
+and write out the equations which say that
+AC is lower triangular,
+ie. that
+(AC);; =0 for i<j.
+For example
+(AC). = ay 1X42 + G42
+and the equation
+44 1X12 +442 =0
+can be solved for x, since a,, #0. Similarly
+(AC)13 = 413% 13 + 442X235 +443
+(AC)o3 = 431% 13 + G22X23 + a23

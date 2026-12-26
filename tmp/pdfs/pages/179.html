@@ -1,0 +1,42 @@
+<div data-bbox="22 12 78 32" data-label="Page-Header">3.11</div>
+<div data-bbox="356 12 630 33" data-label="Page-Header">The Mackey theorems</div>
+<div data-bbox="917 12 967 31" data-label="Page-Header">165</div>
+<div data-bbox="24 51 967 153" data-label="Text">
+<p>There are many important applications of the Mackey formula, (11.11). For example, suppose that we take <math>s'</math> and <math>s''</math> to be the trivial one-dimensional representations of <math>H'</math> and <math>H''</math>. Then each of the summands on the right-hand side of (11.11) is one dimensional. The number of summands is exactly the number of <math>G</math> orbits on <math>M' \times M''</math>. Thus (11.11) reduces to</p>
+</div>
+<div data-bbox="190 164 790 184" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}(F(M'), F(M'')) = \#(\text{of } G \text{ orbits on } M' \times M'')</math>
+</div>
+<div data-bbox="24 195 967 360" data-label="Text">
+<p>which is just equation (5.2), Chapter 2. At another extreme, let us consider the case where <math>H' = H</math> is a subgroup of <math>G</math> and where we take <math>H'' = G</math>. In this case there is only one double coset so that in (11.9) and (11.11) we may take <math>g_1 = e</math> and <math>G_1 = H</math>. We are now given a representation <math>s</math> of <math>H</math> and construct the vector bundle <math>\Gamma(E)</math> which is the <math>\Gamma(E')</math> in (11.11), and we are also given a representation <math>r</math> of <math>G</math> on some vector space <math>W</math>, and the <math>\Gamma(E'')</math> in (11.11) is just <math>W</math> itself, and the induced representation is just <math>r</math>. The left-hand side is <math>\text{Hom}_G(\Gamma(E), W)</math> and the right-hand side reduces to the single summand <math>\text{Hom}_H(V, W)</math>. Thus (11.11) reduces to the Frobenius reciprocity theorem</p>
+</div>
+<div data-bbox="319 371 668 391" data-label="Equation-Block">
+<math display="block">\text{Hom}_G(\Gamma(E), W) \sim \text{Hom}_H(V, W).</math>
+</div>
+<div data-bbox="24 401 967 525" data-label="Text">
+<p>For the remainder of this section we wish to given some applications of the Mackey formula (11.11) to the theory of the representations of the symmetric group. We shall take <math>G = S_n</math>. Let <math>\lambda</math> be a Young diagram, and let <math>t</math> be a Young tableau of type <math>\lambda</math>, and let <math>\{t\}</math> be the corresponding tabloid, so that <math>\{t\}</math> is a partition of <math>\{1, \dots, n\}</math> into disjoint subsets. We shall take <math>H'</math> and <math>H''</math> in (11.11) be of the type <math>G_{\{t\}}</math> for various choices of <math>\lambda</math> and <math>t</math>. Thus the spaces <math>M'</math> and <math>M''</math> will be the spaces <math>M_\lambda</math> of Section 2.8.</p>
+</div>
+<div data-bbox="24 525 967 609" data-label="Text">
+<p>In order to apply (11.11) we must first describe the <math>S_n</math> orbits on <math>M_\lambda \times M_\mu</math> for two Young diagrams <math>\lambda</math> and <math>\mu</math>. Consider two tabloids, <math>\{t\} \in M_\lambda</math> and <math>\{s\} \in M_\mu</math>. Then <math>\{t\}</math> is a disjoint union of subsets <math>\{t\} = t_1 \cup \dots \cup t_n</math> of subsets of <math>\{1, \dots, n\}</math> with <math>\#t_i = \lambda_i</math>, and similarly for <math>s</math> and <math>\mu</math>. Then <math>t_i \cap s_j</math> is a subset of <math>1, \dots, n</math>, and the number</p>
+</div>
+<div data-bbox="415 620 568 640" data-label="Equation-Block">
+<math display="block">m_{ij} = \#(t_i \cap s_j)</math>
+</div>
+<div data-bbox="24 649 967 733" data-label="Text">
+<p>is clearly a function on <math>M_\lambda \times M_\mu</math> which is invariant under the action of <math>S_n</math>, and hence is constant on <math>S_n</math> orbits. Conversely, we claim that the matrix of entries <math>(m_{ij})</math> completely determines the orbit: since the values <math>m_{ij}</math> determine <math>\lambda</math>, as <math>\lambda_i = \sum_j m_{ij}</math>, and the group <math>S_n</math> acts transitively on <math>M_\lambda</math>, it is clearly enough to prove the following – suppose that</p>
+</div>
+<div data-bbox="385 743 598 764" data-label="Equation-Block">
+<math display="block">\#(t_i \cap s_j) = \#(t_i \cap s'_j).</math>
+</div>
+<div data-bbox="24 774 967 816" data-label="Text">
+<p>Then there exists a permutation which preserves <math>\{t\}</math> and carries <math>\{s\}</math> into <math>\{s'\}</math>. But the condition implies that for each fixed <math>i</math> the decompositions</p>
+</div>
+<div data-bbox="291 831 683 853" data-label="Equation-Block">
+<math display="block">t_i = \bigcup(t_i \cap s_j) \quad \text{and} \quad t_i = \bigcup(t_i \cap s'_j)</math>
+</div>
+<div data-bbox="24 867 967 930" data-label="Text">
+<p>are partitions of the set <math>t_i</math> into subsets of equal sizes. Hence we can find a permutation of the set <math>t_i</math> which carries <math>t_i \cap s_j</math> into <math>t_i \cap s'_j</math>. Considering one such permutation for each <math>i</math> gives a <math>\tau \in S_n</math> such that</p>
+</div>
+<div data-bbox="388 940 592 961" data-label="Equation-Block">
+<math display="block">\tau(t_i \cap s_j) = \tau(t_i \cap s'_j).</math>
+</div>

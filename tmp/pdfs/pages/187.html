@@ -1,0 +1,51 @@
+<div data-bbox="25 15 66 33" data-label="Page-Header">4.1</div>
+<div data-bbox="407 15 583 33" data-label="Page-Header">Haar measure</div>
+<div data-bbox="920 15 969 33" data-label="Page-Header">173</div>
+<div data-bbox="25 54 970 176" data-label="Text">
+<p><math>n \times n</math> matrices. This is an open set in the space of all <math>n \times n</math> matrices, which gives it its structure as a differentiable manifold of dimension <math>n^2</math>. Multiplication and inverse are clearly differentiable maps. For complex <math>V = \mathbb{C}^n</math>, we have the group <math>Gl(n, \mathbb{C})</math> which is an open subset of <math>\mathbb{C}^{n^2}</math>. We may identify <math>\mathbb{C}^{n^2}</math> with <math>\mathbb{R}^{2n^2}</math> by taking the real and imaginary part of each coordinate. Again, <math>Gl(n, \mathbb{C})</math> is a Lie group, of dimension <math>2n^2</math>.</p>
+</div>
+<div data-bbox="52 179 906 198" data-label="Text">
+<p>It is a theorem in differential calculus (the implicit function theorem) that if</p>
+</div>
+<div data-bbox="440 210 550 227" data-label="Equation-Block">
+<math display="block">F: X \rightarrow W</math>
+</div>
+<div data-bbox="25 241 607 261" data-label="Text">
+<p>is a map between vector spaces <math>X</math> and <math>W</math> such that</p>
+</div>
+<div data-bbox="309 272 677 291" data-label="Equation-Block">
+<math display="block">dF_x \text{ is surjective when } F(x) = 0,</math>
+</div>
+<div data-bbox="25 302 967 323" data-label="Text">
+<p>then <math>F^{-1}(0)</math> is a submanifold of <math>X</math>. Here <math>dF_x</math> denotes the differential of <math>F</math> at <math>x</math> defined by</p>
+</div>
+<div data-bbox="306 334 680 374" data-label="Equation-Block">
+<math display="block">dF_x(y) = \lim_{t \rightarrow 0} \frac{1}{t} \{F(x + ty) - F(x)\}.</math>
+</div>
+<div data-bbox="25 388 968 448" data-label="Text">
+<p>If we examine many of the groups we have been considering, we can see that they were in fact defined by the vanishing of some <math>F</math>. For example, <math>Sl(n, \mathbb{R})</math> was defined by the vanishing of</p>
+</div>
+<div data-bbox="398 450 591 468" data-label="Equation-Block">
+<math display="block">F(A) = \det A - 1,</math>
+</div>
+<div data-bbox="25 481 631 500" data-label="Text">
+<p>where <math>F</math> maps the vector space of all matrices into <math>\mathbb{R}</math>.</p>
+</div>
+<div data-bbox="25 501 970 583" data-label="Text">
+<p>A group that is given as a (closed) submanifold of one of the groups <math>Gl(V)</math> is called a <i>linear Lie group</i>. Thus, for example, the groups <math>Sl(n, \mathbb{R})</math>, <math>O(n)</math>, <math>O(1, 3)</math> were defined as submanifolds of <math>Gl(n, \mathbb{R})</math> and hence are linear Lie groups, while <math>Sl(n, \mathbb{C})</math>, <math>U(n)</math>, and <math>SU(n)</math> were defined as (real) submanifolds of <math>Gl(n, \mathbb{C})</math> and hence are also linear Lie groups.</p>
+</div>
+<div data-bbox="360 631 625 650" data-label="Section-Header">
+<h2>4.1 Haar measure</h2>
+</div>
+<div data-bbox="25 674 968 860" data-label="Text">
+<p>Our first item of business is to introduce the notion of invariant integral. A continuous function <math>f</math> on <math>G</math> is said to have compact support if it vanishes outside a compact set. (This means, for the kinds of matrix groups that we are studying, that <math>f</math> vanishes whenever any of the matrix entries of the group exceeds some bound. For a group such as <math>O(n)</math>, where all the matrix entries are bounded (indeed <math>\leq 1</math>), this is no restriction at all on <math>f</math>.) We let <math>\mathcal{F}_0(G)</math> denote the space of continuous functions of compact support. We can think of integration as a linear function on <math>\mathcal{F}_0(G)</math> which satisfies the appropriate axioms (for example, is non-negative on non-negative functions, etc.). Thus it is a rule which assigns to each <math>f \in \mathcal{F}_0(G)</math> a number, <math>\int_G f(a) da</math>.</p>
+</div>
+<div data-bbox="67 861 967 881" data-label="Text">
+<p>We say that the integration is invariant if <math>r(b)f</math> and <math>f</math> yield the same values, i.e.</p>
+</div>
+<div data-bbox="351 891 667 935" data-label="Equation-Block">
+<math display="block">\int_G (r(b)f)(a) da = \int_G f(a) da</math>
+</div>
+<div data-bbox="40 944 981 966" data-label="Text">
+<p>for all <math>f \in \mathcal{F}_0(G)</math> and all <math>b \in G</math>. Since <math>r(b)f(a) = f(b^{-1}a)</math>, we can also write this condition</p>
+</div>

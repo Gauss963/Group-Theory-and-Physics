@@ -1,0 +1,39 @@
+<div data-bbox="28 12 64 32" data-label="Page-Header">34</div>
+<div data-bbox="311 12 683 33" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="348 53 634 218" data-label="Image"><img/></div>
+<div data-bbox="444 227 535 245" data-label="Caption">Fig. 1.12</div>
+<div data-bbox="27 279 973 341" data-label="Text">
+<p>that any <math>a \in T_d</math> must permute the four vertices of the tetrahedron, and only the identity leaves all the vertices fixed. So we have an isomorphism of <math>T_d</math> with a subgroup of <math>S_4</math>. Since <math>\#S_4 = 24 = \#T_d</math>, we see that <math>T_d</math> is isomorphic to <math>S_4</math>.</p>
+</div>
+<div data-bbox="27 342 973 382" data-label="Text">
+<p>We can thus say that we have a homomorphism of <math>S_4 \rightarrow O(3)</math> which identifies <math>S_4</math> with <math>T_d</math>, the group of all symmetries of the tetrahedron.</p>
+</div>
+<div data-bbox="27 383 973 526" data-label="Text">
+<p>Notice that <math>-I</math> does not lie in <math>T_d</math>. On the other hand, we can consider our tetrahedron as situated inside a cube, with its vertices at the diagonally opposite vertices of each face of the cube. For a given cube there are two such tetrahedra, as shown in Fig. 1.13. One tetrahedron is carried into the other by the inversion, <math>-I</math>. Now <math>T \subset O</math>. Suppose <math>A \in O</math> and <math>A \notin T</math>. Then <math>A</math> must carry one tetrahedron into the other and hence <math>-A \in T_d</math>. Conversely, if <math>B \in T_d</math> and <math>\det B = -1</math>, then <math>B</math> preserves the cube and hence so does <math>-B</math>, so <math>-B \in O</math> and <math>-B \notin T</math>.</p>
+</div>
+<div data-bbox="57 528 474 548" data-label="Text">
+<p>We conclude that we can decompose</p>
+</div>
+<div data-bbox="401 560 591 579" data-label="Equation-Block">
+<math display="block">S_4 = T_d = T \cup T'</math>
+</div>
+<div data-bbox="29 590 973 631" data-label="Text">
+<p>where <math>T</math> is a subgroup and <math>T'</math> is the set of <math>A</math> with <math>\det A = -1</math>. We can then map <math>S_4</math> into <math>O</math> by sending</p>
+</div>
+<div data-bbox="391 642 610 659" data-label="Equation-Block">
+<math display="block">A \rightarrow A \quad \text{for } A \in T</math>
+</div>
+<div data-bbox="391 673 617 691" data-label="Equation-Block">
+<math display="block">B \rightarrow -B \quad \text{for } B \in T'.</math>
+</div>
+<div data-bbox="29 705 322 724" data-label="Text">
+<p>This is a homomorphism:</p>
+</div>
+<div data-bbox="420 736 575 755" data-label="Equation-Block">
+<math display="block">A_1 A_2 \rightarrow A_1 A_2</math>
+</div>
+<div data-bbox="249 766 747 786" data-label="Equation-Block">
+<math display="block">A_1 B_2 \in T' \quad \text{so} \quad A_1 B_2 \rightarrow -(A_1 B_2) = A_1(-B_2)</math>
+</div>
+<div data-bbox="240 818 746 934" data-label="Image"><img/></div>
+<div data-bbox="452 943 543 962" data-label="Caption">Fig. 1.13</div>

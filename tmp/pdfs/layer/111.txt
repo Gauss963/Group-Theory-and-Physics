@@ -1,0 +1,28 @@
+3.2 Molecular displacements and vector bundles 97
+components is independent of the particular choice of decomposition, and has nothing
+to do with F. It depends only on the representation.
+Suppose, for the sake of illustration, that V has two possible groups acting on it, G,
+and G,. Under the representation of G,, V decomposes into
+V=V,4+V2.4+V34+Va4V5 + Veo,
+six irreducible components, while under the representation of G,
+V=U,+U,4+U;+U4,
+four irreducible components. Suppose that by observing the resonant frequencies, we
+see six distinct eigenvalues. Then we know that G, cannot be the correct group. If we
+observe just four frequencies, this is evidence (although not conclusive) that G, is the
+correct group. Thus molecular spectroscopy is an application of Schur’s lemma!
+The above description of a system in a ‘box’ which we shake to determine the
+resonant frequencies does not apply directly to actual molecules, since the laws of
+classical mechanics must be replaced by quantum mechanics. Instead of shaking the
+molecule, we shine some electromagnetic radiation on it and observe the frequencies at
+which the radiation is absorbed (or the displacement in the frequencies). We will explain
+the modification needed for the quantum theory (in particular the ‘selection’ rules
+which prevent some frequencies from being observed) in Section 3.6,
+3.2 Molecular displacements and vector bundles
+Consider the space of motions of (our molecular model of) carbon tetrachloride. At
+equilibrium the carbon atom lies at the center, and the four chlorine atoms at the
+vertices of a regular tetrahedron. We shall label the central carbon atom by C and the
+four chlorine atoms by 1, 2, 3,4 (Fig. 3.2). In a small displacement from equilibrium,
+each of the atoms moves in its own three-dimensional vector space which describes the
+displacement of that atom from its equilibrium position. We label these spaces as
+4
+Fig. 3.2

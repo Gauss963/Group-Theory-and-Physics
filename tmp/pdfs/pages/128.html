@@ -1,0 +1,38 @@
+<div data-bbox="25 9 75 27" data-label="Page-Header">114</div>
+<div data-bbox="252 9 741 28" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 45 970 128" data-label="Text">
+<p>principal bundles. Although we will not make any immediate use of these definitions, they play a key role in the present-day theory of elementary particles. Let <math>P \rightarrow M</math> be a principal bundle with structure group <math>H</math>. A map <math>\phi: P \rightarrow P</math> is called an <i>automorphism</i> of <math>P</math> if it is one-to-one and surjective and commutes with the action of <math>H</math>, i.e.</p>
+</div>
+<div data-bbox="261 140 731 159" data-label="Equation-Block">
+<math display="block">\phi(ph) = \phi(p)h \quad \text{for all } h \in H \quad \text{and} \quad p \in P.</math>
+</div>
+<div data-bbox="25 171 970 335" data-label="Text">
+<p>In other words, an automorphism of <math>P</math> is an <math>H</math> morphism which is bijective. If <math>\phi</math> is such an automorphism, then <math>\pi(\phi(p))</math> clearly depends only on <math>\pi(p)</math>. Thus <math>\phi</math> determines a one-to-one transformation of <math>M</math> onto itself, which we denote by <math>\bar{\phi}</math>. The group of all automorphisms of <math>P</math> will be denoted by <math>\text{Aut } P</math>. We have shown that there is a homomorphism from <math>\text{Aut } P</math> to <math>S(M)</math>, the group of all one-to-one transformations of <math>M</math>, the homomorphism sends <math>\phi</math> into <math>\bar{\phi}</math>. The kernel of this homomorphism is the group of those <math>\phi</math> which induce the identity transformation on <math>M</math>, i.e. those <math>\phi \in \text{Aut } P</math> which satisfy</p>
+</div>
+<div data-bbox="443 348 544 366" data-label="Equation-Block">
+<math display="block">\pi \circ \phi = \pi.</math>
+</div>
+<div data-bbox="25 378 930 398" data-label="Text">
+<p>This subgroup of <math>\text{Aut } P</math> is called the <i>gauge group</i> of <math>P</math> and is denoted by <math>\text{Gau } P</math>.</p>
+</div>
+<div data-bbox="25 399 970 584" data-label="Text">
+<p>It is interesting to observe that the elements of <math>\text{Gau } P</math> can be identified with sections of an associated bundle. Let <math>H</math> act on itself by conjugation, and consider the corresponding associated bundle, <math>H(P)</math>. Since conjugation preserves group multiplication, each fiber of <math>H(P)</math> is a group – it makes sense to multiply two elements of <math>H(P)</math> which lie over the same point of <math>M</math>. For each <math>x</math>, the group sitting over <math>x</math> is isomorphic to <math>H</math>, but there is no preferred isomorphism. The space of sections <math>\Gamma(H(P))</math> becomes a group under pointwise multiplication (just as the space of sections of a vector bundle became a vector space). If we think of a section as a function from <math>P</math> to <math>H</math>, the product of two sections is given as</p>
+</div>
+<div data-bbox="372 596 616 616" data-label="Equation-Block">
+<math display="block">(f_1 f_2)(p) = f_1(p) f_2(p).</math>
+</div>
+<div data-bbox="25 626 967 666" data-label="Text">
+<p>We claim that each section <math>f \in \Gamma(H(P))</math> defines an element <math>\phi = \phi_f</math> of <math>\text{Gau } P</math> by the formula</p>
+</div>
+<div data-bbox="422 668 564 687" data-label="Equation-Block">
+<math display="block">\phi(p) = p f(p).</math>
+</div>
+<div data-bbox="25 698 964 739" data-label="Text">
+<p>This certainly defines <math>\phi</math> as a transformation of <math>P</math> with <math>\pi \circ \phi = \pi</math>. To check that <math>\phi</math> commutes with the action of <math>H</math>, observe that</p>
+</div>
+<div data-bbox="280 750 709 821" data-label="Equation-Block">
+<math display="block">\begin{aligned} \phi(ph) &amp;= (ph) f(ph) \\ &amp;= (ph) \sigma(h^{-1}) f(p) \\ &amp;= (ph) h^{-1} f(p) h = p f(p) h = \phi(p) h. \end{aligned}</math>
+</div>
+<div data-bbox="25 833 966 958" data-label="Text">
+<p>It is clear that <math>\phi_{f_1 f_2} = \phi_{f_1} \circ \phi_{f_2}</math> and that <math>\phi_{f_1^{-1}} = (\phi_f)^{-1}</math> so that we have a homomorphism from the group <math>\Gamma(H(P))</math> to <math>\text{Gau } P</math>. Conversely, given <math>\phi \in \text{Gau } P</math> and <math>p \in P</math>, we know that <math>\phi(p)</math> projects onto the same point as <math>p</math>, and hence we can write <math>\phi(p) = ph</math> for some <math>h \in H</math>. This <math>h</math> depends on <math>p</math>, so we write it as <math>f(p)</math>. The preceding equations can now be read backwards to conclude that <math>f(ph) = h^{-1} f(p)h</math>, i.e. that <math>f \in \Gamma(H(P))</math>. Thus the mapping between <math>\Gamma(H(P))</math> and <math>\text{Gau } P</math> is an isomorphism.</p>
+</div>

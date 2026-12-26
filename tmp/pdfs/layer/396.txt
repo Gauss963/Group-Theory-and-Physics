@@ -1,0 +1,36 @@
+Appendix F
+A HISTORY OF
+19TH CENTURY SPECTROSCOPY
+The fact that metals glow when heated, and that the color is indicative of the
+temperature (‘red hot’, ‘white hot’) has undoubtedly been known from the earliest
+period of metal working. The fact that a flame becomes intensely yellow when table salt
+is added to the burning substance, or that a sufficiently hot fire becomes green in the
+presence of copper has also doubtless been recognized since antiquity. During the first
+half of the 19th century, observations of the solar spectrum (Wollaston, 1802;
+Fraunhofer, 1814) and the spectra of flames and electric arcs (Fraunhofer, 1814; and the
+work of Brewster, Talbot, Wheatstone, Angstrom and others in the period 1822-1855)
+culminated in the principles of spectrum analysis as formulated and applied by Bunsen
+and Kirchhoff (1859-1860). These principles seized the imagination of the scientific
+world because they revealed a method of investigating the chemical nature of
+substances independently of their distances from the laboratory: a new science was thus
+created, inasmuch as chemical analysis could be applied to the sun and other stellar
+bodies. But the beautiful simplicity of the first experiments, pointing apparently to the
+conclusion that each element had its characteristic and invariable spectrum, whether in
+the free state or in chemical combination, was soon found to be afflicted by
+complications. A bewildering variety of data accumulated on the spectra of elements
+and of compounds. In 1882 Schuster formulated the extraordinarily prescient
+suggestion that the main function of the study of spectra would be to obtain
+information about the structure of atoms and molecules and the nature of the forces
+that bind them together, and coined the name ‘spectroscopy’ for this new science.
+However, it was only with Balmer’s formula (1885) for the hydrogen atomic spectrum
+and its extension by Rydberg and others (1890-1897) to the spectra of other elements
+that some order was introduced into the knowledge of atomic spectra. Bohr’s model of
+the atom (1913) using Planck’s quantum theory began the development of the
+understanding of atomic structure and atomic spectra, which culminated in quantum
+mechanical explanation (1926-1930). The theory of molecular spectra was being
+developed at the same time by Wigner and others. Wigner and Weyl emphasized the
+role of group theory in atomic spectra, while Wigner’s fundamental paper on group
+theory and molecular structure (1930) laid the cornerstone for the use of molecular
+spectra in the determination of molecular symmetry and structure. Thus, Schuster’s
+objectives were fulfilled. We now sketch the story in somewhat greater detail.
+Ina sense, our story can be said to begin with Newton’s famous experiments on color.

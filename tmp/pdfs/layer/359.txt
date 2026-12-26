@@ -1,0 +1,40 @@
+Integral geometry and symmetric group 345
+is the element of E,, corresponding to the representation induced from the trivial
+representation of S,, x --- x S,,,, which isjust the representation of S,, on ¥(M ,). Thus
+Young’s rule tells us how to write this element in terms of our generators. In other
+words, it tells us how to compute the (integer) entries of the matrix (m,,), where
+(2) nd = Longe.
+For example, for the group S; we have
+GBI=[3]
+[2101] = [3] +021]
+(1 = [3] + 202,17 + 01]
+where, as usual, we have written [1]* for [1][1][1]. So the matrix (m,,) for S, is
+100
+110.
+121
+Neo
+For general m, let us order the proper Young diagrams lexicographically: let us say that
+wis lexically earlier than A if yy > A,, or, if they are equal, then 1. > A), or, if they are
+equal as well, then 1; > 3, etc. This is a total ordering on the set of diagrams, and it is
+consistent with the partial order introduced in Chapter 2 in the sense that if u <A in the
+Chapter 2 partial order it is certainly earlier than A in the lexical order. Now recall from
+Chapter 2 that in the decomposition of ¥(M ,) into irreducibles, the representation F ,
+occurs once, and the only F,, that can occur are those for which y < / in the sense of
+Chapter 2. This means that if we use the lexical order to arrange the A, the matrix (m,,,) is
+lower triangular with 1’s along the diagonal. (As we said, the individual entries below
+the diagonal are to be computed by Young’s rule.) But this means that the matrix (m,,,)
+is invertible over the integers. This inverse matrix can, of course, be readily computed
+recursively from (m,,), but this involves actually computing the m,,. In fact, there is a
+remarkable formula which computes this inverse directly which we will now explain.
+First let us introduce a bit of notation. For any negative integer, j, we will let the
+symbol [ j] denote the value 0. We will also let the symbol [0] denote the integer 1. We
+have now assigned a meaning to [k] for all integers, k. For any proper partition A
+consider the following matrix, whose entries are in the ring E:
+((4,—i+J]).
+In other words, the diagonal entries of this matrix are the elements [A,] at the ith
+diagonal position. Then along each row the integer inside the [_] increases by 1 as we
+move one step to the right (or decreases by | as we move one step to the left). Thus,
+for the partition (2,1) we would get the matrix
+2) Bl 4)
+(0) (1) [2]
+{-2] [—1) [0]

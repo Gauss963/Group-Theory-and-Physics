@@ -1,0 +1,41 @@
+50 Representation theory of finite groups
+that these are all the irreducible representations of C,. (Here the 1’s represent the
+dimension of the irreducible representations, and we are summing the squares of the
+dimensions.)
+Let us prove that if G is a finite commutative group, then any finite-dimensional
+irreducible representation of G over the complex numbers must, in fact, be one
+dimensional: Choose any aeG. The operator r(a), being a linear transformation on a
+finite-dimensional complex vector space, has at least one eigenvector v with eigenvalue
+2, (Here is where we use the fact that we are over the complex numbers and that the
+vector space is finite dimensional.) Let W, be the subspace consisting of all w satisfying
+r(a) = /,w. Then W, # {0} since ve W,. We claim that W,, is invariant: that is, if we W,,
+r(b)weW, for any b in G. The proof is straightforward:
+r(a)(r(b)w) = [r(a)r(b) Jw
+=r(ab)w
+=r(ba)w (here is where we use the commutativity of G)
+= r(b)r(a)w
+= r(b)(A,w) = A,(r(b)w).
+Now choose some other element c in G. Inside W, we can find some eigenvector, u, of
+r(c), with eigenvalue 2,. Let W, be the subspace of W, consisting of all vectors z
+satisfying r(c)z = 2.z. Then W, is a non-zero invariant subspace of W, and every vector
+in W, satisfies
+ra)jz=24z and r(c)z=A,2.
+Continuing this way, using all the group elements, we find a subspace W # {0} and
+eigenvalues /, for every group element a such that every vector v in W satisfies r(b)v =
+A,v for every b in G. This clearly implies that any one-dimensional subspace of W is
+invariant under G. If our original vector space V were irreducible, this one-dimensional
+subspace would have to be V itself. Thus, any irreducible representation of a
+commutative group is one dimensional.
+If the group G is not commutative, it is rather hard for it to have many one-
+dimensional representations. In fact, we shall prove later on that if all the irreducible
+representations of G are one dimensional, then G must be commutative. For the
+moment, let us indicate partial results in this direction. If x is any function on G
+which satisfies x(ab) = k(a)x(b), then
+k(bab~'a~1)=1
+for any aand b in G. Let us use this identity to determine the possible one-dimensional
+representations of S;. We think of S, as symmetries of the triangle. If b is a reflection,
+then b? =e so that x(b)? = 1, ie.
+k(b)= +1 for reflections.
+If ais a rotation and b is a reflection, then bab~! = a~' so bab™'a~' = a~?. But every
+rotation in S, is of the form c=a~? so
+kK(c)=1 for rotations.

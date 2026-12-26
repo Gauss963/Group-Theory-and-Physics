@@ -1,0 +1,42 @@
+278 The irreducible representations of SU(n)
+opposite charge (and opposite value of I; where applicable). Notice that for the
+hadrons we have
+Q=13+43B
+In 1947 a number of new particles were discovered in cloud chamber photographs of
+‘showers’ produced by penetrating cosmic ray particles. These new particles were
+studied intensely over the next few years, at sea level in cloud chambers (where one had
+to wait a long time between events), and by sending stacks of layers of photographic
+emulsion up in balloons to great altitudes. There was a great advance when
+accelerators were able to produce these particles in the laboratory (Brookhaven, 1954).
+The new particles fell into two main groups. One consisted of particles heavier than
+the nucleon which yielded nucleons as parts of their decay products. They thus had
+baryon number B = 1 (or B = — 1 for their anti-particles). At the time they were called
+hyperons and denoted by the symbols A, = and &. The other group were bosons with
+spin 0 and baryon number 0. They are called K-mesons.
+A typical hyperon is the A°, an uncharged particle which decays with a mean lifetime
+of 2.5 x 1071°s, the main mode of decay being into a proton and a pion: A° +p +77.
+The ‘interaction time’ for the strong interaction is around 10~?s, the time it takes for a
+particle moving with the velocity of light to traverse the range of the nuclear forces.
+Thus the A° lives a long time on the strong interaction scale — it decays by the weak
+interaction. On the other hand, the rate at which the A° and the other new particles
+were produced was typical of the strong interactions. So these particles can be
+produced in the strong interaction but decay via the weak interaction. In 1952, Pais
+made a suggestion of how to explain this phenomenon. Perhaps the new particles were
+produced in pairs, via the strong interaction, and could only mutually annihilate one
+another in pairs. If the two particles moved apart, they could no longer individually
+decay by the strong interaction, and so decayed by the much slower weak interaction.
+The idea was that the process would be similar to the production
+yore +e7
+of an electron position pair from a high energy photon. Once produced (via the
+electromagnetic interaction), the individual electrons are stable particles. They can
+only disappear by mutual annihilation. This notion of ‘associated production’ was
+confirmed in the laboratory. Thus, for example, a 1.5 x 10° eV pion upon collision with
+a proton produces a K° and a A° (via the strong interaction). Each subsequently decays
+(via the weak interaction):
+nm +p7K® + A°
+ant tn
+nm +p.
+Fig. 5.7 is a diagram drawn from a cloud chamber photograph of this interaction.
+Now the fact that electrons are stable-that they only disappear by mutual
+annihilation — is usually expressed by saying that (or by ‘attributing’ the stability to) the
+conservation of electric charge. Thus, in 1953, Gell-Mann and Nishijiwa suggested that

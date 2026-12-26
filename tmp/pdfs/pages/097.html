@@ -1,0 +1,63 @@
+<div data-bbox="31 9 71 28" data-label="Page-Header">2.8</div>
+<div data-bbox="237 9 763 29" data-label="Page-Header">The representations of the symmetric group</div>
+<div data-bbox="938 9 973 27" data-label="Page-Header">83</div>
+<div data-bbox="26 45 969 169" data-label="Text">
+<p>then <math>C_{t'}</math> consists of the identity and (32), and <math>e_{t'} = \delta_2 - \delta_3</math>. Since the space spanned by <math>\delta_1, \delta_2</math> and <math>\delta_3</math> has a one-dimensional irreducible subspace spanned by the constant function <math>\delta_1 + \delta_2 + \delta_3</math>, the elements <math>e_t</math> and <math>e_{t'}</math> which we have constructed span the complementary two-dimensional subspace <math>F_\lambda</math>. There are four other tableaux for which we could construct <math>e_t</math>; they would just lead to linear combinations of what we have already found.</p>
+</div>
+<div data-bbox="52 171 346 193" data-label="Text">
+<p>Since <math>\sigma \delta_{\{t\}} = \delta_{\sigma\{t\}}</math>, we have</p>
+</div>
+<div data-bbox="378 210 610 241" data-label="Equation-Block">
+<math display="block">\sigma e_t = \sum_{\pi \in C_t} \text{sgn}(\pi) \delta_{\sigma \pi_{\{t\}}}.</math>
+</div>
+<div data-bbox="28 252 260 270" data-label="Text">
+<p>We can write this as</p>
+</div>
+<div data-bbox="325 290 663 322" data-label="Equation-Block">
+<math display="block">\sigma e_t = \sum_{\pi \in C_t} \text{sign}(\sigma \pi \sigma^{-1}) \delta_{\sigma \pi \sigma^{-1} \sigma_{\{t\}}}.</math>
+</div>
+<div data-bbox="28 332 585 353" data-label="Text">
+<p>But <math>C_{\sigma t} = \sigma C_t \sigma^{-1}</math> so we can write the last sum as</p>
+</div>
+<div data-bbox="377 372 611 407" data-label="Equation-Block">
+<math display="block">\sum_{\rho \in C_{\sigma t}} \text{sgn}(\rho) \delta_{\rho_{\{\sigma t\}}} = e_{\sigma t}.</math>
+</div>
+<div data-bbox="28 415 230 432" data-label="Text">
+<p>We conclude that</p>
+</div>
+<div data-bbox="444 449 545 465" data-label="Equation-Block">
+<math display="block">\sigma e_t = e_{\sigma t}.</math>
+</div>
+<div data-bbox="28 477 967 517" data-label="Text">
+<p>Thus the space spanned by the <math>e_t</math> is invariant under <math>S_n</math>. We define this space to be <math>F_\lambda</math>. Thus</p>
+</div>
+<div data-bbox="321 528 668 548" data-label="Equation-Block">
+<math display="block">F_\lambda = \{\text{linear span of all the } e_t\}.</math>
+</div>
+<div data-bbox="28 560 967 599" data-label="Text">
+<p>Consider, for example, the action of <math>\sigma = (23)</math> on each of the two elements <math>e_t</math> and <math>e_{t'}</math> which we constructed earlier. For</p>
+</div>
+<div data-bbox="353 609 635 657" data-label="Equation-Block">
+<math display="block">t = \begin{array}{c|c} 1 &amp; 2 \\ \hline 3 &amp; \end{array}, \quad e_t = \delta_3 - \delta_1,</math>
+</div>
+<div data-bbox="28 665 131 683" data-label="Text">
+<p>while for</p>
+</div>
+<div data-bbox="348 692 640 738" data-label="Equation-Block">
+<math display="block">t' = \begin{array}{c|c} 3 &amp; 1 \\ \hline 2 &amp; \end{array}, \quad e_{t'} = \delta_2 - \delta_3.</math>
+</div>
+<div data-bbox="134 746 860 791" data-label="Text">
+<p>Now <math>\sigma e_t = e_{\sigma t}</math>, where <math>\sigma t = \begin{array}{c|c} 1 &amp; 3 \\ \hline 2 &amp; \end{array}</math>. We find <math>e_{\sigma t} = \delta_2 - \delta_1 = e_{t'} + e_t</math>.</p>
+</div>
+<div data-bbox="118 798 875 843" data-label="Text">
+<p>Also, <math>\sigma e_{t'} = e_{\sigma t'}</math> where <math>\sigma t' = \begin{array}{c|c} 2 &amp; 1 \\ \hline 3 &amp; \end{array}</math>, so we have <math>e_{\sigma t'} = \delta_3 - \delta_2 = -e_{t'}</math>.</p>
+</div>
+<div data-bbox="28 853 969 897" data-label="Text">
+<p>Thus, relative to the basis <math>\{e_t, e_{t'}\}</math>, (23) is represented by the matrix <math>\begin{pmatrix} 1 &amp; 0 \\ 1 &amp; -1 \end{pmatrix}</math>.</p>
+</div>
+<div data-bbox="28 897 969 938" data-label="Text">
+<p>Continuing in this manner, we can construct the entire two-dimensional representation of <math>S_3</math>.</p>
+</div>
+<div data-bbox="57 937 972 959" data-label="Text">
+<p>As another example, if <math>\lambda = (1, 1, \dots, 1)</math>, then <math>C_t = S_n</math> and, up to sign, there is only</p>
+</div>

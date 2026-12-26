@@ -1,0 +1,36 @@
+Wigner’s theorem on quantum mechanical symmetries 357
+<UE, Un) = 0.(¢ n>) and that U(é +n) = UE + Un. These assertions all involve just
+two vectors at a time. We can thus restrict attention to a subspace of C of dimension
+(at most) 2. Let y, and W, be two orthonormal vectors in C, and let C’ be the subspace
+spanned by these two vectors. (In case # is two dimensional, so that C is one
+dimensional, let C’ denote all of C, which is now spanned by a single unit vector,
+w,.) Suppose that € = BW, + B2W2 (where we suppress the , term if dim # = 1 in
+this and in all that follows). Then Ué=f,Up,+f,UyW. with |f,|=|f,| and
+|B’, =|B2|. Suppose that B, #0. Then
+(Bias By Wid =<EBy Wi = By Br = 1
+is real, and so (UE, UB; 'W1> = 9y,(B1)0y,(B; *) but U(By Ws) = 6,,(By UY, and
+so we conclude that
+84 ,(By *)- BY, = 8y,(By *) %y,(B1)
+implying that
+By = 8y,(B1),
+and this equation clearly holds also if 8, = 0. Similarly,
+p= 4y,(B2).
+If we take € =, +. we have U(W, +H.) =, + W, while
+U(BE) = BAB) U(E) = BAB)(Wi + W2) = By, (BY + 8y,(B)W
+which proves that
+9y,(B) = 8 y,(B)
+for all £. Thus, setting 0(8) = ,,(8) we have
+UB + Baz) = (Bi) + (Ba) 2.
+If we take B =i, then |0(B)| =|i| = 1 and Re (i) = Rei=0, so that
+either Oi) =i or O(i)=—i.
+Now Re 0(B)0(A) = Re < UA, UB, > = Re <AW,, By, > = Re BA. But Reid =Im/ so
+we conclude that
+either 6(A)=A for all 2
+or 0(4)=7 for all 2°
+For either of these possibilities we have O(a + B) = 0(x) + 0(B), AaB) = O(a)6(B) and
+O(a) = O(a). If we write
+S= a + Haha and 1 = Bi + Bada
+UE = O(a) + O(a.) and Un = OB )Wi + O(B2)Wo
+and it follows that
+then
+U(E+n)=UE+ Un, UAE =O(A)UE

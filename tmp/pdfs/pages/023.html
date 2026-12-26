@@ -1,0 +1,57 @@
+<div data-bbox="23 16 64 35" data-label="Page-Header">1.2</div>
+<div data-bbox="391 16 594 35" data-label="Page-Header">Homomorphisms</div>
+<div data-bbox="948 16 968 33" data-label="Page-Header">9</div>
+<div data-bbox="23 52 770 72" data-label="Text">
+<p>The <math>\phi(U_\theta)\mathbf{x}</math> may be computed by matrix multiplication as follows:</p>
+</div>
+<div data-bbox="177 80 806 179" data-label="Equation-Block">
+<math display="block">\begin{aligned} U_\theta x U_{-\theta} &amp;= \begin{pmatrix} e^{-i\theta} &amp; 0 \\ 0 &amp; e^{i\theta} \end{pmatrix} \begin{pmatrix} x_0 + x_3 &amp; x_1 - ix_2 \\ x_1 + ix_2 &amp; x_0 - x_3 \end{pmatrix} \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix} \\ &amp;= \begin{pmatrix} x_0 + x_3 &amp; e^{-2i\theta}(x_1 - ix_2) \\ e^{2i\theta}(x_1 + ix_2) &amp; x_0 - x_3 \end{pmatrix}. \end{aligned}</math>
+</div>
+<div data-bbox="23 188 966 250" data-label="Text">
+<p>Thus, <math>\phi(U_\theta)</math> leaves <math>x_0</math> and <math>x_3</math> unchanged and hence is a rotation about the <math>x_3</math> axis. Since it sends <math>x_1 + ix_2</math> into <math>e^{2i\theta}(x_1 + ix_2)</math>, we see that it is a rotation through angle <math>2\theta</math> in the <math>x_1, x_2</math> plane. We have thus shown that</p>
+</div>
+<div data-bbox="192 261 789 280" data-label="Text">
+<p><math>\phi(U_\theta)</math> is rotation through angle <math>2\theta</math> about the <math>x_3</math> axis.</p>
+</div>
+<div data-bbox="23 290 966 351" data-label="Text">
+<p>Notice that as <math>\theta</math> ranges from 0 to <math>\pi</math> the corresponding rotation goes from 0 to <math>2\pi</math>, making a complete circuit. As <math>\theta</math> ranges from 0 to <math>2\pi</math>, the corresponding rotation goes through <i>two</i> complete circuits. This is a reflection of the fact that <math>\phi(-A) = \phi(A)</math>.</p>
+</div>
+<div data-bbox="52 353 624 372" data-label="Text">
+<p>Similarly, consider the action of the unitary matrix</p>
+</div>
+<div data-bbox="231 383 753 425" data-label="Equation-Block">
+<math display="block">V_\alpha = \begin{pmatrix} \cos \alpha &amp; -\sin \alpha \\ \sin \alpha &amp; \cos \alpha \end{pmatrix} \text{ for which } V_\alpha^* = V_{-\alpha}.</math>
+</div>
+<div data-bbox="28 437 657 457" data-label="Text">
+<p>We calculate <math>\phi(V_\alpha)\mathbf{x}</math> by matrix multiplication as follows:</p>
+</div>
+<div data-bbox="118 467 870 511" data-label="Equation-Block">
+<math display="block">V_\alpha x V_{-\alpha} = \begin{pmatrix} \cos \alpha &amp; -\sin \alpha \\ \sin \alpha &amp; \cos \alpha \end{pmatrix} \begin{pmatrix} x_0 + x_3 &amp; x_1 - ix_2 \\ x_1 + ix_2 &amp; x_0 - x_3 \end{pmatrix} \begin{pmatrix} \cos \alpha &amp; \sin \alpha \\ -\sin \alpha &amp; \cos \alpha \end{pmatrix}.</math>
+</div>
+<div data-bbox="28 521 676 541" data-label="Text">
+<p>We can easily determine the action of <math>\phi(V_\alpha)</math> on the vector</p>
+</div>
+<div data-bbox="427 550 544 628" data-label="Equation-Block">
+<math display="block">\mathbf{e}_2 = \begin{pmatrix} 0 \\ 0 \\ 1 \\ 0 \end{pmatrix}</math>
+</div>
+<div data-bbox="28 644 417 663" data-label="Text">
+<p>by taking <math>x_0 = x_1 = x_3 = 0</math>, so that</p>
+</div>
+<div data-bbox="377 673 607 716" data-label="Equation-Block">
+<math display="block">x = \sigma_2 = \begin{pmatrix} 0 &amp; -i \\ i &amp; 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="28 727 900 748" data-label="Text">
+<p>We find that <math>\phi(V_\alpha)\mathbf{e}_2 = \mathbf{e}_2</math>, so that <math>\phi(V_\alpha)</math> must be a rotation about the <math>x_2</math> axis.</p>
+</div>
+<div data-bbox="55 749 704 768" data-label="Text">
+<p>We now determine the action of <math>\phi(V_\alpha)</math> on the basis vector</p>
+</div>
+<div data-bbox="427 779 547 858" data-label="Equation-Block">
+<math display="block">\mathbf{e}_3 = \begin{pmatrix} 0 \\ 0 \\ 0 \\ 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="28 866 461 909" data-label="Text">
+<p>by taking <math>x = \sigma_3 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}</math>. We find</p>
+</div>
+<div data-bbox="58 918 936 963" data-label="Equation-Block">
+<math display="block">V_\alpha \sigma_3 V_{-\alpha} = \begin{pmatrix} \cos \alpha &amp; -\sin \alpha \\ \sin \alpha &amp; \cos \alpha \end{pmatrix} \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix} \begin{pmatrix} \cos \alpha &amp; \sin \alpha \\ -\sin \alpha &amp; \cos \alpha \end{pmatrix} = \begin{pmatrix} \cos 2\alpha &amp; \sin 2\alpha \\ \sin 2\alpha &amp; -\cos 2\alpha \end{pmatrix}</math>
+</div>

@@ -1,0 +1,40 @@
+2.8 The representations of the symmetric group 89
+Of course, the other representations which we constructed from earlier Young
+diagrams also occur on the 12-dimensional space which we are now considering: the
+one- and two-dimensional ones once, and the three-dimensional one twice.
+The final Young diagram is
+(1,1,1,1) or
+Corresponding to this diagram are 24 tabloids, and the representation on the space
+F «1 .1,1,1) is the regular representation. The new representation is the one-dimensional
+sign representation; each of the other representations also occurs, with a multiplicity
+equal to its dimension.
+This example shows that it is useful to know the dimension of the new irreducible
+representation of S, associated with a given Young diagram, so that we will know
+when we have found enough independent elements e, to span the representation space.
+It would also be useful to be able to calculate characters without having to choose
+a basis explicitly. We now state without proof two useful computational recipes which
+achieve these goals. Proofs will be given in Appendix C.
+The hook formula for dimensions
+At any position in a Young diagram, we define its hook length to be the sum of the
+number of positions to its right plus the number of positions below it plus one. For
+example, we have placed the hook length in the corresponding position below:
+1]
+= nfs
+6
+4
+3
+1
+Then,
+n!
+fr
+dimF ~ T] (all hook lengths in 2)”
+For example, we may compute the dimensions of the representations of S, as follows
+(the number in each box is the hook length):
+4!
+a[3]2 fr] dimF=F=1
+. 4!
+42} 1 dim Fis) = 3544 73
+1
+4!
+32 dim Fa, = 55572
+21 -

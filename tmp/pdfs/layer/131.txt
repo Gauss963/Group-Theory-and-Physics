@@ -1,0 +1,42 @@
+3.6 Representative operators and selection rules 117
+is interpreted as the probability of being in the set B when in the state @. Notice that if G
+is any group of Euclidean motions, then G acts as a group of unitary operators on
+L?(R°), where, as usual, (ad)(x) = @(a™ !x).
+More generally, let # be the Hilbert space of a quantum system. We say that G acts
+as a group of automorphisms if G acts on the pure states, and, for any two unit vectors,
+¢ and , we have
+gb. g¥ >? =IKd.¥>/?.
+The meaning of this equation is the following. Each state ¢ defines an observable, P,.
+The self-adjoint operator, P,, can be thought of as the observable asserting that the
+system is in the state ¢. Then (P,W,~> =|<¢,W>|? =tr P,P, is thought of as the
+probability of observing the system in the state @ when it is known to be in the state y.
+The equation |< g¢, g >|? =|<¢,W>|? asserts that these probabilities are unchanged.
+It is a theorem due to Wigner (see Appendix D) that any such transformation of the
+states actually arises from either a unitary or an anti-unitary transformation of #. That
+is, there exists either a unitary operator, U,, of # such that gd = U,¢, or there exists an
+anti-unitary operator, V, such that gp = V,¢. (To say that V, is anti-unitary means that
+V, is an anti-linear map, i.e. that
+Vilad + BY) = aV, + BV,
+for any complex numbers « and f and any vectors ¢ and y, that V, is invertible, and that
+(Vib. Vi > =< b> = <b>.
+The operator U, (or V,) is not completely determined, since the vector ¢ itself is not
+quite determined by the state it defines. It turns out that U, (or V,) is determined up to
+scalar factor (the scalar being of absolute value one). The product of two anti-unitary
+transformations is a unitary transformation, and hence the subgroup Gy consisting of
+those U which correspond to unitary transformations is of index two in G. Let us
+restrict attention to this subgroup. The unitary operator U, which is associated to geG
+is only determined up to multiplication by a complex number of absolute value one. So
+all we can say, in general, is that, if we take any two elements g, and g, in G,
+U gigs = G91» 92) Ug, Ug,
+where c(g,,g2) is some complex number of absolute value one depending on g, and g).
+If we could choose the U, (by multiplying by an appropriate factor of absolute value
+one depending on g) so that c(g,,g2) = 1 for all g, and g>, then we would get a unitary
+representation of G on #. For many groups it is possible to prove that one can always
+make such a choice, and in many situations one is actually given a unitary
+representation. (In general the map g ~=> U, is called a projective representation of
+G. It is always possible to enlarge the group G to a group G’ so that a projective
+representation of G corresponds to an ordinary representation of G’. We do not want
+to go into these points here, although both anti-unitary operators (which arise in the
+study of time reversal) and projective representations (which arise in the study of the
+Galilean group) have important physical applications.)
+With the above remarks in mind, we shall assume, for the rest of the discussion, that

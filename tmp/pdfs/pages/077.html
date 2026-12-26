@@ -1,0 +1,75 @@
+<div data-bbox="23 12 64 31" data-label="Page-Header">2.5</div>
+<div data-bbox="337 12 650 32" data-label="Page-Header">Action on function spaces</div>
+<div data-bbox="932 12 967 29" data-label="Page-Header">63</div>
+<div data-bbox="25 49 680 68" data-label="Text">
+<p><math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math> and the action of <math>G</math> on it. Notice that</p>
+</div>
+<div data-bbox="216 80 769 177" data-label="Equation-Block">
+<math display="block">\begin{aligned}\dim \text{Hom}(\mathcal{F}(M), \mathcal{F}(N)) &amp;= \dim \mathcal{F}(M) \times \dim \mathcal{F}(N) \\ &amp;= (\#M) \cdot (\#N) \\ &amp;= \#(N \times M) \\ &amp;= \dim \mathcal{F}(N \times M).\end{aligned}</math>
+</div>
+<div data-bbox="25 189 967 251" data-label="Text">
+<p>We claim that there is a natural isomorphism between <math>\mathcal{F}(N \times M)</math> and <math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math>. Indeed, given any function <math>K</math> on <math>N \times M</math> define the operator <math>T_K: \mathcal{F}(M) \rightarrow \mathcal{F}(N)</math> by</p>
+</div>
+<div data-bbox="344 260 639 291" data-label="Equation-Block">
+<math display="block">(T_K f)(y) = \sum_{x \in M} K(y, x) f(x).</math>
+</div>
+<div data-bbox="25 302 743 322" data-label="Text">
+<p>The map sending <math>K</math> into <math>T_K</math> is one-to-one; indeed, for any <math>u \in M</math></p>
+</div>
+<div data-bbox="390 333 595 353" data-label="Equation-Block">
+<math display="block">(T_K \delta_u)(y) = K(y, u)</math>
+</div>
+<div data-bbox="25 364 967 426" data-label="Text">
+<p>so if <math>T_K = 0</math>, then <math>K(y, u) = 0</math> for all <math>y</math> and <math>u</math>, i.e. <math>K = 0</math>. Since <math>\mathcal{F}(N \times M)</math> and <math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math> have the same dimension, we conclude that the map sending <math>K</math> to <math>T_K</math> is an isomorphism of vector spaces.</p>
+</div>
+<div data-bbox="25 426 967 508" data-label="Text">
+<p>The group <math>G</math> acts on both <math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math> and on <math>\mathcal{F}(N \times M)</math>. We claim that the isomorphism just described is a <math>G</math> morphism, i.e. that the representations of <math>G</math> on these two spaces are equivalent. Indeed, letting <math>r^{\text{Hom}}</math> denote the representation of <math>G</math> on <math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math>, we have</p>
+</div>
+<div data-bbox="331 517 644 538" data-label="Equation-Block">
+<math display="block">r^{\text{Hom}}(a) T_K = r^N(a) T_K r^M(a)^{-1}.</math>
+</div>
+<div data-bbox="25 541 83 558" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="305 560 530 580" data-label="Equation-Block">
+<math display="block">r^M(a)^{-1} f(x) = f(ax)</math>
+</div>
+<div data-bbox="25 585 55 600" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="262 601 632 622" data-label="Equation-Block">
+<math display="block">(T_K r^M(a)^{-1} f)(y) = \sum K(y, x) f(ax)</math>
+</div>
+<div data-bbox="25 624 71 641" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="270 642 710 695" data-label="Equation-Block">
+<math display="block">\begin{aligned}(r^{\text{Hom}}(a) T_K f)(y) &amp;= \sum K(a^{-1} y, x) f(ax) \\ &amp;= \sum K(a^{-1} y, a^{-1} x) f(x).\end{aligned}</math>
+</div>
+<div data-bbox="25 696 71 713" data-label="Text">
+<p>But</p>
+</div>
+<div data-bbox="263 715 631 735" data-label="Equation-Block">
+<math display="block">(r^{N \times M}(a) K)(y, x) = K(a^{-1} y, a^{-1} x)</math>
+</div>
+<div data-bbox="25 738 59 755" data-label="Text">
+<p>So</p>
+</div>
+<div data-bbox="330 756 563 777" data-label="Equation-Block">
+<math display="block">r^{\text{Hom}}(a) T_K = T_{r^N \times M(a)K}</math>
+</div>
+<div data-bbox="25 788 302 807" data-label="Text">
+<p>which was to be proved.</p>
+</div>
+<div data-bbox="25 808 967 848" data-label="Text">
+<p>Now <math>\text{Hom}_G(\mathcal{F}(M), \mathcal{F}(N))</math> is the space of elements in <math>\text{Hom}(\mathcal{F}(M), \mathcal{F}(N))</math> which satisfy</p>
+</div>
+<div data-bbox="419 855 568 875" data-label="Equation-Block">
+<math display="block">r^{\text{Hom}}(a) T = T</math>
+</div>
+<div data-bbox="25 888 671 908" data-label="Text">
+<p>for all <math>a \in G</math>. If <math>T = T_K</math>, the preceding equation shows that</p>
+</div>
+<div data-bbox="358 917 626 938" data-label="Equation-Block">
+<math display="block">K(a^{-1} y, a^{-1} x) = K(y, x)</math>
+</div>

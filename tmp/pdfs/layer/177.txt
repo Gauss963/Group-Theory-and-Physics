@@ -1,0 +1,38 @@
+3.11 The Mackey theorems 163
+while the right-hand side becomes identified with Hom(V’, V") if we use ,, to identify
+V’ with E’, and g,. to identify V” with E’.. It is easy to check that the identification is
+independent of the particular choice of g’ and g’.
+Let FeI(E) be a section of E over M. We can think of F as assigning an element,
+F(x',x")eHom(E,., E,) to the point (x’,x”) in view of the above identification.
+Furthermore, we can regard such an F as giving a ‘kernel’ which defines a map from
+T(E) >T(E"). Indeed for any ueI(E’) define FueI(E") by the formula
+(Fu)(x") = x. F(x’, x")u(x’).
+In the sum on the right, u(x’)eE,, and F(x’, x") maps E’,, + E’,, and so we have indeed
+defined a section of E”. Thus each F defines a map of I'(E’)>T(E") and the map so
+obtained depends linearly on F. It is easy to see that we have defined an isomorphism
+T(E) ~ Hom (T(E), FE").
+The group G acts on both sides, and this is an equivalence of the corresponding
+representations. Thus we have identified the representation (s}(G x G))|G with the
+representation of G on Hom(I(E’), P(E’).
+In the case that the representations s’ and s” are both the trivial one-dimensional
+representations of H’ and H”, the space I(E’) and I'(E”) reduce to the ordinary function
+spaces F(M’) and F(M”). The identification that we have just described then becomes
+the identification of F(M’ x M”) with Hom(F(M’), F(M")) that we used in Section 5,
+Chapter 2. We will soon see that the Mackey formula (11.6) will give us a generalization
+to vector bundles of (5.2) which was so important in the proof of the basic facts about
+characters in Chapter 2.
+So much for the left-hand side of (11.6) in the case we are considering. To deal
+with the right-hand side we must examine the G, H double cosets in G x G and
+choose a convenient representative for each of them. Given any (9,,g2)€G x G, its
+double coset consists of all products of the form
+(9.9)(91.G2)(H', hb") = (Gg1h', gg 2h")
+where h'eH’ and h"eH". If we choose g=(g,h’)" we get all elements of the
+form (e, H’g3H"), where g3 = 9; 'g2. Thus the G, H double coset in G x G gives rise
+to an H’,H” double coset in G. It is easy to see that this relation is one-to-one, the
+G, H double coset, M; in G x G goes over into the H’, H” double coset in G given by
+(e x G)OM,.
+We may choose our representative in the form (e,g,) and then it is easy to see
+that the subgroup K; in (11.3), which is now a subgroup of G, is given by
+G,=H'og.H"9;". (11.7)
+The representations s' on Hom(V’, V”) given by (11.5) is
+S(K)T =(9;7 ‘kg)Tk-' keG,. (11.8)

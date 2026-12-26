@@ -1,0 +1,40 @@
+14 Basic definitions and examples
+carries m into some orbit element, we conclude that
+#G =#(G-m) HG,,.
+If M consists of a single orbit, we say that G acts transitively on M. Any time that we
+have a transitive group action of G on M, we can, by choosing a point min M, determine
+a partition of G into classes, called cosets, of the form
+aG,, = {ab for all b in G,,}.
+Each coset contains the same number of elements as the subgroup G,,. The coset aG,,,
+which consists of all group elements that carry the point m into the point am, may be
+identified with the point am. Since G acts transitively on M, there is, for each element n
+of M, at least one element b of G such that n = bm. We have therefore identified each
+point of M with a coset of G. By introducing the notation G/G,, for the set of cosets, we
+may identify
+M with G/Gp.
+As an example of this identification, let M be the set of vertices of an equilateral
+triangle and let G be the group S3, which permutes these vertices. We partition G into
+cosets by selecting vertex | (though 2 or 3 would have served equally well). Then the
+coset {e,(23)}, which is the isotropy group G, itself, is identified with vertex 1. The coset
+{(123), (12) }, consisting of elements which carry vertex | into vertex 2, is identified with
+vertex 2, and the coset {(132), (13)} is similarly identified with vertex 3.
+This identification of elements of M with cosets of G provides a useful way of
+constructing a set M on which G acts transitively. Suppose that H is a subgroup of G.
+We can form the cosets aH, each containing #H elements, so that there are #G/#H
+cosets in all. We define the action of a group element g on a coset aH by g(aH) = (ga)H.
+This construction yields the same result no matter which element of the coset we
+choose. If, instead of a, we had chosen a different element a’ = ah (where heH, so that a’
+and aare in the same coset), then g(a’H) = (ga’)H = (gah)H = (ga)(hH) = (ga)H since hH
+is just the subgroup H. Thus we have a rule by which G acts on the space of cosets
+M =G/H, and we may label each coset in M by the name of any element of G which lies
+in that coset.
+As an example of the construction, we construct a two-element set M on which the
+group S; acts transitively. We start with the subgroup H = {e,(123), (132)}, which
+corresponds to rotational symmetries of an equilateral triangle. The set M consists of
+two cosets: {e, (123), (132)}, which we call simply [e], and{ (12), (13), (23)}, which we call
+[(12)]. The elements of H carry each point of M into itself; the other three elements of S,
+carry [e] into [(12)] and [(12)] into [e].
+1.4 Conjugation and conjugacy classes
+One set M on which a group G can act is the group G itself. When G acts on itself by left
+multiplication, so that a transforms b into ab, then the action is always transitive. For
+any group elements c and b there is an element a=cb~' such that ab =cb~'b=c.

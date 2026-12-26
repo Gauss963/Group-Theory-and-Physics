@@ -1,0 +1,62 @@
+<div data-bbox="31 9 66 27" data-label="Page-Header">66</div>
+<div data-bbox="270 9 730 30" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="30 46 972 87" data-label="Text">
+<p>other words, we have found, up to equivalence, all the irreducible representations of <math>G</math>. This justifies the conclusions that we drew in the examples of Section 1.</p>
+</div>
+<div data-bbox="30 88 972 148" data-label="Text">
+<p>We can extract some further useful information from the proof of (6.1), but for this we must introduce some new notions. Let <math>G</math> and <math>H</math> be groups. Their direct product <math>G \times H</math> consists of all pairs <math>(a, b)</math> with the multiplication law</p>
+</div>
+<div data-bbox="390 161 604 180" data-label="Equation-Block">
+<math display="block">(a, b)(c, d) = (ac, bd).</math>
+</div>
+<div data-bbox="30 191 972 272" data-label="Text">
+<p>Suppose that <math>(r, U)</math> is a representation of <math>G</math> and <math>(s, V)</math> is a representation of <math>H</math>. We can form the tensor product, <math>U \otimes V</math>, of the two vector spaces <math>U</math> and <math>V</math>. Recall from the theory of tensor products that if <math>A \in \text{Hom}(U, U)</math> and <math>B \in \text{Hom}(V, V)</math>, then there is a unique transformation <math>A \otimes B</math> on <math>U \otimes V</math> such that</p>
+</div>
+<div data-bbox="343 284 625 303" data-label="Equation-Block">
+<math display="block">(A \otimes B)(\mathbf{u} \otimes \mathbf{v}) = A\mathbf{u} \otimes B\mathbf{v}.</math>
+</div>
+<div data-bbox="30 302 86 319" data-label="Text">
+<p>Also</p>
+</div>
+<div data-bbox="392 320 656 339" data-label="Equation-Block">
+<math display="block">\text{tr}(A \otimes B) = (\text{tr } A) \cdot (\text{tr } B).</math>
+</div>
+<div data-bbox="30 351 657 370" data-label="Text">
+<p>Furthermore, if <math>C \in \text{Hom}(U, U)</math> and <math>D \in \text{Hom}(V, V)</math>, then</p>
+</div>
+<div data-bbox="341 383 649 400" data-label="Equation-Block">
+<math display="block">(A \otimes B)(C \otimes D) = AC \otimes BD.</math>
+</div>
+<div data-bbox="30 413 883 433" data-label="Text">
+<p>This shows that we get a representation <math>r \otimes s</math> of <math>G \times H</math> on <math>U \otimes V</math> by setting</p>
+</div>
+<div data-bbox="363 441 627 460" data-label="Equation-Block">
+<math display="block">(r \otimes s)(a, b) = r(a) \otimes s(b),</math>
+</div>
+<div data-bbox="30 463 130 480" data-label="Text">
+<p>and that</p>
+</div>
+<div data-bbox="375 479 608 500" data-label="Equation-Block">
+<math display="block">\chi^{r \otimes s}(a, b) = \chi^r(a) \chi^s(b).</math>
+</div>
+<div data-bbox="26 510 968 550" data-label="Text">
+<p>If <math>(\cdot, \cdot)_{G \times H}</math> denotes the scalar product on <math>G \times H</math>, and <math>\| \cdot \|_{G \times H}</math> the corresponding norm, then</p>
+</div>
+<div data-bbox="158 557 750 725" data-label="Equation-Block">
+<math display="block">\begin{aligned} \| \chi^{r \otimes s} \|_{G \times H}^2 &amp;= (\chi^{r \otimes s}, \chi^{r \otimes s})_{G \times H} \\ &amp;= \frac{1}{\#(G \times H)} \sum_{a \in G} \chi^{r \otimes s}(a, b) \overline{\chi^{r \otimes s}(a, b)} \\ &amp;= \frac{1}{\#G} \cdot \frac{1}{\#H} \left( \sum_{a \in G} \chi^r(a) \overline{\chi^r(a)} \right) \left( \sum_{b \in H} \chi^s(b) \overline{\chi^s(b)} \right) \\ &amp;= \| \chi^r \|_G^2 \| \chi^s \|_H^2. \end{aligned}</math>
+</div>
+<div data-bbox="26 743 724 767" data-label="Text">
+<p>In particular, if <math>\| \chi^r \|_G^2 = \| \chi^s \|_H^2 = 1</math>, then <math>\| \chi^{r \otimes s} \|_{G \times H}^2 = 1</math>. Thus,</p>
+</div>
+<div data-bbox="121 782 877 842" data-label="Text">
+<p>If <math>r</math> is an irreducible representation of <math>G</math> and <math>s</math> is an irreducible representation of <math>H</math>, then <math>r \otimes s</math> is an irreducible representation of <math>G \times H</math>.</p>
+</div>
+<div data-bbox="28 855 972 896" data-label="Text">
+<p>Let <math>r</math> be a representation of <math>G</math> on <math>W</math>. We can construct a representation <math>\hat{r}</math> of <math>G</math> on the dual space <math>W^*</math> by defining</p>
+</div>
+<div data-bbox="408 906 583 926" data-label="Equation-Block">
+<math display="block">\hat{r}(a)l = r(a)^{*-1}l.</math>
+</div>
+<div data-bbox="124 942 879 978" data-label="Footnote">
+<p><sup>†</sup> See Appendix B for a summary and presentation of the basic facts about tensor products.</p>
+</div>

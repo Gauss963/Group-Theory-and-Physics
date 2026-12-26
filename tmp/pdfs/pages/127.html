@@ -1,0 +1,57 @@
+<div data-bbox="21 9 63 26" data-label="Page-Header">3.4</div>
+<div data-bbox="386 9 600 29" data-label="Page-Header">Principal bundles</div>
+<div data-bbox="915 11 963 28" data-label="Page-Header">113</div>
+<div data-bbox="21 46 75 62" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="390 66 588 86" data-label="Equation-Block">
+<math display="block">p(h_1 h_2) = (ph_1)h_2.</math>
+</div>
+<div data-bbox="21 97 680 117" data-label="Text">
+<p>We further assume that the action is <i>free</i> in the sense that</p>
+</div>
+<div data-bbox="266 129 712 148" data-label="Equation-Block">
+<math display="block">ph_1 = ph_2 \text{ for some } p \in P \text{ implies } h_1 = h_2.</math>
+</div>
+<div data-bbox="21 159 964 343" data-label="Text">
+<p>The set <math>P</math> is called a principal <math>H</math> bundle. It is a bundle over <math>M = P/H</math>. In other words, let <math>M</math> be the set of orbits of the right action of <math>H</math> on <math>P</math>. We let <math>\pi</math> denote the projection of <math>P \rightarrow M</math> which assigns to each point its orbit. Given an <math>x \in M</math> and two points <math>p_1</math> and <math>p_2 \in \pi^{-1}(x)</math>, there is a unique <math>h \in H</math> with <math>p_1 = p_2 h</math>. Conversely, given <math>p_1 \in \pi^{-1}(x)</math> and <math>h \in H</math>, the element <math>p_2 = p_1 h</math> again belongs to <math>\pi^{-1}(x)</math>. Thus each <math>\pi^{-1}(x)</math> looks like a copy of <math>H</math> but with no preferred identity element. It is much like the relation between an affine space and a vector space. We say that <math>P</math> is a <i>principal bundle over <math>M</math>, with structure group <math>H</math></i>. Now suppose that we are given some representation, <math>\sigma</math>, of <math>H</math> on a vector space, <math>V</math>. As before, we can define the (left) action of <math>H</math> on <math>P \times V</math> by</p>
+</div>
+<div data-bbox="372 360 610 380" data-label="Equation-Block">
+<math display="block">h(p, v) = (ph^{-1}, \sigma(h)v).</math>
+</div>
+<div data-bbox="21 393 353 412" data-label="Text">
+<p>As before, the quotient space</p>
+</div>
+<div data-bbox="409 423 574 441" data-label="Equation-Block">
+<math display="block">E = (P \times V)/H</math>
+</div>
+<div data-bbox="21 458 960 500" data-label="Text">
+<p>is a vector bundle over <math>M</math>. It is called the vector bundle <i>associated</i> to the representation <math>\sigma</math>, or, more succinctly, an associated bundle.</p>
+</div>
+<div data-bbox="21 500 960 561" data-label="Text">
+<p>We will now show that there is a natural identification between sections of <math>E</math> and certain kinds of functions from <math>P</math> to <math>V</math>. Let <math>s</math> be a section of <math>E</math>. Define the function <math>f_s: P \rightarrow V</math> by</p>
+</div>
+<div data-bbox="378 572 604 592" data-label="Equation-Block">
+<math display="block">s(\pi(p)) = [(p, f_s(p))].</math>
+</div>
+<div data-bbox="21 603 964 728" data-label="Text">
+<p>In other words, what we are saying is as follows. For each <math>x \in M</math> the element <math>s(x)</math> lies in <math>E_x</math> and can be represented as the equivalence class <math>s(x) = [(p, w)]</math> for some <math>w</math> in <math>V</math>. The choice of <math>w</math> depends on which <math>p</math> we pick in <math>\pi^{-1}(x)</math>, but having picked a <math>p</math> the <math>w</math> is determined, and we define the function <math>f_s(p)</math> by setting <math>f_s(p) = w</math>. If we chose a different element of <math>\pi^{-1}(x)</math>, say the element <math>ph</math> for some <math>h</math> in <math>H</math>, then we would have to replace <math>w</math> by <math>\sigma^{-1}(h)w</math>. In other words, the function <math>f_s</math> satisfies the identity</p>
+</div>
+<div data-bbox="378 738 963 759" data-label="Equation-Block">
+<math display="block">f_s(ph) = \sigma(h^{-1})f_s(p). \quad (4.1)</math>
+</div>
+<div data-bbox="21 770 964 811" data-label="Text">
+<p>Conversely, suppose <math>f</math> is a function satisfying this identity. Then define the section <math>s</math> of <math>E</math> by setting</p>
+</div>
+<div data-bbox="263 822 724 842" data-label="Equation-Block">
+<math display="block">s(x) = [(p, f(p))] \text{ for any } p \text{ with } \pi(p) = x.</math>
+</div>
+<div data-bbox="21 853 723 873" data-label="Text">
+<p>The identity satisfied by <math>f</math> guarantees that this is well defined.</p>
+</div>
+<div data-bbox="21 874 963 935" data-label="Text">
+<p>In particular, taking the case <math>P = G</math>, we see that the space <math>\Gamma(E)</math> can be identified with the subspace of the space of <math>V</math> valued functions, namely those functions satisfying (4.1), on <math>G</math>. This was the construction we used in the preceding section.</p>
+</div>
+<div data-bbox="48 937 960 958" data-label="Text">
+<p>Before going on to the next topic, we mention some definitions connected to</p>
+</div>

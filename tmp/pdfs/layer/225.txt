@@ -1,0 +1,27 @@
+47 The shell model of the nucleus 211
+Oscillator potential
+Fig. 4.15
+Table 31.
+Level Energy Dimension of eigenspace
+0 30 1
+1 30 3
+2 fo 6
+3 30 10
+Table 32.
+Degeneracy Total number
+of kth level of levels
+2 2
+6 8
+12 20
+20 40
+30 70
+42 112
+56 168
+(k + 1)(k + 2)/2. Thus we get the multiplicities shown in Table 31. If we take into
+account that the nucleus have spin 4, we have to double each of the number of
+multiplicities. Thus we have Table 32. Notice that the first three numbers on the right
+are the magic numbers; afterwards, they are not.
+To remedy this, we might replace the harmonic oscillator potential by a more
+realistic potential — one with less degeneracy. We know from Section 4.5 that in terms
+of SO(3), we have
+S*(C*) =Vo®V2® OV ax

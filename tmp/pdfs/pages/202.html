@@ -1,0 +1,65 @@
+<div data-bbox="25 14 74 33" data-label="Page-Header">188</div>
+<div data-bbox="299 14 690 35" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="25 53 160 70" data-label="Text">
+<p>Notice that</p>
+</div>
+<div data-bbox="409 82 580 103" data-label="Equation-Block">
+<math display="block">P^2 = H^2 \oplus \{r^2\}</math>
+</div>
+<div data-bbox="25 113 644 134" data-label="Text">
+<p>where <math>r^2 = x^2 + y^2 + z^2</math>. We can prove inductively that</p>
+</div>
+<div data-bbox="393 145 596 164" data-label="Equation-Block">
+<math display="block">P^k = H^k \oplus r^2 P^{k-2}.</math>
+</div>
+<div data-bbox="25 176 970 238" data-label="Text">
+<p>Indeed, let <math>Q: P^{k-2} \rightarrow P^k</math> be the operation of multiplication by <math>r^2</math>. Then <math>Q</math> is clearly an injection and an <math>SO(3)</math> morphism. Thus, by induction, the image of <math>Q</math> contains no component equivalent to <math>H^k</math>. Hence, decomposing <math>P^k</math> into irreducibles, we find that</p>
+</div>
+<div data-bbox="413 249 576 268" data-label="Equation-Block">
+<math display="block">P^k = H^k \oplus H^{k\perp}</math>
+</div>
+<div data-bbox="25 279 964 321" data-label="Text">
+<p>where <math>H^{k\perp}</math> contains all the irreducibles in <math>P^k</math> not equivalent to <math>H^k</math>. Since <math>\dim H^{k\perp} = \dim P^{k-2} = \dim \text{im } Q</math>, we conclude that</p>
+</div>
+<div data-bbox="311 331 484 352" data-label="Equation-Block">
+<math display="block">P^k = H^k \oplus \text{im } Q</math>
+</div>
+<div data-bbox="25 356 57 371" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="311 373 514 392" data-label="Equation-Block">
+<math display="block">P^k = H^k \oplus r^2 P^{k-2}.</math>
+</div>
+<div data-bbox="25 396 88 412" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="311 414 967 434" data-label="Equation-Block">
+<math display="block">P^k = H^k \oplus r^2 H^{k-2} \oplus r^4 H^{k-4} \oplus \dots \quad (4.5)</math>
+</div>
+<div data-bbox="25 446 967 506" data-label="Text">
+<p>The functions in <math>H^k</math> are all homogeneous of degree <math>k</math>. They are thus all determined by their values on the unit sphere: in terms of polar coordinates, we can write an element of <math>H^k</math> as</p>
+</div>
+<div data-bbox="384 519 967 539" data-label="Equation-Block">
+<math display="block">f(r, \theta, \phi) = r^k Y(\theta, \phi) \quad (4.6)</math>
+</div>
+<div data-bbox="25 550 967 612" data-label="Text">
+<p>where <math>Y</math> is a function on <math>S^2</math>. We let <math>\tilde{H}^k</math> denote the space of all such <math>Y</math>'s, i.e. the restriction of the elements of <math>H^k</math> to the unit sphere. The elements of <math>H^k</math> are called the <i>spherical harmonics</i> of degree <math>k</math>. Notice that</p>
+</div>
+<div data-bbox="296 622 704 697" data-label="Equation-Block">
+<math display="block">\begin{aligned} 0 = \Delta f &amp;= \left( \frac{\partial^2}{\partial r^2} + \frac{2}{r} \frac{\partial}{\partial r} + \frac{1}{r^2} \Delta_{S^2} \right) r^k Y \\ &amp;= (k(k-1) + 2k + \Delta_{S^2}) r^{k-2} Y. \end{aligned}</math>
+</div>
+<div data-bbox="25 709 88 726" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="340 738 967 759" data-label="Equation-Block">
+<math display="block">\Delta_{S^2} Y = -k(k+1)Y \quad Y \in \tilde{H}^k. \quad (4.7)</math>
+</div>
+<div data-bbox="25 769 967 832" data-label="Text">
+<p>Thus each of the spaces <math>\tilde{H}^k \subset L^2(S^2)</math> is an eigenspace for the operator <math>\Delta_{S^2}</math> with eigenvalue <math>-k(k+1)</math> and with multiplicity <math>2k+1</math>. Since the operator <math>\Delta_{S^2}</math> is symmetric, we conclude that the spaces <math>\tilde{H}^k</math> and <math>\tilde{H}^l</math> are orthogonal in <math>L^2(S^2)</math>. We claim that</p>
+</div>
+<div data-bbox="418 845 967 867" data-label="Equation-Block">
+<math display="block">L^2(S) = \overline{\oplus \tilde{H}^k} \quad (4.8)</math>
+</div>
+<div data-bbox="25 879 967 963" data-label="Text">
+<p>(Hilbert space direct sum). Indeed, it is enough to show that the direct sum of the <math>\tilde{H}^k</math> is dense in the space of continuous functions on <math>S^2</math>. But we can approximate any continuous function on <math>S^2</math> by a polynomial in <math>\mathbb{R}^3</math>. We can write any polynomial as a sum of its homogeneous components, and we can write each homogeneous</p>
+</div>

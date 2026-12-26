@@ -1,0 +1,39 @@
+56 Representation theory of finite groups
+Proposition 3.1
+Let r! and r? be irreducible representations of G on V, and V2. Let Sp be any element
+of Hom (V,, V2) and set
+S=(1/#G) ¥ r?(a)Sor(a)~*
+acG
+= (1/#G) > (Hom (7 )](@)So.
+Then
+(i) If? £r?, then S=0.
+(ii) If r’ =r? (so that V, = V,), then S =cl, where c =(1/n)trS, with n=dim Vy.
+Proof Theelement, S, is invariant, and hence (i) follows from part (i) of Schur’s lemma,
+while (ii) follows from part (ii) of Schur’s lemma except for the evaluation of the
+constant. To evaluate c, observe that tr S = tr So. But trcl =nc, finishing the proof of
+(ii).
+If we write out the assertions of Proposition 3.1 in matrix form, we obtain the so-
+called orthogonality relations for the matrix elements: choose bases in V; and Vso that
+r'(a) has the matrix representation, (ri(a)) and r?(a) has the matrix representation
+(rz,(a)). Suppose that S, has the matrix representation (sj). Then the matrix of S has, as
+its entries,
+(1/#G) » ral@)sari(a~*).
+Li
+Incase r! + r?, this expression is to vanish identically, no matter what the values of the
+5, actually are. In other words, the coefficients of the s,; must vanish identically. Thus,
+if ri fr, then (1/4G) > rp(a)rjj(a~') =0 for all k, 1,i, j. (3.1)
+acG
+In case r’ =r’, let us denote the matrices by r;; so that (ii) of Proposition 3.1 says that
+(1/#G) YY ryl@sury(a- ') = (1/n)(X 5,,)5,)-
+Li aeG
+Comparing the coefficients of s,; on both sides, we get
+1/n)ifl=i,k =j
+(1/6) ¥ rularylam)=(1/n)dy5,, = 0 BRA
+ac 0 otherwise. (3.2)
+Equations (3.1) and (3.2) take on a somewhat more pleasant form if we restrict attention
+to unitary representations, for which
+rua”) = Fld).
+For any two functions, f, and f, on G, let us define their scalar product by the formula
+(Sif) = (HOY fafa.
+acG
+Then, if we assume that we have chosen bases so that the matrices (rj,) and (rj,) are

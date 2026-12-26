@@ -1,0 +1,33 @@
+200
+——> Energy
+—— Energy
+used. Thus, for example, we can let Fig. 4.6 denote the list of the (n, |) states up to (5, p) or
+(4, f) with the 2/ + 1 multiplicity exhibited and Fig. 4.7 denote the state y given by the
+Compact groups and Lie groups
+sfOOOOOOO
+POOO
+sO OOOO
+?rOoOooO
+40 300000
+x?7OOO
+3s)
+7rpOOO
+20
+Is
+Fig. 4.6
+soOOoOOoOoooo
+sxvOOO
+sO qaOOOOD
+7rOOo
+40 sDOoOooO
+7,OOwW
+3300
+?0OO
+201
+as)
+Fig. 4.7
+third basis element of AY, in the 3p level with the spin value f.
+So far we have been considering the states of a single electron. The states the n-
+electron system as a whole will be given by elements in the (completed) tensor product
+space
+H,®@--@H,

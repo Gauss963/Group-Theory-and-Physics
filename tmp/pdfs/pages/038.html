@@ -1,0 +1,38 @@
+<div data-bbox="25 11 61 30" data-label="Page-Header">24</div>
+<div data-bbox="309 11 683 32" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="25 48 970 129" data-label="Text">
+<p><i>Math Mthly</i>, Vol. 80, No. 9. A simpler, but less convincing, experiment is the following: hold a cup of water in your hand. Try, without changing your grip on the cup or spilling the water, to rotate the cup (do not move your legs). You will find that you can make a <math>720^\circ</math> rotation but not <math>360^\circ</math>.</p>
+</div>
+<div data-bbox="390 192 600 214" data-label="Section-Header">
+<h2>1.7 Morphisms</h2>
+</div>
+<div data-bbox="25 235 968 296" data-label="Text">
+<p>Let the group <math>G</math> act on two different sets <math>M_1</math> and <math>M_2</math>. Suppose that we are given a mapping <math>f</math> from <math>M_1</math> to <math>M_2</math>. We say that <math>f</math> is <i>equivariant</i> with respect to the actions of <math>G</math>, or that <math>f</math> is a <i>G-morphism</i> if, for all <math>a</math> in <math>G</math> and all <math>m_1 \in M_1</math>, we have</p>
+</div>
+<div data-bbox="407 310 592 329" data-label="Equation-Block">
+<math display="block">f(am_1) = af(m_1).</math>
+</div>
+<div data-bbox="25 342 968 403" data-label="Text">
+<p>In other words, it does not matter whether we first apply a group element and then the mapping <math>f</math>, or first apply <math>f</math> and then the group element. The notion of morphism will be very important in all that follows.</p>
+</div>
+<div data-bbox="25 403 970 609" data-label="Text">
+<p>As a first example, suppose that the action of <math>G</math> on <math>M_2</math> is trivial. That is, we suppose that <math>m_2 = am_2</math> for all <math>a</math> in <math>G</math> and <math>m_2</math> in <math>M_2</math>. Then the requirement of equivariance is that <math>f(am_1) = f(m_1)</math> for all <math>m_1</math> in <math>M_1</math>. In other words, <math>f</math> must be constant on the various orbits in <math>M_1</math>. This trivial example is of great importance in practical applications where we use measurements to deduce the existence of a group action. For example, suppose we measure the values of some function on a set with five elements. For a function 'chosen at random' we would expect to get five different values. Suppose we consistently observe only two values. We are then led to believe that there is a group acting on a set with two orbits and the function <math>f</math> is equivariant (for the trivial action, this is called <i>invariant</i>) under the action of <math>G</math>.</p>
+</div>
+<div data-bbox="25 610 970 735" data-label="Text">
+<p>As a second example, let <math>M_1</math> be an arbitrary set on which <math>G</math> acts. Let <math>M_2 = \text{Subg}(G)</math> be the set of all subgroups of <math>G</math>. We let <math>G</math> act on <math>M_2</math> by conjugation: that is, if <math>H</math> is a subgroup of <math>G</math>, then <math>a</math> sends <math>H</math> into <math>aHa^{-1}</math>. It is easy to check that this does indeed define an action of <math>G</math> on <math>\text{Subg}(G)</math>. Now define the mapping, <math>f</math>, from <math>M_1</math> into <math>M_2</math> by <math>f(m) = G_m</math>. In other words, <math>f</math> assigns to each point of <math>M</math> its isotropy subgroup <math>G_m</math>. The assertion that <math>f</math> be a morphism reads</p>
+</div>
+<div data-bbox="369 749 623 770" data-label="Equation-Block">
+<math display="block">f(am) = G_{am} = aG_m a^{-1}</math>
+</div>
+<div data-bbox="25 787 328 805" data-label="Text">
+<p>which we know to be true.</p>
+</div>
+<div data-bbox="25 807 968 868" data-label="Text">
+<p>Here is a closely related example: let <math>G \times M</math> denote the Cartesian product of <math>G</math> and <math>M</math>, so that <math>G \times M</math> consists of all pairs <math>(b, m)</math>, where <math>b</math> is in <math>G</math> and <math>m</math> is in <math>M</math>. Let <math>G</math> act on <math>G \times M</math> by</p>
+</div>
+<div data-bbox="376 883 609 903" data-label="Equation-Block">
+<math display="block">a(b, m) = (aba^{-1}, am).</math>
+</div>
+<div data-bbox="25 915 700 936" data-label="Text">
+<p>Relative to this action, we can define two simple morphisms</p>
+</div>

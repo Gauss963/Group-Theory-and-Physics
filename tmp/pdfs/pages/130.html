@@ -1,0 +1,35 @@
+<div data-bbox="23 11 73 29" data-label="Page-Header">116</div>
+<div data-bbox="250 11 737 29" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="23 48 384 67" data-label="Text">
+<p>linear map <math>F: V_1 \otimes V_2 \rightarrow W</math> with</p>
+</div>
+<div data-bbox="372 79 610 98" data-label="Equation-Block">
+<math display="block">f(v_1, v_2) = F(v_1 \otimes v_2).</math>
+</div>
+<div data-bbox="23 109 964 274" data-label="Text">
+<p>The map <math>F</math> is a <math>G</math> morphism. Suppose that <math>f</math>, and hence <math>F</math>, is surjective. This means that any <i>irreducible component of <math>W</math> must occur as an irreducible component of <math>V_1 \otimes V_2</math></i> and its multiplicity in <math>W</math> is at most equal to its multiplicity in <math>V_1 \otimes V_2</math>. We shall have occasion to apply this remark in the next section where we discuss some quantum mechanical applications of group theory. Roughly speaking, the situation that we will encounter there will be where <math>V_1</math> is some <math>G</math> invariant subspace of <math>\text{Hom}(V, V)</math> with <math>V = V_2</math>. The bilinear map will be the map which sends <math>(A, v)</math> into <math>Av</math> and <math>W</math> is the linear span of such <math>Av</math>.</p>
+</div>
+<div data-bbox="121 327 878 369" data-label="Section-Header">
+<h3>3.6 Representative operators and quantum mechanical selection rules</h3>
+</div>
+<div data-bbox="26 391 968 578" data-label="Text">
+<p>In this section we present, in somewhat sketchy form, one of the principal tools used in the application of group theory to quantum mechanics. We begin with a description of the structure of quantum mechanics. A quantum mechanical system consists of a separable complex Hilbert space, <math>\mathcal{H}</math>. A <i>pure state</i> of the system consists of a one-dimensional subspace. Usually a unit vector, <math>\phi</math>, is chosen in this subspace. We let <math>P_\phi</math> denote the projection onto the subspace spanned by <math>\phi</math>. A <i>physical observable</i> is represented by a self-adjoint operator, <math>A</math>, on the Hilbert space, <math>\mathcal{H}</math>. Each pure state assigns a probability distribution to the observed values of any observable. The expected value of the observable <math>A</math> in the state corresponding to <math>\phi</math> is</p>
+</div>
+<div data-bbox="397 590 597 610" data-label="Equation-Block">
+<math display="block">\langle \phi, A\phi \rangle = \text{tr } AP_\phi</math>
+</div>
+<div data-bbox="26 620 966 703" data-label="Text">
+<p>(provided that <math>\phi \in \text{dom}(A)</math> so that the expression makes sense. From now on, we will not make explicit the hypotheses concerning domains, in order not to clutter up the discussion). Here <math>\langle \cdot, \cdot \rangle</math> denotes the scalar product on <math>\mathcal{H}</math>. The variance of the probability distribution of the observed values of <math>A</math> in the state <math>\phi</math> is given by</p>
+</div>
+<div data-bbox="367 714 625 733" data-label="Equation-Block">
+<math display="block">\langle \phi, A^2\phi \rangle - \langle \phi, A\phi \rangle^2.</math>
+</div>
+<div data-bbox="26 745 965 805" data-label="Text">
+<p>In particular, the observable <math>A</math> will take on a definite value in the pure state, <math>\phi</math>, if and only if <math>\phi</math> is an eigenvector of <math>A</math>, i.e. <math>A\phi = \lambda\phi</math>, in which case <math>\lambda</math> is the observed value of <math>A</math> in the state, <math>\phi</math>.</p>
+</div>
+<div data-bbox="26 808 965 928" data-label="Text">
+<p>As a typical sort of example of the kind of Hilbert space that might arise, consider the space <math>L^2(\mathbb{R}^3)</math> of all square integrable functions on Euclidean three space, with respect to the usual measure. A pure state is then a square integrable function of norm one. If <math>B</math> is any subset of <math>\mathbb{R}^3</math>, let <math>1_B</math> be the indicator function of <math>B</math>, i.e. <math>1_B(x) = 1</math> for <math>x \in B</math> and <math>1_B(x) = 0</math> for <math>x \notin B</math>. Let <math>A_B</math> denote the self-adjoint operator consisting of multiplication by <math>1_B</math>. Then</p>
+</div>
+<div data-bbox="231 935 753 979" data-label="Equation-Block">
+<math display="block">\langle A_B\phi, \phi \rangle = \int_{\mathbb{R}^3} 1_B(x) |\phi(x)|^2 dx = \int_B |\phi(x)|^2 dx</math>
+</div>

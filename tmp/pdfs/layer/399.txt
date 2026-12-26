@@ -1,0 +1,44 @@
+A history of 19th century spectroscopy 385
+the infra-red rays were also discovered at the beginning of the 19th century. The
+question of whether the infra-red ray, the so-called ‘radiant heat’, was of the same
+nature of light remained a matter of some controversy until the work of Kirchhoff
+towards the middle of the century and, finally, Maxwell’s electromagnetic theory in the
+last quarter of the century explained visible light as only a small portion of a continuous
+range of frequencies of electromagnetic radiation. (Herschel himself originally accepted
+the idea that ‘radiant heat’ was a kind of light, but later rejected it.)
+For 12 years, Wollaston’s observations on the dark lines in the solar spectrum and
+the nature of flame spectra did not attract much attention. They were rediscovered,
+with much greater precision, by the German optician and physicist, Joseph von
+Fraunhofer (1787-1826) and published in 1814. Fraunhofer, the son of a glazier, was
+apprenticed at the age of 12 to a glass polisher and looking-glass maker. Two years
+later, he nearly lost his life when the house in which he was living collapsed. Maximilian
+Joseph, Elector (later King) of Bavaria, was present when Fraunhofer was extricated
+from the ruins, and gave him 18 ducats. He used part of this money to release himself
+from the last six months of his apprenticeship, and with the rest he bought a glass
+polishing machine. He then employed himself in the making of eyeglasses and metal
+engraving, devoting his spare time to the study of mathematics and optics. In 1809 he
+founded, with two partners, an optical institute, of which he became sole proprietor in
+1818. He was responsible for many inventions in the field of optics, and his institute was
+manufacturing the most refined optical instruments of the period. In the course of his
+work, Fraunhofer was interested in finding a source of light of a ‘pure’ color, in order to
+be able to measure accurately the dispersive powers of various glasses. He found that
+colored flames yielded complex spectra when passed through a prism, but that all
+flames possessed in common a bright band in the yellow-orange region. He then
+decided to study sunlight, to see if the same bright band was present in its spectrum.
+Much to his surprise, instead of finding bright bands, he found that the spectrum of
+sunlight consisted of a continuous bright region traversed by many dark lines. In
+particular, he discovered that the bright band of the flame spectra consisted of two close
+bright lines, and that these seemed to coincide with two particular dark lines in the solar
+spectrum. Fraunhofer constructed a map of some 576 lines of varying degrees of
+darkness in the sun’s spectrum, and labeled the more prominent of them by the
+alphabetic letters A to H. The double lines which apparently coincided with the bright
+lines of flames he labeled D. He then examined the spectra of some of the fixed stars, and
+discovered that in some of them many dark lines appeared that were absent from the
+solar spectrum, while dark lines which occurred in the sun’s spectrum sometimes did
+not appear in the spectrum of a fixed star. This proved that the dark lines were not due
+to the earth’s atmosphere, but were rather due to the sun (or star) itself. The question
+immediately arose as to the nature of the dark lines. Either for some strange reason the
+sun is producing radiation in all frequencies except those corresponding to the dark
+lines, or the sun is producing radiation of all frequencies, part of which is absorbed at
+the frequencies of the dark lines. Indeed, early on, Herschel suggested that the lines are
+absorption lines, saying that

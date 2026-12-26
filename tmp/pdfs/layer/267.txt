@@ -1,0 +1,31 @@
+5.4 Computational rules 253
+Thus in the above example n = 8 and
+i
+8 ag
+6-43-42
+() dim F,=
+We shall see in the next section that if dim V =d, no U, can appear if 4 has more
+than d rows. At the i, j node of A, put d + j — i, where i is the row and j is the column.
+Thus in the above diagram we would have
+d d+i d+2 d+3
+d-1 dad d+
+d-2
+Multiply all these numbers and divide by the product of the hook lengths. This gives
+dim U,. Thus, if d = 3,
+3-45-6234 _
+ii dim U,=—— =15
+i 63-42
+Thus, if dim V = 3 and
+4-1 ,
+the 15-dimensional representation U, occurs 70 times in TgV.
+(iii) The Clebsch-Gordan decomposition. Let / and p be diagrams. Write down p,
+1’s, Uz 2’s, ete:
+4 a
+Add the 1’s to 2 so as to be a legitimate diagram, with no two 1’s in the same column:
+il 1 1
+Now add the 2’s so as to be a legitimate diagram, with no two 2’s in the same column.
+1fij2 iii [| i
+2 1 2
+discard keep keep
+Continue. Discard any diagram which, when reading from right to left in successive
+rows, has the jth 2 appearing before the jth 1, or the jth 3 appearing before the jth 2, etc.,

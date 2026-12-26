@@ -1,0 +1,37 @@
+Bravais lattices and crystal classes 313
+have
+L=BL and F'=BFB™!
+where B is the linear part of b. This introduces the appropriate notion of equivalence of
+the pairs (F,L). We can analyse the procedure for classifying the crystallographic
+groups in three steps:
+(1) find all finite subgroups of the orthogonal group that can preserve a lattice;
+(2) for each such finite group, F, find the possible actions of F on the lattices, ie. find
+the possible (F, L) (up to equivalence);
+(3) for a given pair (F, L), find the various crystallographic groups with L as lattice
+subgroup and F = G/L.
+Step (1) has already been accomplished with our classification of the 32 point groups
+in Chapter 1. We shall discuss step (2) in the present section.
+Suppose that the group F acts on the lattice, L. If we choose a basis for the lattice,
+then each element of F is represented by a matrix with integral entries. If we change the
+basis, then each matrix, B, is replaced by ABA“ ', where A is again a matrix with integer
+coefficients, since A is the matrix expressing one basis of the lattice in terms of another.
+Thus the pair (F,L) determines a representation of the elements of F by integer
+matrices, this representation being determined up to conjugacy by integer matrices.
+Now conjugacy by integer matrices is a more stringent condition than conjugacy by
+real matrices. Consider, for example, the two matrices
+1 0 01
+(0-1) (i a)
+in the plane. They both represent reflections, the first through the x axis, and the second
+through the line x = y. Since all reflections are conjugate to one another by an
+appropriate rotation, we conclude that these two matrices are indeed conjugate if we
+allow conjugation by real matrices. On the other hand, these two matrices are not
+conjugate over the integers, i.e. that there is no invertible matrix
+pr
+q s
+with integer entries so that
+p r\fi 0\_ (0 1\/p r
+q s)\o -1) \1 O/\q sJ
+The slickest way to see this is to observe that if such an equation were to hold, then it
+would hold if we reduced all the integers mod 2. But 1 = — 1 mod 2, and the matrix
+( 0 ') becomes the identity matrix which is conjugate to no other matrix. In more
+pedestrian fashion, we can multiply out and see that the above equation implies p = q

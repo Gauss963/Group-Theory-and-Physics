@@ -1,0 +1,40 @@
+32 Basic definitions and examples
+every lattice element can be expressed as an integral combination of them, It is true that
+every lattice possesses a basis. At the moment we will take this for granted, or assume it
+as part of our definition of a lattice. In any event, we make the assumption that the
+pattern of the crystal has a three-dimensional lattice as its group of translational
+symmetries. Now let a be a rotation which also preserves the pattern of the crystal. For
+any t in the lattice, the transformations
+1
+roa'r
+roa 'r+t
+roa 'r+t)=r+at
+all preserve the lattice. In particular, at again belongs to the lattice. This means that au,
+av and aware all in the lattice, and hence can be expressed as linear combinations of u,v
+and w with integer coefficients. Put another way, this says that the matrix of a, when
+expressed in terms of the basis u,v and w, has all integer entries. In particular,
+tra is an integer.
+On the other hand, if we introduce orthogonal coordinates x, y, z, so that a is a rotation
+through angle ¢ about the z axis, then the matrix of a takes the form
+cosd —singd 0
+sing cosd 0
+0 0 1
+and we see that
+tra=1+2cos¢.
+Thus
+2cos @ is an integer,
+which implies that
+@=2n/k with k=1,2,3,4 or 6
+Thus, from the observation that only these angles occur in rotational symmetries of
+crystals, we are led to the atomic hypothesis, that a solid is not a continuum, but is rather
+built up from discrete subunits in a regular repetitive pattern.
+The actual historical development of this idea followed similar, but somewhat
+different, lines. In 1784, the Abbe Haiiy published a work entitled Essai d’une théorie sur
+la structure des crystaux appliquée a plusieurs genres de substances cristallisées. In this
+work he presented various ideas about crystals, to which he had been led by observing
+the cleavage of certain minerals. By an accident during the examination of some
+crystals in the mineralogical collection of an amateur friend, one of the larger crystals was
+dropped and it broke. When it broke along a rather regular line Haiiy pursued the study
+of cleavages of other crystals. By repeated experiments on many different substances, he
+was led to propound the view that continued cleavage would ultimately lead to a basic
+unit, and that the whole crystal is built up of a repetition of this unit. If the unit is

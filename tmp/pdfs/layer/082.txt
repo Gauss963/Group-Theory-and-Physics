@@ -1,0 +1,39 @@
+68 Representation theory of finite groups
+G x G by the rule
+(a, b)(c,d) = (acb~',adb~').
+As before, we can always find an element of the form (e,d) on any orbit. But now
+(a, b)(e, d) = (ab~!, adb~ ') will have the same form if b = a. Thus (e, d) and (e, ada ') lie
+on the same orbit, and hence
+the number of orbits of G x G on G x G is equal to the number of
+conjugacy classes of G.
+Thus dim Hom,, ,(F(G), F(G)) = k = # of conjugacy classes.
+We have proved that
+the number of distinct irreducible representations is equal to the (6.3)
+number of conjugacy classes.
+Let C denote the space of functions which are constant on conjugacy classes, and let
+Zi>++++% be the distinct irreducible characters. We already know that the functions
+%€EC are mutually orthogonal and have length one. Since k=# of conjugacy
+classes = dim C, they form an orthonormal basis of C. Any f€C can be expanded in
+terms of the basis ¥;,...,%)°
+S=ftdtr to +f kolie-
+Let us apply this formula to the function f;, which equals one on the jth conjugacy class
+and vanishes on all the others. Then (f, x;) = (#C;/#G)z,( j), where #C; is the number of
+elements in the jth conjugacy class, C;, and ,(j) is the value of y, on any element of this
+class. Substituting into the above formula and evaluating at a point in the jth conjugacy
+class, C;, we get
+1=(#C/#G) (xa Daa) + + Xp D%o(D)- (6.4)
+Evaluating at a different conjugacy class gives
+0= WD +--+ olKe (I) PAK, (6.5)
+There is one further useful piece of information that we can extract from the above
+analysis. We have proved that for any irreducible W, the map of W@ W* > F(G) send-
+ing u@1— f!¢F (G)is injective. This means that the transpose of this map is surjective.
+Let us write down what this transpose is. Let us use the trace on
+W@W*=Hom(W, W) to identify any A4eW@W* with a linear function on
+Hom (W, W). So we think of A as the linear function which assigns to every B the
+number tr AB. For each function f on A(G), and for a representation, p, of G on W,
+let us define A( f)eHom (W, W) by
+A(fu=¥ flaplau
+acG
+or, more symbolically,
+AN =X Sapa).
+acG

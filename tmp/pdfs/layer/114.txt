@@ -1,0 +1,33 @@
+100 Molecular vibrations and vector bundles
+that G acts as a group of vector bundle morphisms on E, or that E is a homogeneous
+vector bundle under G, if
+(1) G acts on E;
+(2) the map z:E—> M is a G morphism, i.e. ax(v) = x(av) for all aeG and veE.
+Condition (2) is the same as saying that a:E,— E,,. We require also that
+(3) the map a:E,— E,, is linear for each aeG and xeM.
+Thus, each a permutes the various vector spaces according to its action on M, and isa
+linear map from one vector space to another. Convince yourself that this action of a
+corresponds to the physical operation of performing a symmetry operation on a
+molecule whose atoms are displaced from equilibrium.
+We can now let the group G act on I'(E) by setting
+r(a) f(x) = aL f(a" *x)]. (2.1)
+Notice that f(a” 'x)eE,-1, so that the right-hand side of (2.1) is an element of E,, and
+thus r(a)f is indeed again a section of E. It is clear that the map f ~>r(a)f is a linear
+transformation, and so we obtain a linear representation of G on I’(E). In the case that
+M is the set of atoms of a molecule and E, denotes the displacement of the atom x from
+its equilibrium position, I'(E) is the space of displacements of the molecule as a whole,
+and the action of G on I'(E) is our desired action of the symmetry group on the space of
+displacements.
+As an example, let M be the atoms of a square planar ‘molecule’, and let f(x), an
+element of I'(E), be the function which assigns to each atom the displacement shown in
+Fig. 3.5(a). If a is counter-clockwise rotation through 90°, then r(a) f(x) = a f(a~'x)]
+tells us, for example, that r(a)f(1)=af(4) and r(a)f(2)=af(l). We obtain the
+displacement assigned to atom 1 by r(a)f by performing a 90° counter-clockwise
+rotation on the displacement assigned to atom 4 by /, and so on. The net effect of this
+procedure is simply that Fig. 3.5(b) representing r(a) f, is obtained by rotating Fig. 3.5(a)
+representing f, counter-clockwise through 90°.
+As a second example, consider the case of the ‘trivial line bundle’ where E = M x C.
+Over each point we have a copy of C: the points of E, are pairs (x,z), where z is a
+complex number, and aéG sends (x, z) into (ax, z). In other words, the group does not
+(a) (b)
+Fig. 3.5

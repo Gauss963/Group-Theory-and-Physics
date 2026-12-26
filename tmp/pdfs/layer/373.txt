@@ -1,0 +1,33 @@
+Appendix E
+COMPACT GROUPS, HAAR MEASURE,
+AND THE PETER-WEYL THEOREM
+A topological group is a group, G, which is a topological space such that the maps
+G x GG sending a,b~»ab and G>G sending a~»a~' are continuous. The group
+Gis called compact if it is a topological group and the underlying topological structure
+of G is that of a compact space. Many of the theorems proved in Chapter 2 for finite
+groups are valid with only minor modifications for the case of compact groups. One
+of the main techniques, that of averaging over the group, carries over with practically
+no change at all. In order to average over the group we have to replace the sum by
+an integral, and the first main theorem that we shall prove is that there exists a
+unique notion of invariant integration on the group. That is, that there exists a unique
+tule assigning to each continuous function, f, its integral, which we denote by
+J¢.f(@ da, which satisfies the usual axioms for an integral, and in addition is left
+invariant, i.e.
+[fortade= | faa for all beG (E.1)
+G G
+and is normalized,
+} Ida=1. (E2)
+G
+This integral is known as the Haar integral, and the corresponding measure is
+called Haar measure. Our first task will be to establish the existence and uniqueness
+of the Haar integral, and establish some of its properties. In particular, we shall prove
+that the Haar integral is also right invariant, i.e. satisfies
+[/rtanaa~ | f(ada. (E.3)
+G G
+The most familiar example of a topological group is the group Gi(n) of non-singular
+matrices (either the group of n x n real matrices, Gl(n, R) or the group of n x n complex
+matrices, Gi(n, C)). The topology is just the usual topology obtained by regarding Gl(n)
+as a subset of the space of all n x n matrices, which has the topology of R"” or C”. Any
+subgroup of Gi(n) which is closed and bounded as a subset of the set of all matrices will
+then be a compact group. Thus the orthogonal group, O(n), is a compact group, as is the
+rotation group SO(n), of all orthogonal matrices with determinant 1. Similarly, the

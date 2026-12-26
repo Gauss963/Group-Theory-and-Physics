@@ -1,0 +1,40 @@
+4.2 The Peter-Weyl theorem 179
+is finite. For compact groups this is always the case. (We have verified this explicitly for
+SU(2).) So for the rest of this section we assume that G is compact and that we have
+normalized the measure so that
+[ 1=1.
+G
+The reader can check that all the results of Section 2.3 having to do with finite-
+dimensional representations carry over with no modification, provided that we replace
+1
+#6m
+acG
+I,
+The one place where something new happens is where we consider the regular
+representation (or more generally a representation on ¥(M)), since F(G) is no longer
+finite dimensional. We make A(G) into a pre-Hilbert space by defining the scalar
+product
+by integrals
+(fi fade -[ Si@fx(a) da
+G
+and complete to obtain a Hilbert space called L?(G). The regular representation then
+becomes a unitary representation of G on L(G).
+The basic theorem is the Peter-Weyl theorem which we will prove in Appendix E.
+Here are the key assertions of the theorem:
+Peter—-Weyl theorem
+Let G be a compact group.
+(1) The representative functions are dense in L’(G).
+(2) The space L?(G) decomposes into a Hilbert space direct sum of
+irreducible representations of G, each of which is finite
+dimensional.
+(3) Every irreducible representation of G is finite dimensional
+(4) Each irreducible representation of G occurs in L?(G) with a
+multiplicity equal to its dimension.
+(5) Any unitary representation of G on any Hilbert space decom-
+poses into a Hilbert space direct sum of finite-dimensional
+irreducible representations.
+As in the finite case, the characters of irreducible representations form a basis of the
+space of central functions, but in the L? sense:
+the irreducible characters form an orthonormal basis of the Hilbert
+space of square integrable central functions.
+(Again, the proof is given in Appendix E.)

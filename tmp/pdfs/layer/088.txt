@@ -1,0 +1,29 @@
+74 Representation theory of finite groups
+Table 12.
+12D, [e] 2re] «= 20r2] ral 3[r](solid line) 3[r2] (broken line)
+u 1 1 1 1 1
+a 1 1 1 1 -1 -1
+ts 1 =1 1-1 -1
+Ya 1 =1 1-1 -1 1
+Us 2 1-1 -2 0
+ts 2 | 2 0 0
+Fig. 2.1
+Note that representation 7, has +1 for elements of the normal subgroup C4, while
+ys and x4 has +1 for elements of the two non-conjugate normal subgroups D,.
+For Dg there are four one-dimensional representations and two two-dimensional
+representations (note that 4-17+2-2?=12). As with D,, we may obtain the
+one-dimensional representations other than the trivial one by assigning +1 to each
+of the three normal subgroups of index 2: C, (rotations in plane of page), D, (0°, 120°,
+and 240° rotations in plane of page and 180° rotations about solid lines in Fig. 2.1),
+D; (0°, 120°, and 240° rotations in plane of page and 180° rotations about broken
+lines in Fig. 2.1). One two-dimensional representation with character x; is obviously
+obtained by writing down the 2 x 2 rotation and reflection matrices. The character
+of this representation is 0 for reflection, 2cos@ for rotations. The other two-
+dimensional representation is difficult to discover by inspection (we shall construct it
+in the next chapter) but its character 7, is easily written down by orthogonality. The
+complete character table is shown in Table 12.
+We have now computed the character tables for all the groups in the first column
+of Table 4. The groups in the third column are isomorphic as abstract groups to
+those in the first column, so we have their character tables as well. The groups in
+the second column are all direct products of the groups in the first column with Z,.
+We get their character tables as a result of the following:

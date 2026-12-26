@@ -1,0 +1,34 @@
+3.10 Parity 155
+Table 29.
+For m?>0 For m?=0
+Tf the laws of nature are There is a property called Right handedness and left
+invariant under P ‘intrinsic parity’ conserved handedness makes no
+under interactions sense: the s #0 irreducible
+representations of the little
+group are two dimensional
+If the laws of nature are There is no intrinsic parity The m=0, s #0 particles
+not invariant under P come in right- and left-
+handed versions. The irre-
+ducible representations of
+the little group are all one
+dimensional
+Until 1956 it was a commonly held dogma that the laws of nature should be
+invariant under Y. Thus, values of intrinsic parity were assigned to various particles,
+and corresponding selection rules were observed for many interactions. But it was
+then observed that while some interactions preserved parity, others did not. Whether
+we want to include # or not depends on the type of interaction.
+In 1956, Madame Wu (after the suggestion of Lee and Yang) performed a crucial
+experiment proving that radioactive decay does not conserve parity. One such
+experiment is the following. Some cobalt 60 is placed inside a coil of wire. The Co®®
+nucleus is unstable — one of its neutrons decays into a proton emitting an electron
+and an anti-neutrino; this is known as B-decay. When an electric current is passed
+through the coil, more electrons are emitted in one direction perpendicular to the
+area element of the coil than in the other (Fig. 3.14). Reversing the direction of the
+current changes the preferred direction. Now an area element such as described by
+current can be related to a direction (i.e. a vector) only through a choice of orientation
+of space. (In more mathematical language, an area element is an element of A?(R*)
+while a vector is an element of R*. We have seen that these spaces are equivalent
+under the action of SO(3) but not of O(3).) Thus parity is not conserved in B-decay.
+This experiment could, in principle, have been performed any time after
+the discovery of B-decay. In fact, it was not done because everyone took for granted on
+Fig. 3.14

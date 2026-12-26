@@ -1,0 +1,36 @@
+108 Molecular vibrations and vector bundles
+Since every element of G is either of the form a’ or ga’, we have completely determined
+the matrices of the induced representation sf G:
+i [#0 , (0 «Ff
+elo et) let 0
+The character of this representation is clearly given by
+and the matrix of ga‘ is
+ya')=e'+e7' and y(ga')=0,
+in agreement with (2.3). Notice that this representation is irreducible, unless ¢ = + 1, for
+if e # +1, the only subspaces invariant under a are the lines spanned by f, or f, and
+these are interchanged by g. For ¢= +1, stG is reducible.
+We return to the general theory of induced representations. Let s be a representation
+of the subgroup H of the group G, and let o be its character. We shall denote the
+character of the induced representation, s G, by of G. The formula for of G is given by
+(2.3). It is sometimes convenient to rewrite (2.3) in a slightly different form. The sum in
+(2.3) is over fixed points. To say that x = gH is fixed under aeG means that g~ ‘age H.
+Of course the element g is only determined by x up to right multiplication by an
+arbitrary element of H. The action of a on E, can be described as follows: if ueE, is
+given by u= @,v for veV, then
+au = $,(5,-1,,)6,-10
+so that
+tr[a:E, > E,]=trs,-1,,=0(g- ag).
+The expression on the right makes sense because g~ 'ageH, and does not depend on
+which g we pick with x = gH. For purposes of counting, it is sometimes easier to sum
+over all g with g~ ‘ageH, instead of summing over the fixed points, but then we will
+have counted each fixed point #H times. We divide by #H to compensate for the
+overcounting, and (2.3) becomes
+otG(a)=(1/#H) Y o(g~*ag). (3.3)
+eG
+o-tageH
+Let x be a character of the group G, and let y|, denote the restriction of x to H. Let us
+compute (of G, x)g¢- We have
+(01 6 te= gq Lilet lable
+eit -tapyyia)
+“4G HH x a(b~ ‘ab)y(a) by (3.3)
+h=b-labeH

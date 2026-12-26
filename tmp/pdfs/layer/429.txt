@@ -1,0 +1,40 @@
+Characters and fixed point formulas for Lie groups 415
+or, more precisely, as
+h*u=17,uK
+where x is the 6 section of ()X associated to graph h whose local expression is given by
+k= [(x —h(z))*d] dx, (G.10)
+with x — h(z) the locally defined map of Z x X > R'.
+Suppose that Z = X is compact, and x = kdx is a smooth kernel. Then C#(X) =
+C*(X), and the map K:C*(X)— C%(X) is compact, and has a trace which is easily seen
+to be given by
+trK= I k(x, x)dx.
+x
+We can write this as
+trK =2,A*x, (G.11)
+where A: X > X x X is the diagonal map, A(x) =(x, x), and x maps X onto a point,
+nm X pt. so that 2, is just integration over X. Now the right-hand side of (G.6)
+might be defined for certain k which are not necessarily smooth, in which case we
+shall take the right-hand side to be the definition of tr K. The map 72, is always well
+defined since X is compact. The problem is that A* need not be defined. If x is a 6
+section of ()X associated with a submanifold W, of X x X, and if the map A is
+transversal to W, then we know that A*x, and hence tr K is defined by (G.6). Let us
+apply this remark to the case where W = graph h for some map, h: X > X. What is
+the condition that A be transversal to graph h? A point, peX will belong to A7!
+(graph h) if and only if (p, p)egraph h, i.e. if and only if h(p) = p. At such points, the
+vectors of the form (€,é), €€ TX, which form the image of TX, under dA,, and the
+vectors of the form (¢,dh,¢), which span the tangent space to graph h at the point
+(p, p) must span all of the tangent space to X x X. This is easily seen to be equivalent
+to the condition that the map(id — dh,) of TX, into itself be invertible. A fixed point
+of h satisfying this condition is called a regular fixed point. (Notice that a regular
+fixed point is necessarily isolated.) A map, all of whose fixed points are regular, is
+called a Lefschetz map. We have shown that (G.11) gives a definition of tr h* if h is
+a Lefschetz map. Let us compute trh*. Since X is compact and the fixed points are
+isolated, there are only finitely many fixed points. Let x=(x,,...,x,) be local
+coordinates about one of the fixed points, p, so that x — h(x) gives normal coordinates
+to graph h near (p,p). Then by (G.10) and (G.7) we see that the local expression for
+A*« near each fixed point is
+&(x)dx
+|det(id — dh,)|
+so that integrating over X gives
+1
+trh* = de LTT aT det any (G.12)

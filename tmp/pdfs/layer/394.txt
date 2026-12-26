@@ -1,0 +1,39 @@
+380 Appendix E
+J, from G to V by the equation s(gH) =[(g, f,(g))], and f, satisfies the identity
+S(gh)=r,f(g) for any heH. (E.24)
+Conversely, any function from G to V which satisfies (E.24) clearly determines a section
+of E over G/H. It is clear that s is continuous if and only if f, is continuous.
+Let E be a continuous vector bundle over a topological space, M, and suppose
+that each of the fibers, E,, is a Hilbert space under a scalar product. ¢ , >,, with the
+property that for any two continuous sections, s; and s,, the function on M given
+by x~» (5, (x), S2(x)>, is continuous. We then say that E is a Hermitian vector bundle. If
+a group G acts on E so that the map g:E, > E,, is unitary for all g and x, then we say
+that E is a homogeneous Hermitian vector bundle for G. Suppose that E is a Hermitian
+vector bundle over M and that we have a notion of integration over M, i.e. we are
+given a measure on M. Then we can introduce a scalar product on C,(E) by setting
+(1,52) = [ €51(%), Sa) x dx
+M
+The completion of the space C,(E) relative to this scalar product is called L7(E). If Eis a
+homogeneous Hermitian vector bundle for G and G preserves the measure on M then
+we clearly get a unitary representation of G on L7(E). An analysis of the representation
+of G on L?(E) is somewhat complicated, although most of the theorems concerning the
+Mackey decomposition can be reformulated so as to hold in this context. In fact, they
+were originally proved by Mackey in even greater generality. We shall not go into this
+point here. Even if the group G is compact, the situation is a bit complicated, because
+the action of G on L?(E) need not be completely continuous. However, if G acts
+transitively on M, i.e. if M = G/H, where H is a closed subgroup of the compact group,
+G, and E is the vector bundle induced from some unitary representation of H on a
+Hilbert space V, the situation is quite simple. First of all, there is a well defined integral
+on M which is invariant under G. Indeed, any function, f, on M gives rise to a function,
+f, on G defined by
+F(Q) = fH),
+and we set
+I S(x)dx -[ F@Ag.
+M G
+If s; and s, are continuous sections of E and we take
+F(x) = 810%), $2) Das
+then it is easy to see that
+FO) =< Fs)» ful) >
+where the scalar product on the right is the scalar product on V, and where, as above, f,
+denotes the V-valued function on G corresponding to the section s. We can thus regard
+L-(E) as a subspace of L?(G, V), where L?(G, V) is the L? completion of the space of V-

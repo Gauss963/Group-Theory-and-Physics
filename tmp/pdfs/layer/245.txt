@@ -1,0 +1,30 @@
+49 Relativistic wave equations 231
+s(4(" Pat) = C04, 64
+m 0 *
+£(4(" ar) =A.
+We can now translate (9.23) into a condition on ¢: by (9.22)
+(4(3 n)aryi(a(s »,) at) =n (9 pa (ayo)
+m 0
+=n (j 04
+S:M,>C*, where if
+then
+So (9.23) becomes (after multiplying on the left by t(A)~*)
+(0 9) A) = mola)
+Oo m
+or
+0 0 m 0), On
+0 0 0 mii¢.) Io.
+m 0 0 Oflds (A) =m os (A),
+Om 0 0/ \eu da,
+ie. 6,(A)=3(A) and $,(A)=@4(A). Thus (A) lies in the diagonal sub-bundle
+o= (y): where ¥ is a section of E,. We have thus identified solutions of (9.23) with
+sections of the bundle E, > M,, as promised.
+Taking the Fourier transform of (9.23) gives the celebrated Dirac equation
+H(z) =mw. (9.25)
+Let us consider the (limiting) case of m = 0 of the Dirac equation (9.23). Thus
+y(p)u = 0. (9.26)
+Again, multiplying by y(p) we see that u must be supported on Mo, and a more careful
+argument shows that
+u= f5((\Pll?)
+where f is a function from My to C* which satisfies
+y(p)f (p) = 9. (9.27)

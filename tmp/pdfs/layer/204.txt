@@ -1,0 +1,39 @@
+190 Compact groups and Lie groups
+4.5 The hydrogen atom
+The best known use of (4.7) is the method of ‘separation of variables’ in elementary
+quantum mechanics, in the study of the central potential problem. One wants to
+analyse the operator
+2
+Heady, aot (5.1)
+2u 2n
+where y is the (reduced) mass and V = V(r) is a spherically symmetric potential.
+Introducing polar coordinates means that we can identify L?(R*) with L?(R*)® L(S).
+The fact that H commutes with SO(3) implies that H leaves invariant each of the
+subspaces L?(R*)@ Al,. Furthermore, the contribution of the A, component is just
+a constant and so the eigenvalue problem for H is restricted to each of these spaces.
+Indeed, by (4.1)
+16 0
+A= z ar o\45 As:
+and therefore by (4.7) H reduces to the operator K, @ id when restricted to L?(R*)@ A,
+where K, is the ordinary differential operator
+—h @
+Kina EG 5) =Kl+ »| + V(r). (5.2)
+Let us denote the eigenvalues of K, by Ayy <Aj2°*+ <Am< +++. Then the discrete
+spectrum (the set of eigenvalues) of H is parametrized by the double index /,n. The
+multiplicity of each ,,, will be 2/+ 1. Of course, if some of the /,,,’s coincide, there
+will be higher ‘degeneracy’. This is precisely what happens for the case of the hydrogen
+atom where the potential is
+—e?
+vine. (5.3)
+In that case it turns out that the eigenvalues of K, are given by
+—2n? pe*
+a n=1+1,1+2,... (5.4)
+n
+as we shall sketch below. Thus the eigenvalue (5.4) occurs for 1=0,1,...,2—1 and
+hence has multiplicity
+143454--42n-1
+The energy levels are as in Fig. 4.1.
+There is, in fact, a group theoretical explanation for these ‘accidental degeneracies’
+involving the group SO(4). We shall sketch the principal ideas in Section 4.8. Let us
+briefly recall here the computations leading to (5.4). Since these are standard, the
+reader may prefer to skip them and go directly to Section 4.6.

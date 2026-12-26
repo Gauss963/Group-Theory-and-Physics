@@ -1,0 +1,1069 @@
+% Source PDF 15
+\chapter{Basic definitions and examples}
+\origpage{1}%
+\section{Groups: definition and examples}
+
+In this chapter we will introduce the basic mathematical concepts associated with symmetry: the notion of a group and the action of a group on a set. A group $G$ is a set on which we are given a binary operation which behaves much like ordinary multiplication; that is, we are given a map of $G \times G \rightarrow G$ sending the pair $(p, q)$ into $pq$, satisfying the associative law, the existence of an identity element $e$, and the existence of an inverse. That is, we assume that
+\begin{itemize}
+\item $(pq)r = p(qr)$ for any three elements $p, q, r$ in $G$;
+
+\item there exists an element, $e$, in $G$ such that $ep = pe = p$ for all $p$ in $G$; and
+
+\item for every $p$ in $G$ there is a $p^{-1}$ in $G$ such that $pp^{-1} = p^{-1}p = e$.
+\end{itemize}
+\topic{Example~1}
+
+(a) Let $\mathbb{Z}_4$ denote the additive group of the integers modulo 4. The elements of this group are equivalence classes which we shall call $e, a, b$ and $c$:
+\[\begin{aligned} e &= \{0, 4, -4, 8, -8, \dots\} \\ a &= \{1, 5, -3, 9, -7, \dots\} \\ b &= \{2, 6, -2, 10, -6, \dots\} \\ c &= \{3, 7, -1, 11, -5, \dots\}. \end{aligned}\]
+The binary operation is addition modulo 4; for example, since $1 + 3 = 4$, which equals 0 modulo 4, we have $ac = e$. The identity element is $e$. Since $ac = e$, $a^{-1} = c$ and $c^{-1} = a$; since $bb = e, b^{-1} = b$.
+
+(b) Let $G$ denote the following set of four $2 \times 2$ real matrices:
+\[e = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} \quad a = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \quad b = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} \quad c = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.\]
+The binary operation is matrix multiplication; for example,
+\[ac = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} = e.\]
+% Source PDF 16
+\origpage{2}%
+The identity element is the identity matrix
+\[\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},\]
+and the inverse of each element is its matrix inverse; for example,
+\[a^{-1} = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}^{-1} = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} = c.\]
+(c) Let $C_4$ denote the group of rotational symmetries of the square, as follows:
+
+$e$ = identity (rotation through 0)
+
+$a$ = counterclockwise rotation through $\pi/2$
+
+$b$ = counterclockwise rotation through $\pi$
+
+$c$ = counterclockwise rotation through $3\pi/2$ (clockwise rotation through $\pi/2$).
+
+Now the group operation is composition of transformations. Clearly the ‘multiplication table’ is the same as in the preceding two examples; we have considered three different realizations of the same abstract group, the so-called ‘cyclic group of four elements’. It is a simple example of a \emph{finite} group.
+
+\topic{Example~2}
+
+We turn now to an example of a group which has an infinite number of elements. Let $SL(2, \mathbb{C})$ denote the set of $2 \times 2$ matrices of determinant 1 with complex entries. Thus, an element $A$ of $SL(2, \mathbb{C})$ is given as
+\[A = \begin{pmatrix} a & b \\ c & d \end{pmatrix},\]
+where $a, b, c$ and $d$ are complex numbers satisfying
+\[ad - bc = 1.\]
+Multiplication is the ordinary multiplication of matrices. Since the determinant of the product of two matrices is the product of their determinants, we see that if $A$ and $B$ are elements of $SL(2, \mathbb{C})$, then so is their product $AB$. If $A$ is an element of $SL(2, \mathbb{C})$, so that $\det A = 1$, then $A$ is invertible and $\det A^{-1} = 1$, so that $A^{-1}$ exists and lies in $SL(2, \mathbb{C})$. The identity element of the group is the identity matrix, i.e.
+\[e = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}.\]
+The associative law holds for matrix multiplication and thus $SL(2, \mathbb{C})$ is indeed a group. Notice that the commutative law does not hold in general for this group.
+
+More generally, we can consider $n \times n$ matrices with either real or complex entries. The collection of real invertible $n \times n$ matrices is denoted by $GL(n, \mathbb{R})$. (Notice that here the condition of invertibility has to be added as a supplemental hypothesis. Not all
+% Source PDF 17
+\origpage{3}%
+$2 \times 2$ or $n \times n$ matrices are invertible, but those that are invertible form a group.) The group $GL(n, \mathbb{R})$ is called the \emph{real general linear} group in $n$ variables. We can also consider the group $SL(n, \mathbb{R})$ consisting of the $n \times n$ real matrices of determinant 1. It is called the \emph{real special linear} group in $n$ variables. Similarly, we can consider the group $GL(n, \mathbb{C})$ of all invertible complex $n \times n$ matrices or the group $SL(n, \mathbb{C})$ of all $n \times n$ complex matrices of determinant 1.
+
+\topic{Example~3}
+
+As a third example of a group we can consider the group, $O(3)$, of all orthogonal transformations in Euclidean three-dimensional space. This is the group of all linear transformations of three-dimensional space which preserve the Euclidean distance; that is, those transformations, $A$, which satisfy
+\[\|A\mathbf{v}\| = \|\mathbf{v}\|\]
+for all vectors $\mathbf{v}$ in ordinary three-dimensional space. If we choose an orthonormal basis for three-dimensional space so that every $A$ becomes identified with a matrix, then $A$ is an orthogonal transformation if and only if
+\[AA^t = e,\]
+where $e$ denotes the identity matrix in three dimensions. Notice that this equation is the same as $A^t = A^{-1}$. We see immediately that the product of any two orthogonal transformations is again orthogonal and that the inverse of any orthogonal transformation exists and is orthogonal. Thus, the collection of all orthogonal transformations does indeed form a group. Since $\det A = \det A^t$, it follows from $AA^t = e$ that $(\det A)^2 = 1$. Thus, for any orthogonal transformation $A$ we have $\det A = \pm 1$. The collection of those matrices which are orthogonal, and which satisfy the further condition that $\det A = +1$, forms a subcollection of $O(3)$, which in itself is a group and which we will denote by $SO(3)$. We say that $SO(3)$ is a \emph{subgroup} of $O(3)$. $SO(3)$ is called the special orthogonal group in three variables. (Similarly, $SL(n, \mathbb{C})$ is a subgroup of $GL(n, \mathbb{C})$, and $SL(n, \mathbb{R})$ is a subgroup of $GL(n, \mathbb{R})$.) More generally, if we put the standard Euclidean scalar product on the $n$-dimensional space $\mathbb{R}^n$, we can consider the orthogonal group $O(n)$ of all orthogonal $n \times n$ matrices and the corresponding subgroup $SO(n)$ of those orthogonal matrices with determinant 1.
+
+\topic{Example~4}
+
+Let $\mathbb{C}^n$ denote the $n$-dimensional complex vector space of all complex $n$-tuples with its standard Hermitian scalar product, so that
+\[(\mathbf{z}, \mathbf{w}) = z_1 \bar{\mathbf{w}}_1 + \cdots + \mathbf{z}_n \bar{\mathbf{w}}_n,\]
+where
+\[\mathbf{z} = \begin{pmatrix} z_1 \\ \vdots \\ z_n \end{pmatrix} \quad \text{and} \quad \mathbf{w} = \begin{pmatrix} w_1 \\ \vdots \\ w_n \end{pmatrix}.\]
+% Source PDF 18
+\origpage{4}%
+Table~1.
+\begin{tabular}{ccc}
+& 1 & -1 \\
+
+1 & 1 & -1 \\
+
+-1 & -1 & 1 \\
+\end{tabular}
+
+Table~2.
+\begin{tabular}{cccc}
+& 1 & $\omega$ & $\omega^2$ \\
+
+1 & 1 & $\omega$ & $\omega^2$ \\
+
+$\omega$ & $\omega$ & $\omega^2$ & 1 \\
+
+$\omega^2$ & $\omega^2$ & 1 & $\omega$ \\
+\end{tabular}
+
+A complex matrix $A$ is \emph{unitary} if
+\[(A\mathbf{z}, A\mathbf{w}) = (\mathbf{z}, \mathbf{w})\]
+for all $\mathbf{z}$ and $\mathbf{w}$ in $\mathbb{C}^n$. If we denote $\overline{A}^1$ (the complex conjugate transpose of $A$) by $A^*$, we may say that $A$ is unitary only if $AA^* = e$. The product of two unitary matrices is unitary, and the inverse of a unitary matrix is unitary; so the collection of unitary $n \times n$ matrices forms a group which we denote by $U(n)$. Since $\det A^* = \det A$, we see that $|\det A| = 1$ for $A$ in $U(n)$. The subgroup of $U(n)$ consisting of those matrices which in addition satisfy $\det A = 1$ is denoted by $SU(n)$.
+
+Thus, for example, the group $SU(2)$ consists of all $2 \times 2$ matrices of the form
+\[\begin{pmatrix} a & b \\ -\bar{b} & \bar{a} \end{pmatrix}, \quad \text{where } |a|^2 + |b|^2 = 1.\]
+\topic{Example~5}
+
+We can generalize Examples 1(a), (b) and (c) by replacing the number 4 by any positive integer. For instance, we can consider the group $C_2$ consisting of two elements with the ‘multiplication table’ as in Table~1, which is isomorphic to the additive group of the integers modulo 2. Similarly, we can think of the three-element group, $C_3$, with elements $1, \omega, \omega^2$ where $\omega = \exp 2\pi\ii /3$ which obey the ‘multiplication table’ shown in Table~2.
+
+The group $C_3$ can be thought of as the additive group of the integers modulo 3, or as the group of all rotations in the plane which preserve an equilateral triangle centered at the origin. Thus, $\omega$ represents rotation through $2\pi/3 = 120^\circ$.
+
+We have already considered the group $C_4$ of all rotations preserving a square. It
+% Source PDF 19
+\origpage{5}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-1}
+  \caption{}\label{fig:1.1}
+\end{figure}
+contains four elements, consisting of the identity, rotation through $\pi/2$, rotation through $\pi$, and rotation through $3\pi/2$. We can now recognize that $C_4$ is a subgroup of $SO(2)$, the group of all rotations in the plane. More generally, we can consider $C_n$ as the group of all rotations which preserve a regular polygon with $n$ sides. It will consist of the identity and all rotations through angles of the form $2\pi k/n$.
+
+\topic{Example~6}
+
+Let us go back to the equilateral triangle. We can consider the group of \emph{all} symmetries of the triangle, not only the rotations. That is, we can allow reflection about perpendicular bisectors as well. This group has six elements; we will denote it by $S_3$. Notice that we can find some element in $S_3$ which has the effect of making any desired permutation of the vertices of the triangle. Let us denote the vertices of the triangle by 1, 2 and 3 (Fig.~1.1). Suppose, for example, that (12) denotes the permutation which interchanges the vertices 1 and 2 but leaves a third vertex, 3, fixed. This permutation can be achieved by a reflection about the perpendicular bisector of the edge joining 1 to 2.
+
+Similarly, let (123) denote the permutation that sends 1 into 2, 2 into 3, and 3 into 1. This can be achieved by rotating the triangle through $120^\circ$. The permutation (132), which sends 1 into 3, 3 into 2, and 2 into 1, is achieved by rotating the triangle through $240^\circ$. From this we see that the group of symmetries of an equilateral triangle is the same as the group of all permutations on three symbols.
+
+Suppose we consider four symbols 1, 2, 3, 4, instead of three. Let $s$ be a one-to-one map of this four-element set onto itself. Thus, $s$ is a permutation of this four-element set. There are four possibilities for $s(1)$: it can be any of the numbers 1, 2, 3, 4. Once we know what $s(1)$ is, then there are three remaining possibilities for $s(2)$, then two remaining possibilities for $s(3)$. Finally, $s(4)$ will be completely determined by being the last remaining number. Thus, there are $4 \cdot 3 \cdot 2 \cdot 1 = 4! = 24$ permutations on four letters. The group $S_4$ is the group of all these permutations. Similarly, we define the group $S_n$ to be the group of all permutations; that is, all one-to-one transformations on a set with $n$ elements.
+
+\topic{Example~7}
+
+As a final example, we consider the group of all symmetries of the square, denoted by $D_4$. $D_4$ contains eight elements: four rotations, together with four reflections -- the reflections about the two diagonals, and the reflections about the two perpendicular bisectors (see Fig.~1.2).
+
+Each element of $D_4$ permutes the vertices 1, 2, 3, 4 of the square. Thus, we may regard
+% Source PDF 20
+\origpage{6}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-2}
+  \caption{}\label{fig:1.2}
+\end{figure}
+$D_4$ as a subgroup of $S_4$, but not every element of $S_4$ (which has 24 elements all together) lies in $D_4$, which has only eight elements. Similarly, the group $D_n$, the group of symmetries of the regular polygon with $n$ sides, is a subgroup of the group $S_n$ of permutations of $n$ symbols. The reader should check that $D_n$ contains $2n$ elements.
+
+\section{Homomorphisms: the relation between $SL(2,\mathbb C)$ and the Lorentz group}
+
+Let $G_1$ and $G_2$ be groups. Let $\phi$ be a map from $G_1$ to $G_2$. We say that $\phi$ is a \emph{homomorphism} if
+\[\phi(ab) = \phi(a)\phi(b) \quad \text{for all } a \text{ and } b \text{ in } G_1.\]
+The notion of homomorphism is central to the study of groups and so we give some examples. Take $G_1 = \mathbb{Z}$ to be the integers and $G_2 = C_2$. Define the map $\phi$ by
+\[\phi(n) = (-1)^n.\]
+Recall that group ‘multiplication’ is ordinary addition in $\mathbb{Z}$ so that the condition that $\phi$ be a homomorphism reduces to the assertion that
+\[\phi(a + b) = \phi(a)\phi(b),\]
+i.e that
+\[(-1)^{a+b} = (-1)^a(-1)^b\]
+which is clearly true. More generally, we can define a homomorphism from $\mathbb{Z}$ to $C_k$ by
+\[\phi(a) = \exp 2\pi\ii  a/k = \omega^a, \quad \text{where } \omega \text{ equals } \exp 2\pi\ii /k.\]
+This generalizes the construction of Example~1 of the preceding section. Basically, what the homomorphism $\phi$ is telling us is that we can regard multiplication in $C_k$ as ‘addition modulo $k$’ in the integers.
+
+We now want to describe another homomorphism which has many important physical applications and which will recur frequently in the rest of this book. For this we need to introduce still another group, the Lorentz group. Let $M$ denote the four-dimensional space $M = \mathbb{R}^4$, with the ‘Lorentz metric’
+\[\|\mathbf{x}\|^2 = x_0^2 - x_1^2 - x_2^2 - x_3^2, \quad \text{where } \mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}.\]
+% Source PDF 21
+\origpage{7}%
+Thus, $M$ is the ordinary Minkowski space of special relativity, where we have chosen units in which the speed of light is unity. A Lorentz transformation, $B$, is a linear transformation of $M$ into itself which preserves the Lorentz metric, i.e. which satisfies
+\[\|B\mathbf{x}\|^2 = \|\mathbf{x}\|^2, \quad \text{for all } \mathbf{x} \text{ in } M.\]
+We let $L$ denote the group of all Lorentz transformations; $L$ is called the Lorentz group.
+
+We now describe a homomorphism from the group $SL(2, \mathbb{C})$ to the group $L$. For this purpose we shall identify every point $\mathbf{x}$ in $M$ with a two-by-two self-adjoint matrix, as follows:
+\[x = \begin{pmatrix} x_0 + x_3 & x_1 - \ii x_2 \\ x_1 + \ii x_2 & x_0 - x_3 \end{pmatrix} \quad \text{represents } \mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}.\]
+Notice that
+\[x^* = \overline{x^t} = x,\]
+and that
+\[\det x = \|\mathbf{x}\|^2 = x_0^2 - x_1^2 - x_2^2 - x_3^2.\]
+Indeed, the most general self-adjoint $2 \times 2$ matrix can be written in this form: if $x = x^*$ is a self-adjoint matrix, then its diagonal entries must be real. We can let $x_0 = \frac{1}{2} \tr  x = \frac{1}{2}$ (the sum of the diagonal entries of $x$) and similarly $x_3 = \frac{1}{2}$ (the difference of the diagonal entries of $x$). Also, we can write the entry in the lower left-hand corner of $x$ as $x_1 + \ii x_2$. Then the entry in the upper right-hand corner will be $x_1 - \ii x_2$. In effect, what we have done is to note that the collection of $2 \times 2$ self-adjoint matrices is a four-dimensional real vector space, for which a convenient basis consists of the identity matrix $I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ and the three so-called 'Pauli matrices'
+\[\sigma_1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \quad \sigma_2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix} \quad \sigma_3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.\]
+We have identified the vector
+\[\mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}\]
+with the matrix
+\[x = x_0 e + x_1 \sigma_1 + x_2 \sigma_2 + x_3 \sigma_3.\]
+Now let $A$ be any $2 \times 2$ matrix. We define the action of the matrix $A$ on the self-adjoint matrix $x$ by
+\[x \rightarrow AxA^*\]
+% Source PDF 22
+\origpage{8}%
+and we denote the corresponding action on the vector $\mathbf{x}$ by $\phi(A)\mathbf{x}$. Notice that $(AxA^*)^* = A^{**}x^*A^* = AxA^*$, so that $AxA^*$ is again self-adjoint. Notice also that
+\[\det(AxA^*) = |\det A|^2 \det x.\]
+Therefore, if $A$ is in $SL(2, \mathbb{C})$, then
+\[\|\phi(A)\mathbf{x}\|^2 = \|\mathbf{x}\|^2,\]
+so that, if $A$ is in $SL(2, \mathbb{C})$, $\phi(A)$ represents a Lorentz transformation. Notice also that
+\[ABx(AB)^* = ABxB^*A^* = A(BxB^*)A^*\]
+so that
+\[\phi(AB)\mathbf{x} = \phi(A)\phi(B)\mathbf{x}.\]
+Thus, $\phi(AB) = \phi(A)\phi(B)$, so that $\phi$ is a homomorphism. Notice, however, that $\phi(-A) = \phi(A)$ so that $\phi$ is not one-to-one. The matrices $A$ and $-A$ correspond to the same Lorentz transformation.
+
+Suppose now that $A$ belongs to the subgroup $SU(2)$ of $SL(2, \mathbb{C})$. This means that $A$ is a unitary matrix, satisfying
+\[AA^* = I; \text{ i.e. } AIA^* = I.\]
+Therefore, if $\mathbf{e}_0$ denotes the vector
+\[\begin{pmatrix} 1 \\ 0 \\ 0 \\ 0 \end{pmatrix},\]
+which is represented by the $2 \times 2$ identity matrix $I$, then
+\[\phi(A)\mathbf{e}_0 = \mathbf{e}_0.\]
+If a Lorentz transformation $C$ satisfies $C\mathbf{e}_0 = \mathbf{e}_0$, then $C$ also carries the three-dimensional space $e_0^\perp$, consisting of vectors
+\[\begin{pmatrix} 0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix},\]
+into itself and $C$ is an orthogonal transformation on that three-dimensional space. Put another way, we can regard $O(3)$ as the subgroup of $L$ consisting precisely of those Lorentz transformations which satisfy $C\mathbf{e}_0 = \mathbf{e}_0$. Thus, the mapping $\phi$, when restricted to $SU(2)$, maps $SU(2)$ into $O(3)$.
+
+For example, let us consider the diagonal matrix
+\[U_\theta = \begin{pmatrix} \e^{-\ii \theta} & 0 \\ 0 & \e^{\ii \theta} \end{pmatrix}.\]
+% Source PDF 23
+\origpage{9}%
+The $\phi(U_\theta)\mathbf{x}$ may be computed by matrix multiplication as follows:
+\[\begin{aligned} U_\theta x U_{-\theta} &= \begin{pmatrix} \e^{-\ii \theta} & 0 \\ 0 & \e^{\ii \theta} \end{pmatrix} \begin{pmatrix} x_0 + x_3 & x_1 - \ii x_2 \\ x_1 + \ii x_2 & x_0 - x_3 \end{pmatrix} \begin{pmatrix} \e^{\ii \theta} & 0 \\ 0 & \e^{-\ii \theta} \end{pmatrix} \\ &= \begin{pmatrix} x_0 + x_3 & \e^{-2\ii \theta}(x_1 - \ii x_2) \\ \e^{2\ii \theta}(x_1 + \ii x_2) & x_0 - x_3 \end{pmatrix}. \end{aligned}\]
+Thus, $\phi(U_\theta)$ leaves $x_0$ and $x_3$ unchanged and hence is a rotation about the $x_3$ axis. Since it sends $x_1 + \ii x_2$ into $\e^{2\ii \theta}(x_1 + \ii x_2)$, we see that it is a rotation through angle $2\theta$ in the $x_1, x_2$ plane. We have thus shown that
+
+$\phi(U_\theta)$ is rotation through angle $2\theta$ about the $x_3$ axis.
+
+Notice that as $\theta$ ranges from 0 to $\pi$ the corresponding rotation goes from 0 to $2\pi$, making a complete circuit. As $\theta$ ranges from 0 to $2\pi$, the corresponding rotation goes through \emph{two} complete circuits. This is a reflection of the fact that $\phi(-A) = \phi(A)$.
+
+Similarly, consider the action of the unitary matrix
+\[V_\alpha = \begin{pmatrix} \cos \alpha & -\sin \alpha \\ \sin \alpha & \cos \alpha \end{pmatrix} \text{ for which } V_\alpha^* = V_{-\alpha}.\]
+We calculate $\phi(V_\alpha)\mathbf{x}$ by matrix multiplication as follows:
+\[V_\alpha x V_{-\alpha} = \begin{pmatrix} \cos \alpha & -\sin \alpha \\ \sin \alpha & \cos \alpha \end{pmatrix} \begin{pmatrix} x_0 + x_3 & x_1 - \ii x_2 \\ x_1 + \ii x_2 & x_0 - x_3 \end{pmatrix} \begin{pmatrix} \cos \alpha & \sin \alpha \\ -\sin \alpha & \cos \alpha \end{pmatrix}.\]
+We can easily determine the action of $\phi(V_\alpha)$ on the vector
+\[\mathbf{e}_2 = \begin{pmatrix} 0 \\ 0 \\ 1 \\ 0 \end{pmatrix}\]
+by taking $x_0 = x_1 = x_3 = 0$, so that
+\[x = \sigma_2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}.\]
+We find that $\phi(V_\alpha)\mathbf{e}_2 = \mathbf{e}_2$, so that $\phi(V_\alpha)$ must be a rotation about the $x_2$ axis.
+
+We now determine the action of $\phi(V_\alpha)$ on the basis vector
+\[\mathbf{e}_3 = \begin{pmatrix} 0 \\ 0 \\ 0 \\ 1 \end{pmatrix}\]
+by taking $x = \sigma_3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. We find
+\[V_\alpha \sigma_3 V_{-\alpha} = \begin{pmatrix} \cos \alpha & -\sin \alpha \\ \sin \alpha & \cos \alpha \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} \cos \alpha & \sin \alpha \\ -\sin \alpha & \cos \alpha \end{pmatrix} = \begin{pmatrix} \cos 2\alpha & \sin 2\alpha \\ \sin 2\alpha & -\cos 2\alpha \end{pmatrix}\]
+% Source PDF 24
+\origpage{10}%
+which corresponds to the vector
+\[\begin{pmatrix} 0 \\ \sin 2\alpha \\ 0 \\ \cos 2\alpha \end{pmatrix}.\]
+We conclude that
+\[\phi(V_\alpha)\mathbf{e}_3 = \mathbf{e}_3 \cos 2\alpha + \mathbf{e}_1 \sin 2\alpha\]
+so that $V_\alpha$ represents rotation through angle $2\alpha$ about the $x_2$ axis.
+
+As a third example, consider the diagonal matrix with real entries
+\[M_r = \begin{pmatrix} r & 0 \\ 0 & r^{-1} \end{pmatrix}.\]
+Since $M_r = M_r^*$, we have
+\[\begin{aligned} M_r \times M_r^* &= \begin{pmatrix} r & 0 \\ 0 & r^{-1} \end{pmatrix} \begin{pmatrix} x_0 + x_3 & x_1 + \ii x_2 \\ x_1 - \ii x_2 & x_0 - x_3 \end{pmatrix} \begin{pmatrix} r & 0 \\ 0 & r^{-1} \end{pmatrix} \\ &= \begin{pmatrix} r^2(x_0 + x_3) & x_1 + \ii x_2 \\ x_1 - \ii x_2 & r^{-2}(x_0 - x_3) \end{pmatrix}. \end{aligned}\]
+Thus the Lorentz transformation $\phi(M_r)$ leaves $x_1$ and $x_2$ alone whereas the $x_0$ and the $x_3$ coordinates are transformed into
+\[x'_0 = \frac{1}{2}(r^2 + r^{-2})x_0 + \frac{1}{2}(r^2 - r^{-2})x_3 \quad \text{and} \quad x'_3 = \frac{1}{2}(r^2 - r^{-2})x_0 + \frac{1}{2}(r^2 + r^{-2})x_3.\]
+We recall the definition of the hyperbolic functions:
+\[\cosh u = \frac{1}{2}(e^u + e^{-u}) \quad \text{and} \quad \sinh u = \frac{1}{2}(e^u - e^{-u}).\]
+The \emph{Lorentz boost} in the $z$ direction with parameter $t$, denoted by $L_t$, is defined as the transformation given by
+\[x'_1 = x_1, \quad x'_2 = x_2, \quad x'_0 = (\cosh t)x_0 + (\sinh t)x_3 \quad \text{and} \quad x'_3 = (\sinh t)x_0 + (\cosh t)x_3.\]
+In other words, $L_t^z$ is the Lorentz transformation given by the matrix
+\[L_t^z = \begin{pmatrix} \cosh t & 0 & 0 & \sinh t \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ \sinh t & 0 & 0 & \cosh t \end{pmatrix}.\]
+If we set $r = e^t$ then our preceding computation shows that
+\[\phi(M_{e^t}) = L_{2t}^z.\]
+To summarize: let $R_\theta^z$ denote rotation through angle $\theta$ about the $z$ axis, let $R_\theta^y$ denote rotation through angle $\theta$ about the $y$ axis. We have shown that
+\[\phi(U_\theta) = R_{2\theta}^z, \quad \phi(V_\theta) = R_{2\theta}^y \quad \text{and} \quad \phi(M_{e^t}) = L_{2t}^z.\]
+% Source PDF 25
+\origpage{11}%
+We might now ask what is the range of $\phi$: that is, which elements $C$ in the Lorentz group $L$ are actually of the form $\phi(A)$ for some $A$ in $SL(2, \mathbb{C})$? We first show that every $A$ in $SL(2, \mathbb{C})$ can be continuously joined to the identity by a curve $A_t$ of matrices which all lie in $SL(2, \mathbb{C})$. By a standard theorem of linear algebra we know that any $A$ is conjugate to an upper triangular matrix, that is
+\[A = B \begin{pmatrix} a & b \\ 0 & a^{-1} \end{pmatrix} B^{-1}.\]
+Now simply let $a_t$ be any curve of non-zero complex numbers with $a_0 = 1, a_1 = a$, and let $b_t$ be any curve of complex numbers with $b_0 = 0$ and $b_1 = b$. Then
+\[A = B \begin{pmatrix} a_t & b_t \\ 0 & a_t^{-1} \end{pmatrix} B^{-1}\]
+is a curve of matrices in $SL(2, \mathbb{C})$, with $A_0 = I$ and $A_1 = A$. This demonstrates explicitly that any $A$ in $SL(2, \mathbb{C})$ can be joined to the identity by a continuous curve.
+
+However, not every element of $L$ can be joined to the identity element by a continuous curve. For instance, there exist elements in $L$ which are $4 \times 4$ matrices with negative determinant. As the determinant is a continuous function, there can be no curve joining an element with a negative determinant to the identity. Furthermore, every element of $L$ preserves the set of time-like vectors, that is those vectors with $\|\mathbf{x}\|^2 > 0$. The set of time-like vectors falls into two components according to whether $x_0$ is positive or negative. An element of $L$ can interchange these two components, but obviously any element of $L$ which can be continuously joined to the identity must preserve each component. It follows that there are elements in $L$ which cannot lie in the range of $\phi$.
+
+We shall denote by $L^0$ the \emph{proper} Lorentz group, the subgroup of $L$ consisting of those transformations which have positive determinant and which preserve the forward light cone, that is, which send each component of the set of time-like vectors into itself. It will emerge from discussions in the course of the next few sections that the mapping $\phi$ sends $SL(2, \mathbb{C})$ onto $L^0$ and sends the subgroup $SU(2)$ onto the group $SO(3)$ of rotations in three-space.
+
+The proof goes as follows:
+
+\topic{\textbf{Lemma}}
+
+Every proper Lorentz transformation, $B$, can be written as
+\[B = R_1 L_u^z R_2,\]
+where $R_1$ and $R_2$ are rotations, and $L_u^z$ is a suitable Lorentz boost in the $z$ direction.
+
+\emph{Proof} We can write
+\[Be_0 = \begin{pmatrix} x_0 \\ \mathbf{x} \end{pmatrix},\]
+where $\mathbf{x} = x_1e_1 + x_2e_2 + x_3e_3$ and $x_0^2 - \|\mathbf{x}\|^2 = 1$. We can find a rotation $S$ which
+% Source PDF 26
+\origpage{12}%
+rotates the vector $\mathbf{x}$ to the positive $z$ axis, so
+\[SBe_0 = \begin{pmatrix} x_0 \\ 0 \\ 0 \\ \|\mathbf{x}\| \end{pmatrix}.\]
+The self-adjoint matrix that corresponds to $SBe_0$ is thus
+\[\begin{pmatrix} x_0 + \|\mathbf{x}\| & 0 \\ 0 & x_0 - \|\mathbf{x}\| \end{pmatrix}.\]
+Now choose $r$ so that $r^2 = (x_0 + \|\mathbf{x}\|)^{-1} = x_0 - \|\mathbf{x}\|$. (Remember that
+\[(x_0 + \|\mathbf{x}\|)(x_0 - \|\mathbf{x}\|) = x_0^2 - \|\mathbf{x}\|^2 = 1.\]
+Then applying $M_r$ gives $\phi(M_r)SBe_0 = e_0$. Thus $\phi(M_r)SB$ is a rotation; call it $R_2$. We thus have
+\[\phi(M_r)SB = R_2\]
+or
+\[B = S^{-1}[\phi(M_r)]^{-1}R_1.\]
+This is the desired decomposition with $R_1 = S^{-1}$ and $L_u^z = [\phi(M_r)]^{-1}$.
+
+In Section~1.6 we will prove a theorem due to Euler which asserts that every rotation $R$ in three-dimensional space can be written as a product
+\[R = R_\theta^z R_\phi^y R_\psi^z\]
+that is, as a rotation about the $z$ axis, followed by a rotation about the $y$ axis, followed by a rotation about the $z$ axis again. (The angles $\theta$, $\phi$, $\psi$ are called the \emph{Euler angles} of the rotation $R$.) Combined with the above lemma, we conclude that every element of the proper Lorentz group can be written as a product of elements of the form $L_u^z$, $R_\theta^z$ and $R_\phi^y$. But each of these is in the image of $\phi$. So, granted Euler's theorem, we conclude that $\phi(SL(2, \mathbb{C}))$ is all of the proper Lorentz group.
+
+\section{The action of a group on a set}
+
+We now return to some general definitions. Let $G$ be a group and let $M$ be a set. We say that we have an \emph{action} of $G$ on $M$ if we are given a mapping of $G \times M \rightarrow M$ sending $(a, m)$ into $am$ which satisfies the associative law
+\[a(bm) = (ab)m\]
+and
+\[em = m \quad \text{for any } m \text{ in } M,\]
+where $e$ is the identity element of the group. Thus, an action of a group $G$ on a set $M$ is nothing other than a homomorphism from $G$ into the group of all one-to-one
+% Source PDF 27
+\origpage{13}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-3}
+  \caption{}\label{fig:1.3}
+\end{figure}
+transformations of $M$. Examples from the preceding section include the action of $SL(2, \mathbb{C})$ (a group) on Minkowski space (a set) and the action of the permutation group $S_3$ on the set of vertices of the equilateral triangle.
+
+Let $G$ act on $M$ and let $m$ be a point of $M$. We can consider the subset of $M$ consisting of all points of the form $am$ as $a$ ranges over all elements of $G$. This subset of $M$ is called the \emph{orbit} of the point $m$ under the action of $G$ on $M$ and is denoted by $G \cdot m$. Thus, $G \cdot m = \{am | a \in G\}$. Thus, for example, in Fig.~1.3 we have marked some orbits of various points in the triangle under the action of $S_3$. Notice in this example that a ‘typical’ point $x$ has six points in its orbit, but there exist certain exceptional points $\bullet$ and $\times$ with three-element orbits and one point $\circ$ whose orbit consists of itself alone.
+
+As another example, we can consider the group $SO(3)$, whose elements act as rotations in three-dimensional Euclidean space. The orbit of any point which is not the origin is the sphere centered at the origin and passing through that point, but the orbit of the origin is just one point, the origin itself.
+
+Given any point $m$ in $M$ we can consider the subset of $G$ consisting of those $a$ in $G$ which satisfy $am = m$. It is clear that if $am = m$, then $a^{-1}m = m$. Furthermore, if $am = m$ and $bm = m$, then $(ab)m = m$. Thus, the set of such $a$ forms a subgroup of $G$, which is called the \emph{isotropy group} of $m$ and is denoted by $G_m$. Thus, for example, in the case of $SO(3)$ acting on three-dimensional space, the isotropy group of any point $m \neq 0$ will consist of those rotations which preserve the point in question, that is the subgroup of rotations about the axis passing through the point. Thus for each non-zero point $m$ the group $G_m$ is isomorphic to $SO(2)$ and consists of rotations in the plane perpendicular to $m$. Notice that any two such isotropy subgroups $G_m$ are isomorphic as abstract groups, but are different subgroups of $SO(3)$. The isotropy group of the origin is the entire group $SO(3)$.
+
+In the case of $S_3$ acting on the triangle, the isotropy group of a typical point $x$ will consist of the identity alone. The isotropy group of a point $\bullet$ with a three-element orbit will consist of the identity and one reflection. Finally, the isotropy group of the center point $\circ$ is the entire group $S_3$. Notice that in all cases the product of the number of elements in the orbit by the number of elements in the isotropy subgroup is six, which is the number of elements in $S_3$.
+
+This fact is true in general. Suppose that $G$ is a finite group, and let $\#G$ denote the number of elements in $G$. Let $m$ be a point of $M$, and consider the orbit of $m$ under $G$, which contains $\#(G \cdot m)$ elements. If $n$ is an element of this orbit, then $n = am$ for some $a$ in $G$. If $n = bm$ as well, then $a^{-1}b$ must lie in $G_m$. This means that to each element $n$ there are exactly $\#G_m$ group elements which map $m$ into $n$. Therefore, since every element of $G$
+% Source PDF 28
+\origpage{14}%
+carries $m$ into some orbit element, we conclude that
+\[\#G = \#(G \cdot m) \cdot \#G_m.\]
+If $M$ consists of a single orbit, we say that $G$ acts \emph{transitively} on $M$. Any time that we have a transitive group action of $G$ on $M$, we can, by choosing a point $m$ in $M$, determine a partition of $G$ into classes, called \emph{cosets}, of the form
+\[aG_m = \{ab \quad \text{for all } b \text{ in } G_m\}.\]
+Each coset contains the same number of elements as the subgroup $G_m$. The coset $aG_m$, which consists of all group elements that carry the point $m$ into the point $am$, may be identified with the point $am$. Since $G$ acts transitively on $M$, there is, for each element $n$ of $M$, at least one element $b$ of $G$ such that $n = bm$. We have therefore identified each point of $M$ with a coset of $G$. By introducing the notation $G/G_m$ for the set of cosets, we may identify
+\[M \quad \text{with} \quad G/G_m.\]
+As an example of this identification, let $M$ be the set of vertices of an equilateral triangle and let $G$ be the group $S_3$, which permutes these vertices. We partition $G$ into cosets by selecting vertex 1 (though 2 or 3 would have served equally well). Then the coset $\{e, (23)\}$, which is the isotropy group $G_1$ itself, is identified with vertex 1. The coset $\{(123), (12)\}$, consisting of elements which carry vertex 1 into vertex 2, is identified with vertex 2, and the coset $\{(132), (13)\}$ is similarly identified with vertex 3.
+
+This identification of elements of $M$ with cosets of $G$ provides a useful way of constructing a set $M$ on which $G$ acts transitively. Suppose that $H$ is a subgroup of $G$. We can form the cosets $aH$, each containing $\#H$ elements, so that there are $\#G/\#H$ cosets in all. We define the action of a group element $g$ on a coset $aH$ by $g(aH) = (ga)H$. This construction yields the same result no matter which element of the coset we choose. If, instead of $a$, we had chosen a different element $a' = ah$ (where $h \in H$, so that $a'$ and $a$ are in the same coset), then $g(a'H) = (ga')H = (gah)H = (ga)(hH) = (ga)H$ since $hH$ is just the subgroup $H$. Thus we have a rule by which $G$ acts on the space of cosets $M = G/H$, and we may label each coset in $M$ by the name of any element of $G$ which lies in that coset.
+
+As an example of the construction, we construct a two-element set $M$ on which the group $S_3$ acts transitively. We start with the subgroup $H = \{e, (123), (132)\}$, which corresponds to \emph{rotational} symmetries of an equilateral triangle. The set $M$ consists of two cosets: $\{e, (123), (132)\}$, which we call simply $[e]$, and $\{(12), (13), (23)\}$, which we call $[(12)]$. The elements of $H$ carry each point of $M$ into itself; the other three elements of $S_3$ carry $[e]$ into $[(12)]$ and $[(12)]$ into $[e]$.
+
+\section{Conjugation and conjugacy classes}
+
+One set $M$ on which a group $G$ can act is the group $G$ itself. When $G$ acts on itself by left multiplication, so that $a$ transforms $b$ into $ab$, then the action is always transitive. For any group elements $c$ and $b$ there is an element $a = cb^{-1}$ such that $ab = cb^{-1}b = c$.
+% Source PDF 29
+\origpage{15}%
+Correspondingly, the isotropy subgroup of each group element, $G_b$, consists of the identity alone, since $ab = b$ implies that $a = e$.
+
+There is another natural way for a group to act on itself which leads to less trivial orbits and isotropy subgroups. We say that $G$ acts on itself by \emph{conjugation} if $a$ acting on $b$ is $aba^{-1}$. Conjugation always defines a group action, since the action of $ac$ on $b$ yields
+\[(ac)b(ac)^{-1} = acbc^{-1}a^{-1} = a(cbc^{-1})a^{-1},\]
+which is the same as the action (by conjugation) of $c$ followed by the action of $a$.
+
+The orbits of a group under conjugation are called the \emph{conjugacy classes} of the group. Two elements $b$ and $c$ belong to the same conjugacy class if there exists an element $a$ such that
+\[aba^{-1} = c.\]
+From this equation follow two straightforward consequences:
+\begin{description}
+\item (1) The identity is always a one-element conjugacy class. \emph{Proof:} $aea^{-1} = e$ for any $a$.
+
+\item (2) For an Abelian (commutative) group, every element is in a conjugacy class by itself. \emph{Proof:} $aba^{-1} = aa^{-1}b = b$ in this case.
+\end{description}
+
+The isotropy group $G_b$ of an element $b$ under conjugation consists of those elements $a$ for which $aba^{-1} = b$. One such element is $a = e$, another is $b$ (if $b \neq e$), and a third is $b^{-1}$ (if $b^{-1} \neq b$). The number of elements in the subgroup $G_b$ of course obeys the general rule $\#G = \#(G \cdot b) \cdot \#G_b$ for any finite group. It follows that the number of elements in any conjugacy class is always a divisor of the number of elements of the group.
+
+For any group of matrices, conjugate group elements $B$ and $C$ satisfy
+\[ABA^{-1} = C.\]
+It follows immediately that matrices $B$ and $C$ have the same eigenvalues, and hence the same determinant and trace.
+
+As an example, we list the conjugacy classes of the group $S_3$. One class consists of the identity element $e$ alone. The second class consists of the two elements (123) and (132) (note that $(23)(123)(23)^{-1} = (132)$.) Both these elements represent $120^\circ$ rotations of an equilateral triangle. The third conjugacy class consists of the remaining three elements, (12), (13) and (23), which represent reflections of an equilateral triangle in the perpendicular bisector of a side.
+
+More generally, for any permutation group, one can show that elements with the same ‘cycle structure’ always belong to the same conjugacy class*. For example, the group $S_4$ has five conjugacy classes as follows:
+\begin{itemize}
+\item the identity $e$ (one element);
+
+\item (123), (132), (124), etc. (eight elements);
+
+\item (12), (13), etc. (six elements);
+
+\item (12)(34), (13)(24), (14)(23) (three elements);
+
+\item (1234), (1243), etc. (six elements).
+\end{itemize}
+* See Section~8, Chapter~2.
+% Source PDF 30
+\origpage{16}%
+\section{Applications to crystallography}
+
+The concept of an orbit of a group action is useful in clarifying the notion of 'form' in crystallography. Ordinary table salt, NaCl, if allowed to crystallize under carefully controlled conditions, forms cubic crystals. Let $C$ be the cube in $\mathbb{R}^3$ whose vertices are the points $(\pm 1, \pm 1, \pm 1)$. The group of all orthogonal transformations which carry $C$ into itself is denoted in crystallographic notation by $O_h$. It is clear that any linear transformation sending $(x, y, z)$ into $(u, v, w)$, where the $u, v, w$ are permutations of $\pm x, \pm y, \pm z$, carries the cube into itself, and that these are the only linear transformations which preserve the cube. There are eight choices of $\pm$ and six possible permutations of $x, y, z$. The group $O_h$ thus contains 48 elements.
+
+NaCl can, however, crystallize in other forms. If a small amount of urea is added, then small equilateral triangles replace the corners of the cube. These triangles are congruent, so the crystal is still invariant under $O_h$. As more urea is added, the triangles open up into hexagons. Finally, the cube faces disappear altogether and we have an octahedron. (See Figs.~1.4(a)--(d).)
+
+The group preserving the cube is thus the same as the group of the octahedron (which is the reason for the notation $O_h$).
+
+The crystal whose appearance is as in the figure is said to show faces of two different \emph{forms}; the eight triangular faces constitute one form whereas the six octagonal faces (modifications of the original cube faces) constitute the other form. The relative size of the various forms is called the \emph{habit} of the crystal.
+
+Crystals that are grown under careful conditions will develop into cubes or octahedra or other regular shapes. But if you go and pick up a crystal in the field, it will most likely have a rather irregular shape. Nevertheless, it does exhibit a symmetry, but in a more subtle sense. The first major discovery, by Nicolas Steno (1669) and Christian Huyghens in the field of crystallography is the celebrated 'law of corresponding angles' that says that the angles between 'corresponding faces' on all crystals of the same substance are equal. Put another way, suppose that we draw the normals to each of the faces, so as to get a set of points, on the unit sphere. Then (up to a rotation of the sphere) this set of points is the same for crystals of the same substance, although some of the points may be missing in a given crystal (i.e. some faces do not make their appearance). Furthermore, if a substance does (under controlled conditions)
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-4}
+  \caption{}\label{fig:1.4}
+\end{figure}
+% Source PDF 31
+\origpage{17}%
+crystallize into a regular body, then the set of normals of \emph{any} crystal of that substance is invariant under the group of symmetries of the body. For example, suppose a substance crystallizes on occasion as a cube. Then the set of normals of any crystal of this substance will be invariant under $O_h$. Steno's 'law' appears in a caption to a figure in the appendix to his book entitled \emph{De Solido intra Solidum Naturaliter Contento} (Florence, 1669).
+
+The concept of an orbit of a group action allows us to explain in more detail what the crystallographers mean by the concept of the 'form' of a crystal. As we have already indicated, the observed symmetry of a crystal is best expressed in terms of directions. The law of the constancy of corresponding angles says that it is the collection of normal directions to the faces that is invariant (up to an overall rotation). These directions are the same for all crystals of the same substance, even though the outward appearance of the crystal might be quite irregular. We can consider these directions as points on the unit sphere. The group of symmetries of the crystal acts on this set of points. An orbit of the symmetry group acting on this set of directions is what is called a form of the crystal. To quote from a standard textbook (Phillips, \emph{An Introduction to Crystallography}, p. 9): 'A rigid definition of a form is "the assemblage of faces necessitated by the symmetry when one face is given."'
+
+Let us describe the possible types of orbits for the cubic group, $G = O_h$. We know that the number of elements in an orbit must divide the order of the group, which in this case is 48. It is clear that if we pick a generic point $(x, y, z)$, with no two coordinates equal in absolute value and no coordinate zero, then the isotropy group $G_{(x,y,z)}$ consists only of the identity, and thus the orbit of this point contains the full 48 elements. The isotropy group of a point of the form $(x, x, z)$, $|x| \neq |z|$, $x \neq 0$, $z \neq 0$, consists of the two-element permutation group -- the group of transformations which permute the first two variables. The orbit through $(x, x, z)$ thus contains 24 elements. Similarly, the orbit through $(x, x, 0)$ contains 12 elements. The orbit through $(x, x, x)$ contains eight elements and the orbit through $(1, 0, 0)$ six elements. This last orbit corresponds to the set of faces of a cube -- it is called the cubic form of the crystal. The eight-element orbit corresponds to the set of faces of the octahedron -- it is called the octahedral form.
+
+The crystallographers use the notation $\bar{x}$ for $-x$. Thus, the cubic form consists of the six elements
+\[(1, 0, 0), (\bar{1}, 0, 0), (0, 1, 0), (0, \bar{1}, 0), (0, 0, 1), (0, 0, \bar{1}).\]
+The octahedral orbit is the orbit of the point $(1, 1, 1)$. (We write $(1, 1, 1)$ instead of $(1/3^{\frac{1}{4}}, 1/3^{\frac{1}{4}}, 1/3^{\frac{1}{4}})$, since we are really interested in the direction. We can always remember to normalize if we want the points to lie on the unit sphere.) The octahedral form thus consists of the eight points
+\[(1, 1, 1), (\bar{1}, 1, 1), (1, \bar{1}, 1), (1, 1, \bar{1}), (\bar{1}, \bar{1}, 1), (1, \bar{1}, \bar{1}), (\bar{1}, 1, \bar{1}), (\bar{1}, \bar{1}, \bar{1}).\]
+It is convenient to have a way of representing points of the sphere on the plane of the paper. A standard convention is to use stereographic projections. If we project from the south pole, as shown in Fig.~1.5, all points on the upper hemisphere are mapped into the
+% Source PDF 32
+\origpage{18}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-5}
+  \caption{}\label{fig:1.5}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-6}
+  \caption{}\label{fig:1.6}
+\end{figure}
+interior of the circle. We use a solid dot in the interior (or boundary) of the circle to represent a point coming from the upper hemisphere (or equator). Thus, Fig.~1.6(a) represents the north pole, $(0, 0, 1)$. For points on the lower hemisphere we project from the north pole, and represent the corresponding points (which are now also inside the circle) by open dots. Thus, Fig.~1.6(b) represents the south pole, $(0, 0, \bar{1})$. If points from the upper and lower hemisphere project onto the same point, we use a circle with a center dot. The $+x$ direction runs down and the $+y$ direction runs to the right. We can now enumerate the different forms of the group $O_h$, corresponding to the different possible orbits. For each form it is worthwhile to try to visualize the isotropy group of a point in the orbit (see Fig.~1.7).
+
+There are, of course, many different forms corresponding to $(x, x, z)$, to $(x, y, 0)$ and $(x, y, z)$. It turns out to be convenient to distinguish, among the $(x, x, z)$ forms, between the cases $x > z$ and $x < z$. Representative crystals of the first case have triangular faces, while in the second case the faces are quadrilaterals (Figs.~1.7(a),(c),(e)). These are the 'pure forms' of a crystal of cubic symmetry. The substance may also crystallize in a combination of forms. That is, the set of normals to the faces may constitute more than one orbit.
+
+The relative preponderance of the constituent forms is called the habit of the crystal. If we examine the forms that actually arise for a substance possessing cubic symmetry, we discover a remarkable fact: although, in principle, the values of the unrestricted variables $x, y$ or $z$ in forms of the last four types can be arbitrary, the observed values are always small integers. (Actually, the $(x, y, z)$ is only determined up to scalar multiple; it is the set of ratios such as $x/y$ that are the invariants. What is observed is that these values are always rational numbers, so, multiplying by a suitable factor, we can arrange that
+% Source PDF 33
+\origpage{19}%
+(a)
+
+(b)
+
+(c)
+
+(d)
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-7}
+  \caption{}\label{fig:1.7}
+\end{figure}
+% Source PDF 34
+\origpage{20}%
+(e)
+
+(f)
+
+(g)
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-7}
+  \caption{}\label{fig:1.7}
+\end{figure}
+the $(x, y, z)$ are integers; and these turn out to be relatively small integers.) This is a special case of the celebrated law of rational indices, discovered by Haüy in 1784. We shall discuss this law later on.
+
+We can now pose the following problem: what are the possible observed symmetry groups of crystals, and for each group what are the possible forms? Since a crystal has a finite number of faces, we can clearly tackle the first part of our problem by looking for all possible finite subgroups of the group of Euclidean motions in $\mathbb{R}^3$. We shall turn to this problem in Section~1.9.
+% Source PDF 35
+\origpage{21}%
+\section{The topology of $SU(2)$ and $SO(3)$}
+
+An important result about isotropy subgroups will enable us to learn more about the structure of the group $SO(3)$. Let $m$ be a point of $M$ and let $a$ be an element of $G$. We claim that
+\[G_{am} = aG_m a^{-1}. \quad (6.1)\]
+By this we mean that a group element $c$ lies in $G_{am}$ if and only if $c = aba^{-1}$, where $b$ is in $G_m$. Indeed, if $b$ is in $G_m$ so that $bm = m$, then $c(am) = (aba^{-1})am = abm = am$, so that $c$ is in $G_{am}$. Conversely, if $cam = am$, then $a^{-1}ca = b$ lies in $G_m$, so $c = aba^{-1}$.
+
+We will have many occasions to use this important formula. As our first application, we will explain the concept of Euler angles and use them to prove that the mapping $\phi$ of Section~1.2 sends $SU(2)$ onto all of $SO(3)$. Euler's description of an arbitrary element $R$ of $SO(3)$ is that any such element can be written as the product of three rotations
+\[R = R_\phi^z R_\theta^z R_\psi^z.\]
+Here $R_\psi^z$ denotes a rotation through angle $\psi$ about the $z$ axis, $R_\theta^z$ denotes rotation through angle $\theta$ about the $y$ axis, and $R_\phi^z$ is another rotation through angle $\phi$ about the $z$ axis. The angles $\psi, \theta$ and $\phi$ are known as the Euler angles of $R$. Observe that once we know that any $R$ has such a decomposition, then, in fact, we know that $R$ can be represented by a matrix in $SU(2)$. Indeed, we have already constructed, in Section~1.2, matrices which map onto any rotation about the $z$ axis and any rotation about the $y$ axis, so we can construct a matrix in $SU(2)$ which maps onto any product of such rotations. To prove Euler's theorem, let $n$ be the north pole of the unit sphere (Fig.~1.8). The rotation $R$ is completely determined by a knowledge of the image $Rn$ of $n$, and of the image of any unit tangent vector to the sphere passing through $n$.
+
+If $B$ is some other rotation with $Bn = Rn$, then $R = CB$, where $C$ is some rotation with $CBn = Bn$. In other words, $C$ is in the isotropy group $SO(3)_{Rn}$ and thus is a rotation about the axis through $Rn$. Now we can get from $n$ to any point on the unit sphere (in particular to $p = Rn$) by first applying a rotation about the $y$ axis to move $n$ to a point on the same latitude as $p$, then rotating about the $z$ axis to move this point into $p$ (Figs.~1.9(a)--(c)). Taking $p = Rn$, we thus see that we can write $Rn = R_\phi^z R_\theta^z n$.
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-8}
+  \caption{}\label{fig:1.8}
+\end{figure}
+% Source PDF 36
+\origpage{22}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-9}
+  \caption{}\label{fig:1.9}
+\end{figure}
+That is, $R_n = B_n$ with $B = R_\phi^z R_\theta^y$. But this means that $R = CB$, where $C$ is in $SO(3)_{B_n}$, so $C = BDB^{-1}$, where $D$ is in $SO(3)_n$. Thus, $D$ is a rotation about the $z$ axis, i.e. $D = R_\psi^z$ for some angle $\psi$. Thus,
+\[\begin{aligned} R &= BDB^{-1}B \\ &= BD = R_\phi^z R_\theta^y R_\psi^z \end{aligned}\]
+proving Euler's theorem.
+
+We have shown that the mapping $\phi$ from $SU(2)$ to $SO(3)$ is surjective and in fact two-to-one. From this fact, we shall deduce an interesting topological property of the rotation group $SO(3)$. Recall that every element of $SU(2)$ can be written as
+\[\begin{pmatrix} a & b \\ -\bar{b} & \bar{a} \end{pmatrix}, \quad \text{where } |a|^2 + |b|^2 = 1.\]
+Let us write $a = y_1 - iy_2$ and $b = y_3 - iy_4$. Then the parameters $y_1, y_2, y_3, y_4$ describe the points of $SU(2)$ and are subject to the constraint
+\[y_1^2 + y_2^2 + y_3^2 + y_4^2 = 1.\]
+In other words, relative to this parametrization, the group $SU(2)$ looks like a three-dimensional unit sphere in the four-dimensional $y$ space. The identity element $e$ corresponds to the point $(1, 0, 0, 0)$ and $-e$ corresponds to the antipodal point $(-1, 0, 0, 0)$. Now the sphere in any positive dimension has the property that any closed curve can be shrunk to a point. In more detail: let $\gamma(t)$ be a continuous curve with $\gamma(0) = \gamma(1) = e$. By moving $\gamma$ a little we may assume that $\gamma$ does not pass through the point $(-1, 0, 0, 0)$ for any value of $t$. We can then continuously deform $\gamma$ to the constant map by pushing each point $\gamma(t)$ along the great circle from the 'south pole' $(-1, 0, 0, 0)$ to the 'north pole' $(1, 0, 0, 0)$. We say that $SU(2)$ is \emph{simply connected}.
+
+Now let us examine the situation for $SO(3)$. Consider a rotation through angle $t$ about the $z$ axis in $SO(3)$. As $t$ ranges from zero to $2\pi$, the rotation $R_t^z$ describes a closed curve in $SO(3)$. We will prove that this closed curve cannot be continuously deformed to the constant curve in $SO(3)$. We can consider the pre-image of this curve in $SU(2)$. That is, we can consider the curve $C(t)$ in $SU(2)$ with the property that $C(0) = e$, that $C$ is
+% Source PDF 37
+\origpage{23}%
+continuous, and that $\phi(C(t)) = R_t^z$. Remember that $\phi$ is two-to-one, and that the two points in $SU(2)$ which map into the same point in $SO(3)$ are antipodal points on the three-dimensional sphere. Therefore the requirement of continuity fixes $C$ completely and it is in fact the semicircle in the $y_3 = y_4 = 0$ plane given by $y_1(t) = \cos t/2$, $y_2(t) = \sin t/2$. Thus, $C(2\pi) = -e$. By continuity, the same must hold true for any nearby curve; that is, if $B(s, t)$, a curve in $SO(3)$, depends continuously on $s$ and $t$ with $B(s, 0) = B(s, 2\pi) =$ the identity element in $SO(3)$, and if $B(0, t) = R_t^z$, then we can find a curve $C(s, t)$ in $SU(2)$ so that $C$ depends continuously on $s$ and $t$ and has values in $SU(2)$ with $\phi(C(s, t)) = B(s, t)$. Then the same argument shows that $C(s, 2\pi) = -e$. But this implies that there is no way of shrinking the curve $R_t^z$ to the constant curve, i.e. there cannot be any continuous $B$ with $B(1, t)$ identically equal to the identity element in $SO(3)$.
+
+Now suppose we go around the circle in $SO(3)$ twice, that is we let $t$ range from zero to $4\pi$. Then the pre-image curve in $SU(2)$ will be a complete circle, which we \emph{can} shrink to a point in $SU(2)$. Hence, by looking at the image under $\phi$ of the various deformed curves, we can shrink our original double circuit to a point in $SO(3)$. To summarize, we have shown that the curve consisting of a family of rotations about an axis traversed once from 0 to $2\pi$ cannot be deformed to a point, while this same curve when traversed twice \emph{can} be shrunk to a point! It is easy to see that this same argument can be generalized to prove the following: take any curve in $SO(3)$ which is closed. Either it can be deformed to a constant curve, or it cannot be, but going around it twice gives a curve which can be deformed to the identity.
+
+This observation is of importance in the theory of elementary particles and is related to the notion of spin. Rotating an electron $360^\circ$ about an axis does not bring the electron back to the same state, but rotating it $720^\circ$ does. This property is crucial to the Dirac theory of electrons. Dirac also suggested the following physical experiment to indicate the difference between a $360^\circ$ rotation and a $720^\circ$ rotation. Suppose we take a wrench-shaped object and attach two rubber bands to each of the prongs and one to the handle, fixing the ends of the bands by attaching them to the wall as in Fig.~1.10. If the wrench is rotated through $360^\circ$, the bands will become entangled and it can be shown that there is no way by stretching or looping to disentangle them. However, if we rotate the wrench through $720^\circ$, the bands can be disentangled without moving the wrench. For details, we refer the reader to a very clear exposition given by Bolker (1973), \emph{Am}.
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-10}
+  \caption{}\label{fig:1.10}
+\end{figure}
+% Source PDF 38
+\origpage{24}%
+\emph{Math Mthly}, Vol. 80, No. 9. A simpler, but less convincing, experiment is the following: hold a cup of water in your hand. Try, without changing your grip on the cup or spilling the water, to rotate the cup (do not move your legs). You will find that you can make a $720^\circ$ rotation but not $360^\circ$.
+
+\section{Morphisms}
+
+Let the group $G$ act on two different sets $M_1$ and $M_2$. Suppose that we are given a mapping $f$ from $M_1$ to $M_2$. We say that $f$ is \emph{equivariant} with respect to the actions of $G$, or that $f$ is a \emph{G-morphism} if, for all $a$ in $G$ and all $m_1 \in M_1$, we have
+\[f(am_1) = af(m_1).\]
+In other words, it does not matter whether we first apply a group element and then the mapping $f$, or first apply $f$ and then the group element. The notion of morphism will be very important in all that follows.
+
+As a first example, suppose that the action of $G$ on $M_2$ is trivial. That is, we suppose that $m_2 = am_2$ for all $a$ in $G$ and $m_2$ in $M_2$. Then the requirement of equivariance is that $f(am_1) = f(m_1)$ for all $m_1$ in $M_1$. In other words, $f$ must be constant on the various orbits in $M_1$. This trivial example is of great importance in practical applications where we use measurements to deduce the existence of a group action. For example, suppose we measure the values of some function on a set with five elements. For a function 'chosen at random' we would expect to get five different values. Suppose we consistently observe only two values. We are then led to believe that there is a group acting on a set with two orbits and the function $f$ is equivariant (for the trivial action, this is called \emph{invariant}) under the action of $G$.
+
+As a second example, let $M_1$ be an arbitrary set on which $G$ acts. Let $M_2 = \text{Subg}(G)$ be the set of all subgroups of $G$. We let $G$ act on $M_2$ by conjugation: that is, if $H$ is a subgroup of $G$, then $a$ sends $H$ into $aHa^{-1}$. It is easy to check that this does indeed define an action of $G$ on $\text{Subg}(G)$. Now define the mapping, $f$, from $M_1$ into $M_2$ by $f(m) = G_m$. In other words, $f$ assigns to each point of $M$ its isotropy subgroup $G_m$. The assertion that $f$ be a morphism reads
+\[f(am) = G_{am} = aG_m a^{-1}\]
+which we know to be true.
+
+Here is a closely related example: let $G \times M$ denote the Cartesian product of $G$ and $M$, so that $G \times M$ consists of all pairs $(b, m)$, where $b$ is in $G$ and $m$ is in $M$. Let $G$ act on $G \times M$ by
+\[a(b, m) = (aba^{-1}, am).\]
+Relative to this action, we can define two simple morphisms
+% Source PDF 39
+\origpage{25}%
+\[\begin{array}{ccc} G \times M & \xrightarrow{\theta} & M \\ \tau \downarrow & & \\ G & & \end{array}\]
+\[\theta(b, m) = m\]
+\[\tau(b, m) = b.\]
+We let $G$ act on itself by conjugation:
+\[a \text{ acting on } b \text{ is } aba^{-1}.\]
+Then we have indeed described an action of $G$ on $G \times M$ and the maps $\theta$ and $\tau$ are $G$-morphisms.
+
+Let $Z \subset G \times M$ be the subset consisting of all pairs $(b, m)$ such that $bm = m$:
+\[Z = \{(b, m) | bm = m\}.\]
+Notice that $Z$ is carried into itself, as a set, by any $a \in G$:
+\[\text{if } bm = m, \text{ then } (aba^{-1})am = am\]
+so
+\[\text{if } (b, m) \in Z, \text{ then } a(b, m) \in Z.\]
+We write this as $aZ \subset Z$. (Of course, the same holds for $a^{-1}$, so $aZ = Z$ as a set.)
+
+Let $\rho: Z \rightarrow M$ denote the restriction of $\theta$ to $Z$ and let $\sigma: Z \rightarrow G$ denote the restriction of $\tau$ to $Z$. So we have the diagram of maps:
+\[\begin{array}{ccc} & \rho & \\ Z & \longrightarrow & G \times M \\ & \searrow \sigma & \\ & & Z \end{array} \xrightarrow{\theta} M\]
+or simply
+\[\begin{array}{ccc} & \rho & \\ Z & \longrightarrow & M \\ \sigma & & \\ & & G \end{array} \quad (*)\]
+For a fixed $m \in M$, its inverse image, $\rho^{-1}(m)$, is precisely the set of all $(a, m)$, where $a$ belongs to the isotropy group of $m$:
+\[\rho^{-1}(m) = G_m \times \{m\} = \{(a, m) | a \in G_m\}.\]
+For an $a$ in $G$, its \emph{fixed point set} consists of all $m$ in $M$ left fixed by $a$, so $FP(a) = \{m | am = m\}$. Then the inverse image $\sigma^{-1}(a)$ of an $a$ in $G$ is the set of all $(a, m)$, where $m$
+% Source PDF 40
+\origpage{26}%
+belongs to the fixed point set of $a$:
+\[\sigma^{-1}(a) = \{a\} \times FP(a) = \{(a, m) \mid m \in FP(a)\}.\]
+We can thus think of our diagram (*) as saying that $Z$ is ‘fibered’ over $M$, the fiber over an individual point $m$ being its isotropy group, and also is fibered over $G$, the fiber over each group element being its fixed point set.
+
+Notice that $e \in G_m$ for every $m$, that is $\{e\} \times M \subset Z$. For an application in the next section, it is convenient to remove this subset from $Z$. Let
+\[Y = Z - \{e\} \times M = \{(a, m) \mid am = m, a \neq e\}.\]
+We let $\rho_1$ and $\sigma_1$ denote the restrictions of $\rho$ and $\sigma$ to $Y$. So $\rho_1(a, m) = m$ and $\sigma_1(a, m) = a$. As before, $\sigma_1^{-1}(a) = \{a\} \times FP(a)$, while
+\[\rho_1^{-1}(m) = (G_m - \{e\}) \times \{m\} = \{(a, m) \mid am = m, a \neq e\}.\]
+As a simple example, let $G$ be the group of symmetries of the equilateral triangle; let $M$ be the set of three vertices of the triangle. Then $Z$ consists of six elements:
+\[\begin{aligned} &(e, 1), ((23), 1) \\ &(e, 2), ((13), 2) \\ &(e, 3), ((12), 3). \end{aligned}\]
+The mapping $\rho^{-1}$ assigns to each vertex of the triangle the pairs of elements involving that vertex: e.g.
+\[\rho^{-1}(1) = \{(e, 1), ((23), 1)\}.\]
+The mapping $\sigma^{-1}$ assigns to each group element its fixed point set, so
+\[\sigma^{-1}(e) = \{(e, 1), (e, 2), (e, 3)\}\]
+\[\sigma^{-1}((23)) = \{((23), 1)\}, \text{ etc.}\]
+$\sigma^{-1}((123))$ and $\sigma^{-1}((132))$ are the empty set, since these rotations have no fixed points.
+
+To construct $Y$ in these examples, we delete $(e, 1)$, $(e, 2)$ and $(e, 3)$ from $Z$, leaving just three elements. Then $\rho_1^{-1}(1)$ is the single element $((23), 1)$, for example, and $\sigma_1^{-1}(e)$ is empty.
+
+Suppose that $G$ is a \emph{finite} group, and that each $a \neq e$ has only finitely many fixed points. (For example, we might take $G$ to be a finite subgroup of the group $SO(3)$ and take $M$ to be the unit sphere $S^2$ in $\mathbb{R}^3$. If a point $m \in S^2$ is fixed by $a \in G$, then $s = -m$ is also left fixed by $a$. But if any other point is left fixed, then $a$ leaves two linearly independent vectors fixed, and hence must leave the entire plane through these vectors pointwise fixed. Since $a$ is orthogonal, it must carry the line perpendicular to this plane into itself, and since the determinant of $a$ is 1, it must be the identity on this line, i.e. $a = e$. Thus, any $a \neq e$ in $G$ can have at most two fixed points. (In the next section we shall see that each $a \neq e$ in $SO(3)$ has exactly two fixed points on $M$.))
+
+In any event, under our hypothesis it is clear that $Y$ is a \emph{finite} set. We can count the
+% Source PDF 41
+\origpage{27}%
+number of elements of $Y$ in two ways. Using the fibration over $G$ we see that
+\[\#Y = \sum_{a \neq e} \#FP(a).\]
+On the other hand, let $P$ denote the subset of $M$ consisting of those $m \in M$ which are left fixed by some $a \neq e$ in $G$. Then using the fibration over $M$, we see that
+\[\#Y = \sum_{m \in P} (\#G_m - 1).\]
+(The $-1$ occurs because we removed $e$.) We can simplify this last expression as follows: suppose $m \in P$ and $a \in G$. Since
+\[G_{am} = aG_m a^{-1},\]
+we conclude that $am \in P$ and that
+\[\#G_{am} = \#G_m.\]
+Thus we can decompose $P$ into orbits under $G$:
+\[P = P_1 \cup \dots \cup P_r.\]
+On each orbit the value $\#G_m$ is constant. The number of elements in each orbit is $\#G/\#G_m$, so
+\[\#Y = \sum_{\text{orbits}} \frac{\#G}{\#G_m} (\#G_m - 1).\]
+Thus,
+\[\sum_{a \neq e} \#FP(a) = \sum_{\text{orbits}} \frac{\#G}{\#G_m} (\#G_m - 1).\]
+\section{The classification of the finite subgroups of $SO(3)$}
+
+The determination of the possible symmetry groups of crystals and of molecules depends on the classification of the finite subgroups of $SO(3)$.
+
+We begin with another theorem of Euler which asserts that every $a \neq e$ in $SO(3)$ is a rotation about some axis. We must prove that there is some vector $\mathbf{v}$ in $\mathbb{R}^3$ such that $a\mathbf{v} = \mathbf{v}$. Then $a$ will carry the plane perpendicular to $\mathbf{v}$ into itself and, since $\det a = 1$, we see that $a$ is a rotation in this plane, i.e. $a$ is a rotation about the axis through $\mathbf{v}$.
+
+To prove the existence of such a $\mathbf{v}$, we must prove that $a - I$ has a non-trivial kernel, i.e. that
+\[\det(a - I) = 0.\]
+We first note that
+\[a - I = a(I - a^{-1}) = a(I - a^\dagger)\]
+% Source PDF 42
+\origpage{28}%
+since $aa^t = I$. Also,
+\[\det(I - a^t) = \det(I - a)^t = \det(I - a).\]
+Furthermore, $\det a = 1$ by hypothesis. Thus,
+\[\det(a - I) = \det(I - a) = \det(-I) \det(a - I).\]
+But $\det(-I) = -1$, so $\det(a - I) = -\det(a - I)$ or $\det(a - I) = 0$. In $n$ dimensions we have $\det(-I) = (-1)^n$ so the above proof works whenever $n$ is odd: any $a$ in $SO(n)$ with $n$ odd leaves invariant at least one non-zero vector. (Rotations in the plane show that this is not true when $n$ is even.)
+
+Now let $G$ be a finite subgroup of $SO(3)$. Each $a \neq e$ in $G$ leaves precisely one line of vectors pointwise fixed, and hence has precisely two fixed points on the unit sphere, $M$. Thus, the formula $\#Y = \sum_{a \neq e} \#FP(a)$ simplifies to $\#Y = 2(\#G - 1)$.
+
+Let
+\[n = \#G\]
+\[r = \#(\text{orbits of } G \text{ on } P)\]
+\[n_i = \#G_m, \text{ where } m \in \text{ith orbit.}\]
+Then
+\[2(n - 1) = \sum_{i=1}^r \frac{n}{n_i} (n_i - 1)\]
+or, dividing by $n$,
+\[2 - \frac{2}{n} = r - \sum_{i=1}^r \frac{1}{n_i}.\]
+We shall see that this equation imposes severe restrictions on $r$, $n$ and $n_i$.
+
+Since $P$ consists of points which are held fixed by at least one element of $G$ apart from the identity, we can be sure that $G_m \neq \{e\}$ for $m \in P$; hence $\#G_m \geq 2$. Thus all the $n_i$ are $\geq 2$, and the right-hand side of the above expression is not less than $r - (r/2)$. It follows that $r/2 < 2$, and so $r < 4$. There are at most three orbits. But $r = 1$ is also excluded since $n_i \leq n$ and thus
+\[2 - \frac{2}{n} = 1 - \frac{1}{n_1}\]
+is impossible; thus $r = 2$ or $r = 3$. We consider the two cases separately.
+
+Suppose that $r = 2$. Then
+\[\frac{2}{n} = \frac{1}{n_1} + \frac{1}{n_2}.\]
+Since $n_i \leq n$, this can only happen if $n = n_1 = n_2$. This implies that $G_m = G$ for each pole. Thus all rotations are about a fixed axis. The group $G$ thus consists of all rotations through angles $2\pi/n$ about fixed axis. As an abstract group, it is the cyclic group of order $n$. There are two systems of notation in use to describe the various finite subgroups of
+% Source PDF 43
+\origpage{29}%
+the orthogonal group. The older notation, due to Schoenflies, describes the above group as $C_n$. The Hermann--Mauguin (H--M) notation describes it simply by $n$.
+
+Now suppose $r = 3$. Then
+\[\dots \quad \frac{1}{n_1} + \frac{1}{n_2} + \frac{1}{n_3} = 1 + \frac{2}{n}.\]
+We may assume that we have chosen our notation so that $n_1 \leq n_2 \leq n_3$. We must have $n_1 = 2$, for otherwise the left-hand side of the above equation would be $\leq 1$. Similarly, $n_2 \geq 4$ is impossible. If $n_2 = 3$, then $1/n_3 = 1/6 + 2/n = (1 + (12/n))/6$ and so $n_3 < 6$. Thus the possibilities for $(n_1, n_2, n_3)$ and $n$ are
+\[(2, 2, k) \quad n = 2k, k \geq 2, \text{ arbitrary}\]
+\[(2, 3, 3) \quad n = 12\]
+\[(2, 3, 4) \quad n = 24\]
+\[(2, 3, 5) \quad n = 60.\]
+Each of these possibilities actually occurs and represents exactly one group. We proceed down the list.
+
+(2, 2, k) Since $n_3 = n/2$, the orbit $M_3$ consists of two elements, and thus $G_{p_3} = C_k$. For any $q$ belonging to $M_1$ or $M_2$, the isotropy group $G_q$ is of order two, and thus consists of the identity and a rotation through $180^\circ$. The subgroup $C_k$ rotates the various poles of each orbit amongst themselves, and acts transitively on each orbit, since $\#C_k = k = \#M_1 = \#M_2$, and only the identity in $C_k$ fixes any pole in $M_1$ or $M_2$. All the points of $M_1$ lie in a plane (and on a circle) and are rotated into one another by rotations of angles $2\pi/k$. They therefore form the vertices of a regular $k$-polygon. If we consider this as a polygon in space having two sides, then we can consider the $180^\circ$ rotations also as symmetries, which have the effect of turning the figure over. We can consider such a two-sided polygon as a (degenerate) polyhedron having two sides, a ‘dihedron’. Its group of symmetries does have all the desired properties and is known as the dihedral group of order $k$. (The case $k = 2$ is still further degenerate; in this case the group consists of the $180^\circ$ rotations about each of the three coordinate axes.) There is a slight difference between the case $k$ even and the case $k$ odd. For $k$ even there are two families of axes -- those which pass through the vertices and those which bisect the sides. For $k$ odd, there is one family of axes, but two families of poles. Cases $k = 3$ and $k = 4$ are illustrated in Fig.~1.11.
+
+The Schoenflies notation for the dihedral groups is $D_k$. The H--M notation for $D_2$ is 222 since there are three two-fold axes of rotation. The group $D_k$ (for $k > 2$) is denoted by $k2$ since there is a $k$-fold principal axis of rotation plus two-fold axes.
+
+(2, 3, 3) with $n = 12$ Then $\#M_1 = 6$ and $\#M_2 = \#M_3 = 4$. There are thus six poles corresponding to three axes of $180^\circ$ rotation, i.e. diad axes and two systems of triad axes. If we examine the group of rotations which preserve the regular tetrahedron, we see that
+% Source PDF 44
+\origpage{30}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-11}
+  \caption{}\label{fig:1.11}
+\end{figure}
+the lines which join the midpoints of non-adjacent edges form diad axes. The points of intersection of these axes with the sphere form one orbit. The lines joining a vertex to the midpoint of the opposite face form triad axes. The vertices themselves form one orbit and their opposite points form another. Thus the group of rotations of a regular tetrahedron is of the type $(2, 3, 3)$. The Schoenflies notation for this group is $T$, the H--M notation is 23 since there are diad and triad axes, and to distinguish it from the dihedral group, $32 = D_3$. Conversely, $T$ is the only group of type $(2, 3, 3)$. To prove this, it suffices to prove that the points of the orbit $M_2$ form the vertices of a regular tetrahedron, and that $G$ contains all permutations of these points which give a linear transformation with positive determinant. Let $m_1, m_2, m_3$ and $m_4$ be the poles in $M_2$. Then $G_{m_4}$ contains a rotation through $120^\circ$ and hence $G_{m_4}$ acts transitively on $m_1, m_2, m_3$. Thus the segments joining $m_4$ to $m_1, m_2$, and $m_3$ all have the same length. But since $G$ acts transitively on $M_2$, we may conclude that all the segments joining the $m_i$ have equal length, and so they form the vertices of a tetrahedron. Thus $G$ is a subgroup of $T$. Since it has order 12, $G = T$.
+
+$(2, 3, 4)$ with $n = 24$ Then $\#M_1 = 12$, $\#M_2 = 8$ and $\#M_3 = 6$. The group of rotations of the cube has this set of poles. Conversely, looking at the orbit $M_3$, we can argue as above to conclude that the segments joining two adjacent points in $M_3$ all have the same length, and hence form the vertices of a regular octahedron.
+
+As we know, the group of the octahedron and the group of the cube are the same. The Schoenflies notation for this group is $O$. The H--M notation is 432 since it contains fourth-order, third-order and second-order axes.
+
+$(2, 3, 5)$ with $n = 60$ Then $\#M_1 = 30$, $\#M_2 = 20$ and $\#M_3 = 12$ Choose some $m_{11}$ in $M_3$ and let $m_{12}$ be the opposite pole of the axis through $m_{11}$. We may take these to be the north and south poles of our sphere. The remaining ten poles in $M_3$ cannot all lie on the equator, because if they did there would be some five-fold axis lying in the equatorial plane, and it would have to rotate the remaining poles out of the plane. Thus five of the ten remaining poles lie in the upper hemisphere, and are all equidistant from $m_{11}$, and the remaining five lie in the lower hemisphere and are equidistant from $m_{12}$. This
+% Source PDF 45
+\origpage{31}%
+Table~3. Finite rotation groups
+\begin{tabular}{ccc}
+Type & \#G & Name \\
+$(n, n)$ & $n$ & $C_n$ \\
+
+$(2, 2, k)$ & $2k$ & $D_k, \quad k \geq 2$ \\
+
+$(2, 3, 3)$ & 12 & $T$ \\
+
+$(2, 3, 4)$ & 24 & $O$ \\
+
+$(2, 3, 5)$ & 60 & $I$ \\
+\end{tabular}
+
+implies that each pole in $M_3$ has five nearest neighbors and the distances between nearest neighbors is constant. Thus the poles of $M_3$ lie at the vertices of a regular icosahedron. It is easy to check that the rotation group of the icosahedron, denoted by $I$, does indeed have type $(2, 3, 5)$. We can summarize our results so far by Table~3.
+
+We now point out a remarkable fact of far-reaching consequence -- no rotation of order five or of order greater than six ever occurs in the symmetry group of any known natural crystal! In particular, in the above list, the values of $n$ in the first row are restricted to $n = 1, 2, 3, 4$ and $6$; the values of $k$ in the second row are restricted to $k = 2, 3, 4$ and $6$; and the group $I$ does not occur as the group of rotational symmetries of any crystal.
+
+What is so special about the values $1, 2, 3, 4$ and $6$? Well, $1$ and $2$ are clearly special values -- $1$ corresponds to no rotational symmetry at all, and $2$ to a rotational plane of symmetry, and so our question really is, what is so special about the values $3, 4$ and $6$? If we examine regular polygons in the plane, there is indeed something special about triangles, squares and hexagons: these are the only polygons that can fit together to cover the plane without overlap and without leaving any empty spaces. (Indeed, the interior angle of $k$-sided regular polygon is $\pi - (2\pi/k)$, and this must be an integral subunit of $2\pi$. Thus the condition on $k$ is that $2/(1 - 2/k)$ be an integer, and this holds only for $k = 3, 4$ and $6$. This fact was already known to Kepler.) This result suggests that perhaps there is an analogous (and more general) result in three dimensions. Suppose that the crystals were made up of discrete repetitive subunits, and the overall symmetry of the crystal has to preserve the repetitive pattern. Let us make this assumption more precise: suppose that there are three linearly independent vectors, $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$, such that the interior arrangement of the crystal looks the same when viewed from any point $r$ as when viewed from $r + n_1\mathbf{u} + n_2\mathbf{v} + n_3\mathbf{w}$, where the $n_i$ are \emph{integers}. (Here we think of the units as being so small relative to the physical size of the crystal, that the $n_i$ can take on extremely large values, whose bound we can ignore for the relevant purposes of the succeeding argument.) Our discreteness assumption is that it is possible to find such $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$ with the property that if some translation $r \rightarrow r + \mathbf{t}$ is a symmetry of the pattern, then $\mathbf{t}$ is a linear combination of $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$ with integer coefficients. The set of linear combinations of $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$ with integer coefficients is called the \emph{lattice} generated by $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$. A \emph{basis} of a lattice is a set of linearly independent elements in the lattice such that
+% Source PDF 46
+\origpage{32}%
+every lattice element can be expressed as an integral combination of them. It is true that every lattice possesses a basis. At the moment we will take this for granted, or assume it as part of our definition of a lattice. In any event, we make the assumption that the pattern of the crystal has a three-dimensional lattice as its group of translational symmetries. Now let $a$ be a rotation which also preserves the pattern of the crystal. For any $\mathbf{t}$ in the lattice, the transformations
+\[r \rightarrow a^{-1}r\]
+\[r \rightarrow a^{-1}r + \mathbf{t}\]
+\[r \rightarrow a(a^{-1}r + \mathbf{t}) = r + a\mathbf{t}\]
+all preserve the lattice. In particular, $a\mathbf{t}$ again belongs to the lattice. This means that $a\mathbf{u}$, $a\mathbf{v}$ and $a\mathbf{w}$ are all in the lattice, and hence can be expressed as linear combinations of $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$ with integer coefficients. Put another way, this says that the matrix of $a$, when expressed in terms of the basis $\mathbf{u}$, $\mathbf{v}$ and $\mathbf{w}$, has all integer entries. In particular,
+
+$\tr  a$ is an integer.
+
+On the other hand, if we introduce orthogonal coordinates $x, y, z$, so that $a$ is a rotation through angle $\phi$ about the $z$ axis, then the matrix of $a$ takes the form
+\[\begin{pmatrix} \cos \phi & -\sin \phi & 0 \\ \sin \phi & \cos \phi & 0 \\ 0 & 0 & 1 \end{pmatrix}\]
+and we see that
+\[\tr  a = 1 + 2 \cos \phi.\]
+Thus
+\[2 \cos \phi \text{ is an integer,}\]
+which implies that
+\[\phi = 2\pi/k \quad \text{with } k = 1, 2, 3, 4 \text{ or } 6.\]
+Thus, from the observation that only these angles occur in rotational symmetries of crystals, we are led to the \emph{atomic hypothesis}, that a solid is not a continuum, but is rather built up from discrete subunits in a regular repetitive pattern.
+
+The actual historical development of this idea followed similar, but somewhat different, lines. In 1784, the Abbe Haüy published a work entitled \emph{Essai d'une théorie sur la structure des crystaux appliquée à plusieurs genres de substances cristallisées}. In this work he presented various ideas about crystals, to which he had been led by observing the cleavage of certain minerals. By an accident during the examination of some crystals in the mineralogical collection of an amateur friend, one of the larger crystals was dropped and it broke. When it broke along a rather regular line Haüy pursued the study of cleavages of other crystals. By repeated experiments on many different substances, he was led to propound the view that continued cleavage would ultimately lead to a basic unit, and that the whole crystal is built up of a repetition of this unit. If the unit is
+% Source PDF 47
+\origpage{33}%
+repeated the same number of times along each of its faces, the crystal as a whole would have a shape similar to that of the unit. But if rows of units were omitted regularly, then faces of other slopes could be formed. For example, suppose that the basic unit is a cube. Then by stacking the same number of cubes in all three directions, we would obtain a large cube. By regularly omitting cubes at the corners, we could form an octahedron. This theory led Haüy to formulate the \emph{law of rational indices}, which says the following: suppose that we choose coordinate axes along edges of the crystal. Suppose that we then choose some plane, parallel to a crystal face but not parallel to any of the three axes we have chosen. The intercept of this plane determines three vectors, one on each of the above crystallographic axes. The law of rational indices asserts that if we choose any other faces of the crystal, the ratio of its intercepts to those we have already chosen are simple rational numbers (or $\infty$ if the plane is parallel to an axis).
+
+Haüy was led to formulate this law by considering the consequence of the simple stacking model he proposed. Of course, we no longer believe that the fundamental units of the crystal are little blocks, as proposed by Haüy. But the law of rational indices is true, and has been verified over and over again. Our conception of the nature of the underlying unit has changed, but the fundamental lesson that a crystal is composed of a discrete pattern remains with us.
+
+It should be pointed out that one can argue directly from the law of rational indices to exclude all angles of rotation other than $2\pi/k$ with $k = 1, 2, 3, 4$ and $6$. Any group preserving a polyhedron which satisfies the law of rational indices can only have the above angles as its angles of rotation. Such a proof, for example, can be found in Hamermesh, \emph{Group Theory}, pp. 45--8. But, in a sense, this misses the main point. The existence of discrete subunits implies the law of rational indices for Haüy, and they imply the non-existence of other angles of rotation, by the argument we gave above; and it is the existence of the discrete subunits which is the most important deduction.
+
+By the restriction on the angle of rotation we have narrowed our list of finite rotation groups down to 11:
+\[C_1, C_2, C_3, C_4, C_6, D_2, D_3, D_4, D_6, T, O.\]
+\section{The classification of the finite subgroups of $O(3)$}
+
+Let $G$ be a finite subgroup of $O(3)$. The map $\det: G \rightarrow C_2 = \{\pm 1\}$ sending $a \in G$ into $\det a$ is a homomorphism: $\det(ab) = (\det a)(\det b)$. The set $H$ of all $a \in G$ with $\det a = 1$ is a subgroup. One possibility is that this subgroup is all of $G$, i.e. $G \subset SO(3)$. We have already studied this case. The other possibility is that $H$ is a proper subgroup of $G$. In this case, if $a \notin H$, then $ab \notin H$ for any $b \in H$ and $G = H \cup aH$. There will be as many $c \in G$ with $\det c = +1$ as with $\det c = -1$.
+
+For example, consider the group, $T_d$, of all symmetries of the tetrahedron. It certainly contains reflections; for instance, reflections through the plane passing through an edge and bisecting the opposite face (Fig.~1.12). Since $T$ is the subgroup of $T_d$ consisting of rotations, and $T$ contains 12 elements, we see that $T_d$ contains 24 elements. Notice
+% Source PDF 48
+\origpage{34}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-12}
+  \caption{}\label{fig:1.12}
+\end{figure}
+that any $a \in T_d$ must permute the four vertices of the tetrahedron, and only the identity leaves all the vertices fixed. So we have an isomorphism of $T_d$ with a subgroup of $S_4$. Since $\#S_4 = 24 = \#T_d$, we see that $T_d$ is isomorphic to $S_4$.
+
+We can thus say that we have a homomorphism of $S_4 \rightarrow O(3)$ which identifies $S_4$ with $T_d$, the group of all symmetries of the tetrahedron.
+
+Notice that $-I$ does not lie in $T_d$. On the other hand, we can consider our tetrahedron as situated inside a cube, with its vertices at the diagonally opposite vertices of each face of the cube. For a given cube there are two such tetrahedra, as shown in Fig.~1.13. One tetrahedron is carried into the other by the inversion, $-I$. Now $T \subset O$. Suppose $A \in O$ and $A \notin T$. Then $A$ must carry one tetrahedron into the other and hence $-A \in T_d$. Conversely, if $B \in T_d$ and $\det B = -1$, then $B$ preserves the cube and hence so does $-B$, so $-B \in O$ and $-B \notin T$.
+
+We conclude that we can decompose
+\[S_4 = T_d = T \cup T'\]
+where $T$ is a subgroup and $T'$ is the set of $A$ with $\det A = -1$. We can then map $S_4$ into $O$ by sending
+\[A \rightarrow A \quad \text{for } A \in T\]
+\[B \rightarrow -B \quad \text{for } B \in T'.\]
+This is a homomorphism:
+\[A_1 A_2 \rightarrow A_1 A_2\]
+\[A_1 B_2 \in T' \quad \text{so} \quad A_1 B_2 \rightarrow -(A_1 B_2) = A_1(-B_2)\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-13}
+  \caption{}\label{fig:1.13}
+\end{figure}
+% Source PDF 49
+\origpage{35}%
+and
+\[B_1 B_2 \in T \quad \text{so} \quad B_1 B_2 \rightarrow B_1 B_2 = (-B_1)(-B_2).\]
+Since $O$ also has 24 elements, we see that $O$ is also isomorphic to $S_4$. Thus $O$ and $T_d$ are isomorphic as abstract groups, and they are both isomorphic to $S_4$. However, they are \emph{not} conjugate in $\mathbb{R}^3$: there cannot exist any matrix $R \in GL(3, \mathbb{R})$ with
+\[ROR^{-1} = T_d\]
+since all elements of $O$, and hence of $ROR^{-1}$, have positive determinant, while $T_d$ contains some elements with negative determinant. We say that we have two \emph{inequivalent representations} of $S_4$ on $\mathbb{R}^3$: as all symmetries of the tetrahedron and as all rotational symmetries of the cube. The theory of representations will be developed in the next chapter.
+
+The preceding analysis applies more generally: for any $G$ containing an element $a$ with $\det a = -1$ there are two possibilities:
+\begin{description}
+\item (a) the matrix $-I \in G$ (where $I$ is the identity matrix); or
+
+\item (b) $-I \notin G$.
+\end{description}
+
+Let $G_+$ denote the subgroup consisting of $a$ with $\det a = +1$ and let $G_-$ denote the set of elements with $\det a = -1$. In case (a) we have $G_- = (-I)G_+$ and so $G$ is completely determined once we know $G_+$. In case (b) consider the set
+\[G^\vee = G_+ \cup (-I)G_-.\]
+We claim that $G^\vee$ is a group. Indeed, the product of any two elements of $G_+$ is in $G_+$. The product of an element, $a$, of $G_+$ and $(-I)b$ of $(-I)G_-$ equals $(-I)ab \in (-I)G_-$, and $(-I)b(-I)c = bc$ is in $G_+$ for $b$ and $c$ in $G_-$. Thus, $G^\vee$ is a group, and clearly all the elements of $G^\vee$ have positive determinant. Furthermore, $G_+$ is a normal subgroup of index* two in $G^\vee$. (To say a subgroup $H$ is normal means that $aHa^{-1} = H$ in all $a$ in $G$.) Given $G^\vee$ and its normal subgroup, $G_+$, we can recover $G$: we write $G^\vee = G_+ \cup aG_+$, where $a \notin G_+$, and we set $G_- = (-I)aG_+$. Since we know all finite groups of rotations (i.e. of orthogonal matrices with determinant $+1$), then we can apply the preceding analysis to obtain the list of all finite subgroups of $O(3)$. In this section, we shall restrict our attention to the groups arising in crystallography. In Section~1.10 we shall make a special study of the icosahedral group.
+
+From the 11 rotation groups listed at the end of the preceding section, we obtain 11 non-rotation groups by including $-I$. In addition, we must check for the normal subgroups of index two in each rotation group in order to construct non-rotation groups which do not include $-I$. We now carry out this procedure explicitly for each rotation group.
+
+Starting with $C_1$, which consists of the identity alone, we obtain, by including $-I$, the two-element group called $C_1$. This is isomorphic, as an abstract group, to $C_2$, but $C_1$ and $C_2$ are not conjugate subgroups of $O(3)$.
+
+The next rotation group, $C_2$, consists of the identity $I$ and a $180^\circ$ rotation $R_\pi$. The identity alone constitutes a normal subgroup of index 2, which we use as $G_+$; the $180^\circ$
+
+* The index of a subgroup $H$ of a group $G$ is the number of elements in $G/H$; index $H = \#(G/H)$.
+% Source PDF 50
+\origpage{36}%
+rotation constitutes $(-I)G_-$. We multiply the $180^\circ$ rotation,
+\[R_\pi = \begin{pmatrix} -1 & 0 & 0 \\ 0 & -1 & 0 \\ 0 & 0 & 1 \end{pmatrix}\]
+by $-I$, obtaining
+\[\bar{R}_\pi = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & -1 \end{pmatrix},\]
+which of course represents a reflection in the $xy$ plane. The resulting group $\{I, \bar{R}_\pi\}$ is called $C_s$.
+
+The groups $C_2$ and $C_s$ are of course isomorphic as abstract groups, but they are different subgroups of $O(3)$ in the sense that one cannot be obtained from the other by conjugation with any element of $O(3)$.
+
+From $C_2$ we obtain also a four-element group by including $-I$. This group, $\{I, -I, R_\pi, \bar{R}_\pi\}$, is called $C_{2h}$ because it contains both a two-fold rotation axis and a ‘horizontal’ reflection plane perpendicular to that axis. As an abstract group $C_{2h}$ is sometimes called $V$, the ‘four-group’. Its four elements $\{e, a, b, c\}$ satisfy $a^2 = b^2 = c^2 = e$, $ab = c$, $bc = a$, $ac = b$. This group is Abelian (commutative), but it is not isomorphic to the cyclic group $C_4$.
+
+The group $C_3$, which contains an odd number of elements, of course cannot include a normal subgroup of index 2. We can, however, obtain a six-element non-rotation group from $C_3$ by multiplying each element by the inversion $-I$. Since $-I$ is the product of a $180^\circ$ rotation and a reflection in the $xy$ plane, the three new elements are rotations through $180^\circ$, $120^\circ + 180^\circ = 300^\circ$, and $-120^\circ + 180^\circ = 60^\circ$ all followed by reflection in the $xy$ plane. This group, denoted $S^6$ or $\bar{3}$, is isomorphic as an abstract group to $C_6$, but the ‘odd’ rotations, through $60^\circ$, $180^\circ$ and $300^\circ$, are multiplied by a reflection in the \textbf{xy} plane. Fig.~1.14(a), where $\otimes$ denotes a vector into the page, $\odot$ a vector out of the page, has $S^6$ as its symmetry group. Note that it has no plane of reflection symmetry and no axis of rotational symmetry in the plane of the page.
+
+By including the inversion $-I$ along with $C_4$, we obtain the group $C_{4h}$, whose elements consist of rotations through $0^\circ$, $90^\circ$, $180^\circ$ and $270^\circ$, plus the same four rotations multiplied by reflection in the $xy$ plane. Fig.~1.14(b) has $C_{4h}$ symmetry.
+
+Since $C_4$ contains a normal subgroup $C_2$ of index 2 consisting of the identity $I$ and a $180^\circ$ rotation $R$, we can also obtain from it a four-element non-rotation group by multiplying the $90^\circ$ and $270^\circ$ rotations by $-I$. The resulting group is called $S^4$; it is isomorphic as an abstract group to $C^4$, but the $90^\circ$ and $270^\circ$ rotations are multiplied by a reflection in the $xy$ plane. Fig.~1.14(c) has $S^4$ symmetry.
+
+By combining the inversion $-I$ with $C_6$, we obtain the 12-element group $C_{6h}$. Since $C_6$ contains $C_3$ as a normal subgroup of index 2, we can also create a six-element non-rotation group from $C_6$ by multiplying the $60^\circ$, $180^\circ$ and $300^\circ$ rotations, which are not elements of $C_3$, by $-I$. This yields rotations of $240^\circ$, $0^\circ$ and $120^\circ$, respectively, all multiplied by a reflection in the $xy$ plane. The resulting group is $C_{3h}$; it consists of
+% Source PDF 51
+\origpage{37}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-14}
+  \caption{}\label{fig:1.14}
+\end{figure}
+rotations through $0^\circ$, $120^\circ$ and $240^\circ$, each one with or without reflection in a horizontal plane. Fig.~1.14(d) has $C_{3h}$ symmetry.
+
+We now construct non-rotation subgroups of $O(3)$ which include the dihedral groups as subgroups. We begin with $D_2$, whose four elements consist of the identity and rotations about the $x$, $y$ and $z$ axes. Multiplying each of these elements by the inversion $-I$, we obtain, in addition to $-I$, reflections in the three coordinate planes. The resulting eight-element group is called $D_{2h}$; it is the complete symmetry group of a rectangular ‘dihedron’. Note that there are two elements of $D_{2h}$ which interchange vertices 1 and 3 and interchange vertices 2 and 4; one a rotation about the dotted line shown in Fig.~1.15(a), the other a reflection in a vertical plane containing this line.
+
+The group $D_2$ contains three equivalent normal subgroups of index 2. We choose as $G_+$ the one consisting of $I$ and the $180^\circ$ rotation about the vertical ($z$) axis. Multiplying the $180^\circ$ rotations about the $x$ and $y$ axes by $-I$, we obtain reflections in the $xz$ and $yz$ planes. The resulting four-element non-rotation group is called $C_{2v}$, where the subscript $v$ indicates the presence of vertical reflection planes. The rectangle shown in Fig.~1.15(b), which has a vector into the page attached to each corner, has $C_{2v}$ as its symmetry group.
+
+From $D_3$ we may similarly obtain two non-rotation groups. One is found by multiplying each element of $D_3$ by $-I$. From the $0^\circ$, $120^\circ$ and $240^\circ$ rotations we obtain elements which are most easily described as rotations through $60^\circ$, $180^\circ$ and $300^\circ$ multiplied by reflection in the horizontal plane. Each rotation about an axis in the plane of the page, when multiplied by $-I$, gives a reflection in a vertical plane perpendicular to that axis. The resulting group is called $D_{3d}$; it is the symmetry group of
+% Source PDF 52
+\origpage{38}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-15}
+  \caption{}\label{fig:1.15}
+\end{figure}
+Fig.~1.15(c). The subscript $d$ refers to the ‘diagonal’ reflection planes (broken lines) which bisect the angles between the rotation axes (solid lines).
+
+Since $D_3$ contains $C_3$ as a normal subgroup of index 2, we can also obtain a six-element non-rotation group from it by multiplying the three $180^\circ$ rotations of $D_3$ by $-I$ to obtain three reflections in vertical planes. The resulting group, called $C_{3v}$, is the symmetry of Fig.~1.15(d).
+
+By multiplying the elements of $D_4$ and $D_6$ by $-I$, we obtain groups $D_{4h}$ (16 elements) and $D_{6h}$ (24 elements), which are the complete symmetry groups (including reflections) of the square and the hexagon, respectively (Fig.~1.16). Using the normal subgroups $C_4$ and $C_6$, and multiplying all the $180^\circ$ rotations by $-I$, we obtain the groups $C_{4v}$ and $C_{6v}$, which include reflections in vertical planes (broken lines). There is another way of converting $D_4$ to a non-rotation group. We choose the normal subgroup $D_2$, which is not isomorphic to $C_4$. Multiplying the four elements of $D_4$ which are not in $D_2$ by $-I$, we obtain the eight-element group $D_{2d}$, which includes two reflections in vertical planes at $45^\circ$ to the coordinate axes and two rotations, through $90^\circ$ and $270^\circ$, which are followed by reflections in a horizontal plane. $D_{2d}$ is the symmetry group of Fig.~1.17. In a similar manner, starting with $D_3$ as a normal subgroup $D_6$, we obtain the 12-element group $D_{3h}$, which is the complete symmetry group (including reflections) of the equilateral triangle.
+
+By multiplying each element of the group $T$ by $-I$, we add 12 more elements to complete the group $T_h$. This may be interpreted as the symmetry group of a cube which has ‘right-hand’ objects attached to one tetrahedron of four vertices, ‘left-handed’
+% Source PDF 53
+\origpage{39}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-16}
+  \caption{}\label{fig:1.16}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-17}
+  \caption{}\label{fig:1.17}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-18}
+  \caption{}\label{fig:1.18}
+\end{figure}
+objects attached to the other four vertices (Fig.~1.18). The elements of $T_h$ with determinant $+1$ preserve each tetrahedron; those with determinant $-1$ interchange the two tetrahedra but also turn 'R' into 'L', thus preserving the figure. The notation $T_h$ indicates the presence of a horizontal reflection plane.
+
+By multiplying each element of the group $O$ by $-I$, we obtain $O_h$, the group of all symmetries of the cube, with 48 elements. By choosing $T$ as a normal subgroup of $O$, and multiplying each of the 12 elements of $O$ which is not in $T$ by $-I$, we obtain $T_d$, the group of all symmetries (including reflections) of the tetrahedron. We have already encountered this group, which is isomorphic to the permutation group $S_4$.
+% Source PDF 54
+\origpage{40}%
+Table~4.
+\begin{tabular}{ccccccc}
+Rotation groups & Non-rotation groups containing $-I$ & Non-rotation groups not containing $-I$ \\
+
+S & H-M & S & H-M & S & H-M \\
+$C_1$ & 1 & $C_i$ & $\bar{I}$ &  &  &  \\
+
+$C_2$ & 2 & $C_{2h}$ & $2/m$ & $C_s$ & m &  \\
+
+$C_3$ & 3 & $S^6$ & $\bar{3}$ &  &  &  \\
+
+$C_4$ & 4 & $C_{4h}$ & $4/m$ & $S^4$ & $\bar{4}$ &  \\
+
+$C_6$ & 6 & $C_{6h}$ & $6/m$ & $C_{3h}$ & $3/m$ &  \\
+
+$D_2$ & 222 & $D_{2h}$ & mmm & $C_{2v}$ & mm2 &  \\
+
+$D_3$ & 32 & $D_{3d}$ & $\bar{3}m$ & $C_{3v}$ & 3m &  \\
+
+$D_4$ & 422 & $D_{4h}$ & 4/mmm & $C_{4v}$ & 4mm &  \\
+
+ &  &  &  & $D_{2d}$ & $\bar{4}2m$ &  \\
+
+$D_6$ & 62 & $D_{6h}$ & 6/mmm & $C_{6v}$ & 6mm &  \\
+
+ &  &  &  & $D_{3h}$ & $\bar{6}2m$ &  \\
+
+$T$ & 23 & $T_h$ & m3 &  &  &  \\
+
+$O$ & 432 & $O_h$ & m3m & $T_d$ & $\bar{4}3m$ &  \\
+\end{tabular}
+
+This exhausts the list of finite subgroups of $O(3)$ which contain only two-fold, three-fold, four-fold and six-fold axes of rotation. We can summarize our results in Table~4, where we list all 32 groups both in Schoenflies (S) and in H-M notation. In the Schoenflies notation, a principal rotation axis is taken as vertical. If a horizontal reflection plane is also present, this is denoted by the subscript $h$ and a vertical reflection plane by the subscript $v$. Diagonal vertical planes added to $D_h$ are denoted by $D_{nd}$ and similarly for $T$. The presence of a vertical mirror plane is denoted in the H-M notation by $m$ and a horizontal mirror plane by $/m$.
+
+Perhaps some words are in order about procedures that allow the determination of the actual symmetry groups of a given substance. Since the discovery of the X-ray diffraction technique by von Laue in 1912, X-ray methods have been developed which not only allow the determination of the symmetry group of the crystal as a whole, but also determine the underlying pattern. We refer the reader to the standard texts on X-ray crystallography for a description of these methods. Here we discuss methods available to 19th century crystallographers. For details, we refer to Phillips. If a substance crystallizes in the general form of a given group, then we know that its symmetry group is indeed the full group. Thus, for instance, if a substance sometimes crystallizes as a hexoctahedron, then we know that its symmetry group is all of $O_h$. But if it always crystallizes as a cube, then we cannot tell from this fact alone which of the groups $T$, $T_h$, $O$, $O_h$ or $T_d$ is the correct symmetry group. One method is to attack the crystal with an acid, and to study the etch figures induced on the faces. The symmetry pattern of the etch figures may allow the determination of the correct group. The presence or absence of $-I$ in the group may sometimes be deduced from piezo-
+% Source PDF 55
+\origpage{41}%
+electricity: certain crystals, in the presence of mechanical stresses, react by having a separation of charges on their surface. This is possible only if $-I$ is not in the group. Another test is rotatory optical activity: some substances have the property of rotating the plane of polarization of plane polarized light passing through it, either to the right or to the left. This can only happen if the group respects the difference between right and left, i.e. is a subgroup of the rotation group. This effect was made famous by a celebrated result of Pasteur: in 1811, Arago had discovered that quartz crystals have the power of rotating the polarization plane of a beam of polarized light passing through it. Some time later it was found that certain liquids are also optically active. It was then found that there were two kinds of tartaric acid naturally arising from wine. One was optically active and the other not. Pasteur precipitated a salt of the optically inactive tartaric acid. Superficially its crystals appeared the same as the salts of the active variety, but under closer examination he discovered that half of them were indeed the same, but the other half of the crystals were their mirror images. He separated the two different types of crystals and dissolved them separately. Each solution was indeed optically active, but in opposite sense. The optically inactive tartaric acid was really a mixture of two active varieties which cancelled each other out.
+
+The mathematical proof of the existence of 32 geometrical crystal classes was achieved by Hessel in 1830, although his work was ignored for close to 60 years. The classification of substances into these classes has been steadily going on, and now there are over 20 000 substances listed and described. (Of these most fall into the classes of lower symmetry.) As we mentioned before, although X-rays are now used to analyse the structure of crystals, the assignment into classes was available, before the advent of X-rays, by the measurement of interfacial angles, examination of various habits, the use of etch figures, etc.
+
+The study of the theoretical possibilities for the internal structure -- the mathematical analysis of the classification of discrete repetitive patterns -- began in the 1840s with the work of Frankenheim and Bravais. It culminated in 1890 with the classification, by Fedorov, of the 230 so-called crystallographic groups, or space groups. This result was obtained ‘independently’ by Schoenflies in 1891 and by Barlow in 1894. Fedorov was a Russian crystallographer, Schoenflies was a German mathematician, and Barlow was an English businessman. Of course, at the time, there was no means of detecting the actual internal structure. This came with von Laue and the Braggs who developed the X-ray techniques. So, the theoretical possibilities were known some 20 years before there was any means of observation! The 32 finite subgroups of $O(3)$ are portrayed in Fig.~1.19. The conjugacy classes of each group are included. The symbol $r_4^2$ means the square of a fourth-order rotation (a rotation through $90^\circ$) that occurs in the group. The symbol $3r_4^2$ means that there are three such elements in the conjugacy class. The symbol $\tau$ denotes a reflection. The symbol $s_3$ denotes $-I \cdot r_3$. For each group we draw a crystal whose symmetry is the given group (if such a crystal is known to exist). We will not give a complete classification of the crystallographic groups -- the actual groups of internal symmetries of crystals -- in this book. A very careful and readable account is available in the excellent book by Burckhardt (1966). In Appendix~A we shall carry the analysis of crystals a bit further; roughly as far as Bravais did in his work of 1849, reprinted in his \emph{Etudes cristallographiques}, Gauthier-Villars, Paris, 1866.
+% Source PDF 56
+\origpage{42}%
+(a) $C_1 = 1$
+
+[I]
+
+Rubidium ferrocyanide
+
+(g) $D_2 = 222$
+
+[I, $r_2(x)$, $r_2(y)$, $r_2(z)$]
+
+Epsomite
+
+(b) $S_2 = \bar{1}$
+
+[I, -I]
+
+Potassium persulfate
+
+(h) $D_{2h} = \text{mmm}$
+
+[I, $r_2(x)$, $r_2(y)$, $r_2(z)$, $-I$, $\tau(xy)$, $\tau(xz)$, $\tau(yz)$]
+
+Sulfur
+
+(c) $C_2 = 2$
+
+[I, $r_2$]
+
+Tartaric acid
+
+(i) $C_3 = 3$
+
+[I, $r_3$, $r_3^2$]
+
+Sodium periodate
+
+(d) $C_h = m$
+
+[I, $\tau$]
+
+Potassium tetrathionate
+
+(j) $S_6 = \bar{3}$
+
+[I, $r_3$, $r_3^2$, $-I$, $s_6$, $s_6^5$]
+
+Dioptase
+
+(e) $C_{2h} = 2/m$
+
+[I, $r_2$, $-I$, $\tau_h$]
+
+Gypsum
+
+(k) $C_{3v} = 3m$
+
+[I, $3r_3$, $3\tau_v$]
+
+Tourmaline
+
+(f) $C_{2v} = \text{mm}^2$
+
+[I, $r_2$, $\tau(xz)$, $\tau(yz)$]
+
+Struvite
+
+(l) $D_{3d} = 3m$
+
+[I, $2r_3$, $3r_2$, $-I$, $2s_6$, $3\tau_d$]
+
+Calcite
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-19}
+  \caption{}\label{fig:1.19}
+\end{figure}
+% Source PDF 57
+\origpage{43}%
+(m) $D_3 = 32$
+
+[$I$, $2r_3$, $3r_2$]
+
+Quartz
+
+(r) $D_{2d} = \bar{4}2m$
+
+[$I$, $3r_2$, $2s_4$, $2\tau$]
+
+Urea
+
+(n) $C_4 = 4$
+
+[$I$, $r_4$, $r_4^2$, $r_4^3$]
+
+Iodosuccinimide
+
+(s) $D_4 = 42$
+
+[$I$, $2r_4$, $r_4^2$, $2r_2'$, $2r_2''$]
+
+Methylammonium iodide
+
+(o) $S_4 = \bar{4}$
+
+[$I$, $s_4$, $r_2$, $s_4^3$]
+
+Cahnite
+
+(t) $D_{4h} = 4/mmm$
+
+[$I$, $2r_4$, $r_4^2$, $2r_2'$, $2r_2''$, $-I$, $2s_4$, $\tau_h$, $2\tau_v$, $2\tau_d$]
+
+Tetramethylammonium iodide
+
+(p) $C_{4h} = 4/m$
+
+[$I$, $c_4$, $c_4^2$, $c_4^3$, $-I$, $s_4$, $\tau_h$, $s_4^3$]
+
+Wulfenite
+
+(u) $C_6 = 6$
+
+[$I$, $r_6$, $r_6^2$, $r_6^3$, $r_6^4$, $r_6^5$]
+
+Leadantimonyl tartrate
+
+(q) $C_{4v} = 4mm$
+
+[$I$, $2r_4$, $r_4^2$, $2\tau_v$, $2\tau_d$]
+
+Diaboleite
+
+(v) $C_{3h} = 3/m$
+
+[$I$, $r_3$, $r_3^2$, $\tau_h$, $s_3$, $s_3^2$]
+
+No substance is definitely known to crystallize with this symmetry group
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-19}
+  \caption{}\label{fig:1.19}
+\end{figure}
+\section{The icosahedral group and the fullerenes}
+
+One of the remarkable discoveries of the past few years has been the existence of new, stable forms of carbon consisting of large molecules built up out of hexagons and pentagons, with three 'bonds' emanating from each carbon atom.
+
+All the known fullerenes are made of hexagons and pentagons. Whereas the number of hexagons varies from one type of fullerene to another, every fullerene has exactly
+% Source PDF 58
+\origpage{44}%
+(w) $C_{6h} = 6/m$
+\[[I, r_6, r_6^2, r_6^3, r_6^4, r_6^5, -I, s_6, s_3, s_3^5, s_6^5, \tau_h]\]
+Apatite
+
+(x) $C_{6v} = 6mm$
+\[[I, 2r_6, 2r_6^2, r_6^3, 3\tau_v, 3\tau_d]\]
+Zincite
+
+(y) $D_{3h} = \bar{6}2m$
+\[[I, 2r_3, 3r_2, \tau_h, 2s_3, 3\tau_v]\]
+Benitotite
+
+(b') $T = 23$
+\[[I, 4r_3, 4r_3^2, 3r_2]\]
+Sodium chlorate
+
+(c') $T_h = m3$
+\[[I, 4r_3, 4r_3^2, 3r_2, -I, 4s_6, 4s_6^3, 3\tau_h]\]
+Pyrite
+
+(d') $T_d = \bar{4}3m$
+\[[I, 8r_3, 3r_2, 6s_4, 6\tau_d]\]
+Tetrahedrite
+
+(z) $D_6 = 62$
+\[[I, 2r_6, 2r_6^2, r_6^3, 3r_2', 3r_2'']\]
+Lithium iodate
+
+(e') $O = 43$
+
+No substance is definitely known to crystallize with this symmetry group
+\[[I, 6r_4, 3r_4^2, 8r_3, 6r_2]\]
+(a') $D_{6h} = 6/mmm$
+\[[I, 2r_6, 2r_6^2, r_6^3, 3r_2', 3r_2, -I, 2s_6, 2s_3, \tau_h, 3\tau_d, 3\tau_v]\]
+Beryl
+
+(f') $O_h = m3m$
+\[[I, 8r_3, 6r_2, 6r_4, 3r_4^2, -I, 6s_4, 8s_6, 3\tau_h, 3\tau_d]\]
+Silver
+\begin{figure}[htbp]
+  \centering\input{figures/fig1-19}
+  \caption{}\label{fig:1.19}
+\end{figure}
+12 pentagons. This is \emph{not} an accident. It is a consequence of a theorem of Euler. A famous formula of Euler, perhaps the first formula in topology, says the following: let us call a polyhedral surface \emph{simple} if it can be mapped in a one-to-one bicontinuous fashion onto the surface of a sphere. The surface itself is polyhedral; that is, it is built up of polygons. So it has (two-dimensional) \emph{faces}, (one-dimensional) \emph{edges}, and (zero-
+% Source PDF 59
+\origpage{45}%
+dimensional) \emph{vertices}. Let $f$ denote the number of faces, $e$ the number of edges, and $v$ the number of vertices. Then Euler's formula says
+\[f - e + v = 2.\]
+For example, the surface of a tetrahedron has four (triangular) faces, six edges (with three emanating from each vertex) and four vertices. And $4 - 6 + 4 = 2$ in accordance with Euler's formula. The surface of a cube has six (square) faces, 12 edges, and eight vertices. Again $6 - 12 + 8 = 2$. The regular icosahedron has 12 vertices and 20 (triangular) faces. Five edges emanate from each vertex, but each edge impinges on two vertices. So there are 30 edges ($5 \times 12/2$). Once again, $20 - 30 + 12 = 2$. Suppose we truncate the icosahedron at one of its vertices. This has the effect of replacing the vertex by a hexagonal face. We have added one face, deleted one vertex, and added five new edges and five new vertices. This clearly does not change the value of $f - e + v$, so it remains two. If we do this in a symmetric fashion at all the vertices, we obtain the \emph{buckyball}. It has 32 faces (12 pentagons and 20 hexagons), 90 edges and 60 vertices: $32 - 90 + 60 = 2$.
+
+A proof of Euler's formula can be found in every elementary text on topology or on graph theory. But Euler also derived a consequence of his formula if we make the additional assumption that exactly three edges emanate from each vertex.
+
+\topic{Theorem (Euler)}
+
+For any simple polyhedral surface with three edges emanating from each vertex we have
+\[\sum (6-n)f_n = 12,\]
+where $f_n$ denotes the number of $n$-gons.
+
+\emph{Proof} The condition on the edges says that $v = \frac{2}{3}e$ since each edge impinges on two vertices and three edges emanate from each vertex. On the other hand, since each edge is on the boundary of two polygons,
+\[e = \frac{1}{2} \sum nf_n.\]
+Since $f = \sum f_n$ we have
+\[2 = f - e + v = f - \frac{1}{3}e = \sum f_n - \frac{1}{6} \sum nf_n. \text{ QED}\]
+For example, if all the polygons are to have four sides, the theorem says that there must be exactly six of them as in the cube. The tetrahedron, with only triangles, has exactly four of them. The dodecahedron with only pentagons has exactly 12. For fullerenes, built entirely out of pentagons and hexagons, Euler's theorem places no restriction on the number of hexagons, and says that there are exactly 12 pentagons. For a beautiful discussion of the implementation of Euler's theorem in biological forms, see Chapters 8 and 9 of the classic \emph{On growth and form} by D'Arcy Thompson. For the rest of this section we shall focus on the buckyball $C_{60}$.
+% Source PDF 60
+\origpage{46}%
+Recall from Section~1.8 that the icosahedral group, $I$, contains 60 elements. It acts as symmetries of the icosahedron, and hence as symmetries of the (symmetrically) truncated icosahedron, which is our buckyball. The buckyball has 60 vertices. We claim that the 60-element group, $I$, acts transitively on these vertices. To see this, observe that every vertex of our original icosahedron corresponds to a pentagon of the buckyball. Consider two vertices, $X$ and $Y$, of the buckyball. The vertex $X$ lies on some pentagon, $U$, of the buckyball, which was obtained by truncating our original icosahedron at some vertex, $u$. Similarly, $Y$ lies on some pentagon, $W$, corresponding to a vertex, $w$, of the original icosahedron. Now we can find a rotation, $s$, in $I$ which carries $u$ to $w$, and hence $r$ acts on the buckyball by carrying the pentagon $U$ to $W$. But then, by a further rotation about the axis joining $w$ to its opposite, we can arrange to move $X$ to $Y$. We have proved that, given any two vertices $X$ and $Y$ of the buckyball, there is an element, $g$, of $I$ which rotates $X$ into $Y$. But there are 60 elements of $I$ and 60 vertices of the buckyball. Hence there is a \emph{unique} element of $I$ which rotates $X$ into $Y$.
+
+Although all the vertices of the buckyball are alike, in the sense that there is a symmetry carrying any one into any other, this is not true of the edges. For example, if we truncate the icosahedron close to the vertices, the edges of the pentagons will be shorter than the edges which are left-over portions of the original triangular edges. In one chemical model of the buckyball the pentagonal edges are thought of as single bonds, and the left-over triangular edges are thought of as double bonds. In more sophisticated models the fourth valence electron of each carbon atom is considered as delocalized; we shall, however, adopt the convenient terminology of single and double bonds. So emanating from each vertex there are two single bonds, lying on a pentagon, and one double bond, lying on a hexagon. All pentagonal edges are single bonds, whereas every other edge on a hexagon is double. All double bonds of the buckyball are alike, as are all the single bonds.
+
+These bond structures give us some insight into the nature of the group $I$. For example, if we pick a double bond, $b$, there will be a unique double bond, $b'$, opposite it, in the sense that $b$ and $b'$ lie on a plane bisecting the buckyball. If we draw the line joining the midpoints of $b$ and $b'$, then a $180^\circ$ rotation having this line as axis is a symmetry of the buckyball. There are 30 double bonds, and hence 15 such pairs. Thus there are 15 elements of order two (i.e. satisfying $r^2 = e$, where $e$ denotes the identity element) in $I$. There are ten pairs of opposite hexagons. If we join the midpoints of these hexagons to form an axis, rotations through angles $120^\circ$ and $240^\circ$ about this axis are elements of $I$. Thus $I$ contains 20 elements satisfying $t^3 = e$. There are six pairs of opposite pentagons; each non-trivial rotation about the axis joining the midpoints of such a pair is an element, $p$, of $I$ satisfying $p^5 = e$, and so there are 24 such elements. Now $15 + 20 + 24 = 59$. Together with the identity element, $e$, we have accounted for all 60 elements of $I$.
+
+We have seen that the group $O$ is isomorphic to $S_4$, thr group of all permutations of four objects, and that the group $T$ is isomorphic to the group $A_4$ of even permutations of four objects. In the case of $T$, the four objects could be taken to be the vertices of the tetrahedron. In the case of the cube, the four objects can be taken
+% Source PDF 61
+\origpage{47}%
+to be the four diagonals passing through the center (and a pair of opposite vertices) of the cube. We shall now show that the group $I$ is isomorphic to $A_5$, the group of even permutations of five objects. So our first task is to find five objects which are permuted by the elements of $I$. Let us go back to the plane passing through two opposite double bonds. Among all planes perpendicular to this plane and passing through the center of the buckyball, there will be two which also pass through pairs of double bonds, and these planes will be perpendicular to each other. In other words, we have a configuration of six double bonds consisting of three opposite pairs spanning three mutually perpendicular planes. The collection of 30 double bonds breaks up into five such configurations. These five configurations must be permuted amongst themselves by any element of $I$. A direct check, best visualized by actually performing rotations on a model, will show that only the identity element can fix all configurations. So we have identified $I$ as a subgroup of the group $S_5$ of all permutations of five objects. But the only subgroup of $S_5$ containing 60 elements is the alternating group $A_5$. Under our identification of $I$ with $A_5$, the elements of order five correspond to five cycles, permutations of the form $a \rightarrow b \rightarrow c \rightarrow d \rightarrow e \rightarrow a$, as these are the only elements of order five in $S_5$. Similarly, the elements of order three correspond to three cycles, $a \rightarrow b \rightarrow c \rightarrow a$, with $d$ and $e$ left fixed. The elements of order two correspond to permutations of the form $a \rightarrow b \rightarrow a$, $c \rightarrow d \rightarrow c$, with $e$ left fixed.
+
+For applications to spectroscopy, as we shall explain in Chapter~3, we must consider not only rotational symmetries of the buckyball but also allow reflections. The chemists call this larger group $I_h$. From the mathematical point of view, we can obtain this larger group by adjoining the inversion operator, $P$, where, in terms of a Cartesian coordinate system based at the center of the buckyball, $P(x, y, z) = (-x, -y, -z)$. The physicists call $P$ the \emph{parity} operator. Notice that $P^2 = e$ and that $Pg = gP$ for all elements, $g$, of $I$. The group $I_h$ thus contains 120 elements. (But it is \emph{not} isomorphic to the group $S_5$. Under the identification given in the preceding paragraph, the parity operator, $P$, preserves all configurations.) Suppose we concentrate on some definite vertex, $X$, of the buckyball. Since there are 120 elements in $I_h$ and only 60 vertices, there must be some element of $I_h$ besides the identity which keeps $X$ fixed. It is easy to see what this element is. Consider the double bond emanating from $X$, the opposite double bond, and the plane passing through them. Reflection in this plane is a symmetry of the buckyball and keeps $X$ fixed, since $X$ lies in the plane. For future reference, we will denote this reflection by $r_X$.

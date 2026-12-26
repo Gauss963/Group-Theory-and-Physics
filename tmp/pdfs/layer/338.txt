@@ -1,0 +1,36 @@
+324 Appendix B
+Thus, L, must vanish on the subspace B spanned by these elements. We can thus define
+V @W to be the quotient space
+V@W=F(V x WB
+and the mapb:V x W>V@W by
+bv, w) = [5,0]
+where [-] denotes the equivalence class mod B. It is now clear that this definition of b
+and V@ W fulfils the universal properties.
+Let us now draw some consequences of the universal property. Let V’ and W’ be
+another pair of vector spaces. Let A:V > V’ and B: W > W’ be linear transformations.
+Consider the map sending
+(v, w) into Av® Bw.
+This is clearly bilinear. Hence there exists a unique linear map from V@W-V'@W’,
+which we shall denote by A @ B such that
+(A@ B\v @w) = Av®@ Bw.
+Suppose that A’:V’ > V" and B’: W' > W" be a second pair of vector spaces and linear
+transformations. Then the map sending (v, w) into A’AV @ B'Bw gives
+AA@BB:VQ@W-V'@W".
+But we also have the maps
+A@B:VQWV'@W'
+and
+A Q@BV'@W'>V"'@W"
+so we get
+(A'@B)-(A@B):V@WV"@w".
+By construction (A’@ B’)(Av@ Bw) = AA’v@ BB'w. Hence we conclude (from the
+uniqueness part of the universal property) that
+(A’@ B')-(A@B)=A'AQBB.
+In particular, suppose that G and H are groups, that V = V’ = V" and we are given
+a representation, r, of G on V. Similarly, suppose that W = W’ = W" and that we are
+given a representation, s, of H on W. Then we get a representation r & sof G x H on
+V@QW by
+(rs\(a, b) = ra) @ s(b).
+Here is another consequence of the defining property of tensor products. Suppose
+that V and W are equipped with scalar products, (,), and (,)w. Consider the scalar-
+valued function f defined on (_V x W) x (V x W) by
+F((v, W), (0's W) = (0, v0, Ww

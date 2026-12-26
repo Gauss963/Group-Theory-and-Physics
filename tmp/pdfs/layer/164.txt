@@ -1,0 +1,42 @@
+150 Molecular vibrations and vector bundles
+(universal) covering of the Poincaré group, P, where P denotes the group of those
+transformations of special relativity which can be continuously deformed to the
+identity.
+Wigner computes all the irreducible representations of G and finds, as we have seen, that
+(iii) the representations satisfying the physical conditions can be parametrized by
+two parameters m and s, where m is a non-negative real number and where s is
+constrained by
+s=0,4, 1,3, ete. if m is positive
+and
+i
+0, +4, +1, +3, etc. if m=0.
+Here the parameter m can be identified with the rest mass of the particle, and the
+parameter s can be identified with its spin (or spin and helicity if m = 0). The spin is a
+notion related to the ‘intrinsic angular momentum’ of the particle.
+Wigner also considers the minor modification in this scheme that has to be made
+if we replace the connected group of symmetries of special relativity by disconnected
+groups. (The full groups have four components, corresponding to the possibilities of
+space inversion, time inversion, and their product. The current belief is that the correct
+group has two components corresponding to simultaneous space and time inversion,
+but that this transformation must be accompanied by reversal of all electric charges.)
+In the past 50 years or so since Wigner’s work various modifications have been
+introduced. First of all, even at the time of publication of Wigner’s article, the scheme
+was not completely satisfactory in so far as, although it explained the observed spins, it
+failed to explain why only certain mass values were observed and not others. Also, it
+did not deal with electric charge, a clearly conserved property of observed particles on
+the same footing as mass and spin. In the intervening years various other invariant
+‘quantum numbers’ of particles have been registered, such as isotopic spin, strangeness,
+etc. We will discuss these in Chapters 4 and’5. The main thrust of recent theories (or at
+least most of them) has been to modify (ii) by enlarging the group G. The most successful
+of such theories, involving quarks and electroweak unification, indicates that the
+group SU(3) should be contained, in some way, in the group G. Recent speculation
+concerning the so-called ‘supersymmetries’ suggests the notion of a group might have
+to be slightly enlarged. However, point (i) in the dogma remains unchanged. This is
+because in quantum mechanics the ‘state’ of a system is a unit vector in Hilbert space
+and any symmetry manifests itself as a unitary (or anti-unitary) transformation of this
+Hilbert space. To the extent that we accept quantum mechanics as providing the
+underlying foundational theory of physics, we cannot make major changes in (i). We
+shall enlarge on these points in the next two chapters.
+3.10 Parity
+One issue that is convenient to discuss here is that of parity: do the basic laws of
+physics distinguish between right and left handedness? Put another way, let denote

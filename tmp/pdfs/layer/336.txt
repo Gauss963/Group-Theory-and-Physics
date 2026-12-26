@@ -1,0 +1,37 @@
+322 Appendix B
+Indeed, suppose that f:V x WU isa bilinear map, where U is some vector space.
+For each ve U* we get a bilinear function
+vo fey,
+We have thus defined a linear map, /*:U* > Y:
+I*(vy)=vef.
+Therefore, we get its adjoint, /**:Z = Y* > U**. By definition if we evaluate [** on
+the particular element b(v, w)e Y* we get
+P**(b(v, w))(v) = b(v, w)(I*(v))
+= (FO), w)
+= (vo f)(v, )
+=v(f(v,)).
+In other words, /**(b(v, w)) is that linear function on U* which assigns to each v the
+number v(f(v, w)). Now recall that there is a canonical injection
+U—U**
+where each weU is identified with the linear function i(u) on U* given by
+i(u(v) = v(u) ueU
+veU*.
+We can thus write
+I**(b(v, w)) = i(f(0, w)).
+Using i, we can write /** = iol, where | is well defined as a map of ZU. Thus we
+have found a map /:Z > U satisfying
+Iob= f.
+Suppose there were two such maps. Then the difference, m, would satisfy
+(meb)(v, w)=0, for all v, weV.
+So
+m*(v(b(v, w)) =0 all veU*.
+Thus m*(v)e Y is that bilinear function on V x W which assigns 0 to all pairs (v, w). Thus
+m*(v) is the zero bilinear function. Thus m* sends all of U* into 0 so is the zero linear
+map; thus m= 0. This proves the uniqueness of I.
+The space Z is called the tensor product of the spaces V and W and is denoted by
+V @W. We shall also use the notation
+B(v, w) = v@w.
+Suppose that V and W are finite dimensional. Let e,,...,e, be a basis of V and
+Si.-++f, be a basis of W. Then a bilinear function B on V x W is completely determined
+by its values f(e;, f;): we can write
+B=Y BE Sei

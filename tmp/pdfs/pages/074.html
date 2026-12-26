@@ -1,0 +1,65 @@
+<div data-bbox="35 9 70 29" data-label="Page-Header">60</div>
+<div data-bbox="274 12 734 34" data-label="Page-Header">Representation theory of finite groups</div>
+<div data-bbox="35 48 340 69" data-label="Text">
+<p>where <math>T_{ij} \in \text{Hom}(W, W)</math>. So</p>
+</div>
+<div data-bbox="84 79 916 126" data-label="Equation-Block">
+<math display="block">\begin{aligned} T^\circ r_{W \oplus W}(a)(\mathbf{w}_1, \mathbf{w}_2) &amp;= T(r_W(a)\mathbf{w}_1, r_W(a)\mathbf{w}_2) \\ &amp;= (T_{11}r_W(a)\mathbf{w}_1 + T_{12}r_W(a)\mathbf{w}_2, T_{21}r_W(a)\mathbf{w}_1 + T_{22}r_W(a)\mathbf{w}_2) \end{aligned}</math>
+</div>
+<div data-bbox="35 135 98 152" data-label="Text">
+<p>while</p>
+</div>
+<div data-bbox="144 168 791 240" data-label="Equation-Block">
+<math display="block">\begin{aligned} r_{W \oplus W}(a)T(\mathbf{w}_1, \mathbf{w}_2) &amp;= (r_W(a)(T_{11}\mathbf{w}_1 + T_{12}\mathbf{w}_2), r_W(a)(T_{21}\mathbf{w}_1 + T_{22}\mathbf{w}_2)) \\ &amp;= (r_W(a)T_{11}\mathbf{w}_1 + r_W(a)T_{12}\mathbf{w}_2, r_W(a)T_{21}\mathbf{w}_1 + r_W(a)T_{22}\mathbf{w}_2). \end{aligned}</math>
+</div>
+<div data-bbox="35 249 977 310" data-label="Text">
+<p>So <math>T \in \text{Hom}_G(V, V)</math> if and only if each <math>T_{ij} \in \text{Hom}_G(W, W)</math>. By Schur's lemma, each <math>T_{ij}</math> ranges over a one-dimensional space, hence <math>\dim \text{Hom}_G(W \oplus W, W \oplus W) = 4 = 2 \times 2</math>. For any representation, we may make the decomposition</p>
+</div>
+<div data-bbox="153 321 856 343" data-label="Equation-Block">
+<math display="block">U = (U_1 \oplus \cdots \oplus U_{p_1}) \oplus (U_{p_1+1} \oplus \cdots \oplus U_{p_1+p_2}) \oplus \cdots (\cdots U_{p_1+\cdots+p_k})</math>
+</div>
+<div data-bbox="35 352 977 414" data-label="Text">
+<p>where the first <math>p_1</math> spaces are all equivalent to the irreducible representation <math>W_1</math>, the next <math>p_2</math> spaces are all equivalent to the irreducible representation <math>W_2</math> etc., and <math>W_1, \dots, W_k</math> are <i>inequivalent</i> irreducible representations of <math>G</math>. We may make the same decomposition</p>
+</div>
+<div data-bbox="236 425 768 446" data-label="Equation-Block">
+<math display="block">V = (V_1 \oplus \cdots \oplus V_{q_1}) \oplus (V_{q_1+1} \oplus \cdots \oplus V_{q_1+q_2}) \oplus \cdots</math>
+</div>
+<div data-bbox="35 456 977 516" data-label="Text">
+<p>for <math>V</math>. By Schur's lemma, any <math>T \in \text{Hom}_G(U, V)</math> when applied to any <math>\mathbf{u} \in U_1 \oplus \cdots \oplus U_{p_1}</math> must give <math>T\mathbf{u}</math> lying in <math>V_1 \oplus \cdots \oplus V_{q_1}</math>. Then the same argument as in the special case shows that</p>
+</div>
+<div data-bbox="254 520 973 540" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(U, V) = p_1q_1 + p_2q_2 + \cdots + p_kq_k. \quad (4.11)</math>
+</div>
+<div data-bbox="32 552 289 571" data-label="Text">
+<p>In particular, if <math>U = V</math>,</p>
+</div>
+<div data-bbox="317 582 678 602" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(V, V) = p_1^2 + \cdots + p_k^2,</math>
+</div>
+<div data-bbox="32 610 963 631" data-label="Text">
+<p>where <math>p_i</math> is the number of times that the <math>i</math>th irreducible representation occurs in <math>V</math>.</p>
+</div>
+<div data-bbox="287 677 709 699" data-label="Section-Header">
+<h2>2.5 Action on function spaces</h2>
+</div>
+<div data-bbox="32 720 973 760" data-label="Text">
+<p>Suppose that we are given an action of the group <math>G</math> on the set <math>M</math>. Let <math>\mathcal{F}(M)</math> denote the vector space of all complex-valued functions on <math>M</math>. Define an action of <math>G</math> on <math>\mathcal{F}(M)</math> by</p>
+</div>
+<div data-bbox="395 770 598 790" data-label="Equation-Block">
+<math display="block">(af)(x) = f(a^{-1}x).</math>
+</div>
+<div data-bbox="32 802 414 822" data-label="Text">
+<p>Put another way, we define <math>af</math> by</p>
+</div>
+<div data-bbox="428 831 567 852" data-label="Equation-Block">
+<math display="block">af = f \circ a^{-1},</math>
+</div>
+<div data-bbox="32 862 973 904" data-label="Text">
+<p>where, on the right, we are considering the element <math>a^{-1}</math> as a transformation of <math>M</math> into itself. To verify that this is indeed a group action, observe that</p>
+</div>
+<div data-bbox="168 912 302 932" data-label="Equation-Block">
+<math display="block">bf = f \circ b^{-1}</math>
+</div>
+<div data-bbox="102 938 898 960" data-label="Equation-Block">
+<math display="block">\text{so } a(bf) = (bf) \circ a^{-1} = (f \circ b^{-1}) \circ a^{-1} = f \circ (b^{-1} \circ a^{-1}) = f \circ (ab)^{-1} = (ab)f.</math>
+</div>

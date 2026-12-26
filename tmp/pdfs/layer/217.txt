@@ -1,0 +1,33 @@
+46 The periodic table 203
+4sOOOoOoooo
+sDNOO
+50 aOOooo
+rooo
+40 sO0O0OOO0
+2
+a pooo
+{ so
+2rpOOO
+aH
+Li (1s)? (2s)
+1s
+Fig. 4.9
+eaoo aoaw
+& ay
+cS] i)
+oDow
+12]
+i)
+Fig. 4.10
+In any event, we can now see how group theory enters into chemistry by describing
+the lowest energy states of atoms: the chemical properties of an atom are determined by
+its electronic configuration.
+The electron orbitals with a given value of n are said to form a shell. The reason for this
+terminology is that the ‘radius’ of such an orbital (in the sense of the highest density of
+|w|?, for example) increases with n, as can be seen from Table 30. There is also a slight /
+dependence of this radius, and orbitals with a given value of n and / are said to forma
+subshell. For example, hydrogen’s ground state is 1s, just one electron in the n = 1 shell.
+Helium’s ground configuration is (1s), its n = 1 shell is filled. Lithium with (1s)?2s has
+one electron in the n= 2 shell. The second shell, with 8 = (2-1 + 2:3) are successively
+filled until we reach neon with (1s)(2s)*(3s)° for its ground state. Sodium, Na, with its
+configuration (1s)(2s)?(2p)°(3s) has its first two shells filled and one ‘electron’ in the

@@ -1,0 +1,39 @@
+362 Appendix E
+S,f(g) = Xa;f(h,g) for some sequence of elements, h; in G and some sequence of real
+numbers, a;, with }’a; = 1, a; > 0. Thus, by the same sort of estimate we conclude that
+sequence of functions, S,,f is equicontinuous, i.e. that for any ¢ > 0 we can find some
+fixed neighborhood, U, of e such that
+|S, f(@ —S,f(b)| <¢ for all n if a~*beU.
+Since G possesses a dense sequence of elements, this implies (by the usual selection type
+argument) that we can choose a convergent subsequence of S,,f. By Theorem E.1, we
+conclude that for any feV, the sequence S,,f converges to some element f satisfying
+THF. _ _
+We claim that f is a constant, and intend to show that the map, f~»f has all the
+properties of an integral. To prove that f is a constant, we may assume, by taking real
+and imaginary parts, that f is real valued. Let M = sup f. If f is not constant, then there
+will be some heG with f(h) < M — 2c for some ¢ > 0. Since fis uniformly continuous,
+we will then have f(g) <M —« for all g such that gh” 'eU, where U is some suitable
+neighborhood of the origin. By construction, a finite number of the g,U will cover all of
+G. Thus for any geG we will have
+gh-'eg,U forsome i<N
+where N is some sufficiently large number, and hence
+gi'gh"*eU sothat f(g7*g)<M-—e.
+But then
+M-ée
+= - 1. 1
+F@)=THO=L5FG;'9< YM toe “<M— 3
+contradicting the definition of M.
+Thus f is a constant. We denote the number f by [f(g)dg and note that
+the map rol F(g9)dq is linear, (E.4)
+G
+tdg=1 (E.2)
+G
+and
+if f(g)>0 forall geG then | f(g) dg 20. (E.5)
+G
+Thus we do indeed get all the properties of an integral. Notice that if we set f,(g) = f(gh)
+for some heG, then (Tf), = T(f,) from which it follows that
+i} S(gh) dg = | f(g) dg. (E.3)
+G G
+It follows from the construction of |, f(g) dg that for any fixed function, f, and any
+é > 0, we can find a sequence of real numbers, a, > 0, and a sequence of group elements,

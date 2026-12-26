@@ -1,0 +1,37 @@
+45 The hydrogen atom 195
+Table 30.
+n I Rar
+Z\i
+1 0 2c) xp(—p)
+2 0 wn(Z) (2—p)exp(—p/2)
+a
+2 1 an(= ‘ire exp (— p/2)
+3 0 Zz 27 — 18, 2, 3
+8G) ala) (27 — 18p + 2p?) exp(— p/3)
+Zz
+3 1 gi@H(<) Co —erexPt— 013)
+Zz
+3 2 an() p? exp(— p/3)
+=(z/ao)r, n>l+1
+atom. Thus we get a continuous spectrum for all E > 0 describing the scattering states,
+and negative discrete spectrum (5.4) describing the bound states.
+The study of ionized atoms with only one electron such as He*, Li** is essentially
+identical to the hydrogen atom. The potential has Ze? in place of e?, and the formula
+for the reduced mass, , now involves the electron mass and the nuclear mass. Then
+energy levels are given by
+_ —2n?zZ?e*
+Zz n2h2
+=z zp: i= Mzm
+5.15)
+Ha Mz+m (15)
+The radial wave functions are
+(n—1—1)! (2Z\ ]#/2Zr\! =Zr\ 4, (22r
+R, =-— L;
+malt) E= +1!}\ nay nag exp nay ) "** \nao
+3
+_ 4(n—1—1)! }#/Z \?/2p\!' _P)\ pai ( 20
+~ - [Stern ag) Vn] OP aan
+where p =(Z/ao)r. The first few of them are given in Table 30. For potentials which
+are not exactly —k/r, the degeneracy among the various Is is broken. Thus, if V(r)
+is a small perturbation of —k/r, one expects that the energy levels might look
+something like Fig. 4.2.

@@ -1,0 +1,38 @@
+Compact groups, Haar measure, Peter-Weyl theorem 361
+Then
+TS,,w — S,,w = (1/n)(T™w — w) 0
+so
+TW=w.
+Now
+T'w=T"w + T'(w—wW)=wW+ T"(w— Ww)
+so
+S,w = + S,(w—W)
+By assumption,
+and
+Hence w — We(I — T)V so that
+S,(w — Ww) 0,
+which is what we want to prove. (If we only assume that S,,,w > w weakly, the argument
+proceeds in much the same fashion but uses the Hahn—Banach theorem. We conclude,
+as before, that f(Tw — w) =0 holds for any continuous linear function, and hence Tw=w.
+It also follows that w— wWe(I — T)V. Indeed, if not, there would exist some linear
+function, f, vanishing on (J— T)V with f(w—w) #0. But w—S,,we(I—T)V and
+S(w—S,,w) > f(w — W), yielding a contradiction.) Notice that if T isa unitary operator
+on a Hilbert space, then for any w we can find a weakly convergent subsequence of
+S,,w since the unit sphere of a Hilbert space is weakly compact. Thus for any unitary
+operator in a Hilbert space our theorem guarantees that S,,w converges to an invariant
+element for any w. This is the usual form of the mean ergodic theorem.
+We now apply the theorem to the construction of an invariant integral on a totally
+bounded group. Let V be the space of uniformly continuous functions on G with the
+norm taken to be the sup norm, ie.
+IF ll = sup| f(9)|.
+9eG
+(If G is compact every continuous function is uniformly continuous and V is simply the
+space of continuous functions.) If we take all the g,’s that entered into the definition of
+uniform boundedness and arrange them into a sequence, we clearly get some sequence
+{9x} which is dense in V. Define the operator T on V by the formula
+1
+(TNO) = LS '9)
+If | f(a) — f(b)| < ¢ whenever a~'beU, where U is some neighborhood of e, then
+1
+|Tf(a)— Tf(b)| = L5elfGe a) — f@e *D)| <é
+so that T does map V into itself, and it is clear that || T"/|| < || f || for all n and f. Now

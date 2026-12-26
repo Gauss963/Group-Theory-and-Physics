@@ -1,0 +1,33 @@
+230 Compact groups and Lie groups
+then
+x-( Boxy *))
+— (1 —ix,) Xo + X3
+so the operation X > X“ reduces to spatial inversion in this case, as we have seen.
+For any self-adjoint 2 x 2 matrix
+pu(PotiPs Pi +iP,
+P,-iP, Pyo—P3
+define the 4 x 4 matrix »(P) by
+Oo P
+1P)= (pu o} (9.19)
+Then
+y(P)? = det PI (9.20)
+= || P|71.
+Given any AeSI(2,C), define the 4 x 4 matrix (A) by
+A 0
+=(5 an (9.21)
+It is clear that t is a homomorphism, and it is easy to check that
+(AP A*) = 1(A)y(P)t(A)! (9.22)
+Let U:V* + C* be a (generalized) function. We want to consider the equation
+v(p)u(p) = mu(p). (9.23)
+Multiplying both sides of this equation by y(p) and applying (9.20) shows that we must
+have supp uc M,,2 and a more refined argument, as usual, shows that
+u= f5(\|p\? —m?)
+where f:M,,— C?# is an ordinary function which must satisfy
+y(P) f(p) = mf(p). (9.24)
+Let p denote the restriction of t to SU(2). Thus
+oiay=(¢ ")
+so pis the direct sum of two copies of the s = } representation of SU(2). Let E, > M,, be
+the vector bundle induced by the representation p, so that E, = E,®E,, with the
+obvious notation. We are now in the situation described at the end of Section 3.3. The
+representation, p, of SU(2) giving rise to the vector bundle E,, extends to the
+representation t of Si(2,C). Thus a section, s, of E, corresponds to a function,

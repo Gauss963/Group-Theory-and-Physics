@@ -1,0 +1,48 @@
+<div data-bbox="21 9 79 27" data-label="Page-Header">3.12</div>
+<div data-bbox="222 9 766 29" data-label="Page-Header">Exchange forces and induced representations</div>
+<div data-bbox="917 9 964 26" data-label="Page-Header">171</div>
+<div data-bbox="49 46 627 66" data-label="Text">
+<p>Now for <math>T \in \text{Hom}_G(\Gamma(E), \Gamma(E))</math> and <math>s \in \Gamma(E)</math> we have</p>
+</div>
+<div data-bbox="312 75 670 123" data-label="Equation-Block">
+<math display="block">\begin{aligned} [T\rho(a)s](x) &amp;= \sum T(x, y)as(a^{-1}y) \\ &amp;= \sum T(x, ay)as(y) \end{aligned}</math>
+</div>
+<div data-bbox="22 135 518 155" data-label="Text">
+<p>where <math>a: E_y \rightarrow E_{ay}</math> so <math>T(x, ay)a: E_y \rightarrow E_x</math>. Thus</p>
+</div>
+<div data-bbox="353 164 963 194" data-label="Equation-Block">
+<math display="block">\text{tr } T\rho(a) = \sum_x \text{tr } T(x, ax)a. \quad (12.7)</math>
+</div>
+<div data-bbox="22 207 232 225" data-label="Text">
+<p>If <math>x = bH</math> we have</p>
+</div>
+<div data-bbox="298 237 663 282" data-label="Equation-Block">
+<math display="block">\begin{aligned} a: [(b, v)] &amp;\rightarrow [(ab, v)] \\ T(x, ax): [(ab, v)] &amp;\rightarrow [(b, t(b, ab)v)] \end{aligned}</math>
+</div>
+<div data-bbox="22 288 53 303" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="356 305 652 375" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{tr } T(x, ax)a &amp;= \text{tr } t(b, ab) \\ &amp;= \text{tr } t(e, b^{-1}ab) \\ &amp;= \text{tr } t(b^{-1}ab). \end{aligned}</math>
+</div>
+<div data-bbox="22 389 591 408" data-label="Text">
+<p>Summing over all <math>b</math> overcounts by a factor <math>\#H</math> so</p>
+</div>
+<div data-bbox="348 419 963 459" data-label="Equation-Block">
+<math display="block">\text{tr } T\rho(a) = \frac{1}{\#H} \text{tr } t(b^{-1}ab). \quad (12.8)</math>
+</div>
+<div data-bbox="22 473 347 492" data-label="Text">
+<p>Substituting into (12.2) gives</p>
+</div>
+<div data-bbox="281 503 710 734" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{tr } TP_i &amp;= (\text{tr } T\rho, \chi_i)_G \\ &amp;= \frac{1}{\#G} \sum_a \text{tr } T\rho(a) \overline{\chi_i(a)} \\ &amp;= \frac{1}{\#G} \frac{1}{\#H} \sum_{a \in G} \sum_{b \in G} \overline{\chi_i(a)} \text{tr } t(b^{-1}ab) \\ &amp;= \frac{1}{\#G} \frac{1}{\#H} \sum_{a \in G} \sum_{b \in G} \overline{\chi_i(bab^{-1})} \text{tr } t(a) \\ &amp;= \frac{1}{\#H} \sum_{a \in G} \overline{\chi_i(a)} \text{tr } t(a). \end{aligned}</math>
+</div>
+<div data-bbox="22 746 963 787" data-label="Text">
+<p>This is our final result: any <math>T \in \text{Hom}(\Gamma(E), \Gamma(E))</math> comes from a function <math>t: G \rightarrow \text{Hom}(V, V)</math> satisfying (12.6) and we have the formula</p>
+</div>
+<div data-bbox="342 799 963 839" data-label="Equation-Block">
+<math display="block">\text{tr } TP_i = \frac{1}{\#H} \sum_{a \in G} \overline{\chi_i(a)} \text{tr } t(a). \quad (12.9)</math>
+</div>
+<div data-bbox="22 851 963 890" data-label="Text">
+<p>This clearly generalizes the formulas for the case <math>G = S_2</math> derived at the beginning of the section.</p>
+</div>

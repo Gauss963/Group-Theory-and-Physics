@@ -1,0 +1,40 @@
+52 Representation theory of finite groups
+irreducible two-dimensional representation of S4,. We also have the two one-
+dimensional representations given by x = 1 and x(a) =sgn(a). From
+374374274 124+ 1? =24=H5,
+we will be able to conclude that these are all the irreducible representations of S4.
+2.2 Complete reducibility
+Let r! and r? be representations of the group G on the vector spaces V, and V,. We
+obtain a representation of G on their direct sum, V, ® V, by setting
+av; +V¥2)=r'(a\vy +r?(av, v,EV,, V2EV>
+for all aeG. We denote the representation by r' @r?. With respect to a direct sum basis,
+the matrices of r! @r? clearly have the form
+(“un reo)
+0) (ria) /
+Let r be a representation of G on V and suppose that there is an invariant subspace, W,
+of V. Then, by restricting each r(a) to a linear transformation on W, we obtain a
+representation of G on W, which we have denoted by r|w. We claim that there always
+exists a complementary subspace, W’, invariant under G, so that r ~ ry @ry. To prove
+this claim, we assume that there is an Hermitian scalar product (, ) defined on V which
+is invariant under G, i.e. a scalar product satisfying(r(a)u, r(a)v) = (u, v) for all uand vin
+V and all aeG. Then let W’ be the subspace orthogonal to W with respect to this scalar
+product. We claim that W’ is invariant. Indeed, if ueW’, then (r(a)u, v) = (u,r(a~*)y).
+Taking v in W shows that r(a)ueW’, which proves that W’ is invariant. Thus, the
+existence of an invariant complement follows from the existence of an invariant scalar
+product. But we can always construct an invariant scalar product by the process of
+‘averaging over the group’, as follows: we can always choose some positive definite
+scalar product, (, )p, on V, which need not be invariant. (Just choose some basis for V
+and declare it to be orthonormal.) We then define (,) by averaging over the group:
+(u, v) = (1/#G) >’ (r(b)u, r(b)v)o.
+beg
+then
+(r(aju, r(a)v) = (1/#G) ¥ (r(ba)u, r(bayv)o
+beG
+= (1/#G) ¥ (r(c)u, r(c)v)o = (u, ¥)
+eG
+since, as b ranges over the group, so does c= ba. This proves the existence of the
+invariant scalar product. Notice that we have used the fact that the group is finite since
+we summed over all group elements.
+This property of representations of finite groups is known as complete reducibility. It
+wee . lt
+need not hold for representations of infinite groups. For instance, the map m(4 )

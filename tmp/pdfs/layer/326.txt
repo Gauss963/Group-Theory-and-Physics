@@ -1,0 +1,41 @@
+312 Appendix A
+When should two crystallographic groups be regarded as the ‘same”? Well, suppose
+that G is the symmetry group of some subset, T, of R”, i.e.
+G=E(n)y
+where E(n) denotes the group of Euclidean motions. Let b denote any Euclidean
+motion. We do not want to regard the patterns T and bT as being essentially different.
+From equaton (6.1), Chapter 1, we know that
+E(n)yr = b{E(n)r)b~*
+so that we should regard G and bGb~' as being the same, where b is any Euclidean
+motion. Suppose that b is not a Euclidean motion, but is a similarity transformation.
+For instance, suppose that b were a dilatation by a factor of two. Then bT and T look
+more or less the same, except that the spacing between the points has been doubled.
+Thus we should regard G and bGb~' as equivalent if b is any similarity transformation.
+But even with this notion of equivalence we still are in some trouble. Consider the case
+where G is itself a lattice, ie. G = Lg, and that we are interested in classifying lattices
+under similarity transformations. It is clear that the set of angles between the vectors
+joining the origin to its nearest neighbors is invariant under similarity transformations,
+and thus we will get a continuum of different lattices. It is more convenient to use a
+rougher classification, which would have the effect of identifying all purely lattice
+groups, and have the advantage of giving a finite list. Further refinements, such as
+reintroducing the angles, could then be introduced as additional parameters used in the
+description of each class. The definition that is used is that
+G and bGb~' are regarded as equivalent, where b is any orientation
+preserving affine motion, i.e. bx = Bx + v, where det B> 0.
+The result of Fedorov, Schoenflies and Barrow was that there are 230 different
+crystallographic groups in three-space. Hilbert, in his list of outstanding mathematical
+problems, presented in 1900, raised the question as to whether there are only a finite
+number of different crystallographic groups in any dimension. This was proved by
+Bieberbach in 1910.
+Let G be a crystallographic group and let L be its lattice subgroup of translations. If
+a:x > Ax + vliesin G, then a acts on L by conjugation, and ata~! = At. If we compose a
+with any translation, we get the same action on L. Thus the quotient group
+F=G/L
+acts as orthogonal transformations preserving L. (In general, suppose that Gis a group
+and N acommutative normal subgroup. Then a:n— ana“! defines an action of Gon N,
+since N is normal, and this action is trivial for ae N, and so gives a well defined action of
+G/N on N.)
+The elements of F act faithfully on L, ie. if aeG acts trivially on L, then a must be a
+translation. Since F is a discrete subgroup of the orthogonal group, it is finite. Thus
+each crystallographic group gives rise to a pair, (F, L), consisting of a finite subgroup
+of the orthogonal group which acts on the lattice L. If G’=bGb~' then we must

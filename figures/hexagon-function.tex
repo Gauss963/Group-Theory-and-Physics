@@ -1,0 +1,8 @@
+\begin{tikzpicture}[baseline=-.5ex,inner sep=1pt]
+\draw[Guide!45,thin] (0:1) \foreach \a in {60,120,...,300} {--(\a:1)} --cycle;
+\foreach \a in {0,120,240}{
+  \node[fill=white,text=BodyBlue] at (\a:1) {$\boldsymbol{+}$};
+  \node[fill=white,text=ForceRed] at (\a+60:1) {$\boldsymbol{-}$};
+}
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.hexagon-function}{}};
+\end{tikzpicture}

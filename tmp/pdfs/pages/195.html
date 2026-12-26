@@ -1,0 +1,48 @@
+<div data-bbox="23 9 65 27" data-label="Page-Header">4.3</div>
+<div data-bbox="243 9 744 28" data-label="Page-Header">The irreducible representations of <math>SU(2)</math></div>
+<div data-bbox="916 9 964 25" data-label="Page-Header">181</div>
+<div data-bbox="25 43 968 85" data-label="Text">
+<p>equal 1 only if <math>a = 0</math> and <math>b = n - 1</math>. The fact that the <math>c_j</math>s are symmetric about the origin implies that the <math>c_j</math> are given as</p>
+</div>
+<div data-bbox="302 95 968 114" data-label="Equation-Block">
+<math display="block">\{-n + 1, -n + 3, \dots, n - 3, n - 1\}. \quad (2.4)</math>
+</div>
+<div data-bbox="25 126 968 167" data-label="Text">
+<p>It is conventional to label these characters (and the representations which we shall see exist) by <math>s = (n - 1)/2</math>,</p>
+</div>
+<div data-bbox="207 179 785 260" data-label="Equation-Block">
+<math display="block">\begin{aligned} \chi(\theta) &amp;= 1 &amp; s &amp;= 0 \\ \chi(\theta) &amp;= \exp - i\theta + \exp i\theta &amp; s &amp;= \frac{1}{2} \\ \chi(\theta) &amp;= \exp - 2i\theta + 1 + \exp 2i\theta &amp; s &amp;= 1 \\ \chi(\theta) &amp;= \exp - 3i\theta + \exp - i\theta + \exp i\theta + \exp 3i\theta &amp; s &amp;= \frac{3}{2} \end{aligned}</math>
+</div>
+<div data-bbox="25 273 68 289" data-label="Text">
+<p>etc.</p>
+</div>
+<div data-bbox="189 352 803 374" data-label="Section-Header">
+<h3>4.3 The irreducible representations of <math>SU(2)</math></h3>
+</div>
+<div data-bbox="25 396 541 414" data-label="Text">
+<p>We still must show that each of the functions</p>
+</div>
+<div data-bbox="235 427 968 577" data-label="Equation-Block">
+<math display="block">\begin{aligned} \chi_0 &amp;= 1 \\ \chi_{1/2} &amp;= \exp - i\theta + \exp i\theta \\ \chi_1 &amp;= \exp - 2i\theta + 1 + \exp 2i\theta \\ \vdots \\ \chi_s &amp;= \exp - 2si\theta + \exp(-2s + 2)i\theta + \dots + \exp 2si\theta \\ \vdots \end{aligned} \quad (3.1)</math>
+</div>
+<div data-bbox="25 588 970 689" data-label="Text">
+<p>are indeed characters of (irreducible) representations of <math>SU(2)</math>. We do so by explicitly exhibiting the representation. The group <math>SU(2)</math> acts on <math>\mathbb{C}^2</math>. Hence, it has a representation on the space of all functions on <math>\mathbb{C}^2</math>. Let <math>V_s</math> denote the space of homogeneous polynomials of degree <math>s</math>. Thus, a basis for the space <math>V_s</math> are the monomial functions</p>
+</div>
+<div data-bbox="337 700 968 723" data-label="Equation-Block">
+<math display="block">z_1^{2s}, z_1^{2s-1}z_2, z_1^{2s-2}z_2^2, \dots, z_2^{2s}. \quad (3.2)</math>
+</div>
+<div data-bbox="25 732 968 793" data-label="Text">
+<p>If <math>A</math> is any invertible <math>2 \times 2</math> matrix and if <math>f \in V_s</math>, then clearly <math>\rho(A)f = f(A^{-1}\cdot)</math> is again a homogeneous polynomial of degree <math>s</math>. We thus get a representation of <math>SU(2)</math> on <math>V_s</math>. The diagonal matrix</p>
+</div>
+<div data-bbox="394 807 608 851" data-label="Equation-Block">
+<math display="block">U_{-\theta} = \begin{pmatrix} e^{-i\theta} &amp; 0 \\ 0 &amp; e^{i\theta} \end{pmatrix}</math>
+</div>
+<div data-bbox="25 863 503 883" data-label="Text">
+<p>clearly has each monomial as eigenvector:</p>
+</div>
+<div data-bbox="272 902 725 926" data-label="Equation-Block">
+<math display="block">\rho(U_{-\theta})z_1^{2s-k}z_2^k = [\exp i(2s - 2k)\theta]z_1^{2s-k}z_2^k</math>
+</div>
+<div data-bbox="25 935 968 956" data-label="Text">
+<p>and hence has trace <math>\chi_s(\theta)</math>. Since <math>(\chi_s, \chi_s) = 1</math>, we conclude that the restriction of <math>\rho</math> to <math>V_s</math> is</p>
+</div>

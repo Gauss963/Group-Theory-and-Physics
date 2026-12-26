@@ -1,0 +1,36 @@
+82 Representation theory of finite groups
+of their rows, give rise to the same tabloid. If t is a tableau, the corresponding tabloid
+will be denoted by {t}. Thus if t is the above tableau, then {t} = {3, 5,2} {1,7} {4} {6}.
+We now describe the F,. Let t be a tableau. Let C, denote the subgroup of S,
+consisting of those 2 which permute the numbers in the various columns of t
+among themselves. Thus, if
+5] “
+3
+1
+4
+6
+then
+C,= Si5.1.46) x Sis7,
+where S,, 4.) are the permutations of {3, 1,4, 6}, etc. Let
+e= ¥, san(n)d,1.-
+neCe
+Notice that the e, depends on t and not just the tabloid {t}
+As an example we construct the e, for the case of S;, with the Young diagram
+Oo.
+Oo
+There are three tabloids in this case,
+{2,3} {1} (associated with 1)
+{1,3}{2} (associated with 2)
+and
+{1,2} {3} (associated with 3)
+and the space F(M,,1)) is spanned by 6,, 62, 53. A typical tableau is
+Ee)
+3
+The subgroup C, consists of the identity, whose sign is + 1, and the permutation (13),
+whose sign is — 1. We must determine what tabloid results from the action of each
+element of C, on the tableau ¢. Clearly the identity gives the tabloid {1,2}, {3}, while
+(13) to converts t to
+which corresponds to the tabloid {2,3}, {1}. Hence
+e,=63—6,.
+Tf we start with a different tableau, say
+v=

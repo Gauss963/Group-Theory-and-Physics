@@ -1,0 +1,42 @@
+314 Appendix A
+. . . . . . . .
+. . .
+. . . . . . .
+. .
+. .
+° . . . . . . .
+(a) (b)
+Fig. A.1
+and r= —s which implies
+ae(? ()= 2p
+qs
+so that the matrix will not be invertible over the integers. (The method of reducing
+modulo a prime is a very useful technique in studying equations over the integers.)
+This example shows that the two lattices in the plane (Fig. A.1) are different. For both
+lattices, the group of all automorphisms consists of J, —I,t and —t, where t is a
+1
+reflection. In Fig. A.1(a) the matrix of t is (j ) and in (b) it is (° 0) in terms of
+the bases we have drawn. (In both cases the axis of reflection is the x axis.)
+Thus, in three-space, each of the 32 groups may give rise to several different integral
+representations. Each of these is known as an arithmetical crystal class. It turns out that
+there are 73 of them in all. In order to classify the arithmetical crystal classes, it is more
+convenient to classify the maximal ones first. That is, we look for pairs (F, L), where F is
+the group of all orthogonal transformations preserving the lattice. Now not every
+group on our list of 32 can actually arise as the group of all transformations preserving
+a lattice. For instance, every lattice is invariant under —J. Thus, only a group
+appearing in the second column of Table 4 of Chapter 1 can be the group of all
+automorphisms of a lattice. Not all of these can occur either. It turns out, as shall
+emerge from the ensuing discussion, that only seven of the eleven groups can so arise,
+namely
+$2, Cons Dan» Dans D3a,Doa and On
+These correspond to the ‘seven crystal systems’. Some of these groups have several
+inequivalent integral representations. If we list all the possibilities for (F, L) with F the
+group of all automorphisms of L, it turns out that there are 14 possibilities altogether.
+These are known as the 14 Bravais lattices. We proceed with the computations.
+(1) The generic lattic will admit only J and —J as automorphisms. It is called the
+triclinic lattice. If we choose the three shortest vectors as basis then they will all have
+different lengths and the angles between them will be unequal, hence the name triclinic.
+The group, of course, is S,. In all bases J has the same matrix representation and
+so does —I.
+(2) Suppose that the group of automorphisms of the lattice L (i.e. the group of
+orthogonal transformations preserving L) contains a rotation through 180°, about

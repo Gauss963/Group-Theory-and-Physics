@@ -1,0 +1,21 @@
+54 Representation theory of finite groups
+is invariant under all six 3 x 3 matrices in this representation, and on this subspace we
+have the identity representation of $3. To find another invariant subspace, we note that
+every 3 x 3 matrix in the representation belongs to O(3) and hence preserves the
+ordinary Euclidean scalar product. Therefore the subspace W’ orthogonal to
+is also invariant. A convenient orthonormal basis for R° is
+1 1 —1
+1 1 1
+= Fr ; = 57 sng AT
+Here e, spans W, while e, and e; span W’. With respect to this basis, each 3 x 3 matrix is
+reduced toa 1 x 1 matrix and a2 x 2 matrix. For example, the matrix which represents
+(123) is
+o-oo
+i)
+coor
+co
+- oo
+on-o
+We have explicitly decomposed the three-dimensional permutation representation into
+the direct sum of the one-dimensional identity representation (on the subspace spanned
+by e,) and a two-dimensional irreducible representation on the subspace spanned by e,

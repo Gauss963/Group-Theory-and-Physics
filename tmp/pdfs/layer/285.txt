@@ -1,0 +1,35 @@
+5.8 Irreducible representations of Sl(d,C) 271
+Table 38.
+Weight vector m a(I3) a(Y) a(Ts)
+1 1 1
+er (1,0, 0) 2 3 23
+1 1 1
+0, 1, 0) ~-z 5 rere
+ez (0, 1, 0) 2 3 237
+2 1
+es (0,0, 1) 0 3 ars
+and
+a
+i]
+Cou
+Cus
+These matrices clearly span h, and, as we shall see, play a crucial role in the theory of
+elementary particles. These matrices also have the desirable property that they are
+orthogonal relative to the scalar product on h given by the trace:
+trl,Y =0.
+uno
+Unfortunately, they do not have the same length relative to the trace form:
+trij=4, trY? =}.
+To exhibit the symmetry of the figures under the Weyl group(=S;), it is best to use
+a basis with elements of the same length, so we will replace Y by
+34
+T= FY.
+Next to each weight we shall, however, write down its values on /, and Y since these are
+of physical interest. So, for example, in the fundamental representation of SU(3) on C°,
+the three weight vectors, corresponding m, and values on I, and Y and Tg are tabulated
+in Table 38, and plotted in Fig. 5.1. For the Young diagram A we would have Table 39,
+and graph as in Fig. 5.2. Again, we repeat that the symbol (3, — 4) next to the lower
+right-hand point means that the J, value is 4 and the Y value is —4. The actual
+coordinates of this point in terms of the orthogonal basis I;, Tg are (3, — x47).
+For the Young diagram [7] we have Table 40, and graph as in Fig. 5.3. For the
+Young diagram [J we get Table 41. Notice that the weight 0 occurs with multiplicity 2.

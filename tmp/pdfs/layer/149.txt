@@ -1,0 +1,34 @@
+3.8 Semidirect products and their representations 135
+3.8 Semidirect products and their representations
+Let G be a group and N a subgroup. Recall that N is called a normal subgroup if
+aNa~' = N for all aeG. Then we can define the quotient group G/N. We multiply aN
+and bN by the rule
+aN-bN =(ab)N.
+This is well defined since
+anbn’ = abb~ ‘nbn!’
+=(ab)n"n'
+with n” =b~'nbeN.
+For example, consider the group of Euclidean motions in R°. It consists of all 4 x 4
+matrices of the form
+A v\ AeSO(3)
+01 veR®.
+Such a matrix sends the point x in R? into Ax + v. This can be written as a matrix
+multiplication:
+A v\(x\_(Ax+0
+0 1)/\1)~ 1 .
+Av A’t —A™t ")
+01 0 1
+as can be checked by matrix multiplication. Let N denote the subgroup consisting of all
+translations. So N consists of all matrices of the form
+()*)
+where J is the (3 x 3) identity matrix. Then
+A v\(I w\(At —A7tv I Aw
+(j aC ")( 0 1 )=(6 ). (6)
+So N is a normal subgroup. Notice that there are two furthér special properties that
+hold for this example:
+(i) N is Abelian.
+The inverse of
+AO
+(ii) There is a subgroup H (consisting ofall ( 0 ')) such that every element of G
+can be written uniquely as hn with heH and neN.
+Suppose that G is any group with a normal Abelian subgroup, N, and some other

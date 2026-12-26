@@ -1,0 +1,31 @@
+47 The shell model of the nucleus 209
+— + T T
+ws Fe
+103
+Abundance H
+10!
+10-!
+10-3 -
+1 1 1 1
+50 100 150 200
+A
+Fig. 4.12
+of the masses of the constituents because of the binding energy, B, which holds the
+nucleus together. Using E = mc? we can convert this energy into a mass so that
+B
+27 Zm, + Nm, — m(Z, N)
+where m(Z,N) denotes the mass of the nuclide. Here B = B(Z,N) is positive and
+represents the energy that is required to disintegrate the nucleus into its constituent
+protons and neutrons. Suppose, for example, that a neutron is removed from a nuclide
+(Z, N) so as to obtain a nuclide (Z, N — 1). Then
+S,(Z, N) = B(Z, N) — B(Z, N — 1)
+is the separation energy — the energy needed to remove one neutron from the (Z, N)
+nuclide.
+Fig. 4.13 shows the separation energies of the isotopes of cerium, Z = 58. It is
+clear that the neutrons are more tightly bound for N even than for N odd. (This is
+part of a more general fact that even-even nuclei are more stable and tend to have spin
+zero in their ground states. This shows that two like particles tend to pair off to zero
+angular momentum and that there is a ‘pairing interaction’.) If we consider only the N
+even nuclei, we see a break at N = 82. Neutrons after N = 82 are less tightly bound.
+Similar breaks (for other elements) are observed at the ‘magic numbers’
+2, 8, 20, 28, 50, 82, 126.

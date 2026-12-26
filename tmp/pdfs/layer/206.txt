@@ -1,0 +1,37 @@
+192 Compact groups and Lie groups
+and a new independent variable x defined by
+nh?
+r=s5—*.
+827 ye?
+Then (5.5) becomes
+@R 2d
+20k ( Lin WeMRao
+We wish to show that (5.6) implies that n is an integer >/ + 1.
+If we look for a solution of the form
+R=u(x)x!' exp(—x/2)
+we find that u(x) must satisfy the differential equation
+du du
+XG t Ql+2—x) G+ (n— I Iu=0.
+If we put
+B=21+1 and a=n+l
+we get the equation
+du du
+XG tB+1— xg +a Bu =0.
+(5.6)
+(5:1)
+(5.8)
+Now 0 is a regular singular point of this equation so we can look for our solution
+as a series
+u=aox' +a,xt** +...
+Substituting into (5.8) gives the indicial equation
+LL + B)=0
+so
+L=0 or L=-8.
+Now f > 1 so x7 is not even locally square integrable at x = 0. So we must discard
+this solution and examine the case L = 0, so
+U=AgtayXt+....
+Substituting into (5.8) gives the recursion formula
++ B+ Dvt Da, =(+ B—a)a,
+so that
+lim @1=1
+yoo a, v

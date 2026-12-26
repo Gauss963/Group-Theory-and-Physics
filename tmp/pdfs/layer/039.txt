@@ -1,0 +1,31 @@
+17 Morphisms 25
+GxM—4M
+“|
+G
+(b, m) =m
+1(b,m) = b.
+We let G act on itself by conjugation:
+a acting on b is aba” '.
+Then we have indeed described an action of G on G x M and the maps 6 and t are G-
+morphisms.
+Let Z<G x M be the subset consisting of all pairs (b, m) such that bm = m:
+Z = {(b,m)\bm =m}.
+Notice that Z is carried into itself, as a set, by any aeG:
+if bm=m, then (aba~') am=am
+so
+if (b,m)eZ, then a(b,m)eZ.
+We write this as aZ c Z. (Of course, the same holds for a~', so aZ = Z as a set.)
+Let p: Z— M denote the restriction of @ to Z and let o: Z > G denote the restriction of
+t to Z. So we have the diagram of maps:
+Z MM
+tT
+JA
+AX >
+or simply
+z—~—M (*)
+G
+For a fixed meM, its inverse image, p~ '(m), is precisely the set of all (a,m), where a
+belongs to the isotropy group of m:
+p-*(m) = Gy, x {m} = {(a,m)|aeG,,}.
+For an a in G, its fixed point set consists of all m in M left fixed by a, so FP(a)=
+{m|am = m}. Then the inverse image a 1(a) of an a in G is the set of all (a,m), where m

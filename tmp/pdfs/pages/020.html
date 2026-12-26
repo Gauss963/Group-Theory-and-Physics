@@ -1,0 +1,49 @@
+<div data-bbox="33 13 54 32" data-label="Page-Header">6</div>
+<div data-bbox="317 13 690 35" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="87 52 921 163" data-label="Diagram"><img/></div>
+<div data-bbox="464 175 543 192" data-label="Caption">Fig. 1.2</div>
+<div data-bbox="32 216 979 298" data-label="Text">
+<p><math>D_4</math> as a subgroup of <math>S_4</math>, but not every element of <math>S_4</math> (which has 24 elements all together) lies in <math>D_4</math>, which has only eight elements. Similarly, the group <math>D_n</math>, the group of symmetries of the regular polygon with <math>n</math> sides, is a subgroup of the group <math>S_n</math> of permutations of <math>n</math> symbols. The reader should check that <math>D_n</math> contains <math>2n</math> elements.</p>
+</div>
+<div data-bbox="51 342 977 386" data-label="Section-Header">
+<h2>1.2 Homomorphisms: the relation between <math>SL(2, \mathbb{C})</math> and the Lorentz group</h2>
+</div>
+<div data-bbox="30 394 974 435" data-label="Text">
+<p>Let <math>G_1</math> and <math>G_2</math> be groups. Let <math>\phi</math> be a map from <math>G_1</math> to <math>G_2</math>. We say that <math>\phi</math> is a <i>homomorphism</i> if</p>
+</div>
+<div data-bbox="276 443 720 463" data-label="Equation-Block">
+<math display="block">\phi(ab) = \phi(a)\phi(b) \quad \text{for all } a \text{ and } b \text{ in } G_1.</math>
+</div>
+<div data-bbox="32 472 977 513" data-label="Text">
+<p>The notion of homomorphism is central to the study of groups and so we give some examples. Take <math>G_1 = \mathbb{Z}</math> to be the integers and <math>G_2 = C_2</math>. Define the map <math>\phi</math> by</p>
+</div>
+<div data-bbox="427 522 574 542" data-label="Equation-Block">
+<math display="block">\phi(n) = (-1)^n.</math>
+</div>
+<div data-bbox="32 554 974 594" data-label="Text">
+<p>Recall that group ‘multiplication’ is ordinary addition in <math>\mathbb{Z}</math> so that the condition that <math>\phi</math> be a homomorphism reduces to the assertion that</p>
+</div>
+<div data-bbox="392 605 609 625" data-label="Equation-Block">
+<math display="block">\phi(a + b) = \phi(a)\phi(b),</math>
+</div>
+<div data-bbox="32 626 118 644" data-label="Text">
+<p>i.e that</p>
+</div>
+<div data-bbox="391 645 639 666" data-label="Equation-Block">
+<math display="block">(-1)^{a+b} = (-1)^a(-1)^b</math>
+</div>
+<div data-bbox="32 678 974 699" data-label="Text">
+<p>which is clearly true. More generally, we can define a homomorphism from <math>\mathbb{Z}</math> to <math>C_k</math> by</p>
+</div>
+<div data-bbox="219 709 784 729" data-label="Equation-Block">
+<math display="block">\phi(a) = \exp 2\pi i a/k = \omega^a, \quad \text{where } \omega \text{ equals } \exp 2\pi i/k.</math>
+</div>
+<div data-bbox="32 740 977 802" data-label="Text">
+<p>This generalizes the construction of Example 1 of the preceding section. Basically, what the homomorphism <math>\phi</math> is telling us is that we can regard multiplication in <math>C_k</math> as ‘addition modulo <math>k</math>’ in the integers.</p>
+</div>
+<div data-bbox="32 803 977 885" data-label="Text">
+<p>We now want to describe another homomorphism which has many important physical applications and which will recur frequently in the rest of this book. For this we need to introduce still another group, the Lorentz group. Let <math>M</math> denote the four-dimensional space <math>M = \mathbb{R}^4</math>, with the ‘Lorentz metric’</p>
+</div>
+<div data-bbox="241 896 765 976" data-label="Equation-Block">
+<math display="block">\|\mathbf{x}\|^2 = x_0^2 - x_1^2 - x_2^2 - x_3^2, \quad \text{where } \mathbf{x} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix}.</math>
+</div>

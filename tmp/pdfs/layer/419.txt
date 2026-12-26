@@ -1,0 +1,44 @@
+A history of 19th century spectroscopy 405
+radiation emitted during the binding of an electron; and let us further
+assume that the system including the electron considered is neutral.
+The force on the electron, when at a great distance apart from the
+nucleus and the electrons previously bound will be very nearly the
+same as in the above case of the binding of an electron by the
+hydrogen nucleus. The energy corresponding to one of the stationary
+states will therefore for t great be very nearly equal to the [of the
+hydrogen atom]... For t great we consequently get
+2. 4
+lim(c?F ,(2)) = lim(z?F,(1)) = «= seme
+in conformity with Rydberg’s theory.’
+The course of research for the next 15 years was set: to discover the stationary states of
+the more complicated atoms, to understand why not all differences between stationary
+states show in the spectrum, i.e. the presence of ‘selection rules’, to find a quantum
+explanation of the Zeeman effect, and of the Stark effect (the splitting of the spectral
+lines in the presence of an electric field). We will not describe this part of the story in
+detail, referring to Chapters VI, VII and IX of Whittaker’s book, The history of aether
+and electricity Vol. II. Suffice it to say that by the end of the period the entire physical
+conception of the universe had been revolutionized, with the development of quantum
+mechanics principally by Heisenberg, Born, Jordan, Schrédinger and Dirac. The
+detailed applications of these ideas to the spectroscopy of the atom and the molecule
+is the object of study of Chapter 3.
+There is one experimental advance developed in the 1920s which we should describe
+here and that is the Raman effect. When a parallel beam of light goes through a
+transparent substance, a small fraction of the light is scattered in all directions. If the
+incident light is monochromatic, most of the scattered light has exactly the same
+frequency as that of the incident radiation. In 1923, in developing a theory of the
+scattering of radiaton, Smekal conjectured that some of the scattered waves should
+have frequencies differing from that of the incident radiation. No such phenomenon
+had been observed at the time of publication of Smekal’s paper, but this effect was
+observed experimentally in 1928 by Sir Chandrasakara V. Raman, and has since been
+known as the Raman effect. It is found that if the incident light is monochromatic with
+frequency v, then in addition to the scattered light of frequency v, there is light of various
+frequencies v=v' for various displacements, v’. (The intensity of the displaced
+frequencies is very small.) It is found that the amounts of the displacements, i.e. the
+values of the v’, are independent of the incident frequency, v.
+The basic theory of the absorption and emission of radiation and of the Raman effect
+for the spectroscopy of atoms and molecules was worked out in the late 1920s and early
+1930s. We should mention that the first quantum mechanical treatment of the
+hydrogen atom was given by Pauli in 1925 on the basis of the matrix mechanics of
+Heisenberg, Born and Jordan, a full year before the appearance of the Schrédinger
+equation.) His treatment is (essentially) entirely group theoretical, and we have outlined
+it at the end of Chapter 4. The systematic application of group theoretical methods to the

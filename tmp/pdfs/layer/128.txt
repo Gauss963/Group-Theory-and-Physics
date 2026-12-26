@@ -1,0 +1,40 @@
+114 Molecular vibrations and vector bundles
+principal bundles. Although we will not make any immediate use of these definitions,
+they play a key role in the present-day theory of elementary particles. Let PM be
+a principal bundle with structure group H. A map $:P > P is called an automorphism
+of P if it is one-to-one and surjective and commutes with the action of H, ie.
+(ph) = ¢(p)h forall heH and peP.
+In other words, an automorphism of P is an H morphism which is bijective. If ¢ is such
+an automorphism, then x($(p)) clearly depends only on x(p). Thus ¢ determines a one-
+to-one transformation of M onto itself, which we denote by ¢. The group of all
+automorphisms of P will be denoted by Aut P. We have shown that there is a
+homomorphism from Aut P to S(M), the group ofall one-to-one transformations of M,
+the homomorphism sends ¢ into ¢. The kernel of this homomorphism is the group of
+those ¢ which induce the identity transformation on M, i.e. those ¢eAut P which
+satisfy
+nop=n.
+This subgroup of Aut P is called the gauge group of P and is denoted by Gau P.
+It is interesting to observe that the elements of Gau P can be identified with sections
+of an associated bundle. Let H act on itself by conjugation, and consider the
+corresponding associated bundle, H(P). Since conjugation preserves group multiplic-
+ation, each fiber of H(P) is a group — it makes sense to multiply two elements of H(P)
+which lie over the same point of M. For each x, the group sitting over x is isomorphic to
+H, but there is no preferred isomorphism. The space of sections [(H(P)) becomes a
+group under pointwise multiplication (just as the space of sections of a vector bundle
+became a vector space). If we think ofa section as a function from P to H, the product of
+two sections is given as
+(fi f2)() = fi?) fal).-
+We claim that each section feI(H(P)) defines an element ¢ = $, of Gau P by the
+formula
+$(p) = Pf(p).
+This certainly defines ¢ as a transformation of P with 2°¢=7. To check that ¢
+commutes with the action of H, observe that
+(ph) = (ph) f (ph)
+= (ph)o(h~*) f(p)
+= (ph)h~" f(p)h = pf (ph = (ph.
+It is clear that $,,,, = ,,°,, and that ¢,-1 =($,)" ' so that we have a homomorph-
+ism from the group I'(H(P)) to Gau P. Conversely, given ¢¢Gau P and peP, we know
+that ¢(p) projects onto the same point as p, and hence we can write $(p) = ph for some
+heH. This h depends on p, so we write it as f(p). The preceding equations can now be
+read backwards to conclude that f(ph)=h~'f(p)h, ie. that feT(H(P)). Thus the
+mapping between I'(H(P)) and Gau P is an isomorphism.

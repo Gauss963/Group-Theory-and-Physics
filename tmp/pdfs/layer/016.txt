@@ -1,0 +1,34 @@
+2 Basic definitions and examples
+The identity element is the identity matrix
+(1)
+and the inverse of each element is its matrix inverse; for example,
+aiu(0 Y7L( 91,
+“\t oo} ~~ \-1 of *
+(c) Let C, denote the group of rotational symmetries of the square, as follows:
+e = identity (rotation through 0)
+a=counterclockwise rotation through 7/2
+b =counterclockwise rotation through 2
+c=counterclockwise rotation through 3z/2 (clockwise rotation
+through x/2).
+Now the group operation is composition of transformations. Clearly the ‘multiplic-
+ation table’ is the same as in the preceding two examples; we have considered three
+different realizations of the same abstract group, the so-called ‘cyclic group of four
+elements’. It is a simple example of a finite group.
+Example 2
+We turn now to an example of a group which has an infinite number of elements. Let
+SL(2,C) denote the set of 2 x 2 matrices of determinant 1 with complex entries. Thus, an
+element A of SL(2,C) is given as
+ab
+where a,b,c and d are complex numbers satisfying
+ad—be=1.
+Multiplication is the ordinary multiplication of matrices. Since the determinant of the
+product of two matrices is the product of their determinants, we see that if A and B are
+elements of SL(2, C), then so is their product AB. If A is an element of SL(2, C), so that
+det A = 1, then A is invertible and det A~t = 1, so that A™! exists and lies in SL(2, C).
+The identity element of the group is the identity matrix, i.e.
+(0 1)
+The associative law holds for matrix multiplication and thus SL(2, C) is indeed a group.
+Notice that the commutative law does not hold in general for this group.
+More generally, we can consider n x n matrices with either real or complex entries.
+The collection of real invertible n x n matrices is denoted by GL(n, R). (Notice that here
+the condition of invertibility has to be added as a supplemental hypothesis. Not all

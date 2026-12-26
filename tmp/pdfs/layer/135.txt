@@ -1,0 +1,42 @@
+3.6 Representative operators and selection rules 121
+Then the integral in (6.3) becomes
+exp [i(@,,, — @)t] — 1 + (AY, bn oe L(y + @)t] — 1 (64)
+Ok — O Om + ©
+itch) =< Adus bm>
+for those values of w and t for which the left-hand side is sufficiently small, so that it still
+may be considered a good approximation to the solution of (6.2). This will be the case if
+@ is not too close to +@,, or if t is not too large. Suppose, to fix the ideas, that
+we consider the situation where E,, > E,. Then |c,,(t)|? can be regarded as the ‘transition
+probability at time ¢ for unperturbed state, ,, whose energy was E,, to ‘absorb the
+quantum of energy hv’ and pass into the state ¢,, whose energy is E,, in the unperturbed
+system. According to (6.4), for moderate values of t, this transition probability will
+be non-negligible only for w close to @,,. Plugging into (6.4) and ignoring the second
+term, we obtain the approximation
+sin? ((@, t)
+7(@,0)
+This is the formula for a fixed frequency, w. If we are given a whole spectrum of
+perturbations of the form { A(w)e'*' da + (adjoint), we must integrate (6.5) with respect
+to w. Again, the major contribution comes from the values of w near @,,, So that if A is
+approximately constant near @,,, We can pull it out of the integral sign to obtain (with
+A now denoting A(@,,))
+Wh W()|? = 071 AGms bn >? , where =(4,—c)t/2. (6.5)
+sin? £
+a do.
+H1CAdn b>? f
+By a change of variables, the integral becomes
+4-4 fiw x/x?)dx = 4nt7!
+so that
+em(t)|? = 4t|< A@ms Py>|?/h?. (6.6)
+Thus, up to constant factors, and to the extent that the approximations are valid, the
+expression |< A¢,,, >|? gives the transition probabilities per unit time.
+That transition probabilities are non-negligible only for w close to @,, can be
+formulated as saying that the system described by Hg can only ‘absorb’ or ‘emit’ energy
+to the vibrating system in discrete units corresponding to differences in the energy levels
+on Ho. It took about a century of investigation of spectra to realize that the observed
+spectral lines of atoms or molecules could best be described as differences between
+various values. The Planck—Einstein relation between energy and frequency, E = hv,
+led to the understanding that one was really dealing with differences of energy. Not all
+differences E, — E,, make their appearance in the spectrum, so this raised the question
+of why certain differences do occur and others do not; i.e. what are the ‘selection rules’?
+In terms of (6.4) or (6.5), why should ¢ Aq;,,q,> vanish? The answer of course is group
+theoretical:

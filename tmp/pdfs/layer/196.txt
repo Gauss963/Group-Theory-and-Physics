@@ -1,0 +1,39 @@
+182 Compact groups and Lie groups
+irreducible, and by the results of the preceding section, we know that these are all the
+irreducible representations of SU(2).
+Let us write out the matrix of this representation for the monomial basis z,,z, for
+the simplest case, s = 4: If
+a — b
+A=(2 °) then at=( é ’)
+b a —b a
+ai) =( ate)
+22 —bz,+4z, :
+p(A)z, = az, + bz,
+p(A)z, = — bz, + az,
+so
+Then
+so the matrix representing A is
+It is conventional to take the matrix representing A in the 4 representation to be
+A and not A, that is to define
+px(A) = p(A)ly,. (3.3)
+(als (4 a)-(6 a)
+in other words, A is conjugate to A. Thus p(A)|y, is equivalent to p(A)|y, (as we know
+they must be since they have the same characters).
+(This conjugacy between A and 4 is not true for SU(n) when n> 2. The matrices
+e® 0 0 ee”? 0 0
+ee” 0 and 0 e# 0
+0
+0 e720 0 0 ei
+Notice that
+have different eigenvalues and so cannot be conjugate. In the next chapter, we will
+show how to construct all the irreducible representations of SU(n) and will find two
+inequivalent n-dimensional representations given by A and A.)
+The basis (3.2) of V, is orthogonal. For many purposes, we would like to have
+an orthonormal basis. We claim that the functions
+stms—m
+2 22
+ict mic—miy= m=s,s—1,...,—s (3.4)
+ome) = eM(2) =
+all have the same length relative to the unique (up to scale) SU(2) invariant scalar
+product on V,. Hence if we choose the arbitrary scale factor so that they have length
+one, they form an orthonormal basis of V,.

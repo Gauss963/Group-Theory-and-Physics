@@ -1,0 +1,24 @@
+258 The irreducible representations of SU(n)
+would write
+EV, @V2 @V3 @V4 @Vs @ V5 @V7)
+as
+Vi ff¥2 |} |] V4
+Vs|/%6
+‘7
+and
+E{¥, @V; @V; OV, @V2 @V2 @ V3)
+as
+It is not hard to prove that the following elements form a basis. Arrange the vectors so
+that the subscripts i; are non-decreasing along the rows and strictly increasing on the
+columns of 4. Then the set of all such elements give a basis of U,. For example, if
+dim V = 3 and
+then
+form a basis for the eight-dimensional space
+Ego (T3V),
+a
+which we can take as a copy of
+Ugo.
+o
+5.6 Representations of GV) and SIV) on U,
+We now wish to examine the representations of Gi(V) and SIV) on U, more closely.
+The main result, to be proved in Section 5.8, is that the U, are all the irreducible finite-

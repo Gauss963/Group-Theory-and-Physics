@@ -1,0 +1,36 @@
+174 Compact groups and Lie groups
+as
+I fio ‘ayda~ | f(a)da.
+G G
+It is a theorem that every compact group has a unique invariant integral (up to
+scalar multiple). It has the property that the total volume of G, i. { 1 da is finite. It
+then becomes completely determined once we normalize the total volume of the
+group to be unity:
+[ lda=1.
+G
+In this section we explain how one actually computes this integral in given cases.
+We recall some facts from the calculus on manifolds. (Again, the uninitiated reader
+can skip to the end of this discussion where the computational method is exhibited.)
+Let M and N be differentiable manifolds and ¢: MN a differentiable map. If @ is
+a differential form on N, then $*«, its ‘pull back’, is a differential form on M. The
+map ¢$* preserves all algebraic operations, in particular,
+$*(@, A 2) = $*0, A $* 02,
+where A denotes exterior multiplications. If ¢ is a diffeomorphism and Q is an n-form
+on N where n=dimN, then
+| ora- | Q.
+M N
+Here we are assuming that M and N are oriented, ¢ is orientation preserving and Qis of
+compact support so that the integrals make sense. If Q does not have compact support,
+we can multiply it by a function f of compact support and write
+[ orrora- | f2.
+M N
+We will be interested in the case where M = N = Gand ¢ = L, is left multiplication
+by b~!. Then $*f =r(b)f and the above equation then becomes
+{ (r(d) /\LFQ = i f2.
+G G
+If we could find an n-form Q such that
+Lt =
+for all b in G, then { fQ would be our invariant integral. We shall replace the problem of
+finding an invariant n-form by the harder-looking problem of finding n invariant one-
+forms. That is, we will look for n one-forms @,,...,@, on G such that
+pO, =O;

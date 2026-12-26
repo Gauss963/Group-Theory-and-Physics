@@ -1,0 +1,69 @@
+<div data-bbox="25 11 67 30" data-label="Page-Header">3.8</div>
+<div data-bbox="221 11 769 31" data-label="Page-Header">Semidirect products and their representations</div>
+<div data-bbox="920 11 970 29" data-label="Page-Header">137</div>
+<div data-bbox="25 48 970 130" data-label="Text">
+<p>Let us return to the finite case. Since <math>N</math> is Abelian, all of its irreducible representations are one dimensional. Let <math>N^*</math> denote the space of all one-dimensional characters on <math>N</math>. Now <math>N^*</math> is a set of functions on <math>N</math>. Since <math>H</math> acts on <math>N</math>, it also acts on the space of all functions, <math>\mathcal{F}(N)</math> by the rule</p>
+</div>
+<div data-bbox="426 142 560 161" data-label="Equation-Block">
+<math display="block">hf(n) = f(n')</math>
+</div>
+<div data-bbox="25 173 446 212" data-label="Text">
+<p>where <math>n'</math> is the image of <math>n</math> under <math>h^{-1}</math>, i.e.</p>
+</div>
+<div data-bbox="398 224 586 244" data-label="Equation-Block">
+<math display="block">hf(n) = f(h^{-1}nh).</math>
+</div>
+<div data-bbox="25 256 610 276" data-label="Text">
+<p>In particular, if <math>\chi \in N^*</math> is a character, so is <math>h\chi</math>, where</p>
+</div>
+<div data-bbox="398 286 967 306" data-label="Equation-Block">
+<math display="block">h\chi(n) = \chi(h^{-1}nh). \quad (8.4)</math>
+</div>
+<div data-bbox="25 317 967 357" data-label="Text">
+<p>We will now show how to find all the irreducible representations of a semidirect product.</p>
+</div>
+<div data-bbox="25 359 967 400" data-label="Text">
+<p>Suppose that <math>G</math> is the semidirect product of <math>H</math> and <math>N</math>. Let <math>(\rho, V)</math> be an irreducible representation of <math>G</math>. Decompose <math>V</math> under <math>N</math>:</p>
+</div>
+<div data-bbox="389 411 598 432" data-label="Equation-Block">
+<math display="block">V = V_{x_1} + \cdots + V_{x_k}</math>
+</div>
+<div data-bbox="25 443 97 460" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="431 475 556 494" data-label="Equation-Block">
+<math display="block">V_{x_j} = m_j W_j</math>
+</div>
+<div data-bbox="25 505 967 547" data-label="Text">
+<p>and <math>(\sigma_j, W_j)</math> is the irreducible (one-dimensional) representation of <math>N</math> with character <math>\chi_j</math>. Thus <math>V_{x_j}</math> consists of those vectors <math>v \in V</math> which satisfy</p>
+</div>
+<div data-bbox="416 558 568 577" data-label="Equation-Block">
+<math display="block">\rho(n)v = \chi_j(n)v.</math>
+</div>
+<div data-bbox="25 588 299 609" data-label="Text">
+<p>For any <math>a \in G</math> and <math>v \in V_{x_j}</math></p>
+</div>
+<div data-bbox="325 618 660 716" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho(n)\rho(a)v &amp;= \rho(a)\rho(a)^{-1}\rho(n)\rho(a)v \\ &amp;= \rho(a)\rho(a^{-1}na)v \\ &amp;= \rho(a)\chi_j(a^{-1}na)v \\ &amp;= (a\chi_j)(n)\rho(a)v \end{aligned}</math>
+</div>
+<div data-bbox="25 720 56 735" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="345 738 503 759" data-label="Equation-Block">
+<math display="block">\rho(a)V_{x_j} = V_{a\chi_j}.</math>
+</div>
+<div data-bbox="25 771 967 813" data-label="Text">
+<p>Thus, if <math>V_{x_j} \neq \{0\}</math> and if <math>N_j^*</math> denotes the orbit of <math>G</math> acting on <math>N^*</math> containing <math>\chi_j</math> then the subspace</p>
+</div>
+<div data-bbox="341 826 644 851" data-label="Equation-Block">
+<math display="block">V_{x_{l_1}} + \cdots + V_{x_{l_p}} \quad \chi_{l_i} \in N_j^*</math>
+</div>
+<div data-bbox="25 855 815 876" data-label="Text">
+<p>is an invariant subspace of <math>V</math>. Since <math>V</math> is irreducible, we conclude that</p>
+</div>
+<div data-bbox="311 886 670 911" data-label="Equation-Block">
+<math display="block">V = V_{x_{l_1}} + \cdots + V_{x_{l_p}} \quad \chi_{l_i} \in N_j^*.</math>
+</div>
+<div data-bbox="25 915 929 939" data-label="Text">
+<p>In other words <math>m_i = 0</math> unless <math>\chi_i \in N_j^*</math>. If we think of <math>V_{x_i}</math> as a vector space situated over</p>
+</div>

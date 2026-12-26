@@ -1,0 +1,38 @@
+Compact groups, Haar measure, Peter-Weyl theorem 373
+we have already proved. Now
+trRERG =P | fl@ri(a)da | F(b)F,(b) db
+Li JG
+= Dei?
+and thus, since || f ||? = || f ||? we can rewrite the second equation in (E.15) as
+| FI? =Yingte RERI. (E.16)
+Now for any representation and any continuous function, f, we have
+Ry. = Ry where f(g) = fig) (E.17)
+as can be easily verified. We can thus rewrite (E.16) as
+WF? = Smtr Rp (E.18)
+Equations (E.14)-(E.18) are valid for all functions f. Let us now apply (E.18) to the
+function f given by f(g) =<v,r,v>. We know that
+fax *=0
+Fx fxxe=0.
+(F* f+ 1) = tr RE,
+and we conclude from (E.18) that f = 0. Since the function f is continuous, we conclude
+that f(e) =0, which is just the assertion v = 0.
+We have thus proved that no v is orthogonal to all the spaces P;H, where H is the
+Hilbert space of the representation and P; ranges over all the projections associated
+with the finite-dimensional irreducible representations. To complete the proof of the
+Peter—Wey] theorem, it suffices to show that if P;v = v, then v lies in a finite-dimensional
+invariant subspace. Let W be the space spanned by all the vectors r,v, aeG. We will
+show that W is finite dimensional, and, in fact, has dimensional at most n?. For this it
+suffices to show that any collection of more than n? vectors of the form r,,v must be
+linearly dependent, or that the matrix whose entries are (1,0, 74,0 is singular. This will
+certainly be the case if we can show that functions f; given by
+L(G) = (PT qaj?> = F(94;), f(b) = <v, 79>
+are linearly dependent. But,
+nif * ZNb) = Cv, ryPiv > = f(b)
+and therefore
+But
+and so
+f(ga) = nf S(gab~*)x(b) db
+=n f(ba~*g™")y(b~*) db
+G
+= nf S(b)x(b~*ga)db
+G

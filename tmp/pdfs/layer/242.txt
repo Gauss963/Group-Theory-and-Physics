@@ -1,0 +1,39 @@
+228 Compact groups and Lie groups
+Thus we must have || p ||? = 0. So u must be supported on My = {p| || p||? = 0}. Strictly
+speaking, of course, we must regard u as a generalized (or distributional) section of W
+and interpret (9.13) and (9.14) in the weak sense, ie. by integrating against a ‘test
+section’. See Appendix G for details. This argument (which is similar to that above) we
+leave to the reader. It gives the stronger result that
+u= f5(\\p I?)
+where now f isa section of My x W— Mo. But not all sections will do. Equations (9.13)
+and (9.14) imply that f must be a section of the sub-bundle E> M, x W, where, for each
+PEMo, E,c W=A?(V*) is the subspace consisting of all « satisfying
+paa=0 (9.15)
+and
+pA«x=0. (9.16)
+Since (9.15) and (9.16) are conditions which involve only linear algebra and the metric
+on V* (which determines the * operator) they are invariant under the Lorentz group, so
+the vector bundle E is in fact a Lorentz (and hence Poincaré) invariant sub-bundle. To
+see what bundle this is, it is enough to examine the action of the isotropy group of some
+2 0
+p on E,. Let us choose p= ey + e3 = (5 a so the isotropy group consist of all
+e” b
+0 e #F
+& = (€y + €3) A [P(e — 3) + X11 + X222]
+matrices of the form
+Condition (9.15) implies that
+= Brey Aes + (Co +s) A (xsl + X22):
+Then
+*o = rey Ae, + (Cp + €3) A (X1e2 — X2€1)
+so
+(eo + €3) A *% = 2r(ey + €3) Ae A 2.
+So condition (9.16) implies that r=0 so
+& = (ey + e3) A (Xe; + X2€2). (9.17)
+Now x,e, + xe, corresponds to the self-adjoint matrix
+0 Xy tix,
+xX, —ix, 0
+eb ( 0 nem) a)
+0 ec !)\ x, ix, 0 b e®
+y e7%(x, hal)
+e7 219(x, — ix) 0
+and

@@ -1,0 +1,38 @@
+236 Compact groups and Lie groups
+Thus, if A(t) is a curve in Sl(n,R) and A(0)=J then A’(0) = X, where
+trx=0.
+Conversely, if trX =0 then det exptX =1. So again (10.3) and (10.4) hold with
+G = Sin, R) and g = set of matrices with trace zero.
+The general pattern is clear. To each linear Lie group G we associate a vector space g
+given by all A’(0), where A(t)eG and A(0) = I. This space is called the Lie algebra of G.
+(The reason for the word ‘algebra’ will soon become clear, and we will give an abstract
+definition of the term Lie algebra.) Then (10.4) holds. We will not give the proof in
+general. The reader can check it for all the examples that he will encounter. (In fact,
+there is a more general definition that applies to all (not only linear) Lie groups; one
+can define g to be TG,, the tangent space of G at the identity. A more sophisticated
+definition of the exponential map is required, but then (10.4) still holds. We refer
+the reader to any standard text on Lie groups or differential geometry.)
+Suppose that G is a linear Lie group and g its Lie algebra. Let Xeg and AeG. Then
+A(exptX)A7'eG
+for all t and, hence, differentiating at the origin shows that
+AXA‘eg.
+In other words, g is stable under conjugation by AéG, ie. AgA~! =g. We thus get a
+representation of G on g known as the adjoint representation.
+Let X and Y be two elements of g. Then exptX €G for each fixed t, and hence
+(exp tX) Y(exp — tX)eg
+for all ¢. But
+(exp tX)Y(exp — tX) =(I + tX + (t?/2!)X? + ---) YU — tX + (07/2)X? -— +
+=Y+(XY—YX)+0(t).
+This clearly implies that the coefficient of t, which is
+[X,Y]=XY-Yx,
+must lie in g. Thus g is closed under the bracket operation sending X, Y into [X, Y]. The
+commutator bracket, as defined above, is a bilinear product which satisfies
+[X,Y]=—-LY,X] (anti-symmetry) (10.5)
+and
+CX, LY, Z]] = (LX, Y1,Z1 + LY, (X,Z]] (Jacobi’s identity). (10.6)
+Any vector space with a bilinear product satisfying the above two identities is known as
+a Lie algebra. It is true that the tangent space of any Lie group at the identity has the
+structure of a Lie algebra. We have demonstrated this for the case of linear Lie groups,
+assuming the property (10.4), a property that we have verified for the case of U(n), O(n)
+and Si(n) (and hence also SU(n)).
+Let p be any continuous linear representation of the linear Lie group G on some

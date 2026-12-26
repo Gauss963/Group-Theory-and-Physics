@@ -1,0 +1,36 @@
+280 The irreducible representations of SU(n)
+Table 44. Baryons B=1
+Mass
+S I Is. Q@ J (MeV/c?) Lifetime (s)
+EB -2 4 -$-1 4° 1321 1.7.x 1071
+= 2 $ + o $ 1314 3 x 10710
+= -t t -1 -1 4 1197 1.4 x 107 1°
+x -1 1 0 0 4 1192 <1 xto7'*
+xt ot 1 +1 1 4 1189 0.8 x 107 1°
+A° -1 0 0 0 4 1115 2.5 x 107 1°
+n o 4 -$ o 4 939 10°
+Pp 0 4 $ o4 4 938 stable
+particles of one another. On the other hand, as far as the strong interaction is
+concerned, the indications were that the K° particle has strangeness S = 1, and so its
+anti-particle should have strangeness S = — 1. Thus certain reactions would proceed
+strongly for K° and not for its anti-particle CK° = K. (We use the symbol C = charge
+conjugation to denote the operation which takes a particle into its anti-particle.) Thus
+K°+p>Kt+n K°+p4K*+4n
+S=1 +0 1 +0 -14+0 1 +0
+and
+K°+n% K>+n K°+p>K~4n
+S=1 +0 -1 +0 -1+0 -1+0
+Thus the K° and K° would be produced in different reactions: for example
+p+n>p+A°+K°
+S=0+0 0+-14+1
+K~ +p>K° +n
+S=-1 +0 -—1+0.
+The explanation for this behavior of the neutral kaons was given by a brilliant insight
+of Pais and Gell-Mann in 1955. (In fact, the Gell-Mann-Pais theory was created before
+many of the experiments were performed, and served as a guide for future experiment-
+ation.) Their proposal was that what was at issue here was the symmetry CP -
+supposed to be conserved in weak interactions. Suppose we assign to the kaons the
+intrinsic parity — 1. As far as the strong interaction is concerned, we have already
+mentioned that the pions have intrinsic parity — 1. Now by our parity assignments to
+the kaon
+PK°=—K°

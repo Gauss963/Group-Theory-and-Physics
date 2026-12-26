@@ -1,0 +1,36 @@
+264 The irreducible representations of SU(n)
+For example, take V = C“ and let e,,...,, be the standard basis, and take the standard
+representation of SI(C*) on C4. Then
+p(d)e; = 5¢;
+so e; is a weight vector with m=(0,...,1,...,0) with 1 in the ith position and zeros
+elsewhere. The e; are clearly the only weight vectors in C’. If we take V = T;(C*)
+with the representation of Si(d,C) we have been considering above, then
+ei {eo
+e3
+is a weight vector with m=(1, 1, 1,0...0), and
+e,|[er
+7)
+is a weight vector with m = (2,1,0...0). If A=(A,,...,A,) is an rth order diagram,
+then in the representation of Si(d,C) on T,(C‘)
+e;|ex|--- [ex]
+e] --- [e2]
+is a weight vector with m = (A,, A2,...,A,,0...0).
+A vector v is called a maximal weight vector if it is a weight vector and if it is left fixed
+by all the elements of N,.
+Thus, in C4, the vector e, is the only maximal weight vector since e, is left fixed by all
+elements of N,, while elements of N. move the remaining e;. For example
+11
+0 1 je=e2 ter
+The element
+(C1) (ex)
+ea) ° eo
+| + [ey
+is a maximal weight vector. Indeed, any element of N., sends each e; into e;+ (a
+combination of e; with j <i). Now replacing any e; by an e; with j<i in the above
+expression will give zero, since we will get a column with a repeated vector.
+Ifvis a maximal weight vector, it is a simultaneous eigenvector for all of B, = H-N,.
+Conversely, let v be a simultaneous eigenvector for B,.. Thus p(n)v = A(n)v for allneN ,.
+But every element of N, can be written as a commutator of elements of B,. This
+implies that A(n) = 1. Thus
+v is a maximal weight vector if and only if it is a simultaneous
+eigenvector of B,.

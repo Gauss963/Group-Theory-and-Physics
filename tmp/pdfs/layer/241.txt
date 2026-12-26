@@ -1,0 +1,39 @@
+49 Relativistic wave equations 227
+The situation for the representations with s > 0 is more subtle. In this case the f’s are
+not functions, but sections of a vector bundle, E— M. Since f(m)cE,,, and the vector
+space E,, varies with m, one cannot directly take the Fourier transform. What we shall
+do is embed E as a sub-bundle of a trivial bundle E> F, where F = M x Wand W
+is a fixed vector space. We can then consider the trivial bundle V* x W
+(where V* is the full energy momentum space, so M c V*). We can then take the
+Fourier transform. The conditions that a (generalized) section u of V* x W have its
+support in M and take its values in the sub-bundle E will be expressed as certain
+algebraic conditions on u which translate into a system of partial differential equations
+for its Fourier transform. We shall illustrate this method for two examples: we shall
+show that m? > 0, s =4 representation can be realized as the space of solutions of the
+Dirac equation and that the m?=0, s= +1 representations come from Maxwell's
+equations.
+Let us begin with Maxwell’s equations. In free space, these equations are
+doa=0, d*o=0 (9.12)
+where is a two-form (the electromagnetic field). We can think of w as a function from
+V (Minkowski space) to W = A?(V*)°. Then the Fourier transform
+u= a fies — ip: x)@(x)dx
+satisfies
+pAu(p)=0 (9.13)
+and
+pA *u(p) =0. (9.14)
+If p 40, then (9.13) implies that
+u(p)=p ara
+where a = a(p) is determined up to adding some multiple of p. We first claim that if
+u(p) #0, then (9.14) implies that || p||? =0. Indeed, if || p||? #0, then by replacing a by
+(a, p)
+a-—
+(p, p)
+we can arrange that al p. Then, by || p||? #0, we can choose an ‘orthonormal’ basis of
+V* such that
+p=re; and a=se;
+for some i #j = 0,1,2,3. Then
+PAa=rse, Ae
+so
+a(pAa)=+trse,re, k#i,j, LAi,j.
+and
+pAx*(pAa)= tr’se; A & Ae, #0.

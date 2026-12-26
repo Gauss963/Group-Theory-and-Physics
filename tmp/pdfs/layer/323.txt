@@ -1,0 +1,32 @@
+Appendix A
+THE BRAVAIS LATTICES AND THE
+ARITHMETICAL CRYSTAL CLASSES
+The purpose of this appendix is to take the study of crystallography a bit further than in
+the main text. In particular, we wish to explain the work of Bravais and indicate some of
+the mathematical considerations that go into the study of the crystallographic groups.
+A thorough presentation of the classification of the crystallograhic groups in two and
+three dimensions can be found in the book Burckhardt (1966). Recall that a lattice is a
+discrete subgroup of the group E(3). A subgroup G of the group of Euclidean motions,
+E(n), is called cystallographic if it satisfies the following two conditions:
+(1) Discreteness: for any xeR" there is an ¢>0 such that ||ax — bx|| <¢,a,beG
+implies that ax = bx, and
+(2) Space filling: there is a compact subset K of R" such that (),.gaK = R".
+These two conditions reflect the idea that the group G represents the symmetry of a
+discrete repetitive pattern that fills up all of space. A subgroup L of the group of
+translations which satisfies these two conditions is called a lattice. It is true, but
+surprisingly tricky to prove, that any crystallographic group contains a lattice. In other
+words, that there are enough translational symmetries of the discrete repetitive pattern
+to fill up all of space. Rather than go into the details of this proof, we shall simply take its
+conclusion as our starting point. We will be interested in discrete subgroups of E(n)
+which contain lattices. We must begin with some basic facts about lattices.
+A.1 The lattice basis and the primitive cell
+The purpose of this section is to prove that every lattice has a basis. Let L be a discrete
+subgroup of the group of translations of R".
+We wish to show that there exist vectors v,,...,¥, which are linearly independent,
+which are elements of L, and such that every element of L is a combination of the v; with
+integer coefficients. By general vector space theory, we know that we can always choose
+amaximum set u,,...,u, of linearly independent vectors in L, and then every element of
+Lisa linear combination of the u’s with real coefficients. Our strategy is to show that for
+any such choice of u’s each element of L can be expressed as a rational combination of
+the u’s and to estimate the common denominator of these coefficients in terms of a
+property of the parallelepiped spanned by the u’s. We let P(u,,...,u,) denote the half

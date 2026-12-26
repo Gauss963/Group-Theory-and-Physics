@@ -1,0 +1,38 @@
+2.6 The regular representations 65
+We compute the number of orbits as follows: we can always act on (a,b) by a! to get
+(e,a~ 'b). Thus, each orbit of G in G x G contains a point of the form (e, c). But this is the
+only element of this form in its orbit, since multiplying by d sends (e, c) into (d, dc). Thus
+each orbit contains a unique representative of the form (e,c), and hence the number of
+orbits is equal to #G. Thus
+#G=) 07.
+Since Sp?=Xp,n; we are led to guess that p;=n,, ic. that each irreducible
+representation, W, occurs in ¥(G) with a multiplicity equal to its dimension, i.e. that
+dim Homg (W, F(G)) = dim W. (6.1)
+We shall prove this fact by constructing an isomorphism between W*, the dual space
+of W, and Hom, (W, F(G)). To each le W* and to each we W we assign the function f\,
+on G defined by
+wa) = Cr(a~ "wD.
+Here r(a~'!)weW and le W*, and <v,1> denotes the value of the linear function leW*
+at the element v of V. For fixed | the map sending w into f|, is a map from W to
+F(G). Thus each leV* defines an element of Hom(W, A(G)). We must show that
+this element lies in Homg(W, F(G)), ie. that
+From = TD) Sy
+or that
+‘yw(@) = f(b *a) for all a, beG.
+But
+Lrom(@) = <r(a)~*r(b)w, 1
+= <r(a~‘b)w,1>
+= <¢r(b- 1a)" 'w, 1D
+= fib" *a)
+as required.
+Furthermore, f4\(e) = ¢w, 1) cannot be zero for all w unless / = 0. Thus the map of W*
+into Homg(W, F(G)) that we have defined is injective. It follows that
+p= dim Hom,(W, F(G)) > dim W* = n;.
+But it now follows from the two equations
+#G=Ypin= Dp?
+that we must have p; =n; so (6.1) holds. Thus
+#G= Sn}. (6.2)
+Equations (6.1) and (6.2) have the following useful corollary. Suppose that we have
+found inequivalent irreducible representations (r,,W,)---(%,W,) of G, with
+dim W, = n,, such that )4n? = #G. Then it follows from (6.2) that there can be no other
+irreducible representation (i.e. ones not equivalent to the ones we already have). In

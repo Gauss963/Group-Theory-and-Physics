@@ -1,0 +1,42 @@
+A history of 19th century spectroscopy 393
+are Hertzian oscillators of various frequencies, v, and each could emit radiation only in
+integer multiples of a basic unit
+e=hy.
+His formula then becomes
+8xhv?
+FO. 1) =F expinjkT) = 16
+where c is the speed of light, k is Boltzmann’s constant, and h is a new universal
+constant, now known as Planck’s constant:
+h=6-625 x 107?’ erg.
+Thus, Kirchhoff’s arguments led in a fairly straight path (when combined with the ideas
+of statistical mechanics) to the development of the quantum theory.
+Whereas Kirchhoff argued on general principles, Stokes had proposed a somewhat
+mechanical model for the identity of emission and absorbtion spectra of a substance.
+The emission and absorption of radiation are due to the ‘vibrations’ of the ‘ultimate
+molecules’ of the substance. Now Stokes was a leading British mathematician of the
+19th century, and, along with Maxwell and Kelvin, one of the three leading
+mathematical physicists. He was well aware of the fact that when objects vibrate their
+frequencies of vibration will, in general, vary in a rather complicated way depending on
+the nature of the objects. However, in propounding his ideas to the public, he used the
+analogy of the vibrating string (probably since the phenomenon ofa piano string taking
+up vibrations from the air was a well known effect). Vibrating strings have the property
+that their frequencies are all integer multiples, ‘harmonics’, of a given fundamental
+frequency. The result was that instead of searching for the mechanism of ‘vibration’
+of the ‘ultimate molecules’ (which was impossible anyway granted the state of
+knowledge concerning the nature of the ‘ultimate molecules’) people searched for
+harmonic relationships in the spectra, trying to express the observed frequencies as
+integer multiples of certain basic ones. The development of this line of thought (based,
+after all, on a popularized misunderstanding of a wrong idea) also led, by remarkable
+twists and turns, to major discoveries as to the nature of atoms and molecules, as we
+shall now sketch as part of the general story.
+Let us return to the 1860s. Although the central dogma in Kirchhoff and Bunsen’s
+program of spectrum analysis was the notion that each metal exhibited its character-
+istic spectrum independent of the nature of any chemical combination in which it may
+be found, they were aware of the possibility that compounds, too, might exhibit
+characteristic spectral behavior. Thus, they mention that the absorption lines of nitrous
+oxide differ from those of nitrogen and of oxygen, and suggest that similar behavior
+might be found in metallic compounds. Shortly thereafter, characteristic spectra of
+some metallic salts were found by the German chemist, Mitscherlich, then by the
+French chemist, Diacon. Thus, in 1862, Mitscherlich found that barium chloride
+exhibits two bright bands, rather than the lines characteristic of barium. Thus band
+spectra were associated with compounds while line spectra were associated with

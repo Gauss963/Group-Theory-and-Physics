@@ -1,0 +1,35 @@
+<div data-bbox="28 13 64 31" data-label="Page-Header">14</div>
+<div data-bbox="312 13 687 33" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="30 51 617 69" data-label="Text">
+<p>carries <math>m</math> into some orbit element, we conclude that</p>
+</div>
+<div data-bbox="391 80 607 99" data-label="Equation-Block">
+<math display="block">\#G = \#(G \cdot m) \cdot \#G_m.</math>
+</div>
+<div data-bbox="30 111 973 172" data-label="Text">
+<p>If <math>M</math> consists of a single orbit, we say that <math>G</math> acts <i>transitively</i> on <math>M</math>. Any time that we have a transitive group action of <math>G</math> on <math>M</math>, we can, by choosing a point <math>m</math> in <math>M</math>, determine a partition of <math>G</math> into classes, called <i>cosets</i>, of the form</p>
+</div>
+<div data-bbox="338 185 658 203" data-label="Equation-Block">
+<math display="block">aG_m = \{ab \quad \text{for all } b \text{ in } G_m\}.</math>
+</div>
+<div data-bbox="28 215 970 337" data-label="Text">
+<p>Each coset contains the same number of elements as the subgroup <math>G_m</math>. The coset <math>aG_m</math>, which consists of all group elements that carry the point <math>m</math> into the point <math>am</math>, may be identified with the point <math>am</math>. Since <math>G</math> acts transitively on <math>M</math>, there is, for each element <math>n</math> of <math>M</math>, at least one element <math>b</math> of <math>G</math> such that <math>n = bm</math>. We have therefore identified each point of <math>M</math> with a coset of <math>G</math>. By introducing the notation <math>G/G_m</math> for the set of cosets, we may identify</p>
+</div>
+<div data-bbox="398 350 596 368" data-label="Equation-Block">
+<math display="block">M \quad \text{with} \quad G/G_m.</math>
+</div>
+<div data-bbox="28 380 970 503" data-label="Text">
+<p>As an example of this identification, let <math>M</math> be the set of vertices of an equilateral triangle and let <math>G</math> be the group <math>S_3</math>, which permutes these vertices. We partition <math>G</math> into cosets by selecting vertex 1 (though 2 or 3 would have served equally well). Then the coset <math>\{e, (23)\}</math>, which is the isotropy group <math>G_1</math> itself, is identified with vertex 1. The coset <math>\{(123), (12)\}</math>, consisting of elements which carry vertex 1 into vertex 2, is identified with vertex 2, and the coset <math>\{(132), (13)\}</math> is similarly identified with vertex 3.</p>
+</div>
+<div data-bbox="28 505 970 710" data-label="Text">
+<p>This identification of elements of <math>M</math> with cosets of <math>G</math> provides a useful way of constructing a set <math>M</math> on which <math>G</math> acts transitively. Suppose that <math>H</math> is a subgroup of <math>G</math>. We can form the cosets <math>aH</math>, each containing <math>\#H</math> elements, so that there are <math>\#G/\#H</math> cosets in all. We define the action of a group element <math>g</math> on a coset <math>aH</math> by <math>g(aH) = (ga)H</math>. This construction yields the same result no matter which element of the coset we choose. If, instead of <math>a</math>, we had chosen a different element <math>a' = ah</math> (where <math>h \in H</math>, so that <math>a'</math> and <math>a</math> are in the same coset), then <math>g(a'H) = (ga')H = (gah)H = (ga)(hH) = (ga)H</math> since <math>hH</math> is just the subgroup <math>H</math>. Thus we have a rule by which <math>G</math> acts on the space of cosets <math>M = G/H</math>, and we may label each coset in <math>M</math> by the name of any element of <math>G</math> which lies in that coset.</p>
+</div>
+<div data-bbox="28 713 973 836" data-label="Text">
+<p>As an example of the construction, we construct a two-element set <math>M</math> on which the group <math>S_3</math> acts transitively. We start with the subgroup <math>H = \{e, (123), (132)\}</math>, which corresponds to <i>rotational</i> symmetries of an equilateral triangle. The set <math>M</math> consists of two cosets: <math>\{e, (123), (132)\}</math>, which we call simply <math>[e]</math>, and <math>\{(12), (13), (23)\}</math>, which we call <math>[(12)]</math>. The elements of <math>H</math> carry each point of <math>M</math> into itself; the other three elements of <math>S_3</math> carry <math>[e]</math> into <math>[(12)]</math> and <math>[(12)]</math> into <math>[e]</math>.</p>
+</div>
+<div data-bbox="247 877 773 898" data-label="Section-Header">
+<h2>1.4 Conjugation and conjugacy classes</h2>
+</div>
+<div data-bbox="38 920 980 983" data-label="Text">
+<p>One set <math>M</math> on which a group <math>G</math> can act is the group <math>G</math> itself. When <math>G</math> acts on itself by left multiplication, so that <math>a</math> transforms <math>b</math> into <math>ab</math>, then the action is always transitive. For any group elements <math>c</math> and <math>b</math> there is an element <math>a = cb^{-1}</math> such that <math>ab = cb^{-1}b = c</math>.</p>
+</div>

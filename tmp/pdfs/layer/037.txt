@@ -1,0 +1,37 @@
+16 The topology of SU(2) and SO(3) 23
+continuous, and that $(C(t)) = R?. Remember that ¢ is two-to-one, and that the two
+points in SU(2) which map into the same point in SO(3) are antipodal points on the
+three-dimensional sphere. Therefore the requirement of continuity fixes C completely
+and it is in fact the semicircle in the y; = y, = 0 plane given by y,(t) =cos t/2, y2(t) =
+sint/2. Thus, C(2z) = —e. By continuity, the same must hold true for any nearby
+curve; that is, if B(s,t), a curve in SO(3), depends continuously on s and ¢ with
+B(s, 0) = B(s, 2x) = the identity element in SO(3), and if B(O, t) = R7, then we can find
+a curve C(s, t) in SU(2) so that C depends continuously on s and t and has values
+in SU(2) with $(C(s, t)) = B(s, t). Then the same argument shows that C(s, 2x) = —e.
+But this implies that there is no way of shrinking the curve R7 to the constant curve,
+ie. there cannot be any continuous B with B(1,t) identically equal to the identity
+element in SO(3).
+Now suppose we go around the circle in SO(3) twice, that is we let t range from zero to
+4n. Then the pre-image curve in SU(2) will be a complete circle, which we can shrink to
+a point in SU(2). Hence, by looking at the image under ¢ of the various deformed
+curves, we can shrink our original double circuit to a point in SO(3). To summarize, we
+have shown that the curve consisting of a family of rotations about an axis traversed
+once from 0 to 2 cannot be deformed to a point, while this same curve when traversed
+twice can be shrunk to a point! It is easy to see that this same argument can be
+generalized to prove the following: take any curve in SO(3) which is closed. Either it can
+be deformed to a constant curve, or it cannot be, but going around it twice gives a curve
+which can be deformed to the identity.
+This observation is of importance in the theory of elementary particles and is related
+to the notion of spin. Rotating an electron 360° about an axis does not bring the
+electron back to the same state, but rotating it 720° does. This property is crucial to the
+Dirac theory of electrons. Dirac also suggested the following physical experiment to
+indicate the difference between a 360° rotation and a 720° rotation. Suppose we take a
+wrench-shaped object and attach two rubber bands to each of the prongs and one to the
+handle, fixing the ends of the bands by attaching them to the wall as in Fig. 1.10. If the
+wrench is rotated through 360°, the bands will become entangled and it can be shown
+that there is no way by stretching or looping to disentangle them. However, if we rotate
+the wrench through 720°, the bands can be disentangled without moving the wrench.
+For details, we refer the reader to a very clear exposition given by Bolker (1973), Am.
+Y
+ZA
+Fig. 1.10

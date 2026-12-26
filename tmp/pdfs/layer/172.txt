@@ -1,0 +1,44 @@
+158 Molecular vibrations and vector bundles
+classification of the representations of the Poincaré group he classifies the irreducible
+projective representations of Lor®R'* and allows for disconnected components.
+For projective representations, however, a knowledge of the irreducible components
+(as projective representations) does not determine the representation. The reason for
+this is quite easy to see by example. Since all one-dimensional unitary transformations
+are just multiplications by a phase factor, and since we are allowed, in a projective
+representation, to change any operator by multiplication by a phase factor, it follows
+that all one-dimensional projective representations of a group G are the same. But
+now suppose that we are given a projective representation on a space which is a
+direct sum of a number (say even two) of one-dimensional invariant subspaces. We
+are now allowed only one overall phase factor for each group element, not a separate
+phase factor for each one-dimensional subspace. Hence two such representations on
+spaces of the same dimension need not be equivalent. In terms of our physical problem,
+a knowledge of the irreducible projective representations of the Poincaré group is
+insufficient once we want to consider interactions between particles, which will involve
+a direct sum of the irreducible representations.
+The theory of projective representations (for finite groups and complex linear
+representations) was completely worked out by Schur in two astounding papers in
+1904 and 1907, both in J. fiir Math. Each projective representation of a group G
+comes equipped with its own multiplier, and two projectively equivalent
+representations have multipliers differing in (multiplication by) a ‘trivial multiplier’.
+The equivalence classes of multipliers, mod ‘trivial multipliers’, is what we call today
+H?(G, C*), the second cohomology of G with values in the non-zero complex numbers.
+Schur called this group M(G) (the group of Multiplikatoren); we shall stick to Schur’s
+notation to avoid confusion with topological cohomology groups. Thus, for example,
+a computation shows that
+M(Z; x Z)=Z3.
+This computation will be important for us because we will want to think of Z, x Z,
+as the group consisting of I, P, 7 and AZ. Schur shows that for any group G we
+can find a central extension, that is a group G* and a homomorphism of G* +G
+with kernel A lying in the center of G; we write this as
+13 A3G*>G1,
+such that any projective representation of G is projectively equivalent to one that
+can be lifted to an ordinary representation of G* with the property that the elements
+of A are represented by scalar operators. Conversely any representation of G* which
+satisfies the italicized condition clearly descends to give a projective representation of
+G. If G* is as small as possible (essentially this means that A has the same size as
+M(G)) then Schur calls G* a ‘representation group’ of G. The reason is that the study
+of projective representations of G can be reduced to the study of certain ordinary
+representations of G*, namely those for which the italicized condition holds. (It holds
+automatically for irreducible representations by Schur’s lemma.) But the representation
+group is not uniquely determined. This is again a homological question completely
+treated by Schur. For the case of Z, x Z, we have the two possibilities for the group

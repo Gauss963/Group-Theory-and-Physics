@@ -1,0 +1,39 @@
+Integral geometry and symmetric group 341
+xX, XX1
+xX X 1
+2
+XX1 XX 1 XX XX
+xX 2 xX X 1 Xi
+1 1 12 1
+2 2
+and we have crossed out the diagrams which are no good according to rule (2). Then
+tule (3) says that we end up with
+XXXX  XXXX XXX
+xXx +X + XXX 4
+x
+XXX XXX XXX xXx
+xX XX x XX
+Xx + x + x XX
+Xx
+XX
+xX
++ x
+xX
+Thus
+O(2,1),¢2,1)(25 1) = (4, 2) + (4, 1, L) + (3, 3) + 2(3, 2, 1)
++ (3,1, 1,1) + (2,2, 2) + (2,2, L 1).
+We shall denote the operator 0, , by O,. Then we can formulate the Littlewood—
+Richardson rule:
+the representation of S,,,,, induced from F,@ F, of S,, x S, is given, (C.6)
+as an element of E,,.,, by Oyu.
+Notice that rule (2) has no effect if 2’ = 0. All that remains are rules (1) and (3). Thus
+tenes 0;,, (C.7)
+where 1 =(A,,...,4,). We can formulate Young’s rule:
+900, = On/On_,
+F(M,) = 0o,,(0) as an element of Ep. (C8)
+In fact, we shall prove the more general rule
+F,,=0,,,,(0) as an element of Ey. (c.9)
+All of these results will follow from the following consequence of our basic
+combinatorial lemma
+Ona = Oaga.ay + Onas,ay (C.10)
+as elements of Hom(E,, E,,m)-

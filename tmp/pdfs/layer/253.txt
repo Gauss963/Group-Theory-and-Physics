@@ -1,0 +1,35 @@
+411 Representations of su(2) 239
+The algebra, su(2), of all 2 x 2 skew Hermitian matrices is three dimensional, and has
+as a basis the matrices
+0.
+X,=62, =6)({ 0)
+. . Oi
+X,= (202 =wa(_§ 0)
+and
+. o»(1 0
+X5= (1205 =6/2)(5 ).
+A direct computations shows that the following bracket relations hold:
+[X,,X.]=X3,[%2,X3]=X, and [X3,X,]=X). (11.1)
+Now we are interested in representations of su(2) on complex vector spaces. We can
+thus consider complex linear combinations of the linear transformations r(X), which
+can be regarded as a representation of the ‘complexification’ of the Lie algebra su(2): for
+any real Lie algebra, we construct the complex vector space g° = g @C. Thus every
+element of g© can be written as X + iY, where X and Y are elements of g. The bracket
+of two such elements is given, as expected, by
+(X1 +i%, X2 +1¥2] =[%1,X2]—-(%, YoT + (Xs, Yo] + (M1, X2)).
+Any representation of su(2) on a complex vector space clearly extends to a
+representation of su (2)°. Let us set
+p . ol
+E,= —ax, -ixy)=(j i)
+E_=—i(X, sixy=(} 0)
+H= -ix,=3(j ?).
+A direct computation shows that
+(H,E,J=E,, [H,E-]=—E_ and [E,,E_]=2H. (11.2)
+and
+We shall use these bracket relations to determine all the finite-dimensional irreducible
+representations. Notice that the matrices E,, E_ and H are real 2 x2 matrices
+forming a basis of the Lie algebra si(2,R). This should not be surprising since
+sl(2, R) ® C = su(2) @ C = si(2, C): any complex traceless matrix can be written as A +
+iB, where A and B are real traceless matrices, or as C + iD, where C and D are in su(n).
+We will thus, in the process of determining all the finite-dimensional representations of
+SU(2), also determine all the finite-dimensional representations of Si(2,R). However,

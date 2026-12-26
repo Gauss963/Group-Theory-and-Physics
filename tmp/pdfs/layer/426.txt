@@ -1,0 +1,41 @@
+412 Appendix G
+case W= f~'(0) consists of a discrete set of points. Let x =(xj,....x,) denote local
+coordinates about each of these points, p, and let 5, be the delta function given by
+each of these points. Then the above formula becomes.
+f*5= Y ly" *4,.
+S(p)=0
+If k is not necessarily zero, we have seen that the local expression for f*65 is of the
+form s@|dx|~', where x =(x,,...,x,) are normal coordinates to W;i.e. if we replace
+x by other normal coordinates, ¥, we must replace s by §= s|det (@x/@x)|. We can
+give a slightly more invariant interpretation to such an object as follows. Let W be
+a properly immersed submanifold of M. At each point pe Wwe have the identification
+OT,M = OT,W® ON,W, where N,W = T,M/T,W denotes the normal space to W.
+Suppose that o is a smooth section of the bundle 1)~'N,Walong W. If p is a smooth
+density of compact support on M, then at each point p of W we can write p, = p1p® Pop,
+where p,,€()T,W and p,,¢0N,W. We can multiply p2, with o, to get a number,
+and so obtain an element of (J7,W. In this way we can multiply p and o to obtain
+a smooth density on W which we can denote by po. Since p has compact support
+and W is properly immersed, po has compact support on W, and can be integrated.
+We can therefore define
+<o, p>) = i po.
+Ww
+In this way, a smooth section of []~ (NW) defines a generalized function on M
+(supported along W). Such a generalized function will be called a 6 function along
+W, or a W—6 function. Thus, if f:M—R' is a submersion, the generalized function
+f*6 is a W—6 function, where W = f~1(0) which is given in terms of coordinates,
+y, on R' and local normal coordinates, x, along W by the local expression
+£*5(x, 2) =|y'|"15(x)@dx~", (G.6)
+where the expression on the right means that when applied to w(z, x)dzdx it gives
+Jly(z,0)|7 *w(z, 0) dz.
+We have seen how to pull back generalized functions under submersions. Suppose
+that X, Y, and Z are smooth manifolds, with f:X > Y and g: Y > Z both submersions.
+Then gf:X —Z is clearly a submersion, and we clearly have
+(gf)* =f*9*
+when applied to generalized functions on Z. This suggests a way for defining pull
+backs for certain generalized sections even in the case where f is not necessarily a
+submersion. Indeed, suppose that w = hg*v is a generalized function on Y, where v is
+a generalized function on Z and where h is a smooth function on Y. Suppose that
+the map gf:X > Z is a submersion (at least on the inverse image of the support of
+h) even though f itself need not be a submersion. Then we would define f*w as
+(f*h)((gf)*v). One should check that this definition does not depend on the explicit
+description of the generalized function, w, as w = hg*v. This can be done in a number

@@ -1,0 +1,39 @@
+3.6 Representative operators and selection rules 119
+W,. We thus obtain the fundamental quantum mechanical selection rule
+if W, and W, are irreducible subspaces and R:V — Lis a representa-
+tion operator, then
+<ny,R(v)n2>=0 for all nyeW,,vEeV (6.1)
+unless V @ W, contains a subrepresentation equivalent to W,.
+The simplest kinds of representative operators correspond to the trivial representation
+of G. These are just the operators which commute with the action of G. They are called
+‘scalar’ operators. Suppose that H is a self-adjoint scalar operator, and let
+U(t) = exp(— itH/h)
+(here h = h/2z, where h is Planck’s constant) be the associated one parameter group of
+unitary operators. It then follows that U(t) is again a scalar operator, i.e. commutes
+with the action of G. In quantum mechanics, one is frequently given a self-adjoint
+operator, H, called the Hamiltonian, whose associated one parameter group des-
+cribes the time evolution of the system. To say that the Hamiltonian is a scalar
+operator means that the time evolution of the system commutes with the action of
+G.
+Suppose that H is a scalar operator and that € is an eigenvector of H with
+eigenvalue /:
+HE =26.
+Then
+Haé = aHé = adé = i(aé)
+so that the space of eigenvectors with eigenvalue / is invariant under the action of G.
+Thus, eigenvalues of scalar operators will tend to be degenerate, with multiplicity equal
+(at least) to the dimensions of the various irreducible representations of G.
+One of the most important ways of applying (6.1) is in conjunction with time-
+dependent perturbation theory which we now describe. Suppose that the Hamiltonian
+of the system has the form
+H=H +H,
+where H, = H,(t) should be thought of as representing the effect of some external
+disturbance. For example, we might want to consider the behavior of a vibrating
+molecule under the influence of some electromagnetic radiation. Then Hy would be the
+Hamiltonian describing the time evolution of the unperturbed vibrations of the
+molecule, while H, describes the effect of the radiation.
+We suppose that we know the time evolution of the unperturbed Hamiltonian, i.e.
+that we know the one parameter group
+U() = exp(—itHo/h),
+and wish to find the one parameter family of unitary transformations corresponding
+to H. That is, we are looking for a one parameter family, V(t), of unitary trans-

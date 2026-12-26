@@ -1,0 +1,35 @@
+234 Compact groups and Lie groups
+Similarly, we can consider the equation
+Pu=0, (9.29)
+(% +Ps Pi ire) _(0
+Pi—ip2 Po P3]\u2 oy
+This time we let SI(2,C) act on C? by
+1_(A4)=A*7}
+ie.
+and the same results hold as before with + replaced by —.
+Weyl introduced his equations in 1933. They were immediately rejected by the
+physics community on the grounds that they were not invariant under parity
+transformations. It was not until 1956, with the discovery of the violation of parity
+conservation in weak interactions, that Weyl’s equation was accepted as the equation
+of the neutrino. We have discussed the issues involved in parity conservation or non-
+conservation in Chapter 3.
+4.10 Lie algebras
+Let G = O(n), the group of n x n orthogonal matrices. Thus G consists of all matrices
+which satisfy
+AA‘ =I (10.1)
+where A‘ denotes matrix transpose. Equation (10.1) defines G for us as a subgroup of
+the set of all nxn real matrices. Thus G is a linear Lie group as defined in the
+introduction to this chapter. Let A(t) be a differentiable curve of matrices. (This means
+that each of the matrix entries of A is a differentiable function of t.) Suppose that
+A(eG forall t and A(O)=I. (10.2)
+Tf we differentiate (10.1) with respect to t and set t =0 we get
+A'(0) + A(0)' =0.
+In other words,
+A'(O)eg (10.3)
+where g denotes the vector space consisting of all anti-symmetric matrices. Conversely,
+suppose that X eg. Set
+A(t) = exp tx.
+Then
+A'(t) = X exptX = (exp tx)X
+and
+£ (aa) = AAO) + AMAT

@@ -1,0 +1,41 @@
+116 Molecular vibrations and vector bundles
+linear map F:V,@V,—>W with
+Sf (v1, 02) = F(v; @ v2).
+The map F is a G morphism. Suppose that f, and hence F, is surjective. This means that
+any irreducible component of W must occur as an irreducible component of V,@ Vz
+and its multiplicity in W is at most equal to its multiplicity in V, @ V.. We shall have
+occasion to apply this remark in the next section where we discuss some quantum
+mechanical applications of group theory. Roughly speaking, the situation that we will
+encounter there will be where V, is some G invariant subspace of Hom(V, V) with
+V=V,,. The bilinear map will be the map which sends (A,v) into Av and W is the
+linear span of such Av.
+3.6 Representative operators and quantum mechanical
+selection rules
+In this section we present, in somewhat sketchy form, one of the principal tools used in
+the application of group theory to quantum mechanics. We begin with a description of
+the structure of quantum mechanics. A quantum mechanical system consists of a
+separable complex Hilbert space, #. A pure state of the system consists of a one-
+dimensional subspace. Usually a unit vector, ¢, is chosen in this subspace. We let P,
+denote the projection onto the subspace spanned by ¢. A physical observable is
+represented by a self-adjoint operator, A, on the Hilbert space, #. Each pure state
+assigns a probability distribution to the observed values of any observable. The
+expected value of the observable A in the state corresponding to @ is
+<¢,A¢> =tr AP,
+(provided that ¢edom (A) so that the expression makes sense. From now on, we will
+not make explicit the hypotheses concerning domains, in order not to clutter up the
+discussion). Here < , > denotes the scalar product on #%. The variance of the
+probability distribution of the observed values of A in the state @ is given by
+<$, 47 b> — <b, Ab>*.
+In particular, the observable A will take on a definite value in the pure state, @, if and
+only if ¢ is an eigenvector of A, i.e. Ad = Ad, in which case-A is the observed value of A in
+the state, d.
+Asa typical sort of example of the kind of Hilbert space that might arise, consider the
+space L?(R°) of all square integrable functions on Euclidean three space, with respect to
+the usual measure. A pure state is then a square integrable function of norm one. If Bis
+any subset of R°, let 1, be the indicator function of B, i.e. 1,(x) = 1 for xeBand 1,(x) =0
+for x¢B. Let Ag denote the self-adjoint operator consisting of multiplication by 1,.
+Then
+(Ants) = |
+R
+, 1al) 600)? dx = I Id)? dx
+B

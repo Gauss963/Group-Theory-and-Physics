@@ -1,0 +1,37 @@
+70 Representation theory of finite groups
+Table 6.
+6S3 IC, 3C, 2C3
+vay 1 1 1
+2 2 0 -1
+says that the ‘scalar product’ of two distinct rows is zero, and of a row with itself is #G,
+provided that we weight the jth column by #C,. Similarly, (7.2) says the same thing
+about the scalar product of the columns, again weighting the columns by #C,. The table
+so obtained is called the character table of the group. In a sense, it contains all the
+information about the representations of the group. The first conjugacy class, C,, is
+usually taken to be the one-element conjugacy class [e]. Thus, the elements of the first
+column consist of the values 7,(e) = n;, the degree of the ith irreducible representation.
+The character 7, is usually taken to be the trivial representation, so that the entries of
+the first row are all ones.
+As a first illustration, let us work out the character table for the symmetric group
+S,. In the case, #5; = 6. There are three conjugacy classes: C,; = e with #C, = 1; C),
+consisting of all two cycles (reflections), with #C, = 3; and C;, consisting of all three
+cycles (rotations through 120° or 240°), with #C;=2. We let x, be the trivial
+representation. For our second representation, we take the representation of S, on
+the plane, coming from the action of S$; as symmetries of an equilateral triangle. We
+have seen that this representation is irreducible. The degree of this representation is
+two. The elements of C, act as reflections about a line, and so have trace zero. Thus
+%2(2) = 0. The elements of C, act as rotations through angle + 27/3, and hence have
+trace 2cos(2x/3)= —1. Thus the entries of the second row are 2,0,—1. Since
+1? + 2? = 5, we know from (6.2) that the one remaining is one dimensional and is, of
+course, the sign representation. Thus 73(1) = 1, 73(2) = — 1 and y,(3) = 1. The character
+table is as in Table 6.
+Equation (7.1) for i=k says
+1743-:174+2:17=6
+2? + 3-07 + 2(-1)? =6
+and
+1743(-17? +217 =6.
+For i= 1 and k =3, equation (7.1) says
+1-143-1(-1)+2:1-:1=0.
+Equation (7.2) for j =!=1 reduces to (6.2). This is true for any character table. For
+j=2,1=3 it says
+3[1-1 +0-(—1)+(—1)-1] =0.

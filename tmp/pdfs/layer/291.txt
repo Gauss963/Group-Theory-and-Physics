@@ -1,0 +1,34 @@
+5.9 Strangeness 277
+Table 42. Hadrons
+Mass
+II; JQ > (MeV/c?) Mean lifetime (s)
+Baryons p + $ 4 1 938.3 stable
+B=! n $ -4 £ 0 9396 9.6 x 10?
+Mesons nroo1 1 0 1 139.6 2.6 x 1078
+B=0 n° 1 0 0 0 135.0 0.89 x 10716
+nm 1 -1 0 -1 139.6 2.6 x 107®
+Table 43. Leptons
+Mass
+J =Q > (MeV/c?) Mean lifetime (s)
+Ve 4 0 0? stable
+Vy 3 0 0? stable
+e* 4 1 0.51 stable
+ue 4 1 105.6 2.2 x 107°
+be a symmetry of nature. Thus, in the fast world of strong interactions, hadrons with
+positive mass would have an additional invariant ~ the + of intrinsic parity.)
+Classification by statistics: fermions and bosons
+The spin-statistics theorem asserts that particles with integer spin are bosons (the k
+particle states lie in S*(W), where W is the space of one particle states) while the particles
+of non-integer spin are fermions (whose k particle states transform as A‘(W)).
+Classification by isospin
+As we explained in Chapter 4, Heisenberg suggested that, as far as strong interactions
+are concerned, the proton and neutrons should be regarded as different eigenstates of
+the operator 1; =(§ =) in a two-dimensional representation of a group SU(2). This
+was fully justified, as we explained, by the pion—nucleon scattering experiments if we
+group the three pions into the V, representations of SU(2). Thus, for hadrons, we have
+two additional labels — the isospin J labelling the representation of SU(2), and a label of
+the eigenvalue of 6,(3 9) (corresponding to the particle which is an eigenvector)
+which is conventionally written as 13.
+Thus, the known particles in 1947 had the labels shown in Tables 42 and 43, and, ina
+class by itself, the photon with m= 1, J = 1, Q=0 (and it is stable).
+Each of the particles in Tables 42 and 43 comes equipped with an anti-particle with

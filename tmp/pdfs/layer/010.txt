@@ -1,0 +1,46 @@
+x Preface
+huge progress in the last half century. I have tried to present this classical material
+from a geometric viewpoint, which will, hopefully, help the reader to enter the realm
+of the more recent advances.
+It is more difficult to trace the early sources of the applications of group theory to
+physics. Symmetry considerations entered into the solutions of physical problems at
+the very beginning of mathematical physics. Mathematical crystallography, a major
+success of 19th century physics, is essentially group theoretical, but it had developed
+before the abstract language of group theory had been accepted. We explain some
+of the more elementary ideas of this subject in Chapter 1, and go into somewhat
+more detail in Appendix A. The spirit of Klein’s Erlangen program pervades
+Poincaré’s La Science et I’'Hypothese, and other philosophical writings, and through
+them influenced the development of special relativity. The culmination of this group
+theoretical approach to relativity is Wigner’s paper mentioned above, where the
+physical characteristics, mass and spin, arise as parameters in the description of
+irreducible representations. One of the goals of our method of presentation is to
+reach this central result.
+The explicit recognition of the importance of group representation theory in physics
+started very soon after the discovery of quantum mechanics, with the path-breaking
+work of Weyl, Wigner, and others. In fact, Weyl’s classic book of 1928, Gruppentheorie
+und Quantenmechanik, makes instructive and inspiring reading even today. (In his
+book, Weyl adopts the pedagogic strategy of segregating the mathematics and the
+physics into separate chapters. There is much to be said for this strategy, especially
+from the point of view of logical coherence. But it had the unintended effect that
+physicists and mathematicians would read alternate chapters. I have taken the risk
+of going to the opposite extreme here, trying to use the physics to motivate the
+mathematics and vice versa, mixing the two.) The uses of group theory in quantum
+mechanics extended from chemistry and spectroscopy in the 1920s and 1930s, to
+nuclear and particle physics in the 1930s and 1940s, and then to high energy physics
+and the discovery of the theory of colored quarks in the 1960s and 1970s. It is this
+story of the interweaving of mathematics and physics that I try to tell in this book.
+It should not be supposed that there was a warm reception in the physics community
+to the introduction of group theoretical methods. In fact, the contrary was true. To get
+a feeling for a typical early reaction, let me quote at length from the autobiography
+of John Slater, who was a leading American physicist and head of the MIT Physics
+Department for many years. The following quotes are taken from pages 60-2 of his
+autobiography:
+It was at this point that Wigner, Hund, Heitler, and Weyl entered the
+picture with their “Gruppenpest”: the pest of the group theory.... The
+authors of the “Gruppenpest” wrote papers which were incomprehensible
+to those like me who had not studied group theory, in which they
+applied these theoretical results to the study of the many electron
+problem. The practical consequences appeared to be negligible, but
+everyone felt that to be in the mainstream one had to learn about it.
+Yet there were no good texts from which one could learn group theory.
+It was a frustrating experience, worthy of the name of a pest.

@@ -1,0 +1,62 @@
+<div data-bbox="25 12 74 31" data-label="Page-Header">162</div>
+<div data-bbox="250 11 738 30" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 50 142 66" data-label="Text">
+<p>Let us set</p>
+</div>
+<div data-bbox="446 81 542 100" data-label="Equation-Block">
+<math display="block">V_i = E_{x_i}.</math>
+</div>
+<div data-bbox="25 110 967 153" data-label="Text">
+<p>Recall from the beginning of Section 3.3 that the element <math>g_i</math> defines an isomorphism <math>\varphi_{g_i}: V \rightarrow V_i = E_{x_i}</math> given by <math>\varphi_{g_i}(v) = [(g_i, v)]</math>.</p>
+</div>
+<div data-bbox="52 153 790 173" data-label="Text">
+<p>Then <math>k_i \in K_i</math> acts on <math>V_i</math> according to the representation defined by</p>
+</div>
+<div data-bbox="366 184 968 204" data-label="Equation-Block">
+<math display="block">k_i \varphi_{g_i} v = \varphi_{g_i} s(g_i^{-1} k_i g_i) v. \quad (11.4)</math>
+</div>
+<div data-bbox="25 213 968 256" data-label="Text">
+<p>The right-hand side makes sense, since the element <math>g_i^{-1} k_i g_i</math> belongs to <math>H</math>. Let us identify <math>V</math> with <math>V_i</math> via <math>\varphi_{g_i}</math>, and let us define the representation, <math>s^i</math>, of <math>K_i</math> by</p>
+</div>
+<div data-bbox="394 264 968 285" data-label="Equation-Block">
+<math display="block">s^i(k_i) = s(g_i^{-1} k_i g_i). \quad (11.5)</math>
+</div>
+<div data-bbox="25 294 968 356" data-label="Text">
+<p>It follows from the above considerations that the homogeneous vector bundle, <math>E_i</math>, is isomorphic to the bundle induced over <math>M_i = K/K_i</math> by the representation, <math>s^i</math> of <math>K_i</math>. Then (3.1) becomes the Mackey subgroup decomposition formula</p>
+</div>
+<div data-bbox="310 368 968 389" data-label="Equation-Block">
+<math display="block">(s \uparrow G) \downarrow K \sim (s^1 \uparrow K) \oplus \cdots \oplus (s^n \uparrow K) \quad (11.6)</math>
+</div>
+<div data-bbox="25 400 968 461" data-label="Text">
+<p>where there is one summand for each double coset, <math>K_{g_i} H</math>, and where the representations <math>s^i</math> are given by (11.5) on the subgroups <math>K_i</math> of <math>K</math> given by (11.3) and the <math>s^i \uparrow K</math> are the corresponding induced representations of <math>K</math>.</p>
+</div>
+<div data-bbox="25 462 970 607" data-label="Text">
+<p>We wish to apply (11.6) to the following very important special case. Let <math>H'</math> and <math>H''</math> be two subgroups of a group, <math>G</math>. Then their direct product, <math>H' \times H''</math> is a subgroup of the direct product, <math>G \times G</math> of <math>G</math> with itself. We can consider <math>G</math> as the 'diagonal' subgroup of <math>G \times G</math> consisting of all pairs of the form <math>(g, g)</math>. Thus, in (11.6) <math>G</math> will play the role of <math>K</math>, <math>G \times G</math> will play the role of <math>G</math> and <math>H = H' \times H''</math> will be the <math>H</math>. If we are given a representation, <math>s'</math>, of <math>H'</math> on <math>V'</math> and a representation, <math>s''</math>, of <math>H''</math> on <math>V''</math>, we obtain a representation of <math>H' \times H''</math> on the space <math>\text{Hom}(V', V'')</math> by setting</p>
+</div>
+<div data-bbox="387 616 604 637" data-label="Equation-Block">
+<math display="block">(h', h'')T = h'' T h'^{-1}.</math>
+</div>
+<div data-bbox="29 649 431 668" data-label="Text">
+<p>Let <math>s</math> be this representation, so that</p>
+</div>
+<div data-bbox="259 679 789 699" data-label="Equation-Block">
+<math display="block">S(h)T = h'' T h'^{-1} \quad \text{if} \quad h = (h', h'') \in H = H' \times H''.</math>
+</div>
+<div data-bbox="29 711 969 731" data-label="Text">
+<p>We wish to apply (11.6), but before doing so we make some identifications. We can write</p>
+</div>
+<div data-bbox="212 739 794 782" data-label="Equation-Block">
+<math display="block">\begin{aligned} M &amp;= (G \times G)/H = (G \times G)/H' \times H'' = (G/H') \times (G/H'') \\ &amp;= M' \times M'' \end{aligned}</math>
+</div>
+<div data-bbox="29 792 970 852" data-label="Text">
+<p>where we have set <math>M' = G/H'</math> and <math>M'' = G/H''</math>. Let <math>E</math> be the vector bundle induced by <math>s</math> over <math>M</math>, and <math>E', E''</math> the vector bundles corresponding to <math>s', s''</math>. Let <math>(x', x'')</math> be a point of <math>M</math>. There is a natural identification of</p>
+</div>
+<div data-bbox="348 863 644 884" data-label="Equation-Block">
+<math display="block">E_{(x', x'')} \text{ with } \text{Hom}(E'_{x'}, E''_{x''}).</math>
+</div>
+<div data-bbox="29 894 972 934" data-label="Text">
+<p>Indeed, if <math>x' = g' H''</math> and <math>x'' = g'' H''</math>, then the left-hand side consists of all equivalence classes</p>
+</div>
+<div data-bbox="311 938 686 958" data-label="Equation-Block">
+<math display="block">[((g', g''), T)] \quad T \in \text{Hom}(V', V'')</math>
+</div>

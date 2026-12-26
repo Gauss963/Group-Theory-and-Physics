@@ -1,0 +1,38 @@
+Compact groups, Haar measure, Peter-Weyl theorem 371
+under all (g, g). We still must prove that irreducibles of G x G are tensor products of
+irreducibles of G. This follows from proposition E.3.
+Proposition E.3.
+Let r be an irreducible unitary representation of the topological group G, x G2 on
+a finite-dimensional vector space W, where G, and G, are topological groups and
+G, x G, is given the product topology. Then r~r, @r2, where r; is an irreducible
+unitary representation of G,, i= 1,2.
+Proof Consider the restriction of r to the group G,, considered as the subgroup
+G, x {e} of G, x G,. The space W decomposes into a direct sum of irreducibles,
+W=V,@---@®V, under G,. We claim that all the V; are equivalent as representation
+spaces of G,. Indeed, let W, be the sum of G,-invariant subspaces, U, such that
+Hom, (V,,U) = {0}, so that W, is the maximal such subspace. It is clear that W, is
+G, invariant, and we claim that it is also G, invariant. Indeed, r,,,,, commutes with
+all rg,e) and 80 rye) T€Homg, (V;,7e,4)U) if and only if TeHomg, (V;, U). Thus W, is
+G, x G, invariant, and since V, 1 W, = {0}, we conclude that W, = {0}. Thus all the
+V; are equivalent. Let U,=Homg,(V;,W). By Schur’s lemma we know that
+dim U, =k, and by the above considerations we know that G, acts on U, by sending
+T ~ >1¢.4)T. We have the obvious evaluation map of V, ® U, > W sending r@ T ~ >
+Tv,veV, and TeU,. The group G, acts on V, and the group G, acts on U, so that
+G, x G, acts on V,; @ U3. It is easy to check that the evaluation map is equivariant
+with respect to the action of G, x G, on both sides, and is non-trivial. It is therefore
+surjective, and the representation of G, on U, is irreducible, proving the proposition.
+Let us now see where we stand in the proof of the Peter-Weyl theorem. It is easy
+to check that the functions f,.,* are precisely the matrix elements for the representation
+of G on V@ V*, when we take u and v to be basis elements of V. Thus the irreducible
+subspaces of L(G) consist precisely of the representative functions for the various
+irreducible representations, and thus we have proved (1). We have also proved (2).
+We have proved that each finite-dimensional irreducible representation occurs in
+L(G) with a multiplicity equal to its dimension, which is the assertion or (4), provided
+that we know (3), i.e. that each irreducible representation is finite dimensional. Since
+(3) is a consequence of (5), it suffices for us to prove (5).
+Proof of (5) For any pair of continuous functions, f, and f,, on G we define their
+convolution, f, * f, by the formula
+(rafntar= | S(ag™") fag) dg.
+G
+If r is any unitary representation of G and we set
+R,= [fonda

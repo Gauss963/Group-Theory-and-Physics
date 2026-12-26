@@ -1,0 +1,37 @@
+238 Compact groups and Lie groups
+Then
+p(aywy = [foot dg = Way.
+Thus w, is a differentiable vector. If we let the f’s have smaller and smaller support
+around e, and have f f(g) dg = 1, then it is clear that w, converges weakly to w. Thus the
+set of all w,, and hence of all differentiable vectors, is dense. The definition and
+properties of ‘analytic vectors’ are a little more complicated and will not be discussed
+here.
+Many of the notions that we developed for the representations of groups have rather
+straightforward translations into corresponding notions for the representations of Lie
+algebras. For instance, if p(exp tX)v = v for all t, then differentiating at at t = 0 yields the
+equation #(X)v = 0. So the condition that a vector vis invariant under a representation,
+r, of a Lie algebra, L, is that r(x)v = 0 for all XeL. If (,) is a scalar product which is
+invariant under the group G, then differentiating the equation
+(p(exp tX)u, p(exp tX)v) = (u, v)
+yields
+(6(X)u, v) + (u, A(X)v) = 0.
+The notion of an invariant subspace remains the same, as does the concept of complete
+reducibility and irreducible representation. It need not be true that a finite-dimensional
+representation ofa Lie algebra be completely reducible; indeed the same assertion need
+not be true for general Lie groups. We have only proved it for finite (and in Appendix E
+for compact Lie) groups. If p, and p, are two representations of the group G on the
+finite-dimensional vector spaces W, and W, then we defined their tensor product,
+P1®@p2 on W, @ W, by
+(P1 ® p2)(a)v1 @ v2 = pi(a)v, ® pa(a)v2.
+Setting a= exp tX and differentiating with respect to t at t= 0 yields
+(01 ® p2) (X)(01 @ v2) = bi(X)v1 @ vq + V1 @ 2X )v2.
+So we define the tensor product of two representations, r, and r., of a Lie algebra
+by the rule
+(ry @r2)(X) (0 @ v2) = 71(X)v1 @ vp + Vy @r2(X)v2.
+The idea in translating the various definitions from groups to algebras is always the
+same: one differentiates the appropriate equation at the origin. We will not state all the
+necessary translations here.
+4.11 Representations of su(2)
+In this section we illustrate some Lie algebra techniques in the course of classifying all
+the finite-dimensional irreducible representations of su(2). As a result, we will get
+another proof of the classification of the irreducible representations of SU(2).

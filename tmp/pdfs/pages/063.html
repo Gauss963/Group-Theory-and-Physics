@@ -1,0 +1,45 @@
+<div data-bbox="28 16 68 35" data-label="Page-Header">2.1</div>
+<div data-bbox="285 16 712 37" data-label="Page-Header">Definitions, examples, irreducibility</div>
+<div data-bbox="936 16 970 35" data-label="Page-Header">49</div>
+<div data-bbox="28 54 76 70" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="394 71 629 102" data-label="Equation-Block">
+<math display="block">r_{ij}(ab) = \sum_k r_{ik}(a) r_{kj}(b).</math>
+</div>
+<div data-bbox="28 114 970 155" data-label="Text">
+<p>The matrices <math>r_{ij}</math> depend on the choice of basis for <math>V</math>. They are determined by the representation only up to conjugacy.</p>
+</div>
+<div data-bbox="28 156 970 217" data-label="Text">
+<p>Let <math>r</math> and <math>r'</math> be representations of the same group, <math>G</math>, on vector spaces <math>V</math> and <math>V'</math>. We say that <math>r</math> and <math>r'</math> are <i>similar</i>, or <i>equivalent</i>, and write <math>r \sim r'</math> if there exists a non-singular linear transformation, <math>T</math>, mapping <math>V</math> onto <math>V'</math> such that</p>
+</div>
+<div data-bbox="342 228 653 247" data-label="Equation-Block">
+<math display="block">r'(a)T = Tr(a) \quad \text{for all } a \in G.</math>
+</div>
+<div data-bbox="28 260 970 300" data-label="Text">
+<p>In other words, <math>T</math> is a morphism for the group <math>G</math> and is an isomorphism of vector spaces.</p>
+</div>
+<div data-bbox="28 301 970 465" data-label="Text">
+<p>Let <math>r</math> be a representation of a group <math>G</math> on a vector space <math>V</math>. A subspace <math>W</math> of <math>V</math> is said to be <i>invariant</i> if <math>r(a)W \subset W</math> for all <math>a</math> in <math>G</math>. This means that for every <math>\mathbf{w}</math> in <math>W</math> and every <math>a</math> in <math>G</math> the vector <math>r(a)\mathbf{w}</math> is again in <math>W</math>. Applying <math>r(a^{-1}) = r(a)^{-1}</math> we see that <math>W</math> is invariant if and only if <math>r(a)W = W</math> for all <math>a</math> in <math>G</math>. If <math>W</math> is an invariant subspace, then the restriction of <math>r(a)</math> to <math>W</math>, i.e. the operator <math>r(a)</math> applied only to elements of <math>W</math>, is a linear transformation of <math>W</math> into itself, which we may denote by <math>r(a)|_W</math>. Since <math>r(a)|_W r(b)|_W = (r(a)r(b))|_W = r(ab)|_W</math>, we see that the map <math>r|_W</math> sending <math>a \in G</math> into <math>r(a)|_W</math> is a representation of <math>G</math> on <math>W</math>. It is sometimes called a <i>subrepresentation</i> of the representation <math>r</math>.</p>
+</div>
+<div data-bbox="28 466 970 526" data-label="Text">
+<p>For any <math>r</math>, the vector space <math>V</math> itself and the subspace <math>\{0\}</math> are clearly (trivial) invariant subspaces. A representation <math>r</math> is called <i>irreducible</i> if these are the only invariant subspaces.</p>
+</div>
+<div data-bbox="28 549 140 568" data-label="Section-Header">
+<h3>Examples</h3>
+</div>
+<div data-bbox="28 569 970 797" data-label="Text">
+<p>Any representation of <math>G</math> on a one-dimensional complex vector space is automatically irreducible, since there is no room for any subspace between <math>\{0\}</math> and <math>V</math>. A linear transformation on a one-dimensional vector space is just multiplication by a complex number. So a linear representation of <math>G</math> on a one-dimensional vector space is a rule which assigns to each <math>a</math> in <math>G</math> a complex number, <math>\kappa(a)</math>; i.e. a representation on a one-dimensional vector space is just a complex-valued function, <math>\kappa</math>, on the group, subject to the conditions <math>\kappa(ab) = \kappa(a)\kappa(b)</math> and <math>\kappa(e) = 1</math>. For any finite group, <math>a^{\#G} = e</math>, so <math>\kappa(a)^{\#G} = 1</math>. Thus <math>\kappa(a)</math> is a root of unity, whose order is some divisor of <math>\#G</math>. Any two linear transformations on a one-dimensional space are equivalent if and only if they are multiplication by the same complex number. Thus the equivalence class of the one-dimensional representation is also completely determined by the function <math>\kappa</math>.</p>
+</div>
+<div data-bbox="28 797 970 858" data-label="Text">
+<p>For example, consider the group <math>C_n</math>, and let <math>b</math> be a generator of <math>C_n</math>, i.e. an element whose powers include all elements of <math>C_n</math>. Then for each <math>k</math> with <math>0 \leq k &lt; n</math> we can define <math>\kappa_k</math> by</p>
+</div>
+<div data-bbox="210 860 787 882" data-label="Equation-Block">
+<math display="block">\kappa_k(b) = \exp 2\pi i k/n \quad \text{and hence} \quad \kappa_k(b^s) = \exp 2\pi i s k/n.</math>
+</div>
+<div data-bbox="28 892 970 932" data-label="Text">
+<p>These give <math>n</math> distinct irreducible representations of <math>C_n</math>. We shall see later on that it follows from the formula</p>
+</div>
+<div data-bbox="257 942 743 964" data-label="Equation-Block">
+<math display="block">1^2 + 1^2 + \dots + 1^2 = n = \#C_n, \quad n \text{ summands,}</math>
+</div>

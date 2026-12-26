@@ -1,0 +1,33 @@
+170 Molecular vibrations and vector bundles
+Thus the numbers we are looking for are just the ‘Fourier coefficients’ of the function
+tr Tp. We can find them by the usual recipe:
+1
+gi TPi=( Tp Zo. (12.2)
+So our problem becomes one of calculating the function tr Tp.
+We shall do this for the case of an induced representation. So W =T(E), where E is
+the vector bundle over M = G/H induced from a representation (o, V) of H. The most
+general linear operator on T(E) is given by a ‘kernel’:
+(Ts)(x) = ¥ T(x, y)s(y), where T(x, y)eHom (E,, E,).
+If x =aH and y= bH, we can write the most general element of E, as [(b,v)] and
+T(x, y)L(b, »)] = [(a, t(a, b)v)},
+where t(a, b)¢ Hom (V, V). We can replace a by ah; ' and b by bhy ! (where hy and hz are
+in H) and
+T(x, y)[(bhz *, o(h)v)] = [(ahy *, e(ahz*, hz *)o(ha)v)]
+=[(a,o(hy)”*e(ahz *, bhy *)o(ha)v)]
+so we must have the consistency condition
+t(ah; !, bh ') = o(h,)t(a, b)o(ha)”'. (12.3)
+Conversely, given any t:G x G> Hom (V, V) we get an element of Hom (I(E), I'(E)). In
+terms of the identification of T(E) with the space of functions from G to V satisfying
+flah) = o(8)*f(a)
+we can write the operator T as
+(T Ha) = ZT aby fb
+It is clear that TeHom, (I(E), I'(E)) if and only if
+t(ca,cb)=t(a,b) forall ceG.
+We can thus write
+t(a, b) = t(e, a” *b). (12.4)
+Setting
+t(b) = t(e, b) (12.5)
+we see that (12.3) becomes
+t(h, bhy) = o(h,)t(b)o(h2). (12.6)
+Conversely, any function ¢ satisfying (12.6) gives an invariant T satisfying (12.3) by
+(12.4) and (12.5).

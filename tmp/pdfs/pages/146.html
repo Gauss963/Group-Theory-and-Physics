@@ -1,0 +1,50 @@
+<div data-bbox="31 9 81 29" data-label="Page-Header">132</div>
+<div data-bbox="257 9 745 29" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="29 47 973 128" data-label="Text">
+<p>moderate strength, the last term in this expression is negligible in comparison with the first two. If we have a system of such charged particles, with an internal energy <math>V</math> in the presence of an electromagnetic field, the Hamiltonian can be written as <math>H = H_0 + H_1</math>, where now</p>
+</div>
+<div data-bbox="377 133 622 176" data-label="Equation-Block">
+<math display="block">H_0 = - \sum \frac{\hbar^2}{2m_j} \Delta_j + V</math>
+</div>
+<div data-bbox="29 177 78 193" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="375 196 603 232" data-label="Equation-Block">
+<math display="block">H_1 = - \sum \frac{q_j}{m_j c} A_j \cdot p_j</math>
+</div>
+<div data-bbox="27 243 970 304" data-label="Text">
+<p>with <math>A_j \cdot p_j</math> denoting the operator <math>-i\hbar(A_x \partial/\partial x + A_y \partial/\partial y + A_z \partial/\partial z)</math> for the <math>j</math>th particle. Let us first assume that we are dealing with an electromagnetic field given by a plane wave,</p>
+</div>
+<div data-bbox="222 314 774 337" data-label="Equation-Block">
+<math display="block">\mathbf{A}(v, t) = \frac{1}{2} \|A\| u [\exp i(\omega t - k \cdot v) + \exp i(k \cdot v - \omega t)],</math>
+</div>
+<div data-bbox="27 347 970 470" data-label="Text">
+<p>where <math>\|A\|</math> is a constant, <math>u</math> is a (constant) vector giving the polarization of the radiation, and <math>k</math> is the wave vector determining the direction of propagation and the wavelength of the radiation. Now the wavelengths of visible and ultra-violet radiation are of the order of magnitude <math>10^{-5}</math> cm at the least, while a rough estimate of molecular dimensions gives a diameter of about <math>10^{-8}</math> cm. Thus <math>|k \cdot v| &lt; 10^{-3}</math> as <math>v</math> varies over a region of size <math>10^{-8}</math>, i.e. in the expansion</p>
+</div>
+<div data-bbox="389 480 604 500" data-label="Equation-Block">
+<math display="block">e^{ik \cdot v} = 1 + ik \cdot v + \dots</math>
+</div>
+<div data-bbox="27 513 970 572" data-label="Text">
+<p>we can ignore all but the constant term. Thus, in the formula for <math>H_1</math>, we may assume that the <math>A_j</math>'s take on the same constant value. In equation (6.6), we must evaluate a sum of terms of the form</p>
+</div>
+<div data-bbox="326 580 668 600" data-label="Equation-Block">
+<math display="block">\langle (u \cdot p_j) \phi_m, \phi_m \rangle = u \cdot \langle p_j \phi_m, \phi_n \rangle</math>
+</div>
+<div data-bbox="27 609 970 670" data-label="Text">
+<p>where, on the right, <math>p_j</math> denotes the vector operator corresponding to the momentum of the <math>j</math>th particle. Now <math>\phi_m</math> and <math>\phi_n</math> are eigenvectors of <math>H_0</math> with eigenvalues <math>E_m</math> and <math>E_n</math>, while we have the commutation relations</p>
+</div>
+<div data-bbox="382 679 610 720" data-label="Equation-Block">
+<math display="block">r_j H_0 - H_0 r_j = \frac{i\hbar}{m_j} p_j,</math>
+</div>
+<div data-bbox="29 726 804 746" data-label="Text">
+<p>where <math>r_j</math> denotes the position operator for the <math>j</math>th particle. Therefore,</p>
+</div>
+<div data-bbox="169 755 827 832" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left\langle \left( \sum \frac{q_j}{m_j c} p_j \right) \phi_m, \phi_n \right\rangle &amp;= (i\hbar c)^{-1} \langle (\sum q_j (r_j H_0 - H_0 r_j)) \phi_m, \phi_n \rangle \\ &amp;= (i\hbar c)^{-1} (E_m - E_n) \langle (\sum q_j r_j) \phi_m, \phi_n \rangle. \end{aligned}</math>
+</div>
+<div data-bbox="27 841 970 903" data-label="Text">
+<p>Now the expression <math>\beta = \sum q_j r_j</math> is the total dipole moment of the system, and is clearly a vector in <math>\mathbb{R}^3</math>, classically, and a vector operator quantum mechanically. Substituting into (6.6) of the preceding section gives, for the transition probability per unit time,</p>
+</div>
+<div data-bbox="342 912 970 952" data-label="Equation-Block">
+<math display="block">\frac{\pi^2 v_{mn}^2}{c^2 \hbar^2} \|A\|^2 |u \cdot \langle \beta \phi_m, \phi_n \rangle|^2, \quad (7.1)</math>
+</div>

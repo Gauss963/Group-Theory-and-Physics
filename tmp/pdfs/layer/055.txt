@@ -1,0 +1,46 @@
+19 Classification of finite subgroups of O(3) 41
+electricity: certain crystals, in the presence of mechanical stresses, react by having a
+separation of charges on their surface. This is possible only if —J is not in the group.
+Another test is rotatory optical activity: some substances have the property of rotating
+the plane of polarization of plane polarized light passing through it, either to the right
+or to the left. This can only happen if the group respects the difference between right and
+left, Le. is a subgroup of the rotation group. This effect was made famous by a celebrated
+result of Pasteur: in 1811, Arago had discovered that quartz crystals have the power of
+rotating the polarization plane of a beam of polarized light passing through it. Some
+time later it was found that certain liquids are also optically active. It was then found
+that there were two kinds of tartaric acid naturally arising from wine. One was optically
+active and the other not. Pasteur precipitated a salt of the optically inactive tartaric acid.
+Superficially its crystals appeared the same as the salts of the active variety, but under
+closer examination he discovered that half of them were indeed the same, but the other
+half of the crystals were their mirror images. He separated the two different types of
+crystals and dissolved them separately. Each solution was indeed optically active, but
+in opposite sense. The optically inactive tartaric acid was really a mixture of two active
+varieties which cancelled each other out.
+The mathematical proof ot the existence of 32 geometrical crystal classes was
+achieved by Hessel in 1830, although his work was ignored for close to 60 years. The
+classification of substances into these classes has been steadily going on, and now there
+are over 20000 substances listed and described. (Of these most fall into the classes of
+lower symmetry.) As we mentioned before, although X-rays are now used to analyse the
+structure of crystals, the assignment into classes was available, before the advent of X-
+rays, by the measurement of interfacial angles, examination of various habits, the use of
+etch figures, etc.
+The study of the theoretical possibilities for the internal structure — the mathemati-
+cal analysis of the classification of discrete repetitive patterns — began in the 1840s with
+the work of Frankenheim and Bravais. It culminated in 1890 with the classification,
+by Fedorov, of the 230 so-called crystallographic groups, or space groups. This
+result was obtained ‘independently’ by Schoenflies in 1891 and by Barlow in 1894.
+Fedorov was a Russian crystallographer, Schoenflies was a German mathematician,
+and Barlow was an English businessman. Of course, at the time, there was no means of
+detecting the actual internal structure. This came with von Laue and the Braggs who
+developed the X-ray techniques. So, the theoretical possibilities were known some 20
+years before there was any means of observation! The 32 finite subgroups of O(3) are
+portrayed in Fig. 1.19. The conjugacy classes of each group are included. The symbol r3
+means the square of a fourth-order rotation (a rotation through 90°) that occurs in the
+group. The symbol 3rj means that there are three such elements in the conjugacy class.
+The symbol t denotes a reflection. The symbol s; denotes —I-r;. For each group we
+draw a crystal whose symmetry is the given group (if such a crystal is known to exist).
+We will not give a complete classification of the crystallographic groups — the actual
+groups of internal symmetries of crystals — in this book. A very careful and readable
+account is available in the excellent book by Burckhardt (1966). In Appendix A we shall
+carry the analysis of crystals a bit further; roughly as far as Bravais did in his work
+of 1849, reprinted in his Etudes cristallographiques, Gauthier-Villars, Paris, 1866.

@@ -1,0 +1,38 @@
+5.11 Quarks 293
+or p= q/2mc( = q/2m in units where c = 1). If this simple-minded model is correct, we
+would expect that the magnetic moment of the proton would be the nuclear magneton
+defined as
+= th
+2myc
+HN
+(where q is the proton charge and mp the proton mass and h = h/2z, where h is Planck’s
+constant). It would also predict that the neutron magnetic moment should be zero. The
+observed values are
+Hy = 2.78 Ln
+Hy = — 1.92 py.
+These values can be explained in terms of our picture of the nucleons being
+composite — in particular the assumption that the nucleon octet sits as inside
+T;(C? @ C?) as the completely symmetric component of
+3 2
+Ty @T oC :
+Indeed, we shall see that it follows from this hypothesis about the nucleon octet that
+Hp = 3 and 1, = — 2p, which are reasonably close to the observed values.
+Let us make the following two assumptions:
+(i) That there is no orbital component to the magnetic moment of the ‘composite’
+nucleons, so the magnetic dipole moment of the member of the nucleon octet is the sum
+of the magnetic dipole moments of the component quarks.
+(ii) For the individual quarks, we have the formula
+=/4
+B=
+Let us explain in more detail what we mean by condition (i). We assume that each
+quark has its own magnetic moment, so we have
+By = Mad
+Ha = Had
+B= HS
+for each of the three quarks. Then, in T;(C* @ C?) = T;(C*) @ T;(C?), we would have
+an SU(2) representation operator ps in
+Homsy,2y(su(2)), Hom(T;(C* ® C?), T3(C* @ C”))
+defined by
+H3(4)(U@u@d@xz@P@y)
+=UBUOd @(H,I(E)a@P@y + 4@ pL, I(E)P@y +4 @BOQugI(S)y)
+for any €esu(2), where «, B,yeC?, and with similar expressions for all the basis

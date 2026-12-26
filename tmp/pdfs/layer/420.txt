@@ -1,0 +1,19 @@
+406 Appendix F
+problems of atomic and molecular spectroscopy was developed by Wigner during this
+period, although the detailed execution of his ideas occupied a great many physicists
+and chemists over the next 20 years. In particular, see the monumental three volume
+work of Herzberg on the spectra of molecules. Within the past 30 years, there have been
+anumber of technological developments which have greatly extended the experimental
+tools available in spectrum analysis. Thus, microwave technology has led to the
+measuremet of spectra in the microwave region (in particular for the rotational spectra
+of molecules), and commercially produced devices for the analysis of spectra in the
+infra-red region (vibrational spectroscopy) is a standard analytic tool in the chemistry
+laboratory. The vibrational spectra of about a quarter of a million chemical
+compounds have been investigated, and tens of thousands are tabulated in a form
+accessible to an electronic computer, so that spectrum analysis for the identification
+of chemical compounds have been mechanized. Thus Fox Talbot’s program has been
+carried out in a fashion far exceeding his wildest expectations. In addition, the use
+of characteristic spectra of chemical groups is a standard tool (also programmable)
+for the structural analysis of molecules.
+Atomic spectra, in particular line broadening and red shift effects, are a key tool
+in astronomy and astrophysics.

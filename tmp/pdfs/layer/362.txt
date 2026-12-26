@@ -1,0 +1,36 @@
+348 Appendix C
+occur in terms of the total ordering). We claim that all the other terms cancel. Let us
+illustrate a piece of this cancellation by looking at the terms coming from 44 and /? in
+the above example. From 4* we get / and various other diagrams obtained by adding
+two 1’s to 1+. To 43 we must add five 1’s in all ways so that no two 1’s lie in the same
+column. Among the various possibilities, we could use up three of the 1’s to get 2+:
+XXXXXXXX
+XXXXXX
+X1i1it
+and the remaning two 1’s to obtain all the diagrams we got from /* with the exception
+of 4, since this would involve two 1’s in the same column. As these diagrams coming
+from /3 all have a minus sign in front of them, we have cancelled all the diagrams
+coming from * except 4. We still have some left over diagrams coming from 43, those
+for which we did not use the 1’s to fill up the third row of A. But these will all be cancelled
+by those diagrams coming from 4? where we have used some (three) of the h, , = 8 1’s to
+fill up the second row of 2. The general situation should now be clear. Divide the
+collection of diagrams coming from / into two sets, A(i) and B(i), where A(i) consists of
+those diagrams whose ith row is at least as long as the ith row of A and B(i) are the
+others. Then A(i) = B(i + 1), but their elements occur with opposite signs (C.15). Thus
+all the terms cancel except for A(k) which consists only of 2, and which appears with a
+plus sign. This completes the proof of the determinental form (C.14).
+C.5 Dimension formulas
+The dimension of the direct sum of two representations is the sum of their dimensions.
+Thus the dimension function extends to define an additive function, call it d, on E, and
+hence on E,
+d:E>Z.
+We can thus apply d to (C.14) to compute d([A]) = dim F,. On the right-hand side of
+(C.14) we get a sum of products [y,]---[4,] (with a plus or minus sign in front). A
+non-zero such product corresponds to the representation of S, on F(M,), and
+dim F(M,) = #M,, =n!/(u,! +-- y,!). A zero product will arise if one of the entries has
+some ,; negative. So let us make the convention that 1/r! =0 if r <0. It then follows
+immediately from (C.14) that
+: 1
+dim F, =n! det (<a): (C.16)
+We have already remarked that the integers occurring in the last column of the
+matrix in (C.14) are precisely the hook lengths of the first column in the diagram.

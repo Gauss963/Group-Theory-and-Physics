@@ -1,0 +1,78 @@
+<div data-bbox="21 11 62 29" data-label="Page-Header">4.2</div>
+<div data-bbox="334 9 647 29" data-label="Page-Header">The Peter–Weyl theorem</div>
+<div data-bbox="912 7 960 25" data-label="Page-Header">177</div>
+<div data-bbox="343 46 562 65" data-label="Equation-Block">
+<math display="block">x = \sin \theta \sin \psi \cos \phi</math>
+</div>
+<div data-bbox="345 71 558 90" data-label="Equation-Block">
+<math display="block">y = \sin \theta \sin \psi \sin \phi</math>
+</div>
+<div data-bbox="24 93 107 109" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="345 112 598 131" data-label="Equation-Block">
+<math display="block">\alpha = \cos \theta + i \sin \theta \cos \psi</math>
+</div>
+<div data-bbox="343 139 537 157" data-label="Equation-Block">
+<math display="block">\beta = \sin \theta \sin \psi e^{i\phi}.</math>
+</div>
+<div data-bbox="24 170 940 190" data-label="Text">
+<p>Here <math>0 \leq \theta \leq \pi</math>, <math>0 \leq \psi \leq \pi</math>, and <math>0 \leq \phi \leq 2\pi</math>. Now, if <math>u</math> and <math>v</math> are any real functions</p>
+</div>
+<div data-bbox="302 201 687 220" data-label="Equation-Block">
+<math display="block">d(u + iv) \wedge d(u - iv) = -2i du \wedge dv</math>
+</div>
+<div data-bbox="24 225 55 239" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="283 243 705 263" data-label="Equation-Block">
+<math display="block">d\alpha \wedge d\bar{\alpha} = -2id(\cos \theta) \wedge d(\sin \theta \cos \psi)</math>
+</div>
+<div data-bbox="374 269 671 287" data-label="Equation-Block">
+<math display="block">= 2i \sin \theta d\theta \wedge \sin \theta d\cos \psi</math>
+</div>
+<div data-bbox="374 294 673 313" data-label="Equation-Block">
+<math display="block">= -2i \sin^2 \theta \sin \psi d\theta \wedge d\psi.</math>
+</div>
+<div data-bbox="24 316 86 333" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="259 335 610 354" data-label="Equation-Block">
+<math display="block">d\alpha \wedge d\beta \wedge d\bar{\alpha} = -d\alpha \wedge d\bar{\alpha} \wedge d\beta</math>
+</div>
+<div data-bbox="407 361 761 381" data-label="Equation-Block">
+<math display="block">= 2i \sin^2 \theta \sin \psi d\theta \wedge d\psi \wedge i\beta d\phi</math>
+</div>
+<div data-bbox="24 382 887 402" data-label="Text">
+<p>since the other terms in <math>d\beta</math> will disappear when multiplied by <math>d\theta \wedge d\psi</math>. Thus</p>
+</div>
+<div data-bbox="235 406 761 444" data-label="Equation-Block">
+<math display="block">\frac{1}{\beta} d\alpha \wedge d\beta \wedge d\bar{\alpha} = -2 \sin^2 \theta \sin \psi d\theta \wedge d\psi \wedge d\phi.</math>
+</div>
+<div data-bbox="24 457 964 498" data-label="Text">
+<p>We can multiply this expression by any constant. We choose the constant so that the total volume is unity and so</p>
+</div>
+<div data-bbox="307 505 681 544" data-label="Equation-Block">
+<math display="block">\Omega = \frac{1}{2\pi^2} \sin^2 \theta \sin \psi d\theta \wedge d\psi \wedge d\phi</math>
+</div>
+<div data-bbox="24 553 301 571" data-label="Text">
+<p>gives the Haar measure.</p>
+</div>
+<div data-bbox="24 573 964 612" data-label="Text">
+<p>If <math>(f_1, f_2)_G</math> denotes the corresponding <math>L_2</math> inner product for functions on <math>G = SU(2)</math>, then</p>
+</div>
+<div data-bbox="84 625 908 669" data-label="Equation-Block">
+<math display="block">(f_1, f_2)_G = \int_G f_1 \bar{f}_2 \Omega = \frac{1}{2\pi^2} \int_G f_1(\theta, \psi, \phi) \overline{f_2(\theta, \psi, \phi)} \sin^2 \theta \sin \psi d\theta \wedge d\psi \wedge d\phi.</math>
+</div>
+<div data-bbox="24 680 967 762" data-label="Text">
+<p>Recall that <math>f</math> is called a central function if <math>f(A)</math> depends only on the conjugacy class of <math>A</math>. Now the conjugacy class of <math>A \in SU(2)</math> determines and is determined by <math>\text{tr } A = \alpha + \bar{\alpha} = 2\cos \theta</math>. Thus, a function <math>f</math> is central if and only if it depends only on <math>\cos \theta</math>. Thus, for central functions,</p>
+</div>
+<div data-bbox="301 771 693 814" data-label="Equation-Block">
+<math display="block">(f_1, f_2)_G = \frac{2}{\pi} \int_0^\pi f_1(\theta) \overline{f_2(\theta)} \sin^2 \theta d\theta.</math>
+</div>
+<div data-bbox="291 873 705 895" data-label="Section-Header">
+<h2>4.2 The Peter–Weyl theorem</h2>
+</div>
+<div data-bbox="24 916 969 958" data-label="Text">
+<p>Let <math>G</math> be a topological group. By a representation we mean a continuous homomorphism, <math>\rho</math>, of <math>G</math> into <math>\text{Hom}(V, V)</math>, where <math>V</math> is a vector space. In case <math>V</math> is finite dimensional,</p>
+</div>

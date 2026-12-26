@@ -1,0 +1,72 @@
+<div data-bbox="31 9 72 28" data-label="Page-Header">4.4</div>
+<div data-bbox="251 9 750 30" data-label="Page-Header">The irreducible representations of <math>SO(3)</math></div>
+<div data-bbox="922 9 972 27" data-label="Page-Header">187</div>
+<div data-bbox="31 46 972 66" data-label="Text">
+<p>where <math>p_i</math> is homogeneous of degree <math>i</math> in <math>x</math> and <math>y</math>. The space of <math>p_i</math> has dimension <math>i + 1</math> so</p>
+</div>
+<div data-bbox="255 77 972 116" data-label="Equation-Block">
+<math display="block">\dim P^k = 1 + 2 + \cdots + k + 1 = \frac{(k+1)(k+2)}{2}. \quad (4.3)</math>
+</div>
+<div data-bbox="31 130 972 171" data-label="Text">
+<p>The space <math>P^k</math> is clearly invariant under the <math>\sigma(R)</math> for <math>R \in SO(3)</math>. It is not irreducible: let <math>H^k \subset P^k</math> be defined by</p>
+</div>
+<div data-bbox="440 184 563 200" data-label="Equation-Block">
+<math display="block">H^k = \ker \Delta</math>
+</div>
+<div data-bbox="33 214 400 233" data-label="Text">
+<p>where <math>\Delta</math> is the Laplace operator</p>
+</div>
+<div data-bbox="427 244 576 262" data-label="Equation-Block">
+<math display="block">\Delta: P^k \rightarrow P^{k-2}.</math>
+</div>
+<div data-bbox="33 275 972 337" data-label="Text">
+<p>The space <math>H^k</math> is known as the space of harmonic ploynomials of degree <math>k</math>. It is clearly invariant under <math>SO(3)</math>. We will show that it is irreducible, and, in fact, equivalent as a representation space of <math>SO(3)</math> to <math>(\sigma_k, V_k)</math>.</p>
+</div>
+<div data-bbox="33 337 972 379" data-label="Text">
+<p>For this purpose, observe that the map <math>\Delta: P^k \rightarrow P^{k-2}</math> is surjective as can easily be checked by looking at monomials and using induction. Thus</p>
+</div>
+<div data-bbox="295 389 972 409" data-label="Equation-Block">
+<math display="block">\dim H^k = \dim P^k - \dim P^{k-2} = 2k + 1. \quad (4.4)</math>
+</div>
+<div data-bbox="35 421 256 439" data-label="Text">
+<p>On the other hand,</p>
+</div>
+<div data-bbox="293 451 703 495" data-label="Equation-Block">
+<math display="block">\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} = \left( \frac{\partial}{\partial x} - i \frac{\partial}{\partial y} \right) \left( \frac{\partial}{\partial x} + i \frac{\partial}{\partial y} \right)</math>
+</div>
+<div data-bbox="35 507 82 524" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="172 535 838 580" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial}{\partial x} + i \frac{\partial}{\partial y} \right) (x + iy)^k = k(x + iy)^{k-1} \left( \frac{\partial}{\partial x} + i \frac{\partial}{\partial y} \right) (x + iy) = 0</math>
+</div>
+<div data-bbox="39 600 69 615" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="434 626 579 646" data-label="Equation-Block">
+<math display="block">(x + iy)^k \in H^k.</math>
+</div>
+<div data-bbox="39 664 264 683" data-label="Text">
+<p>Also, we know that</p>
+</div>
+<div data-bbox="439 692 577 736" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix}</math>
+</div>
+<div data-bbox="38 750 978 814" data-label="Text">
+<p>maps into <math>R_{2\theta}^z</math>, rotation through angle <math>2\theta</math> about the <math>z</math> axis and hence multiplies <math>(x + iy)^k</math> by <math>\exp 2ik\theta</math>. Thus <math>(x + iy)^k</math> is an eigenvector with eigenvalue <math>\exp 2i\theta</math>. The conditions of our lemma are satisfied. Hence</p>
+</div>
+<div data-bbox="381 824 631 844" data-label="Equation-Block">
+<math display="block">H^k \text{ is equivalent to } V_k.</math>
+</div>
+<div data-bbox="41 858 103 875" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="200 887 432 905" data-label="Equation-Block">
+<math display="block">H^0 = P^0 = \text{constants}</math>
+</div>
+<div data-bbox="200 912 500 931" data-label="Equation-Block">
+<math display="block">H^1 = P^1 = \text{linear functions}</math>
+</div>
+<div data-bbox="200 937 824 958" data-label="Equation-Block">
+<math display="block">H^2 = \{ax^2 + by^2 + cz^2 + exy + fxz + gyz \mid a + b + c = 0\}.</math>
+</div>

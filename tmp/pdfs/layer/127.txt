@@ -1,0 +1,38 @@
+3.4 Principal bundles 113
+with
+p(hy hz) = (ph, )hg.
+We further assume that the action is free in the sense that
+ph, = ph, for some peP implies h, = hy.
+The set P is called a principal H bundle. It is a bundle over M = P/H. In other words, let
+M be the set of orbits of the right action of H on P. We let x denote the projection of
+P-M which assigns to each point its orbit. Given an xeM and two points p, and
+p,en *(x), there is a unique heH with p, = p2h. Conversely, given p,en” ‘(x)andheH,
+the element p, = p,h again belongs to z~ '(x). Thus each 27 '(x) looks like a copy of H
+but with no preferred identity element. It is much like the relation between an affine
+space and a vector space. We say that P is a principal bundle over M, with structure
+group H. Now suppose that we are given some representation, a, of H on a vector space,
+V. As before, we can define the (left) action of H on P x V by
+A(p, v) = (ph~*, a(h)v).
+As before, the quotient space
+E=(PxV)/H
+is a vector bundle over M. It is called the vector bundle associated to the representation
+¢, or, more succinctly, an associated bundle.
+We will now show that there is a natural identification between sections of E and
+certain kinds of functions from P to V. Let s be a section of E. Define the function f,:
+P-V by
+s(x(p)) = Cp, fs(P))1-
+In other words, what we are saying is as follows. For each xeM the element s(x) lies in
+E,, and can be represented as the equivalence class s(x) = [(p, w)] for some w in V. The
+choice of w depends on which p we pick in 27 +(x), but having picked a p the w is
+determined, and we define the function f,(p) by setting f,(p) = w. If we chose a different
+element of z~ (x), say the element ph for some h in H, then we would have to replace w
+by a” 1(h)w. In other words, the function f, satisfies the identity
+So(ph) = o(h*) f5(P). (4.1)
+Conversely, suppose f is a function satisfying this identity. Then define the section s of
+E by setting
+s(x) = [(p, f(p))] for any p with n(p) = x.
+The identity satisfied by f guarantees that this is well defined.
+In particular, taking the case P = G, we see that the space I'(E) can be identified with
+the subspace of the space of V valued functions, namely those functions satisfying (4.1),
+on G. This was the construction we used in the preceding section.
+Before going on to the next topic, we mention some definitions connected to

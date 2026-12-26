@@ -1,0 +1,39 @@
+3.7 The semiclassical theory of radiation 131
+where A =(A,, A,, A,) is called the vector potential and ¢ is called the scalar potential.
+(Of course is only determined up to the addition of dy for some function y—
+replacing © by 2 + dw is known as a guage transformation.) Explicitly,
+E, = — (1/c)(0A,/0t) — 69/0x,
+etc. and
+B, = 0A,/dy — 0A,/6z,
+etc. The equations of motion become (for a particle of mass m)
+d?x 66 qé@A, q{dy(/@A, GA,\  dz(dA, OA,
+™az Tax ce a tcl at\ ox dy) dt\ ax dz
+dx 1 q
+arm a (r—24)
+dps _ q (A Bo eo) at
+dt dt dx dt dx dt dx Ox
+etc., or
+dx 0H dp, OH
+dt Op, dt ~ éx
+etc., where
+If we compare this with the free Hamiltonian
+1
+H,= 2 4 p? + p2],
+o=5,, Lps + Py + P2]
+we see that H may be obtained from Ho by replacing the energy momentum vector
+(Pxs Py» Pz» E) by (px — (q/c)Ax,..-, E + qo) in the Hamiltonian. This scheme is the one we
+shall use in the quantum mechanical formulation of the problem as well. In quantum
+mechanics the momentum, p,, becomes the operator — ih(@/0x), so that the expression
+(px — (q/c)A,) becomes the operator
+e q, é q0A, ¢
+6x? ihe 45x tl ine Ox
+[ - inion, | =P
+Now the second Maxwell equation in free space, dQ = 0, implies (as is easily seen) that
+we can, by an appropriate gauge transformation, arrange that @ = 0, and 0A,/dx +
+0A,/dy + 0A,/0z =0. Thus, substituting this choice of gauge into the quantum
+mechanical expression for H, we obtain
+1 4 6 6 0\ @
+—_ —wasint(4 2+ fo 4a 2\eE A|l?
+Pal c éx ay oz) 2 Wal
+as the Hamiltonian of a particle of mass m and charge q in the presence of an
+electromagnetic field in free space. For the case of an electromagnetic field of weak to

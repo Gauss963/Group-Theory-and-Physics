@@ -1,0 +1,39 @@
+Compact groups, Haar measure, Peter-Weyl theorem 365
+instance, the value of the character at e would have to be infinite.) In Appendix G
+we will see that is possible to generalise the definition of trace, and hence of character,
+so that it makes sense for many of the interesting infinite-dimensional represent-
+ations that arise in practice, but the character will then be a distribution rather
+than a function. For the moment, however, we have no analogs of the results of
+Sections 2.5 and 2.6 for general compact groups, but we will return to these formulas
+in Appendix G.
+The assertions concerning induced representations need a certain amount of
+reformulation for the case of compact groups. The key tool is an analysis of the regular
+representation, ie. the representation of G on L?(G). The essential facts are summarized
+in the celebrated Peter- Wey] theorem, to be stated below. Before stating the theorem, it
+is convenient to make a definition.
+Definition E.1
+A (uniformly) continuous function, f, is called a representative function if the space
+spanned by all its translates, gf is finite dimensional, where, as usual, gf (a) = f(g~‘a),
+geG.
+Suppose that f is a representative function, and let g, f,...,g,,f be a maximal set of
+linearly independent translates of f. Then for any geG
+SG>'w) = 9 fH = LAGAN = Lh) fw)
+where the h; are suitable continuous functions on G and where we have set f;=g;f.
+Conversely, if f is a function satisfying such an equation, it is clear that f is a
+representative function. Replacing g by g~! in the above equation shows that the set of
+right translates, f(-u) also span a finite-dimensional space. In particular, if we set
+F(a) = f(a~') then f is a representative function, and conversely. Let W be the space
+spanned by the translates of f, so that the f; form a basis for W. By the above equation
+gf; = (G9) f =Thigadhi
+so that the values h,(gg;) are precisely the matrix entries of the representation of G on W,
+relative to the basis f;. But
+FO = flO") =Lhilga)f0.-
+Since the f,(e) are just constants in the above equation, we see that f is a linear
+combination of the matrix elements of some finite-dimensional representation of G, and
+hence so is f. Conversely, if we start with some finite-dimensional representation of G,
+and let r;; be its matrix elements relative to some basis, then it is clear that each of the r,;
+is a representative function. Since every finite-dimensional representation can be
+written as a direct sum of irreducibles, we conclude that the space of representative
+functions consists precisely of linear combinations of matrix coefficients of finite-
+dimensional representations.
+We are now in a position to state the Peter-Weyl theorem:

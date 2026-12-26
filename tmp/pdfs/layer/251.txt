@@ -1,0 +1,36 @@
+4.10 Lie algebras 237
+finite-dimensional vector space W. If A(t) = exp tX is a one parameter subgroup of G,
+then p(A(t)) is a one parameter subgroup of linear transformations of W, and, since W is
+finite dimensional, there is some linear transformation, which we shall denote by 6(X)
+such that
+p(exp tX) = exp tp(X). (10.7)
+Of course it follows from (10.7) that we have
+. d
+BUX) = PleXP EX) eo: (10.8)
+Let Z =X + BY, where a and £ are real numbers. Then
+A(t) = exp taX-exp tBYeG
+for all t. Now p(A(t)) is differentiable and is tangent to p(B(t)) = p(exp tZ). On the other
+hand,
+pP(A(t)) = plexp taX)p(exp tBY).
+So, by (10.8),
+PAX + BY) = ap(X) + Bp(Y). (10.9)
+In other words the map X~»(X) is linear. Also for AeG and Yeg we have
+p(A)p(exptY)p(A~ *) = p(exptaAYA~*)
+so differentiating at t= 0 gives
+P(AYA~*) = p(A)p(¥)p(A~*). (10.10)
+Taking A =exptX in (10.10) and differentiating at t=0 gives
+(LX, Y]) = [6(X), 6(¥)]. (10.11)
+Let g be any Lie algebra and W any vector space. A linear map r:g > Hom (W, W)
+which satisfies
+r(LX, Y]) =[(X),r(¥)] (10.12)
+is called a representation of the Lie algebra. We have shown that every finite-
+dimensional representation p of a Lie group G determines a representation 6 of its Lie
+algebra. The converse is not necessarily true.
+In case we are given representation of G on an infinite-dimensional topological
+vector space, W, the situation is somewhat more complicated because the one
+parameter groups do not necessarily have the simple form exp At, where A is a
+continuous linear operator. Let us call a vector, w, in W differentiable, if the function
+a~» p(a)w is a differentiable function from G to W. We claim that the differentiable
+vectors are dense in W. Indeed, let f be any function on G which is differentiable and
+has compact support, and consider the vector
+wre I, S(g)p(g)w dg.

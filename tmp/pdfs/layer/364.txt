@@ -1,0 +1,40 @@
+350 Appendix C
+C6 The Murnaghan—Nakayama rule
+In this section we show how the determinantal form (C.14) implies the skew hook rule
+for computing characters that we described in Chapter 2. We begin with a lemma. Let p
+bea cycle of length r and let z be any permutation of the remaining n — r numbers. Let 1
+be any partition of n. Then 7™4(zp) = #(of fixed points of zp acting on M,). Now since x
+and p act on different sets of numbers, a tabloid x in M, is fixed by zp if and only if it is
+fixed both by z and by p. Since p is a cycle, the only way it can leave x fixed is for all the
+numbers occurring in p to lie in the same row of x. Thus we can divide the set of fixed
+points of p into k subsets according to which of the k rows of A contains all the numbers
+in p. For each of these subsets we need to count the number of fixed points of z, and each
+of these numbers is the character of z, relative to the representation on an M,,, where p
+is obtained from / by replacing 4; by 4; —r. Thus
+pb gap) = Yo fa Ca IEA Tale), (C.22)
+We can now substitute (C.21) into (C.14). The result is the following rule: to compute
+7*(mp) consider the sum of the k determinants obtained from the right-hand side of
+(C.14) by subtracting r from each of the rows of the matrix, and evaluate the character of
+the resulting element on x and sum. We claim that this is entirely equivalent to the
+Murnaghan—Nakayama rule. Indeed, we claim that subtracting r from the ith row will
+yield a zero determinant if no skew hook can be removed from the ith row of the
+diagram, and will yield the diagram with the skew hook removed, multiplied by
+(— 1)*8!*"8"4 if a skew hook of length r can be removed. To see this it is clearly sufficient
+to understand the computation for the first row. Let us consider several alternatives.
+Suppose that r</,—4,. The determinant obtained from that of A by subtracting r
+from each of the entries of the first row is that of a proper diagram, with r entries
+removed from the top row of the diagram, and the diagram with the top r skew
+hook removed in this case is
+XXX XK ¥*XX
+XXX
+xX r=4.
+Suppose that r = 2, — A, + 1. Then subtracting r from the entries in the top row on the
+right of (C.14) will leave the top row equal to the second row, so the resulting
+determinant is zero. Also, in this case no skew hook of length r can be removed from the
+top row.
+XX ERK
+XXX
+x r=6.
+Suppose that 2, = --- =, >4,,,. In other words, suppose that the next p— 1 rows,
+p22, are equal. Then if 2; 4, +1 <r</,—A,+p—1 we get zero for the same
+reason: two rows of the matrix are equal, and similarly no skew hook of length r can be

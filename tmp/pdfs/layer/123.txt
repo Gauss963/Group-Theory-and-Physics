@@ -1,0 +1,40 @@
+3.3 Induced representations 109
+11 oy
+=—— J. o(hyy(bhb™*
+#oan Om
+beG
+1 ——
+=— ¥ ohh
+#H on )x(h)
+since x(bhb~ *) = x(h)
+= (6, Xu)u-
+Thus we have proved the Frobenius reciprocity formula:
+(616,06 = (6 Xlwa- (3.4)
+If x is the character of a representation of G on a vector space W, the left-hand side of
+(3.4) is just dim Hom, (W, I'(E)). Ifo is the character of a representation of H ona vector
+space F (so the fiber of E over H is F), the right-hand side of (3.4) is just
+dim Hom, (W, F). Thus we can rewrite (3.4) as
+dim Hom,(W, I'(E)) = dim Hom, (W, F). (3.5)
+In fact, we can say more: that there is a natural identification of the two vector spaces
+Hom, (W,I(E)) and Hom, (W, F). For this purpose it is convenient to have a different
+description of the space I'(E) and the action of G on it.
+Let xeM =G/H. Recall that for each beG such that x = bH, we have identified E,
+with the set of all (b,v), where veF. If feI'(E), then f(x)eE,, so we can write
+S@)=(6, 70)
+where f(b)eF. If ceH, then f(x) = f(bH) = f(bcH), and
+S(bcH) = [(be, f(be))1.
+Thus
+F(bc) =s(c)" f(b) for ceH. (3.6)
+Conversely, any function f:G — F satisfying (3.6) defines a section of I(E). Thus we may
+identify T(E) with the space of all functions from G to F satisfying (3.6). Let us denote
+this space by f. We now compare the action of G on both spaces. On I'(E), the
+representation rz is given by
+(re@ f(x) = a f(a *x)
+while on the space of functions the representation f is given by
+Aa) f(g) = fla~'g).
+If x = bH, then
+SO) =L6.F0)]
+and
+(re(@)f)(2) = aL (a~*b, f(a~*b))]
+=[@, f(@a-'d))]
+so the function corresponding to r,(a)f is A(a)f as required.

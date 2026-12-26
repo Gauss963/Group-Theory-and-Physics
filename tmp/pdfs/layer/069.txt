@@ -1,0 +1,36 @@
+2.3 Schur’s lemma 55
+and e3. In fact, with the choice of basis which we made, the two-dimensional
+representation matrices are exactly the ones which would have been obtained by
+regarding S, as the symmetry group of the equilateral triangle and writing down the
+usual 2 x 2 matrices to represent these rotations and reflections of the plane.
+2.3 Schur’s lemma
+Let V, and V, be vector spaces. The space Hom (V;, V) denotes the (vector) space of all
+linear maps from V, to V,. Suppose that we have a representation r, ofa group G on V;
+and another representation, r,, of G on V3. We let Homg(V;, V2) denote the space of
+linear G morphisms from V, to V2. Thus, Hom, (V;, V2) < Hom(V;, V2) consists of
+those linear maps T which satisfy r,(a)T = Tr,(a) for all a in G. We can now state the
+main result.
+Schur’s lemma
+Let r' and r? be irreducible representations of the group G on the vector spaces V, and
+V,. Let T be an element of Hom, (V;, V2), i.e. T is a linear map from V, to V, such that
+r?(a)T=Tri(a) forall aeG.
+then
+(i) If r' £r?, then T= 0, and
+(ii) If! =r? (so that V, = V2), then Tisa scalar operator ie. T = cl for some scalar c,
+where I is the identity operator.
+Proof The subspace, ker T, of V, is invariant, and, hence, since V, is irreducible, the
+only alternatives are ker T = V, or ker T = {0}. In the first case, T=0, and there is
+nothing further to prove. If ker T = {0}, then T(V;) is a non-trivial invariant subspace
+of V2, hence coincides with V,, showing that T is an isomorphism. This establishes (i). If
+V,=V,, we can apply (i) to the operator T— cl. Since we are over the complex
+numbers, the operator T has at least one eigenvalue. Taking c to be this eigenvalue, the
+operator T —clI is singular, and hence must be zero, by (i). This establishes (ii).
+The group G acts on Hom (V,, V2) by sending SeHom (V,, V,) into r2(a)Sr1(a)~*. It
+is easy to check that this defines a linear representation of G on Hom (V,, V,) which we
+shall denote by Hom(r',r?). Thus
+[Hom (r',r?)](a)S = r?(a)Sr'(a)~1.
+Anelement Tin Hom (V,, V,) belongs to Hom, (V;, V2), Le. isa G morphism if and only
+if r?(a)Tr'(a)~! = T, that is
+[Hom (r',r?)](a)T = T
+for all aeG.
+We now combine Schur’s lemma with the method of averaging over the group:

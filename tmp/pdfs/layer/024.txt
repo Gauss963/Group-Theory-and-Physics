@@ -1,0 +1,33 @@
+10 Basic definitions and examples
+which corresponds to the vector
+0
+sin 2a
+cos 2a
+We conclude that
+P(V,)e3 = €3 cos 2a + e, sin 2x
+so that V, represents rotation through angle 2x about the x, axis.
+As a third example, consider the diagonal matrix with real entries
+r 0
+Since M, = M*, we have
+Mxmea(" 0 XotxX3 X,+ix,\/r 0
+r P XO rt] \xy-ix, x9—x3/\0 rot
+=(“e en xX +ix, )
+Xy—ix,  177(x9—X3)
+Thus the Lorentz transformation ¢(M,) leaves x, and x, alone whereas the x» and
+the x3 coordinates are transformed into
+Xo =H? + r-7)xo + Hr? —-7)x3 and x5=F(P? —r-7)xo + FP? +17 *)x3.
+We recall the definition of the hyperbolic functions:
+coshu=3(e"+e-“) and sinhu=3(e"—e-“).
+The Lorentz boost in the z direction with parameter t, denoted by L,, is defined as
+the transformation given by
+x =X1, X4 =X2, Xy =(cosht)xo +(sinht)x,; and x) =(sinht)xo + (cosht)x;.
+In other words, L7 is the Lorentz transformation given by the matrix
+cosht 0 0 sinht
+: 0 10 O
+Lis 0 ot 0
+sinht 0 O cosht
+If we set r =e! then our preceding computation shows that
+O(Mq) = Lj,
+To summarize: let Rj denote rotation through angle 6 about the z axis, let R} denote
+rotation through angle @ about the y axis. We have shown that
+$(U 5) = Rom (Ve) = Rog and o(M.)= L3,.

@@ -1,0 +1,39 @@
+102 Molecular vibrations and vector bundles
+Table 19. Character table of T,
+24T, [e]  8[rs] 30r2] Ess] OL ta]
+u 1 1 1 1 1
+b 2 -1 2 0 0
+% 1 1 1-1! -1
+a 3 0 -1 1 -l
+Ys 3 0 -1 -1 1
+Frobenius fixed point character formula:
+wea = Y [tra:E,E,)). (2.3)
+ax=x
+For the case of the trivial line bundle, where T(E) = #(M), the map a:E,— E, is the
+identity, so the trace at each fixed point is one. Equation (2.3) then reduces to (5.1),
+Chapter 2.
+For the case of molecular vibrations, all the summands on the right of (2.3) are the
+same, and (2.3) reduces to Wigner’s formula:
+%e(@) = [# of fixed points of a]-y"(a). (2.4)
+By combining Wigner’s formula with the use of character tables, as described in
+Section 7, Chapter 2, we can find the decomposition of the space of displacements of
+any molecule into irreducibles.
+Let us illustrate this by considering the space of possible displacements of our
+molecule of CCl4, which is assumed to have the symmetry of a tetrahedron, so that its
+symmetry group is Ty. The chlorine molecules are assumed to lie at the vertices of the
+tetrahedron, and the carbon atom at the center. All elements of T, keep the carbon
+atom fixed and act on the chlorine atoms as T, acts on the vertices of its tetrahedron.
+The character table of T, is presented in Table 19. The character y, corresponds to the
+action of T, on R? as the symmetries of the tetrahedron, and so this is the x" that we
+want to use in the right-hand side of Wigner’s formula (2.4). The number of fixed points
+is 5 for the identity [e], 2 for any 120° rotation [r,], 1 for any 180° rotation [2],
+which corresponds to a permutation like (12) (34) of the tetrahedron but holds the
+central carbon atom fixed, 1 for the elements of class [s,], which correspond to
+permutations like (1234) which hold only the carbon atom fixed, and 3 for any reflection
+[tq], which interchanges two chlorine atoms while holding the other two fixed, and also
+holds the carbon atom fixed. Using (2.4), we find that the character y, is represented by
+the row
+15 0 -1 -1 3.
+(The last entry, for example, arises because a reflection through a plane containing an
+edge leaves two vertices of the tetrahedron fixed. Together with the central atom, this
+gives three fixed points. Multiplying by the value of x, gives 3.) We now find how many

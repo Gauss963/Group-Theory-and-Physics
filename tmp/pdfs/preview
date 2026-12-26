@@ -1,0 +1,22 @@
+#!/bin/zsh
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P - <<'PY'
+from pathlib import Path
+import re
+s=Path('main.tex').read_text()
+for m in re.finditer(r'\\input\{([^}]+)\}',s):
+ if not Path(m[1]+'.tex').exists():
+  s=s[:m.start()]+'\\end{document}\n'
+  break
+Path('build/book.tex').write_text(s)
+PY
+tectonic -Z search-path="$PWD" --keep-logs --keep-intermediates build/book.tex >$Q/logbook 2>&1 || { tail -30 $Q/logbook; exit 1; }
+grep -iE 'warning|error' $Q/logbook|head
+$P - <<'PY'
+import fitz
+d=fitz.open('build/book.pdf')
+print(len(d),d.get_toc()[:6])
+print([k for k in d.resolve_names() if k.startswith('AMS')][:20])
+PY

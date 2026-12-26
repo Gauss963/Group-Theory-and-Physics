@@ -1,0 +1,81 @@
+<div data-bbox="31 14 72 33" data-label="Page-Header">2.6</div>
+<div data-bbox="331 14 669 34" data-label="Page-Header">The regular representations</div>
+<div data-bbox="938 14 973 32" data-label="Page-Header">67</div>
+<div data-bbox="31 52 391 70" data-label="Text">
+<p>This is a representation because</p>
+</div>
+<div data-bbox="358 81 647 179" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ r(ab)^{*-1} &amp;= (r(a)r(b))^{*-1} \\
+ &amp;= (r(b)^*r(a)^*)^{-1} \\
+ &amp;= r(a)^{*-1}r(b)^{*-1} \\
+ &amp;= \hat{r}(a)\hat{r}(b).
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="31 191 972 231" data-label="Text">
+<p>We thus get a representation of <math>G \times G</math> on <math>W \otimes W^*</math>. If the representation of <math>G</math> on <math>W</math> is irreducible, then so is the representation of <math>G \times G</math> on <math>W \otimes W^*</math>.</p>
+</div>
+<div data-bbox="31 232 972 294" data-label="Text">
+<p>Now let us go back to the proof of (6.1). We have seen how to attach a function <math>f_w^l</math> on <math>G</math> to each pair <math>(\mathbf{w}, l)</math> with <math>\mathbf{w} \in W</math> and <math>l \in W^*</math>. Since <math>f_w^l</math> depends linearly on <math>\mathbf{w}</math> for <math>l</math> fixed, and linearly on <math>l</math> for <math>\mathbf{w}</math> fixed, we have thus defined a map</p>
+</div>
+<div data-bbox="404 305 593 349" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ W \otimes W^* &amp;\rightarrow \mathcal{F}(G) \\
+ \mathbf{w} \otimes l &amp;\rightsquigarrow f_w^l.
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="31 360 759 380" data-label="Text">
+<p>Now the group <math>G \times G</math> acts on <math>G</math> by right and left multiplication:</p>
+</div>
+<div data-bbox="415 391 579 410" data-label="Equation-Block">
+<math display="block">(a, b)c = acb^{-1}</math>
+</div>
+<div data-bbox="31 422 722 442" data-label="Text">
+<p>and hence we get a corresponding representation <math>\hat{r}^G</math> on <math>\mathcal{F}(G)</math></p>
+</div>
+<div data-bbox="357 453 639 473" data-label="Equation-Block">
+<math display="block">[\hat{r}^G(a, b)f](c) = f(a^{-1}cb).</math>
+</div>
+<div data-bbox="23 482 155 500" data-label="Text">
+<p>Notice that</p>
+</div>
+<div data-bbox="292 500 666 600" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ f_{r(a)\mathbf{w}}^{\hat{r}(b)l}(c) &amp;= \langle r(c)^{-1}r(a)\mathbf{w}, r(b)^{*-1}l \rangle \\
+ &amp;= \langle r(b)^{-1}r(c)^{-1}r(a)\mathbf{w}, l \rangle \\
+ &amp;= \langle r(a^{-1}cb)^{-1}\mathbf{w}, l \rangle \\
+ &amp;= f_w^l(a^{-1}cb).
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="23 610 963 630" data-label="Text">
+<p>In other words, the map from <math>W \otimes W^*</math> to <math>\mathcal{F}(G)</math> is a morphism for the action of <math>G \times G</math>.</p>
+</div>
+<div data-bbox="23 632 967 798" data-label="Text">
+<p>Now decompose <math>\mathcal{F}(G)</math> into irreducibles under the action of <math>G \times G</math>: For each irreducible representation <math>W_i</math> of <math>G</math>, we know that <math>W_i \otimes W_i^*</math> occurs as an irreducible component under <math>G \times G</math> on <math>\mathcal{F}(G)</math>. Under <math>G</math>, the space <math>W_i \otimes W_i^*</math> decomposes into a direct sum of <math>n_i</math> copies of <math>W_i</math>. In particular, no <math>W_i \otimes W_i^*</math> has any component in common with <math>W_j \otimes W_j^*</math> for <math>i \neq j</math>. A <i>fortiori</i>, <math>W_i \otimes W_i^*</math> and <math>W_j \otimes W_j^*</math> are inequivalent as irreducible representations of <math>G \times G</math>. Thus <math>W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^*</math> occurs as a summand of <math>\mathcal{F}(G)</math>, where <math>W_1, \dots, W_k</math> are all the irreducible representations of <math>G</math>. But the dimension of this summand is <math>\sum n_i^2 = \dim \mathcal{F}(G)</math>. Thus</p>
+</div>
+<div data-bbox="299 809 687 828" data-label="Equation-Block">
+<math display="block">\mathcal{F}(G) = W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^*</math>
+</div>
+<div data-bbox="25 840 964 879" data-label="Text">
+<p>gives the decomposition of <math>\mathcal{F}(G)</math> into irreducibles of <math>G \times G</math>, where each summand occurs once.</p>
+</div>
+<div data-bbox="52 883 113 900" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="237 908 750 950" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \dim \text{Hom}_{G \times G}(\mathcal{F}(G), \mathcal{F}(G)) &amp;= 1^2 + \dots + 1^2 = k. \\
+ &amp;k \text{ times}
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="25 963 965 983" data-label="Text">
+<p>We know that this dimension must equal the number of orbits of <math>G \times G</math> acting on</p>
+</div>

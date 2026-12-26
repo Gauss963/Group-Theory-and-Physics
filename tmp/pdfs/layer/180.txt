@@ -1,0 +1,37 @@
+166 Molecular vibrations and vector bundles
+Thus
+ut)=t and t(s)=s'
+as required. Thus we have proved that
+the set of G orbits on M, x M, is in one-to-one correspondence with
+the set ofall n x n matrices with non-negative integer entries (m;;) such
+that the row sum 3°,m,; = 4; and the column sum >°jm,; = y;. The orbit
+through the point ({}, {s}) is characterized by the matrix (m,;), where
+mj = #(t;s)). (11.12)
+The isotropy group of the point ({t}, {s}) is the group of those permut-
+ations which preserve all the intersections t;4s,.
+We are going to apply (11.11) to two types of vector bundles, that is to
+representations induced from two types of representations of S,,, — the one-dimensional
+trivial and sign representation. For the trivial representation, the corresponding I'(E) is
+just the function space F(M). We shall denote the T(E) coming from the sign
+representation by F(M). Then an immediate consequence of (11.12) is
+dim Homs, (F(M,), F(M,)) = #(non-negative integer matrices (m;;)
+with row sums 4, and column sums 1).
+(11.13)
+Suppose we want to compute Hom,,(F(M,), F(M,)). On the right-hand side of (11.11)
+the various groups are the subgroups which preserve the t;7:s;. If some t;7s; contains
+more than one element, then the corresponding isotropy group contains at least one
+odd permutation, and the trivial and sign permutations are therefore inequivalent. Thus
+the only non-zero contributions to the right-hand side of (11.11) can come from pairs
+(t,s) for which all t; 7s; are either empty or contain one element, so the corresponding
+m,; must be zero or one. Thus
+dim Homs,(F(M,), F(M,)) = #(zero one matrices (m;;) with row sums
+4, and column sums 44;). (11.14)
+For a Young diagram /, we shall denote by 7 the Young diagram obtained from / by
+interchanging the rows and columns. Thus if
+a= fe
+j=
+H
+Now to say that the column sums of (m,,) equal the rows of / is the same as saying that
+the column sums of (m;;) equal the columns of . If all the entries m,; are either zero or
+one, the only way that this can happen is for the ones to occur at the positions of the
+then

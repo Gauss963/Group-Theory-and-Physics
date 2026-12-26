@@ -1,0 +1,31 @@
+<div data-bbox="28 9 69 30" data-label="Page-Header">1.6</div>
+<div data-bbox="281 9 713 30" data-label="Page-Header">The topology of <math>SU(2)</math> and <math>SO(3)</math></div>
+<div data-bbox="935 9 970 27" data-label="Page-Header">21</div>
+<div data-bbox="246 64 748 87" data-label="Section-Header">
+<h2>1.6 The topology of <math>SU(2)</math> and <math>SO(3)</math></h2>
+</div>
+<div data-bbox="28 108 970 169" data-label="Text">
+<p>An important result about isotropy subgroups will enable us to learn more about the structure of the group <math>SO(3)</math>. Let <math>m</math> be a point of <math>M</math> and let <math>a</math> be an element of <math>G</math>. We claim that</p>
+</div>
+<div data-bbox="411 178 970 198" data-label="Equation-Block">
+<math display="block">G_{am} = aG_m a^{-1}. \quad (6.1)</math>
+</div>
+<div data-bbox="28 208 970 271" data-label="Text">
+<p>By this we mean that a group element <math>c</math> lies in <math>G_{am}</math> if and only if <math>c = aba^{-1}</math>, where <math>b</math> is in <math>G_m</math>. Indeed, if <math>b</math> is in <math>G_m</math> so that <math>bm = m</math>, then <math>c(am) = (aba^{-1})am = abm = am</math>, so that <math>c</math> is in <math>G_{am}</math>. Conversely, if <math>cam = am</math>, then <math>a^{-1}ca = b</math> lies in <math>G_m</math>, so <math>c = aba^{-1}</math>.</p>
+</div>
+<div data-bbox="28 271 970 353" data-label="Text">
+<p>We will have many occasions to use this important formula. As our first application, we will explain the concept of Euler angles and use them to prove that the mapping <math>\phi</math> of Section 1.2 sends <math>SU(2)</math> onto all of <math>SO(3)</math>. Euler's description of an arbitrary element <math>R</math> of <math>SO(3)</math> is that any such element can be written as the product of three rotations</p>
+</div>
+<div data-bbox="419 364 571 385" data-label="Equation-Block">
+<math display="block">R = R_\phi^z R_\theta^z R_\psi^z.</math>
+</div>
+<div data-bbox="28 395 970 602" data-label="Text">
+<p>Here <math>R_\psi^z</math> denotes a rotation through angle <math>\psi</math> about the <math>z</math> axis, <math>R_\theta^z</math> denotes rotation through angle <math>\theta</math> about the <math>y</math> axis, and <math>R_\phi^z</math> is another rotation through angle <math>\phi</math> about the <math>z</math> axis. The angles <math>\psi, \theta</math> and <math>\phi</math> are known as the Euler angles of <math>R</math>. Observe that once we know that any <math>R</math> has such a decomposition, then, in fact, we know that <math>R</math> can be represented by a matrix in <math>SU(2)</math>. Indeed, we have already constructed, in Section 1.2, matrices which map onto any rotation about the <math>z</math> axis and any rotation about the <math>y</math> axis, so we can construct a matrix in <math>SU(2)</math> which maps onto any product of such rotations. To prove Euler's theorem, let <math>n</math> be the north pole of the unit sphere (Fig. 1.8). The rotation <math>R</math> is completely determined by a knowledge of the image <math>Rn</math> of <math>n</math>, and of the image of any unit tangent vector to the sphere passing through <math>n</math>.</p>
+</div>
+<div data-bbox="28 601 970 729" data-label="Text">
+<p>If <math>B</math> is some other rotation with <math>Bn = Rn</math>, then <math>R = CB</math>, where <math>C</math> is some rotation with <math>CBn = Bn</math>. In other words, <math>C</math> is in the isotropy group <math>SO(3)_{Rn}</math> and thus is a rotation about the axis through <math>Rn</math>. Now we can get from <math>n</math> to any point on the unit sphere (in particular to <math>p = Rn</math>) by first applying a rotation about the <math>y</math> axis to move <math>n</math> to a point on the same latitude as <math>p</math>, then rotating about the <math>z</math> axis to move this point into <math>p</math> (Figs. 1.9(a)–(c)). Taking <math>p = Rn</math>, we thus see that we can write <math>Rn = R_\phi^z R_\theta^z n</math>.</p>
+</div>
+<div data-bbox="246 768 754 953" data-label="Image"><img/></div>
+<div data-bbox="456 956 535 975" data-label="Caption">
+<p>Fig. 1.8</p>
+</div>

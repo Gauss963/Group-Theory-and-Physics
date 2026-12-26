@@ -1,0 +1,43 @@
+Further reading 425
+I. Reiner, Representation Theory of Finite Groups and Associative Algebras, Interscience
+Publishers, New York (1962). See also Introduction to Group Theory with Applications
+by G. Burns, Academic Press, New York (1977) and the first six chapters in
+Representation Theory, a First Course by W. Fulton and J. Harris, Springer-Verlag,
+Heidelberg (1991). The representation theory of the symmetric group has a rich
+literature of its own. The approach presented here and in Appendix C follows a 1977
+paper of James. For this treatment, see G. D. James, The Representation Theory of
+the Symmetric Groups, Springer Lecture Notes 682, Springer-Verlag, Heidelberg (1978)
+and G. D. James and A. Kerber, The Representation Theory of the Symmetric Group,
+Encyclopedia of Mathematics and its Applications vol. 16, Addison-Wesley, Reading,
+MA (1981). There is also the Hopf algebra approach: see A. V. Zelevinsky,
+Representations of Finite Classical Groups, Springer Lecture Notes 869, Springer-
+Verlag, Heidelberg (1981); and Chapter 4 in Quantum Groups by S. Shnider and S.
+Sternberg, International Press, Hong Kong (1994). For a beautiful treatment from
+the combinatorial point of view, see B. E. Sagan, The Symmetric Group:
+Representations, Combinatorial Algorithms and Symmetric Functions, Wadsworth and
+Brooks/Cole Advanced Books and Software, Pacific Grove, CA (1991). A classic is
+I. G. Macdonald, Symmetric Functions and Hall Polynominals, Clarendon Press,
+Oxford (1979). In this book we only briefly touch on projective representations, a
+topic created by Schur at the beginning of this century. For this subject, see two
+books by G. Karpilovsky, Projective Representations of Finite Groups, Marcel Dekker,
+New York (1985) and The Schur Multiplier, London Mathematical Society
+Monographs, New Series 2, Oxford Science Publications (1987), and also P. N.
+Hoffman and J. F. Humphreys, Projective Representations of the Symmetric Groups,
+Q-Functions and Shifted Tableaux.
+CHAPTER 3
+For a treatment of the use of spectroscopy in the determination of molecular structure,
+see P. J. Wheatly, The Determination of Molecular Structure, Oxford University Press
+(1968) and C. A. Coulson, The Shape and Structure of Molecules, revised by Roy
+McWeeny, Clarendon Press, Oxford (1982). See also F. A. Cotton, Chemical
+Applications of Group Theory, Wiley, New York (1990). The best introduction for
+mathematicians to quantum mechanics is still The Mathematical Foundations of
+Quantum Mechanics by G. W. Mackey, Benjamin, New York (1963). An alternative
+point of view, together with an excellent discussion of elementary particle physics
+going considerably beyond the treatment in this book, is Quantum Mechanics and
+the Particles of Nature, an Outline for Mathematicians by A. Sudbery, Cambridge
+University Press (1989). The old workhorses, Quantum Mechanics by L. I. Schiff,
+McGraw-Hill, New York (1968) and H. Eyring, G. E. Kimball, and J. E. Walter,
+Quantum Chemistry, Chapman and Hall, London (1944), are still very serviceable.
+The discussion of the irreducible representations of the Poincaré group and the related
+partial differential equations of mathematical physics (presented in the next chapter)
+follows the treatment in D. J. Simms, Lie Groups and Quantum Mechanics, Springer

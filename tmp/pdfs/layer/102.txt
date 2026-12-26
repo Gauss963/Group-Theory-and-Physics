@@ -1,0 +1,33 @@
+88 Representation theory of finite groups
+The next Young diagram is (2, 1, 1) or
+Aa
+a.
+Corresponding to this diagram are 12 tabloids, which we may label by the next-to-
+lowest and lowest rows. For example, 5, , is the function which is one on the tabloid
+{3,4} {1} {2}, zero on all other tabloids such as {3,4){2}{1} or {1,4} {2} {3}.
+Again, to construct a new irreducible representation, this time a three-dimensional
+one, we choose three tableaux:
+34
+1 =[1 5 @, = 44,2 — 42,1 +.43,1 — 51,3 + 52,3 — 53,2
+n= 2 Gi, = 54,2 — 92,1 + 4,1 — 51,4 + 52,4 — 54,2
+4]}2
+h=(1 5 = 81,3 — 43,1 + 54,1 — 51,4 + 53,4 —5a,-
+3
+The elements ¢,,,¢,, and e,, form a basis for a three-dimensional representation which
+is not equivalent to the one which arose from the diagram
+oon.
+im)
+An easy demonstration of this fact is to calculate the character of o = (34). In this
+representation
+ly, = Cot, = Cry
+1, = Cot, = Cry
+C4, = Cots = — Cry
+so the character of o is —1. In the representation from
+O00
+o
+we had
+Oe, = Coty = ry
+C1, = Cota = Crs
+1, = Cots = Cry
+‘ats
+so the character of o was +1.

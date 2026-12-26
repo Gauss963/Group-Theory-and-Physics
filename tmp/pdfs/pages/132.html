@@ -1,0 +1,44 @@
+<div data-bbox="31 6 80 25" data-label="Page-Header">118</div>
+<div data-bbox="258 6 747 26" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="31 44 972 64" data-label="Text">
+<p>we are given a unitary representation of the finite group, <math>G</math>, on the Hilbert space <math>\mathcal{H}</math>.</p>
+</div>
+<div data-bbox="31 64 973 231" data-label="Text">
+<p>Let <math>\xi</math> be any vector in <math>\mathcal{H}</math>. Then the set of all linear combinations of the vectors <math>a\xi</math>, as <math>a</math> ranges over <math>G</math>, clearly forms a finite-dimensional subspace of <math>\mathcal{H}</math>, which is invariant under the action of the group, <math>G</math>. Thus every vector lies in some finite-dimensional invariant subspace of <math>\mathcal{H}</math>. Of course, each such subspace can be decomposed into an orthogonal direct sum of irreducible finite-dimensional subspaces. Let <math>W_i</math> and <math>W_j</math> be irreducible (finite-dimensional) subspaces corresponding to two inequivalent representations of <math>G</math>. Let <math>P</math> denote the map from <math>W_i</math> to <math>W_j</math> given by orthogonal projection in <math>\mathcal{H}</math>: if <math>\xi \in W_i</math>, then <math>\xi' = P\xi \in W_j</math> is the unique vector in <math>W_j</math> such that</p>
+</div>
+<div data-bbox="313 241 686 262" data-label="Equation-Block">
+<math display="block">\langle \xi, \eta \rangle = \langle \xi', \eta \rangle \quad \text{for all } \eta \in W_j.</math>
+</div>
+<div data-bbox="31 271 973 333" data-label="Text">
+<p>It follows that <math>gP = Pg</math> for all <math>g \in G</math> and hence, from Schur's lemma, that <math>P = 0</math>. In other words, <i>irreducible subspaces corresponding to inequivalent representations are orthogonal</i>.</p>
+</div>
+<div data-bbox="31 333 973 416" data-label="Text">
+<p>Let <math>F_i</math> be the subset consisting of those <math>\eta</math> which belong to some irreducible subspace, <math>W_j</math>, with representation, <math>r_j</math>, inequivalent to the <math>i</math>th irreducible representation, <math>r_i</math>. Then <math>\mathcal{H}_i = (F_i)^\perp</math> is a closed subspace, and every vector <math>\xi \in \mathcal{H}_i</math> belongs to an irreducible representation isomorphic to <math>r_i</math>. We clearly have</p>
+</div>
+<div data-bbox="385 426 614 446" data-label="Equation-Block">
+<math display="block">\mathcal{H} = \mathcal{H}_1 \oplus \cdots \oplus \mathcal{H}_p</math>
+</div>
+<div data-bbox="31 456 368 476" data-label="Text">
+<p>giving a decomposition of <math>\mathcal{H}</math>.</p>
+</div>
+<div data-bbox="31 477 973 580" data-label="Text">
+<p>Let <math>L(\mathcal{H})</math> denote the space of linear operators on <math>\mathcal{H}</math>. (In order to avoid complications about domains, the reader may prefer to replace <math>L(\mathcal{H})</math> by the space of bounded linear operators or by some space or operators with a common dense domain.) The group <math>G</math> acts on <math>L = L(\mathcal{H})</math> by sending <math>T \in L</math> into <math>gTg^{-1}</math>. This gives a representation of <math>G</math> on <math>L</math>.</p>
+</div>
+<div data-bbox="31 581 973 661" data-label="Text">
+<p>Let <math>r</math> be some representation of <math>G</math> on some auxiliary vector space, <math>V</math> (usually finite dimensional). By a <i>representation operator</i> belonging to <math>r</math>, or, more simply, an <math>r</math>-operator, we shall mean some element, <math>R</math>, of <math>\text{Hom}_G(V, L)</math>. Thus <math>R: V \rightarrow L</math> is a linear map such that</p>
+</div>
+<div data-bbox="262 674 736 694" data-label="Equation-Block">
+<math display="block">R(gv) = gR(v)g^{-1} \quad \text{for } g \in G \text{ and } v \in V.</math>
+</div>
+<div data-bbox="31 705 973 808" data-label="Text">
+<p>(In the physics literature, a representation operator is frequently called a <i>tensor operator</i>.) The value, <math>R(v)</math>, of the <math>r</math>-operator at some <math>v \in V</math> we shall call a <i>representative operator</i>. Thus a representative operator is an actual operator on <math>\mathcal{H}</math>, i.e. an element of <math>L</math>, whereas the <math>r</math>-operator, <math>R</math>, is not an operator but a map from <math>V</math> to the space of operators.</p>
+</div>
+<div data-bbox="31 809 973 850" data-label="Text">
+<p>Let <math>W_1</math> and <math>W_2</math> be irreducible subspaces of <math>\mathcal{H}</math>, and let <math>R: V \rightarrow L</math> be a representation operator. The set of all vectors of the form</p>
+</div>
+<div data-bbox="379 862 618 882" data-label="Equation-Block">
+<math display="block">R(v)\eta, \quad v \in V, \quad \eta \in W_2</math>
+</div>
+<div data-bbox="31 893 973 955" data-label="Text">
+<p>clearly forms an invariant subspace of <math>\mathcal{H}</math> equivalent to the image of <math>V \times W_2</math> under the bilinear map of <math>V \times W_2 \rightarrow \mathcal{H}</math> sending <math>(v, \eta)</math> to <math>R(v)\eta</math>. We know that <math>W_1</math> will be orthogonal to this subspace, unless <math>V \otimes W_2</math> contains a subrepresentation equivalent to</p>
+</div>

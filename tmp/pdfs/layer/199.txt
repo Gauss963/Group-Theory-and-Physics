@@ -1,0 +1,34 @@
+44 The irreducible representations of SO(3) 185
+4.4 The irreducible representations of SO(3) and spherical harmonics
+We can now also determine all the irreducible representations of SO(3). Recall from
+Chapter 1 that we have a surjective homomorphism of SU(2) onto SO(3) that we will
+now denote by t:
+SU(2)-5 S0(3),
+1(A)=71(B) if and only if A= +B.
+If(c, W)is a representation of SO(3), then o°t sending A into o(t(A)) is a representation
+of SU(2) on W. If o is irreducible, then so is oot. Thus, if o is an irreducible
+representation of $O(3), then ot must be (equivalent to) one of the p,. So our question
+becomes: which of the p, give rise to representations of SO(3). Clearly, a necessary
+condition is that
+p{—1) = id.
+But this is also sufficient since we can then define
+a,{t(A)) = pA)
+without ambiguity, to get an irreducible representation of SO(3).
+Now
+pe —1)z28~*zk = (— 1)?8228- kk
+so
+p{—1)=id if and only if s is an integer.
+Thus the representations o,,s = 0, 1,2,..., given by
+a(R) = p,(t~(R))
+give all the irreducible representations of SO(3)
+For historical reasons to be explained in Appendix F the various low values of s
+are given letter names according to
+012 3 4 ~°5
+SPDFGH.
+We would like to have a more direct description of these representations in terms
+of ordinary three-dimensional Euclidean space. For this purpose, we give a method
+of identifying the representation (p,, V,) — a method for which we will have further
+use later on.
+Lemma 4.1
+Let (p, V) be any finite-dimensional representation of SU(2) such that
+dim V =2s+1

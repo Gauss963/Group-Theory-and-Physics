@@ -1,0 +1,38 @@
+5.8 Irreducible representations of Sl(d,C) 269
+= R(LX, Eyl)o + REE QR(X)0
+= (x; — x,)R(E,;)v + o( X)R(E;;)v.
+In other words, R(E,,)v is again a weight vector, this time with weight « + a.
+Since the E;, together with h span all of g, this shows that the cyclic subspace of h is
+spanned by weight vectors. In particular, ifan irreducible representation space contains
+a weight vector, then it is spanned by weight vectors.
+We now restrict attention to the representations (p,V) of G=SI(V) and the
+corresponding representations # of g. Let v be a weight vector with weight « and let S be
+a permutation matrix, ie. S is the matrix obtained by applying a permutation ceS, to
+the columns of the identity matrix. Then SeU(d) and, for any diagonal matrix X,
+SXS=X,
+where X, is the diagonal matrix with its entries permuted by o. (The group S, acting on
+his called the Weyl group.)
+Now
+A(X)p(Sv = p(S)p(S~")p(X)p(S)v
+= p(S)p(S~!XS)o
+= AS)A(X,)0
+= a X,)o(S)v.
+So p(S)v is again a weight vector whose weight is obtained by applying the permutation
+o to a. In other words,
+if (m,...,m,) gives a weight, so does (m,1),...,m a) for any
+permutation ceS,.
+Now all the weights of a representation of G are given by m =(my,...,m,), where the
+m, can be taken to be integers, in particular real numbers.
+Let us (temporarily) agree to choose our representatives m of weights o such that
+m,= 0. We then order the weights lexicographically:
+m = (1my,.-.,mg— 150) > = (Myy.--4Mg~ 150)
+if
+m, > ny, or, if my =n,
+if
+my > Np, or, if my =n, and m, =n,
+if
+m3 > Ng, ete.
+This puts a total order on the space of all weights of a given representation.
+Suppose that v is a weight vector with weight « given by mand E;,en ,,so i<j. Then
+A(E;;)v
+is a weight vector with weight « + «,;, where the m’ representing this weight is obtained

@@ -1,0 +1,38 @@
+352 Appendix C
+infinite unitary group, where no diagram would get sent to zero. In any event we can
+now use the determinental form to evaluate the characters of U, in terms of the
+characters of the representations on spaces corresponding to single row diagrams,
+which after all are just the representations of G/(V) on symmetric powers. Indeed, let us
+introduce the following notation: for each integer k, let ¢k > be the function defined on
+GI(V) by
+<k>(A)=0 if k <0,
+<0>(A)=1
+<1>(A) =a, +++: +44, where the a; are the eigenvalues of A
+€2>(A) = 0G He Hoag + oy eg Hoty Foe + yy
+and, in general for k positive
+¢k>(A) = x i+ Bige
+ki, Sig <<
+By introducing a basis on V relative to which A is in lower triangular form, and the
+corresponding bases on S*(V) it is easy to see that
+(kD = Ksevy-
+It now follows from our homomorphism of E into R(GI(V)) and the determinantal
+form, (C.14), that
+ww, = det (<4; —i +f). (C.25)
+In particular
+. d+k-1
+Xsxv(1) = dim S*(V) -( d-1 )
+so
+Ajy-it+j-1
+dim u,=der((“* va )). (C.26)
+We claim that a study of the determinant on the right will prove that
+Il@+i-i
+dim U,= TTthook lengths) (C.27)
+Indeed, writing out the binomial coefficients, the determinant becomes
+d(d + 1)---(d+4,;-14+j-i
+det dd + Yt 1 t+j—-) . (C.28)
+Gi+i-i!
+This is some polynomial in d, call it P(d). The degree of this polynomial is 2; + «++ + A,
+and the leading coefficient is
+1
+det | ——_——_
+(i; +j-i! )

@@ -1,0 +1,42 @@
+Compact groups, Haar measure, Peter-Weyl theorem 369
+irreducible subspaces in the direct sum decomposition of a given type. Indeed, on
+equivalent irreducible representations, the operators R; must have the same eigen-
+values, and hence all such irreducibles correspond to the same H,;, and thus there
+cannot be an infinite number of mutually orthogonal irreducible subspaces of the
+same type.
+Before proceeding with the rest of the proof of the Peter-Weyl theorem, it will be
+of some use to us to isolate the preceding argument and state the conclusions in a
+broader context which will have other applications for us. Let G be a continuous
+group with left invariant measure f dg, and let r be a unitary representation of G. If
+f is any continuous function with compact support defined on G, we can form the
+operator R,. We say that the representation is completely continuous if each of the
+operators R, is a compact operator. An examination of the above argument shows
+that we have proved the following proposition.
+Proposition E.2
+Let r be a completely continuous representation of the topological group G on the
+Hilbert space, H. Then we can decompose H into a Hilbert space direct sum H = @ W,
+of irreducible subspaces, W; where there are only finitely many irreducible subspaces
+of any given equivalence class of irreducible representations.
+Notice that if W is a closed invariant subspace of a completely continuous
+representation, then the restriction of the representation to W is again completely
+continuous.
+We now return to the Peter-Weyl theorem. If G is any compact group, we can
+map L*(G) into L(G x G) by sending f into 0f, where 0 f(a,b) =f(ab™ '). (The image
+consists of those functions in L ?(G x G) which are invariant under right translation
+by elements of the diagonal subgroup, i.e. the functions h on G x G which satisfy
+h(ag, bg) = h(a, b) for all geG.) Notice that
+vere | [slab-daab = | \f(@) Pda = |i f |?
+GJG G
+so that the map @ is unitary. If we consider G as the subgroup G x {e} of G x G then
+6 is a G morphism. Finally, since left translation commutes with right translation,
+the image of 0 is an invariant subspace of L7(G x G), for the regular representation
+of G x G. Thus, by restriction, we can regard G x G as acting on L(G), and, by the
+representation of G x G on L(G) is completely continuous. By Proposition E.2 we
+know that L?(G) decomposes under G x G into a direct sum of irreducibles with each
+type occurring a finite number of times, and by Proposition E.1 (applied to G x G,
+where L(G) is a subspace of L7(G x G)), we know that each irreducible is finite
+dimensional. We claim that every finite-dimensional irreducible representation of
+Gx G occurs exactly once in this decomposition. Indeed let W, and W, be two
+irreducible subspaces of L(G) under G x G which define equivalent representations.
+We claim that W, = W,. Let u,,...,u, and v,,...,v, be bases of W, and W, such
+that G x G has the same matrix representation relative to these bases. Let F(a,b) =

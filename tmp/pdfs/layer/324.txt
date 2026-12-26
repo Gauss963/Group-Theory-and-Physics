@@ -1,0 +1,35 @@
+310 Appendix A
+open parallelepiped spanned by the u’s, so that
+P(uy,...,Uj,)=XyU, + +xyU, O< x; <1, alli.
+By the discreteness of L, any bounded set can contain only finitely many elements of L.
+Thus the above parallelepiped contains finitely many, say N, elements, w,,...,Wy of L.
+The coefficients of each of the w’s, when expressed in terms of the u’s all lie between zero
+and one and are strictly less than one. Thus no two w’s can differ from one another bya
+linear combination of the u’s with integer coefficients. Let us introduce the following
+notation. For any real number, x, the symbol [x] denotes the largest integer less than or
+equal to x. For any vector
+C= XU, +X,
+we set
+[e] = Px Ju + + Deady.
+Thus, for any ceL,
+e—[e]eP(u,,...,u,),
+and also
+e+w,—[et+weP(uy,...,u,) j=l,...,N.
+We can thus write
+e+w;—[e+wi] =Woy (*);
+for some ¢(j), where the assignment j— ¢(j) depends onc. We claim that ¢ is one-to-
+one: if ¢(i)= (J) then subtracting (+); from (+), will express w;—w; as a linear
+combination of the u’s with integer coefficients, which is impossible. If we add all the
+equations (+),, the w’s cancel since each w occurs exactly once on both sides. We get
+Ne=[e+w,]+---+[e+ Wy].
+Thus every ceL can be written as
+e=ryuy te +r uy
+where each r is a rational number with denominator N, where N is the number of
+elements of Lin P(u,,...,u,). We would like to choose the u’s so that N = 1, i.e. that Ois
+the only element of L lying in the parallelepiped. Any other choice of k linearly
+independent v's in L can be written as
+where the matrix (r,;) has rational entries. Let Vol P denote the (k-dimensional) volume
+of the parallelepiped, P. Then
+Vol P(V;,--. 5%) = det(r;;)Vol P(uy,..., Ux).
+Now det(r;;) is a positive rational number with denominator N*. Thus we can choose
+the v’s so that their parallelepiped has minimal volume. We claim that P(v,,...,¥%)

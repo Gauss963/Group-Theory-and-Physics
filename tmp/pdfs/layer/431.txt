@@ -1,0 +1,36 @@
+Characters and fixed point formulas for Lie groups 417
+measure. Then, if « were a smooth kernel, we could write
+<rudg> -{
+G
+[ u(g)k(g~*, x, x)dx dg
+x
+=trK,
+where K,: C*(x) > C%(x) has the kernel
+k= [ [anor va Jay.
+Now in our case the operator K,, is indeed compact; it is given by
+(K,v)(x) -[ u(g)o(g~ *-x)dg (G.14)
+G
+and has kernel
+Ky = My, x#(UK),
+where
+Ty xx!G xX X x XX x X,
+Tex xx(Gs Xs Y) = (XY).
+The transitivity of fimplies that graph f is transversal to the fibers of 7,,, » and hence,
+since ux is a 6 section along graph f, that x, is a smooth kernel on X x X and hence
+that K,, is compact. (Indeed, the tangent space to graph f at any point consists of all
+vectors of the form (y,é,dfn+dfé) and transitivity implies that the last two
+components are arbitrary, which is precisely the transitivity requirement.)
+Thus K, is indeed a compact operator and
+<x udg> =n',ud (where 7':G—> pt. so 7, is integration over G)
+= Tig figyA*(ux)
+=1,,A*(ry, y«A*) (where 7, is integration over X),
+the interchange of the operators being justified since they act on different variables. We
+have thus proved:
+For each ueC$(G) the operator K, given by (G.9) is compact and
+<yudg> =trK,,. (G.15)
+Now { is only a generalized function. We might ask ourselves whether x is actually a
+smooth function near certain points, g, of G. (A generalized function is smooth near
+some point if, when acting on all smooth densities supported in some small
+neighborhood of the point, it coincides with the action of a smooth function.) Since A*
+is a 6 section along W, we conclude from the discussion about push forward of 6
+sections that x will be smooth near g if 1: W > G is a submersion ona neighborhood of

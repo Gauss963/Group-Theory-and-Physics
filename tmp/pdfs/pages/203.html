@@ -1,0 +1,45 @@
+<div data-bbox="23 9 64 27" data-label="Page-Header">4.4</div>
+<div data-bbox="244 9 742 30" data-label="Page-Header">The irreducible representations of <math>SO(3)</math></div>
+<div data-bbox="915 9 964 27" data-label="Page-Header">189</div>
+<div data-bbox="22 45 964 86" data-label="Text">
+<p>component as <math>f + r^2 f_1 + r^4 f_2 + \dots</math>, where the <math>f_i \in H^{k-2i}</math>. But on the unit sphere, <math>r \equiv 1</math>. So the <math>\tilde{H}^k</math> are dense in <math>L^2(S^2)</math>.</p>
+</div>
+<div data-bbox="22 87 964 149" data-label="Text">
+<p>Notice that by a pure use of group theory we have computed the spectrum of the operator <math>\Delta_{S^2}</math>! It has purely discrete spectrum with eigenvalues <math>-k(k+1)</math>, <math>k=0, 1, \dots</math>. Any function <math>f</math> in <math>L^2(S^2)</math> has a spherical harmonic expansion</p>
+</div>
+<div data-bbox="312 163 665 184" data-label="Equation-Block">
+<math display="block">f = a_0 Y^0 + a_1 Y^1 + \dots \quad Y^i \in \tilde{H}^i.</math>
+</div>
+<div data-bbox="22 198 964 239" data-label="Text">
+<p>It is conventional to choose an orthonormal basis of <math>H^i</math> consisting of eigenvectors of <math>U_i</math>. Thus</p>
+</div>
+<div data-bbox="132 251 940 458" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} Y_0^0(\theta, \phi) &amp;= \frac{1}{(4\pi)^{\frac{1}{2}}} &amp; \text{is a basis of } H^0 \\ Y_1^1(\theta, \phi) &amp;= -\left(\frac{3}{8\pi}\right)^{\frac{1}{2}} \sin \theta \exp i\phi = -\left(\frac{3}{8\pi}\right)^{\frac{1}{2}} \left(\frac{x+iy}{r}\right) \\ Y_0^1(\theta, \phi) &amp;= \left(\frac{3}{4\pi}\right)^{\frac{1}{2}} \cos \theta \\ Y_{-1}^1(\theta, \phi) &amp;= \left(\frac{3}{8\pi}\right)^{\frac{1}{2}} \sin \theta \exp -i\phi = \left(\frac{3}{8\pi}\right)^{\frac{1}{2}} \left(\frac{x-iy}{r}\right) \end{aligned} \right\} &amp; \text{is a basis of } H^1</math>
+</div>
+<div data-bbox="22 475 779 496" data-label="Text">
+<p>etc. Then every <math>f \in L^2(S^2)</math> has an expansion in ‘spherical harmonics’</p>
+</div>
+<div data-bbox="254 505 727 526" data-label="Equation-Block">
+<math display="block">f = a_0^0 Y_0^0 + a_1^1 Y_1^1 + a_1^0 Y_0^1 + a_1^{-1} Y_{-1}^1 + \dots</math>
+</div>
+<div data-bbox="22 537 964 578" data-label="Text">
+<p>Equation (4.8) says that <math>L^2(S^2)</math> decomposes into a direct sum of irreducibles, with each irreducible of <math>SO(3)</math> occurring exactly once. Now</p>
+</div>
+<div data-bbox="438 589 964 609" data-label="Equation-Block">
+<math display="block">S^2 = G/K \quad (4.9)</math>
+</div>
+<div data-bbox="22 620 964 744" data-label="Text">
+<p>where <math>G = SO(3)</math> and <math>K = SO(2) = \text{rotations about the } z \text{ axis, say. The representation of } G \text{ on } L^2(S^2) \text{ can be thought of as an induced representation – induced from the trivial representation of } K. \text{ We should therefore expect (4.8) from the reciprocity theorem: for this we must ask how many times the trivial representation of } K \text{ occurs in each irreducible of } G. \text{ But we know that for integer } s, \text{ the eigenvalue 1, i.e. the trivial representation, occurs with multiplicity 1. Thus}</math></p>
+</div>
+<div data-bbox="277 755 964 775" data-label="Equation-Block">
+<math display="block">\dim \text{Hom}_G(V_s L^2(S)) = \dim \text{Hom}_K(V_s, \mathbb{C}) \quad (4.10)</math>
+</div>
+<div data-bbox="22 787 964 827" data-label="Text">
+<p>where <math>\mathbb{C}</math> denotes the trivial representation, and both sides equal 1. Notice we could take <math>G = SU(2)</math> and</p>
+</div>
+<div data-bbox="379 837 606 881" data-label="Equation-Block">
+<math display="block">K = \left\{ \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix} \right\}</math>
+</div>
+<div data-bbox="22 894 964 956" data-label="Text">
+<p>is (4.8). Then again (4.10) would hold for all <math>s</math>, but both sides would be zero for non-integral <math>s</math> and one for integer <math>s</math>. We shall present a general formulation and proof of the Frobenius reciprocity theorem for compact groups in Appendix E.</p>
+</div>

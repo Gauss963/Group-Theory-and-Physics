@@ -1,0 +1,36 @@
+5.9 Strangeness 283
+Table 45. Mesons B=0
+Mass
+S I I; Q@ J (MeV/c?) Lifetime (s)
+K* 1 4 4 1.0 493.89 12x 1078
+K° 1 4 —-4 0 497.0 Kg =7tr-(K° + K°)
+KR -1 4 $ 0 0 4970 K,=>sa(K°—K®)
+5.2 x 1075
+K- -1 4 -$ -1 0 49384 12x 1078
+n* 0 1 1 1 0 139.5 2.6 x 1078
+ne 0 1 0 0 0 139.9 8x 1071!
+a Oo 1 -1 -1 0 139.5 2.6 x 1078
+learned from an examination of the table of baryons and mesons. First of all, for all
+particles, the charge Q is related to I;, B and S by the formula
+Q=1,+4(B+S).
+This is remarkable, since both B and S were introduced as conserved quantities to
+explain the non-occurrence of certain types of strong interactions. The combination
+B+S was denoted by Y and called the ‘hypercharge’. Thus the preceding equation
+would be written as
+Q=13+4Y.
+In fact, at the time that Gell-Mann and Nishijma defined strangeness, the short lived
+=° had not been discovered, although on the basis of the preceding formula they had
+predicted its existence. Similarly, the =~ with its anti-particle was known and the =°
+was predicted and then discovered.
+Another important point (whose importance will become clear in terms of the quark
+model) has to do with relation between particles and anti-particles. For the baryons
+(with half integer spin), the particles are all different from their corresponding anti-
+particles. For the mesons (with integral spin) certain neutral particles (the °) are
+identical with their anti-particles, while others (the K°) are distinct from their anti-
+particles. This could be explained if we assume that all hadrons are composite — built
+up from more fundamental spin } fermions. The bosons would be made up of an odd
+number of these particles, such as abc or aab or aaa, etc. So no such composite could be
+identical to its anti-particle. The mesons would be made up of an even combination of
+these fundamental particles with their anti-particles, for example, aa or ab. Then aa
+would be identical to its anti-particle aa = da = aa, while ab would not: ab = ab # ab.
+We shall see in detail how this is implemented when we study the quark model.

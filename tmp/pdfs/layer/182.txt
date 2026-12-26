@@ -1,0 +1,37 @@
+168 Molecular vibrations and vector bundles
+or the trivial representation. It then follows from (11.17) that
+A@F(M,)= F(M,)
+and
+A®@ F(M,) = F(M)).
+It therefore follows from (11.16) that
+A@F*=F*. (11.18)
+In particular, the characters of the representations F* and F’ agree on even elements
+and differ by a sign on odd elements.
+3.12 Exchange forces and induced representations
+One of the main computational problems in approximate methods of quantum
+mechanics is finding the eigenvalues of a linear operator T on a finite-dimensional
+vector space W. In this section we describe a method for calculating the eigenvalues of T
+under the assumptions that W =I(E), where E> M is a homogeneous vector bundle
+for a group G, induced from a representation of a subgroup H. Here G acts transitively
+on M, and H is the isotropy group ofa point of M, and it is assumed that T commutes
+with the action of G.
+The simplest non-trivial case is when G = S,, H = {e}, so that M is the two-element
+set and the representation of H is trivial. In this case I'(E) is two dimensional and the
+representation of G sends (12) into
+01
+(i 9}:
+commutes with the action of G then requires x = w and z=y so
+x
+T= ( , }.
+yx
+x=t(e) and y=*t((12)).
+The condition that
+We can write
+Incase T is a matrix of ‘forces’ the element y = t((12)) is called the ‘exchange force’. The
+. 1 1
+eigenvectors of T are ( i) and (_ ') and these, of course, span the subspaces
+transforming according to the character
+Wa = Xo0 and ¥2 = XQ.
+a)
+Finally, the eigenvalues of T are
+x+y = Zi(e)t(e) + x1((12))((12))

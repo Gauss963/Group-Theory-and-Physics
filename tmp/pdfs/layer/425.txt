@@ -1,0 +1,33 @@
+Characters and fixed point formulas for Lie groups 411
+<faPi U> = (pif *uy
+~ [ot y)u(y)dz dy
+= [ (Joes )aorar
+fp = foc y)dz.
+or,
+By applying a partition of unity, we conclude that the same is true for any smooth
+density of compact support, i.e. that
+if f: MN is a smooth submersion and p is a smooth density of
+compact support, then f,p is again a smooth density of compact
+support and is obtained by integrating p over the fibers of the
+submersion. In particular, f induces a continuous map f,:
+C2 ((9M)> C2(CON) and hence, by (G.1), a map of C~*(N)>
+C~*(M) which we denote by f*, and which extends the map
+f*:C°(N) > C*(M).
+As an example of the pull back of generalized densities, let us consider the case
+where N = R' and we consider the generalized function, 6, on R', where
+<vdy, 6) = (0)
+for any veC®(R'), where dy is Euclidean (Lebesgue) measure. Here we assume that
+f:M-—R' is a submersion, and let W= f~'(0). Since f is a submersion, W is a
+submanifold. If y,,...,y; denote Euclidean coordinates on R', then we can find
+coordinates 21,...,Z,, ¥1,--+,, about any point of W. If p =udzdy is a density on
+M which is supported in a neighborhood where these coordinates are defined, then
+<p, f*8> = Ju O)dz.
+Suppose that we had introduced some other local coordinate system 7,,...,2,,
+X,,...,X;, in terms of which W is still given by the equations x; = 0 (locally). Then
+dz dy =|det(dy/0x)|dzdx. If, in terms of these coordinates, p = wdzdx, then we have
+w(z, x) = u(z, y(z, x))|¥'(z, x),
+where we have written y’ for the Jacobian determinant det (@y/@x). In terms of these
+coordinates, we have
+<p, f*6) = I w(z, 0)|y'(z, 0)|" "dz.
+w
+In particular, we can consider the case where dim M =1= dim N, so that k = 0. In this

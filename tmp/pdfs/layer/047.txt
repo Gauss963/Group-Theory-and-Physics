@@ -1,0 +1,41 @@
+19 Classification of finite subgroups of O(3) 33
+repeated the same number of times along each of its faces, the crystal as a whole would
+havea shape similar to that of the unit. But if rows of units were omitted regularly, then
+faces of other slopes could be formed. For example, suppose that the basic unit is a cube.
+Then by stacking the same number of cubes in all three directions, we would obtain a
+large cube. By regularly omitting cubes at the corners, we could form an octahedron.
+This theory led Haiiy to formulate the law of rational indices, which says the following:
+suppose that we choose coordinate axes along edges of the crystal. Suppose that we
+then choose some plane, parallel to a crystal face but not parallel to any of the three axes
+we have chosen. The intercept of this plane determines three vectors, one on each of the
+above crystallographic axes. The law of rational indices asserts that if we choose any
+other faces of the crystal, the ratio of its intercepts to those we have already chosen are
+simple rational numbers (or oo if the plane is parallel to an axis).
+Haiiy was led to formulate this law by considering the consequence of the simple
+stacking model he proposed. Of course, we no longer believe that the fundamental units
+of the crystal are little blocks, as proposed by Haiiy. But the law of rational indices is
+true, and has been verified over and over again. Our conception of the nature of the
+underlying unit has changed, but the fundamental lesson that a crystal is composed ofa
+discrete pattern remains with us.
+It should be pointed out that one can argue directly from the law of rational indices
+to exclude all angles of rotation other than 2z/k with k = 1,2,3,4 and 6. Any group
+preserving a polyhedron which satisfies the law of rational indices can only have the
+above angles as its angles of rotation. Such a proof, for example, can be found in
+Hamermesh, Group Theory, pp. 45-8. But, in a sense, this misses the main point. The
+existence of discrete subunits implies the law of rational indices for Haiiy, and they
+imply the non-existence of other angles of rotation, by the argument we gave above;
+and it is the existence of the discrete subunits which is the most important deduction.
+By the restriction on the angle of rotation we have narrowed our list of finite rotation
+groups down to 11:
+C1,C2,C3,C4,C6,D2,D3,D4,D¢,T, 0.
+1.9 The classification of the finite subgroups of O(3)
+Let G be a finite subgroup of O(3). The map det: G > C, = { + 1} sending aeG into det a
+is a homomorphism: det (ab) = (det a)(det b). The set H of all aeG with deta=1isa
+subgroup. One possibility is that this subgroup is all of G, ie. G< SO(3). We have
+already studied this case. The other possibility is that H is a proper subgroup of G. In
+this case, if a¢H, then ab¢H for any beH and G = H uaH. There will be as many ceG
+with detc = +1 as with detc = —1.
+For example, consider the group, Ty, ofall symmetries of the tetrahedron. It certainly
+contains reflections; for instance, reflections through the plane passing through an edge
+and bisecting the opposite face (Fig. 1.12). Since T is the subgroup of T, consisting of
+rotations, and T contains 12 elements, we see that T, contains 24 elements. Notice

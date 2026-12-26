@@ -1,0 +1,37 @@
+45 The hydrogen atom 193
+The series always converges, but, as v > 00, the limiting ratio of the coefficients is the
+same as that in the series expansion of e*, so (exp — x/2)x*/?u = R cannot be in L?(R*)
+unless
+v+B-—a=0
+for some v in which case all the a, =0 for u > v. This shows that
+a—fB must be a positive integer
+or that
+n>1+1 is an integer,
+as was to be proved.
+By the uniqueness theorem of differential equations we know that (5.8) has exactly
+one polynomial solution (up to constant factor). They are known as the associated
+Laguerre polynomials. An easy closed form for them can be found as follows. Consider
+the differential equation
+x Ee ay=0. (5.9)
+dx
+One solution of this equation is
+y=x*e™*.
+Define the Laguerre polynomials L, by the equation
+L{x) = OK qq (x"e~*). (5.10)
+Differentiating (5.9) « +1 times gives
+22 dz
+7 1 = 5.11
+xqa tet Vay + De 0 (5.11)
+where
+dty ae) ae"
+2 Gat Gare ') =e *L,(x).
+Substituting this value of z in (5.11) gives us the differential equation for the Laguerre
+polynomials
+_@L,
+“dx?
+B+ (1x) + aL, =0. (5.12)
+Now define the associated Laguerre polynomials Lf by
+a
+p= 1,
+Us dx?
+Differentiating (5.12) B times with respect to x gives us exactly (5.8). So the Lf are

@@ -1,0 +1,44 @@
+122 Molecular vibrations and vector bundles
+It will usually happen in our applications that A is a representative operator for some
+group, so that we can apply (6.1) to conclude that certain of the < A¢,,, @, > must vanish.
+We speak of the corresponding transition as being forbidden by symmetry consider-
+ations. Frequently the argument is used in reverse: we notice that certain transitions do
+not occur, and attempt to explain their absence on the grounds of symmetry. In other
+words, we use the observed transitions to deduce the structure of the underlying
+symmetry group.
+Another application of (6.5) is to the situation where « = 0, but where one averages
+over the final states, instead of over w. This is the situation that arises in a crude
+approximation to the analysis of collision processes. Here we assume that some
+perturbing ‘particle’ passes near our system. We approximate the situation by
+assuming that there is a constant perturbation applied for a short period of time. Thus
+@ =0, and (6.5) becomes
+sin? Op4t/2
+lem(@)I? = 41¢ Adm b>? —™—.
+mk
+We now assume that there is a whole family of states whose energies are all close to one
+another and close to the energy of the state ¢,, and for which the values of ¢ AP, ,>
+are approximately constant. Then the transition probability from ¢, to any one of these
+states is obtained by summing the above formula over m to obtain
+SiN? Dmyt/2-
+41 Abm b>? D
+mk.
+We assume that the energy levels are sufficiently closely spaced to justify approximat-
+ing the sum by an integral. We assume that the number of states whose energy is in an
+interval about E,, is given by the integral of the density p(E,,), and, since dE,, = hd@ 4,
+the above sum is replaced by the integral
+fe mnt /2 (Eq) dedyy.
+On
+mk,
+For moderately large values of t (but not too large to render the approximations
+invalid), the major contribution of the integral will come from the neighborhood of
+@nx = 0 and we obtain the formula
+rate of transition = (27/h)|< Aw, >|? p(Ex) (6.7)
+where is one state among a family of states having energies close to E,, and for which
+the < Ay, @,> is approximately constant, and p gives the density of states per energy
+level for this family. Equation (6.7) is known as Fermi’s ‘golden rule no. 2’ and plays a
+key role in the study of collision processes. Again we see that (6.1) implies that certain
+transitions are forbidden if A is a representative operator for a suitable group.
+In any specific application, we must determine the representation associated to the
+operator A and the representation associated to the unperturbed eigenstates $;. For
+example, we shall show in the next section that the semiclassical theory of radiation
+suggests that the operator A to be taken for induced emission or absorption of

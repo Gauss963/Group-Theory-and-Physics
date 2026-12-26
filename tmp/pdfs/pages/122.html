@@ -1,0 +1,47 @@
+<div data-bbox="28 12 77 30" data-label="Page-Header">108</div>
+<div data-bbox="255 12 742 31" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="30 49 298 68" data-label="Text">
+<p>and the matrix of <math>ga^i</math> is</p>
+</div>
+<div data-bbox="436 79 563 123" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 &amp; \varepsilon^{-i} \\ \varepsilon^i &amp; 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="30 133 972 175" data-label="Text">
+<p>Since every element of <math>G</math> is either of the form <math>a^i</math> or <math>ga^i</math>, we have completely determined the matrices of the induced representation <math>s \uparrow G</math>:</p>
+</div>
+<div data-bbox="309 188 680 231" data-label="Equation-Block">
+<math display="block">a^{i \rightsquigarrow} \begin{pmatrix} \varepsilon^i &amp; 0 \\ 0 &amp; \varepsilon^{-i} \end{pmatrix} \quad ga^{i \rightsquigarrow} \begin{pmatrix} 0 &amp; \varepsilon^{-i} \\ \varepsilon^i &amp; 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="30 246 644 265" data-label="Text">
+<p>The character of this representation is clearly given by</p>
+</div>
+<div data-bbox="315 275 681 296" data-label="Equation-Block">
+<math display="block">\chi(a^i) = \varepsilon^i + \varepsilon^{-i} \quad \text{and} \quad \chi(ga^i) = 0,</math>
+</div>
+<div data-bbox="30 308 972 368" data-label="Text">
+<p>in agreement with (2.3). Notice that this representation is irreducible, unless <math>\varepsilon = \pm 1</math>, for if <math>\varepsilon \neq \pm 1</math>, the only subspaces invariant under <math>a</math> are the lines spanned by <math>f_u</math> or <math>f_w</math> and these are interchanged by <math>g</math>. For <math>\varepsilon = \pm 1</math>, <math>s \uparrow G</math> is reducible.</p>
+</div>
+<div data-bbox="30 370 972 535" data-label="Text">
+<p>We return to the general theory of induced representations. Let <math>s</math> be a representation of the subgroup <math>H</math> of the group <math>G</math>, and let <math>\sigma</math> be its character. We shall denote the character of the induced representation, <math>s \uparrow G</math>, by <math>\sigma \uparrow G</math>. The formula for <math>\sigma \uparrow G</math> is given by (2.3). It is sometimes convenient to rewrite (2.3) in a slightly different form. The sum in (2.3) is over fixed points. To say that <math>x = gH</math> is fixed under <math>a \in G</math> means that <math>g^{-1}ag \in H</math>. Of course the element <math>g</math> is only determined by <math>x</math> up to right multiplication by an arbitrary element of <math>H</math>. The action of <math>a</math> on <math>E_x</math> can be described as follows: if <math>\mathbf{u} \in E_x</math> is given by <math>\mathbf{u} = \phi_g \mathbf{v}</math> for <math>\mathbf{v} \in V</math>, then</p>
+</div>
+<div data-bbox="387 547 610 567" data-label="Equation-Block">
+<math display="block">a\mathbf{u} = \phi_g(s_{g^{-1}ag})\phi_{g^{-1}\mathbf{u}}</math>
+</div>
+<div data-bbox="30 568 114 585" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="298 587 698 608" data-label="Equation-Block">
+<math display="block">\text{tr}[a:E_x \rightarrow E_x] = \text{tr} s_{g^{-1}ag} = \sigma(g^{-1}ag).</math>
+</div>
+<div data-bbox="30 618 972 722" data-label="Text">
+<p>The expression on the right makes sense because <math>g^{-1}ag \in H</math>, and does not depend on which <math>g</math> we pick with <math>x = gH</math>. For purposes of counting, it is sometimes easier to sum over all <math>g</math> with <math>g^{-1}ag \in H</math>, instead of summing over the fixed points, but then we will have counted each fixed point <math>\#H</math> times. We divide by <math>\#H</math> to compensate for the overcounting, and (2.3) becomes</p>
+</div>
+<div data-bbox="308 742 970 789" data-label="Equation-Block">
+<math display="block">\sigma \uparrow G(a) = (1/\#H) \sum_{\substack{g \in G \\ g^{-1}ag \in H}} \sigma(g^{-1}ag). \quad (3.3)</math>
+</div>
+<div data-bbox="28 797 970 838" data-label="Text">
+<p>Let <math>\chi</math> be a character of the group <math>G</math>, and let <math>\chi|_H</math> denote the restriction of <math>\chi</math> to <math>H</math>. Let us compute <math>(\sigma \uparrow G, \chi)_G</math>. We have</p>
+</div>
+<div data-bbox="204 849 766 957" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\sigma \uparrow G, \chi)_G &amp;= \frac{1}{\#G} \sum_{\#G} (\sigma \uparrow G)(a) \overline{\chi(a)} \\ &amp;= \frac{1}{\#G} \frac{1}{\#H} \sum_{\substack{a \in G \\ h = b^{-1}ab \in H}} \sigma(b^{-1}ab) \overline{\chi(a)} \text{ by (3.3)} \end{aligned}</math>
+</div>

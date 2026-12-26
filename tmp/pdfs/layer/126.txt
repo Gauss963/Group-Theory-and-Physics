@@ -1,0 +1,35 @@
+112 Molecular vibrations and vector bundles
+= (bam, t(ba)v)
+= b(am, t(a)v).
+Thus
+bo = ob,
+i.e. ¢ is a G morphism.
+At the level of sections, our identification sends the function f in T into a V-valued
+function yf on M by
+WA)(m) =a) f(a) if m=aH.
+Then
+(WP(b) f )(m) = c(a) f (b~ 1a) = 2(b)t(b- 1a) f(b 4a) = 1(\(W F)(b- tm).
+If we think of (yf) as defining a section of the bundle M x V, this last expression
+on the right is exactly the action of b on yf, evaluated at the point m. Thus y defines
+a G morphism between T(E) ~ fF and I(M x V).
+To summarize:
+suppose that the representation (p, V) of H extends to a represent-
+ation, t, of G on V. Then there is a G isomorphism between (3.8)
+T(E) and ¥(M,V)
+where ¥(M, V) denotes the space of functions from M to V. The morphism is defined as
+follows: if an seT is given by
+s(m) = [(a,u(a))], where m= amo
+then
+(s)(m) = c(a)u(a). (3.9)
+Here the group G acts on ¥(M, V) by
+(bh)(m) = 2()h(b-4m), he ¥(M,V)
+3.4 Principal bundles
+Let us go back and examine once more the construction of the vector bundle E from the
+representation of H on V. In the construction, we used the action of H on G by right
+multiplication, in order to define the action of H on G x V which gave our equivalence
+relation. But we did not use the full fact that G was a group until we wanted to define the
+action of G on E. It is best to separate these two phenomena, and discuss the
+construction of E in a more general setting. For this we postulate the necessary
+properties of the right action that we need. Assume that we are given a set P together
+with a right action of H on P, i.e. a map
+PxH-P, (p,h)—>ph

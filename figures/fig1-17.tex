@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\foreach \a in {0,90}{
+  \draw[profile] (\a:2.13)--(\a+180:2.13);
+  \draw[construction] (\a+45:2.13)--(\a+225:2.13);}
+\foreach \a in {45,225}{
+ \draw[FieldTeal,fill=white,semithick] (\a:1.48) circle(5pt);
+ \fill[FieldTeal] (\a:1.48) circle(2.55pt);
+ \node[text=AngleInk,fill=white,inner sep=0pt] at (\a+90:1.48) {$\otimes$};}
+\node at (2.78,.48) {$D_{2\mathrm d}$};
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+5.13 Where do we stand? 301
+Since the mass and the spin are not the only physical parameters describing particles,
+and since the observed values of the masses cannot be explained by the Poincaré
+group alone, this implies the need for a larger group.
+An important issue is that of localizability, that is the existence of a ‘current’. Let
+M denote space time, and let Z = Z3(M) denote the space of closed three-forms on
+M (which vanish sufficiently rapidly at spacelike infinity if we take M to be ordinary
+Minkowski space). Suppose that we have a unitary representation of G on a Hilbert
+space H. Let V be some representation (usually finite dimensional) of G. A V-valued
+current on H is a sesquilinear form
+J:Hx H>V@Z,
+which is equivariant for the action of G. The fact that J(¢,\) is closed implies that
+its integral over any spacelike surface, {sJ(#,), is a V-valued sesquilinear form
+on H which is independent of the choice of S. If V is the trivial one-dimensional
+representation of G then J is simply called a current. In the case that H is irreducible,
+then JsJ(¢,) is an invariant scalar valued sesquilinear form which then must be
+some multiple of the scalar product (,). For example, if we take G to be the
+Poincaré group, and consider mass-zero representations, then the representations
+with s=0 and s=4 have currents, but the representations with s>1 do not; see
+[WW80]. For s=1 this expresses the well known fact that the photon cannot be
+localized. On the other hand, if we take V = R13* = M* and let G act on V via the
+homomorphism from G to Si(2,C) then a V-valued current exists. Thus, although
+the photon cannot be localized, its energy or momentum can be localized, a fact that
+was known to Poincaré. For s > 1 such a V-valued current does not exist either. The
+mass-zero representations have the property that they all extend to irreducible unitary
+representations of SU(2, 2) the (four-fold cover of the connected component of) the
+group of conformal transformations of conformally completed Minkowski space. The
+s = 0 representation does not have an SU(2, 2) current, but the s= + 3 representations
+do. This suggests that ‘matter’ is built up out of spin-} particles. One of the reasons
+why the currents are of importance is that, to lowest order in perturbation theory,
+many of the standard interactions involve the currents associated to the in and out
+states of the scattered particles.
+In order to describe interactions, it is assumed that the irreducible representations
+are realized on a space of sections of some vector bundle on space time. That is, it
+is assumed that H is the Hilbert space completion of a space E of smooth sections
+of a vector bundle E— M, where E is characterized as being the space of solutions
+of a differential operator expressed in terms of a flat connection on E. For example,
+for particles whose behavior under the Poincaré group is that of a spin-} particle,
+the vector bundle E would be of the form W@S, where S is the spin bundle and W
+is a vector bundle with a flat connection. Then the gauge theory of forces says that
+interactions are manifested by the presence of a non-flat connection on W. More
+specifically, suppose that W is an associated bundle to a principal bundle P with
+structure group K. Let @ denote the space of all connections on P and °(M, E)
+the space of sections of E. Then the interactions are expressed in terms of a Lagrangian

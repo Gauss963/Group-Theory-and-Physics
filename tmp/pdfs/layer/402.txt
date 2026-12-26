@@ -1,0 +1,44 @@
+388 Appendix F
+Fox Talbot’s program was hindered for the next 25 years by the fact that the double D
+line in the yellow seemed to be present in all flame spectra. This difficulty was overcome
+by the Scottish chemist. William Swan, in 1857. Swan made use of the ‘colorless flame’
+which had just been invented by Bunsen. Swan describes his experiments as follows:
+“One tenth of a grain of common salt, carefully weighed in a balance
+indicating 1/100 of a grain, was dissolved in 5000 grains of distilled
+water. Two perfectly similar slips of platinum foil were then carefully
+ignited by the Bunsen lamp, until they nearly ceased to tinge the flame
+with yellow light; for to obtain the total absence of yellow light is
+apparently impossible. One of the slips was dipped into the solution of
+salt, and the other into distilled water, the quantity of the solution of
+salt adhering to the slip being considerably less than 1/20 grain, and
+both slips were held over the lamp until the water had evaporated.
+They were then simultaneously introduced into the opposite sides of
+the flame; when the slip which had been dipped into the solution of
+salt, invariably communicated to a considerable portion of the flame a
+bright yellow light, easily distinguishable from that caused by the slip
+which had been dipped into pure water. It is thus proved that a
+portion of chloride of sodium, weighing less than 1/1,000,000 of a
+grain is able to tinge a flame with bright yellow light.’
+Thus the bright yellow lines were indicative of sodium salt impurities. For pure
+substances, the flame spectra should be characteristic of the materials, and the use of
+spectrum analysis could provide a tool of fantastic sensitivity to detect the presence of
+various metals.
+The full development of the necessary experimental techniques was achieved two
+years later by Bunsen and Kirchhoff in their classic collaboration. Bunsen and
+Kirchhoff prepared salts of extraordinary purity by elaborate chemical techniques.
+They examined the flame spectra of the chlorides, bromides, iodides, hydrated oxides,
+sulphates and carbonates of potassium, sodium, lithium, strontium, calcium and
+barium. They concluded that the observed spectrum was not only characteristic of the
+chemical being investigated, but was actually characteristic of the metal. Thus, a metal
+gives the same characteristic spectrum no matter how it was combined chemically.
+They wrote that
+‘The different bodies with which the metals employed were combined,
+the variety of the chemical processes occurring in several, and the
+wide differences of temperature which these flames exhibit, produce
+no effect upon the position of the bright lines in the spectrum which
+are characteristic of each metal.’
+Thus, spectrum analysis could be used to detect the presence of metallic elements! In
+fact, by the use of spectrum analysis, Bunsen and Kirchhoff discovered two new metals:
+caesium and rubidium. They noticed some unknown lines in the spectra of certain salts
+they were investigating. Bunsen then set out to obtain the substance or substances to
+which these were due. To this end he evaporated 40 tons of Durkheim mineral water to

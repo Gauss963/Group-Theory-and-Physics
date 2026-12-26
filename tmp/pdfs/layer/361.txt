@@ -1,0 +1,38 @@
+Integral geometry and symmetric group 347
+This has the effect of giving a diagram with k — 1 rows, whose first k — 2 rows are the
+same as those of A and whose (k — 1)st row is the kth row of / reduced by 1. For M,_
+start with the extreme right-hand position of the (k — 2)nd row, eliminate all entries
+up to and including the position immediately above the end of the (k — 1)st row and
+continue eliminating as before:
+XXXXXXXX
+XXX
+x
+This clearly leaves a diagram with k — 1 rows, whose (k—2)nd row is 1 shorter than the
+(k — 1)st row of 4 and whose (k — 1)st row is 1 shorter than the kth row of . Indeed, the
+prescription is now clear. M; corresponds to the diagram obtained from J by starting at
+the end of the ith row and eliminating the entire portion of the rim from that position
+down. Thus the four diagrams in the above example are
+XXXXXXK XXXXXKXKXKX
+XXX XXX
+x xX
+XXXXXKXKXKX XXXXXXXX
+XXXXXX XXXXXX
+x X XXX
+Let J‘ denote the diagram corresponding to M;. By our induction hypothesis,
+det M; = [4']. Thus our column expansion becomes
+Vad — £71 (C.16)
+We must evaluate each term [/'][h;,] by the Littlewood—Richardson rule which says
+that we must add h;, 1’s to the diagram so that we get a proper diagram and subject to
+the constraint that no two added 1’s lie in the same column, and add up all the diagrams
+obtained by replacing the 1’s by X’s. Now any diagram that is obtained in this way from
+4‘ must have its rows at least as large as 4’, and hence its first i— 1 rows contain all the
+entries of the corresponding rows of 4. On the other hand, the (i+ 1)st row of such a
+diagram cannot be as large as the (i+ 1)st row of A, since the last node in such a row
+would have to be filled by a 1 and we would also need a | to fill the corresponding
+position in the ith row of 4'. Similarly, none of the later rows of any diagram obtained
+from 4! can be as large as those of J. Thus the diagram 4 itself appears only in the terms
+coming from the last diagram /*, and is obtained by replacing all the terms we took off
+in constructing 4* from A. (It is immediate that the number of terms on the rim removed
+in forming 4! from / is exactly equal to the hook length h,,.) Thus 4 occurs once in the
+terms coming from the application of the Littlewood-Richardson rule to the
+summands in (C.15); in fact 2 comes from the last summand (and is the last diagram to

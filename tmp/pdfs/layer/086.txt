@@ -1,0 +1,39 @@
+72 Representation theory of finite groups
+Table 8.
+27 fel 40s) 403] 307]
+ray 1 1 1 1
+a 1 & e 1
+ra 1 e € 1
+da 3 0 0 -1
+€= exp 2zi/3
+be an irreducible subspace of V under H, so that W is one dimensional by (7.3). The
+space spanned by all the r(a)WaeG, is clearly invariant and hence must be all of V. Let
+Gy be the subgroup of G which stabilizes W, ic. Gy = {aeG:r(a)W c W}. Then the
+number of distinct subspaces, among the r(a)W, is given by #(G/Gy), and therefore the
+maximal number of linearly independent such subspaces is at most this amount. Since
+Hc Gy, we conclude (7.4).
+Let us now compute the character table of the group T. This group is of order 12,
+and has a three-dimensional representation as the symmetries of the tetrahedron. The
+trace of any rotation through angle ¢ in R* (or C4) is 1 +2cos@. Thus, for this
+three-dimensional representation we have
+x)= 3, X(Ri20-) = X(R2402)=0 and 7(Rigoo)= — 1.
+Thus
+(4G) || ||? =9+3-1= 12
+since there are three rotations through 180° and four each through 120° and 240°.
+We see that this three-dimensional representation is irreducible. Since the sum of
+squares of the degrees of all irreducible representations is 12, and 3? = 9, there must
+also be three one-dimensional representations. These can be found as follows: let H
+be the subgroup of T consisting of the identity and the rotations through 180°. Then
+H is a normal subgroup and hence any representation of the quotient group, T/H,
+lifts to a representation of T. But T/H is just the cycle group C3, which has three
+one-dimensional representations. Thus the character table of T is given by Table 8.
+For the group O, observe again that the subgroup H consisting of the identity and
+the 180° rotations is a normal subgroup. This time, the quotient group is S;, whose
+character table we have already computed. The representations of the quotient group
+S3 give rise to two one-dimensional representations and one two-dimensional
+representation. Since 24 — 6 = 18, and there are five conjugacy classes altogether, we
+conclude that there are also two three-dimensional representations. One of these is
+the representation of O as the group of symmetries of the cube in three-space. The
+other is the representation of O as the group Ty on three-space. The character table
+of O is thus given as in Table 9. Notice that all the entries in the table are integers.
+This is because O ~ S4.

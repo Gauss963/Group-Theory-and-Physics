@@ -1,0 +1,28 @@
+196 Compact groups and Lie groups
+6s—— sp sd—— |S 4f ——
+Ss—— 4d
+cc ?P—— 3d
+3
+2p—
+2— >?
+ls—
+Fig. 4.2
+If V(r) is close to — e/r we would expect these levels to be close to those of the hydrogen
+atom. Furthermore, we would expect some selection rules for the absorption spectrum.
+Indeed since the (dipole) operator for the absorption spectrum is a vector operator and
+VYi@VU=VN-1OVUOVi+r
+we expect only transitions with Al = + 1,0, ie. between adjacent columns. Further-
+more, V(r) is invariant under inversion x > — x so we have selection rules for the group
+Z,={I, — I}. Now the A, for | even come from even degree polynomials, hence
+correspond to the trivial representation of Z,, while for | odd it corresponds to the non-
+trivial, odd representation. But V, is clearly odd, so the transition Al = 0 is not possible
+and we must have
+Al= +1.
+We thus expect an absorption spectrum coming from transitions that look something
+like Fig. 4.3.
+—sd ey
+—s4a
+3d
+2s
+ls
+Fig. 4.3

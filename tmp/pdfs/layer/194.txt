@@ -1,0 +1,39 @@
+180 Compact groups and Lie groups
+Let us show how the fact that irreducible characters have unit length in L7(G)
+determines the possible form for characters of SU(2). Indeed, let (p,V) be some
+irreducible unitary representation of SU(2). Then
+e” 0
+Pp 0 ei
+is a unitary matrix, so V decomposes into a direct sum of eigenspaces. So we can find a
+basis v,,...,v, of V such that
+e? 0
+p (5 a) vj = A(8)0;-
+By the representation property, we must have
+440; + 82) = 4(8:)4,8)
+so
+4; = expic,0
+for some integer c,. If y denotes the character of the representation, then
+(8) = Yexpic,@
+Our problem is to determine the possibilities for the c;. For example, since x is a
+function of cos 6, we know that for each c; that occurs, —c; must also occur. Now
+consider the condition
+1=(%0= 2 i, (0) 7() sin? 6 d0
+1 (2* _
+-2| (0)(0) sin? 0.40.
+TJo
+Write
+sin? 6 = 4(1 — cos 26) = 4(2 — exp 2i0 — exp( — 2i0))
+so
+Lim a [2
+1=(%y= an x Da exp icj0-exp(—ic,6)(2 — exp 216 — exp —2i0) dd.
+j=ik=1Jo
+Now f3*expmidd@=0 if m40 and =2n if m=O. So in evaluating the above
+expression, we multiply out and only keep terms which multiply to one. We have
+11
+n terms where j =k each giving qn? yielding n;
+Tu
+2a terms from j #k where c;=c, giving 2a;
+2b terms where j#k and c;=c,+2 each yielding ih ae(- 1)
+t
+yielding —b.
+So (z|y) =n + 2a — b. Now b can be at most n— 1,son—b+2a>1 + 2aand this can

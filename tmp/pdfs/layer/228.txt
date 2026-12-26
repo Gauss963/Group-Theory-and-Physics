@@ -1,0 +1,38 @@
+214 Compact groups and Lie groups
+orthonormal basis in this model consisting of eigenvectors of
+If we are given any other representation (o, W) equivalent to (p,, W,), then the image
+of |s,s> in W under any equivalence is determined up to a phase factor by requiring
+it to be of unit length. Fixing this phase factor then determines an orthonormal basis
+in W. Thus, for example, in the right-hand side of
+V,@V,=Vo+V,4+V2,
+fixing three phase factors, one each for Vo, V, and V2, determines an orthonormal
+basis of the right-hand side. On the other hand, the orthonormal basis for each of
+the factors V, determines an orthonormal basis of the left-hand side and we can
+ask for the matrix which gives the change of basis.
+Let us illustrate this computation for the case of V, and V,, together with some
+mathematical consequences, before we describe the general case. We shall use some
+alternative notation whose physical meaning we will explain. But for the moment,
+everything we do is strictly mathematics. So, in addition to the |s,j> nomenclature,
+let us introduce names for the basis elements with s =} and s=1 as
+p=13.3
+n=|3,—4)>
+and
+n* =|1,1>
+n° =|1,0)
+n =(1,-1)
+so that p, n form a basis V, and n*,nx°,x~ form a basis of V,. Thus
+POx*,pOx,pOx n@x*n@rn@n
+form an orthonormal basis of V = V, @ V,. For any linear operator A on V=V,@V,
+we can compute its matrix elements with respect to this basis, which we shall denote
+by the following notation: A,_,= (Av, u) for any basis elements u, v, etc., where (,)
+denotes the scalar product; in other words, A,_,, is the coefficient of u in the basis
+expansion of Av. So, for example,
+A 0 =(A(p@x°), p@z_ )ete.
+P@x <p@r
+Now if A is an SU(2) morphism, then these 36 coefficients depend really on only two
+parameters. To see this explicitly, we must pass from the above basis to a basis
+adapted to the direct sum decomposition V = V;® V,. Once we have chosen such a
+basis, we let C denote the change of basis matrix so that A = CBC~', where, by Schur’s
+lemma, the 6 x 6 matrix B is of the form
+A, 0
+0 w,/)

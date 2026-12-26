@@ -1,0 +1,31 @@
+274
+The irreducible representations of SU(n)
+Table 41.
+Weight vector m a(I3) oY) aT)
+ale 1 3t
+1,0 = 1 >
+= (2, 1,0) 5 5}
+1 3t
+orf e 1,2,0) -5 1 >
+2 (1, 2, 0) 3 7
+(er fie (2,0, 1) 1 0 0
+e3
+61] e2 (1, 1, 1) 0 0 0
+e3
+bal be) (1,1, 1) 0 0 0
+er
+f2)/°2 (0,2, 1) -1 0 0
+e3
+1 [es 1 3
+1,0,2 x - ->
+x (1, 0, 2) 3 1 5)
+e2 Hes 1 3
+0,1 — - ->
+a (0, 1, 2) 3 1 5)
+: i
+. .
+z (4) GD
+ol;
+45-1) Gy-1)
+. .
+Fig. 5.4

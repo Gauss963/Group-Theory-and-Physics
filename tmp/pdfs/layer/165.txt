@@ -1,0 +1,33 @@
+3.10 Parity 151
+the operator of spatial inversion:
+Xo Xo
+x —x
+g=|\"\5 1
+x2 —X2
+x3, — X3
+In terms of 2 x 2 matrices, the operation Y has a very simple expression. For any
+matrix
+let M* denote its ‘cofactor matrix’
+so
+and
+(M,M2)"=M3M¢
+for any two matrices M, and M,. Now if
+Xg—X3  Xy tix
+X= ‘0 3 1 2
+X,—1X2 Xp +X3
+then
+xe Xg+X3  —X,—ix,
+=x, +ix, Xy—X3]°
+So we see that when we represent points of Minkowski space as self-adjoint 2 x 2
+matrices, we have .
+P(X) = X*.
+Notice that A* = A~! if det A = 1, so
+PAX A*) = (A*)°X*A4
+= A*-lyag-l
+for AeSI(2, C).
+Notice that if the group H in our semidirect H © N product is enlarged from H =
+SI(2,C) so as to include Y, then we see from the preceding equation that
+PA=A*'P
+or
+(PAP™')X = A*-1X (10.1)
+for AeSK(2,C) and X self-adjoint.

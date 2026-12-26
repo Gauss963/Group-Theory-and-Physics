@@ -1,0 +1,44 @@
+Preface xiii
+cultural importance (and is, of course, central to solid state physics) but too technical
+to be included in the introductory first chapter.
+Appendix B provides the necessary background on tensor products, as this material
+is not always included in the standard linear algebra course.
+Appendix C provides proofs of some of the more technical aspects of the repre-
+sentation theory of the symmetric group. I chose to follow the beautiful 1977 paper
+of James. This method illustrates the power of the Gel’fand approach to
+integral geometry. Alternative approaches to this theory, such as via Hopf algebras
+or combinatorics, have their own individual merits, and are available elsewhere.
+Appendix D gives the proof (following Bargmann) of Wigner’s theorem on the
+symmetries of quantum logic. This theorem lies at the heart of the application
+of group theory to quantum mechanics. It is the quantum mechanical version of
+the fundamental theorem of projective geometry. As it is not usually included in
+the standard texts, I thought it important to include it here.
+Appendix E gives the proofs of the basic facts about the representations of compact
+groups. The treatment is concise and standard, and practically no hard theorems in
+functional analysis are used. Nevertheless, I felt that it would be too much of a
+distraction from the main storyline to include this material in the main
+text.
+Appendix F includes no mathematics at all. It is devoted to a history of 19th
+century spectroscopy. Many quantum mechanics texts start with a little of the
+prehistory of the subject, usually beginning with the Bohr atom. But it took a
+century of research to reach Bohr’s epoch making paper, and during most of that
+period the existence of atoms was in dispute, not to say the existence of subatomic
+constituents. My feeling is that we are in a similar state today with regards to quarks
+and their possible constituent components. So a look back at how the science of
+spectroscopy actually progressed might be a source of comfort and amusement during
+our present period of groping towards an understanding of the deeper components
+of matter. My guides to the original literature were early Encyclopedia Britannica
+articles, all written by key players (that is how it was in those days) and the excellent
+unpublished Ph.D. thesis by Clifford Lawrence Meier entitled ‘The role of
+spectroscopy in the acceptance of an internally structured atom 1860-1920’, submitted
+to the University of Wisconsin in 1964. Of course, I bear the responsibility for the
+judgment calls in the shaping of the story.
+Appendix G is taken from my joint book Geometric Asymptotics, written with
+Victor Guillemin. I try to give a taste of how the fixed point theorems given in
+the text in the finitistic setting can be formulated and proved in the framework
+of differential topology.
+A word about prerequisites. I have tried to make the demands on the mathematical
+background of the reader as modest as possible. A course in multivariate calculus
+and linear algebra, together with an elementary physics course, should suffice.
+Especially if the reader will forgive my occasional lapses into more advanced material.
+y"abwin

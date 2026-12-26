@@ -1,0 +1,34 @@
+5.11 Quarks 291
+Let us now take the spin into account. We are assuming that the quarks are spin +
+particles. Thus we are regarding a quark state as lying in C? @ C? under SU(3) x SU(2).
+Now we have already mentioned that the A’s are spin 3 particles. Thus, if the A is to be
+regarded as an element of T;(C* @ C”) = T;(C*)® T3(C?), the T;(C”) component is
+S°(C?) since this is the J =} representation of SU(2). Thus, the decouplet will
+correspond to the irreducible representation of SU(3) x SU(2) on S3(C*)@S*(C?).
+Notice that
+$3(C3) @ S3(C?) < S3(C3 @C?).
+Also notice that C? @ C? is six dimensional so that dim S3(C? @ C?) = 56. We claim
+that
+S{C7 OC?) =S1C) SCO U" (813) @ UF (S12))
+56 = 40 + 16
+= 10 x4 + 8x2
+as representations of SU(3) x SU(2). A dimension count will show that to prove the
+above decomposition, it is enough to prove that
+Tel (C)@ Tpa(C)
+contains some symmetric tensors. Here we use
+Too (Cc)
+to denote the subspace of T,(C*) transforming as the representationg5 of S3. That
+ja]
+is, it is the space we denoted wi for the space V=C%, and similarly for C?.
+Indeed, the space Taal) is a direct sum of copies of Upp (SKV) for V=C?
+or C*. So Tyal (c) )® TyalC) is a direct sum of the irreducible representations
+Uppal (SL( (3))® Up (SIQ)). If we think of Tpal® Thal?) as a subspace of
+T;(C*) @ T;(C?) = T3(C? @ C2), the set of symmetric tensors in Tyo Tal)
+is an invariant subspace, and so must be a direct sum of copies of Up (SL(3))@
+Up (SIQ)). However, this space is already 16 dimensional. So if we prove that
+S9(C? @C?)A Tay (C*)@ Ta, (C”) # {0},
+then, since 56 — 40 = 16, we will know that the above intersection consists precisely
+of one copy of Upo(SLB))@ Upa(SIQ)). Now we know from the representation
+theory of S; (indeed it is a trivial computation with characters) that
+Qo
+Fo @Fu = FODg Fa @ Fo

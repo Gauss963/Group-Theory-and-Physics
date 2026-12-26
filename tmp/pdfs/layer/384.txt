@@ -1,0 +1,37 @@
+370 Appendix E
+Xu,(a)v(b). Then, letting (r;;) denote the matrix of the irreducible representation in
+question, we have
+F(gah~*, gbh-*) = Yufgah~ ')v(gbh~")
+= (5 CLD in) u,(a)v{b)
+= F(a,b)
+since the matrix (;,) is unitary. In particular,
+Yuwie) = F(g, e) = Fle,g~*)
+=Yulewi(g- 1) = Yuleaig).
+If we set v =) u,(e)v;eW,, the above equation asserts that 5e W,. Now the space of
+all functions of the form #, veW, is clearly an invariant subspace for G x G, and
+hence must coincide with W,. If we take W, = W, in the above argument, we see
+that weW, if and only if weW,, so that any two equivalent irreducibles in the
+decomposition of L?(G) under G x G coincide.
+We now propose to show that these irreducibles are isomorphic under G x G to
+the irreducible representations of G x G on Hom(V,V)=V @ V*, as V ranges over
+the finite-dimensional irreducible representations of G. Indeed, given u@ v*eV @ V*
+we obtain a function f,9,* on G defined by f,,g,+(g) = v*(gu), and it is clear that this
+extends to a map of V@V*-—L7(G). The group G x G acts on V@V* and
+Foginuoe(@) = Squont'4(@) = v*(h™ Sagu) = fyg,+(h™*ag)
+so that the map is equivariant for the action of G x G. Since G acts irreducibly on
+V, and hence also on V*, we can conclude that G x G acts irreducibly on V@V*.
+Indeed, if we examine the proof of the assertion on p. 66, we see that the proof
+works without change for the case of compact groups. Thus each V @ V* does occur
+exactly once in the decomposition of L7(G) under G x G. If we knew that every
+irreducible finite-dimensional representation of G x G must be a tensor product
+of irreducibles, we could conclude that every irreducible subspace in L?(G) must be
+equivalent to a representation of G x G on Hom(V’, V) = V@ V™. By Schur’s lemma,
+we could conclude that V ~ V’ if we found a non-zero element in this space which
+was invariant under all (g, g)eG x G. Let us establish the existence of such a non-zero
+G-invariant vector in any G x G irreducible subspace, W, of L(G). Let wy,...,w, be
+an orthonormal basis of W. Let B(a, b) = w,(ab~)w, te +w,(ab~ ‘wp, so that
+B:G x G>W, and
+B(ha, gb) = w,(hab~'g~!)w, + -+- +w,(hab~'g~!)w,
+= (h, h)B(a, b).
+Since B does not map all of G x G into zero, it follows that B(e,e)=0. But it also
+follows directly from the above equation and the definition of B that B(e, e) is invariant

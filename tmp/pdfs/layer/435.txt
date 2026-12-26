@@ -1,0 +1,42 @@
+Characters and fixed point formulas for Lie groups 421
+restriction of y to H. We can evaluate the left-hand side by writing it as the trace of the
+operator K,. In computing this trace, we will get the same answer whether we compute
+it on L?(E) or on C*(E). But on L?(E) we already know that K,=(1/d)P,,, where dis the
+dimension of the irreducible representation corresponding to yp, i.e. d = p(e), and P, is
+the projection onto the sum of subspaces isomorphic to the y representation. Thus
+trK, gives precisely the number of times that representations occur in the induced
+representation. This completes the proof of the Frobenius reciprocity theorem for
+compact Lie groups.
+Let us now return to the more general case where we do not necessarily assume that
+G is compact, and examine the question of the nature of the singularities of the
+character, x. Since x is the push forward of a smooth section on W, its singularities are
+certainly no worse than those of the push forward of a measure, which is always a
+measure. We can ask whether the measure is absolutely continuous relative to Haar
+measure, i.e. whether the generalized function, , is actually locally integrable. For this
+we use the following criterion due to Dave Schaeffer:
+Let F:X > Y be a smooth map, and let A; < X be the set of critical
+points of f, ie. the set of x at which df, is not surjective. If A; has
+measure zero, then for any smooth density p on X, the generalized
+density, F,p is an absolutely continuous measure on Y. If A; is not of
+measure zero, then we can always find a smooth p with F,p not
+absolutely continuous.
+The proof is quite easy. Let Cp = F(A,), and C;,, = F(A supp p). By Sard’s theorem,
+we know that Cy has measure zero, and so C;., is compact and of measure zero. We
+know that p is smooth on Y — C,.,, since F is a submersion of A,. To show that F, is
+absolutely continuous, it therefore suffices to show that F, assigns measure zero to
+Cp,p. But
+i} Fyp= I p
+Crp F7'Cpp)
+~ | et | e
+Ap (X—Ap)oF'Cp.p)
+The first integral vanishes since A; has measure zero, and the second integral vanishes
+since F is a submersion on X > Ar. Conversely, if Ar does not have measure zero then
+we can find a smooth density such that the first integral is not zero.
+Let us apply this criterion to the case of characters on analytic groups. (Actually all
+Lie groups are analytic. Rather than prove this fact, we simply observe that all the
+groups that arise as algebraic matrix groups that we shall consider are obviously
+analytic.) In this case, where G and H are analytic groups, the manifold W is analytic,
+and so the set of singular points for the projection 7, is an analytic subvariety. In this
+case (assume for simplicity that W is connected) either the set of singular points is a
+proper analytic subvariety, and hence of measure zero, which will happen if there is at
+least one regular point, or zg is singular at all points, in which case x is concentrated on

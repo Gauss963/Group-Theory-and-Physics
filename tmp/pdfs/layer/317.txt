@@ -1,0 +1,40 @@
+5.13 Where do we stand? 303
+m=0 in (13.1), but the Higgs mechanism ends up with some of the fermions having
+mass. The mathematics of confinement is not yet understood. However, the Higgs
+mechanism, and the associated notion of spontaneous symmetry breaking, has a
+differential geometric meaning in terms of the ‘reduction of the principal bundle’.
+Let Px >M be a principal bundle with structure group K over the base manifold
+M. There are various geometrical objects that we can associate with Px. For example,
+if the vector space F is a K module, then we can construct the associated bundle to
+F and then consider the space of j-forms on the base with values in this vector
+bundle. Let us denote the space of all such j-forms by «(M, F) or »/(F). Let us
+denote the direct sum (over j) of all the »//(M, F) spaces by .o/*(M, F). We may want
+to consider various different modules, F. Summing over various different F’s that
+come into consideration gives us a space which we shall denote by «/*(Px). We can
+also consider the space of all connections on Px which we have denoted by @. By a
+field we shall mean an element of the space «/*(Px) x @. We shall denote the general
+field by ¢.
+Let AutPx denote the group of all diffeomorphisms of Px which commute with
+the action of K. Then AutP,x acts on the space of all fields, /*(Px) x @. We can
+construct Lagrangian densities
+L: of *(Px) x € + C%(M)
+out of geometric data which will be equivariant for the action of Aut Px, or at least
+for the action of a large subgroup of AutP,. For example, the Lagrangian density
+given in (13.1) will be equivariant under the subgroup of AutP, which induces a
+transformation of M, which is an isometry. More generally, suppose that M has a
+(pseudo-) Riemann metric and that the Lie algebra of K is given a K invariant scalar
+product as is each of the representation spaces, F, that enter into our definition of
+the geometrical fields. Then we can consider various scalar valued functions on M
+built out of the geometrical fields such as
+jo? wet*(F)
+Idol? wea (F), Ae
+|jcurv(A) ||? Ae@
+Vif) fed (F),V:F>R,
+where in the last item V is a K invariant function on F. If we have a projection of
+Px onto a sub-bundle of the bundle of orthonormal frames of M, so that T(M) and
+T*(M) are associated bundles to Px, then we might also have expressions such as
+W(f,o),
+where W is some K invariant polynomial.
+In any event, we can build some Lagrangian density, L, out of these objects and
+then integrate L(#) with respect to some volume density, dvol, to obtain
+L(¢) = [crave (13.3)

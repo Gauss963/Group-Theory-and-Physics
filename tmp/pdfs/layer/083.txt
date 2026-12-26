@@ -1,0 +1,33 @@
+2.7 Character tables 69
+Then
+trp(fu@)=Yf@trplau@)
+=YS(a)<au,!>
+=L/@fia"').
+We may identify #(G) with F(G)* if we consider he A(G) as a linear function on
+F(G) sending f into ¥ f(a) h(a~'). Then the above equation says
+p: F(G) > W® W* is the transpose of the map W@ W* > F(G)
+which we know to be injective. But this means that is surjective. But the image of
+consists of linear combinations of the p(a). We have thus proved the important
+if(p, W) is an irreducible representation, then the p(a),aeG spanallof (6.6)
+Hom (W, W).
+In fact, we have proved more: let W,,..., W, be any family of inequivalent irreducible
+representations. Then the map of W, @W@---®W,@ Wi > F (G) is injective, so
+the transpose is surjective. This means that
+given T,¢Hom(W,, W,), T,¢-Hom(W,, W,),..., T,¢Hom (W,, W,), (6.7)
+there is an fe. ¥(G) such that
+PP) = Ty Pl) = The
+2.7 Character tables
+Let 71,...,%, be the distinct irreducible characters of the group G, and let C,,...,C,
+denote the distinct conjugacy classes. We denote by ;(j) the (constant) value of the
+character y; on any element of the conjugacy class C;. Then
+(4%) = (V/#G) Y xa ya) = (1/#G) y (AC) xd Dxe()-
+acG
+We can thus write the orthogonality relations (4.6) and (4.7) as
+wart G if i=k
+(HCA ++ HC dorado = {FP I I a)
+We can write the orthogonality relations (6.4) and (6.5) as
+ATR aT #G if j=l
+(#C)Dai +0 + x D%00I -{ 0 iv! : (7.2)
+Equations (7.1) and (7.2) can be summarized in the form ofa table. We label the columns
+by the conjugacy classes, indicating, alongside C;, the number of its elements #C;. We
+label the rows by the characters 7;, and place the value 7,( j) in the i, j position. Then (7.1)

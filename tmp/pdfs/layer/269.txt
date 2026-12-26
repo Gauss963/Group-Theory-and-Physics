@@ -1,0 +1,36 @@
+55 Description of tensors belonging to W, 255
+so
+E,= ¥, (sgno)on.
+aeCe
+meRt
+(The elements A,, B, and E, are in the ‘group algebra’ of S,- the space of linear
+combinations of group elements. We can think of this space as A(S,) — the space of
+functions on S, if we identify the group element t with the delta function 6,.)
+The element E, acts on T,V and we claim that
+U,@e, = {d(e), 6eHoms (F,, T,V)} = E(T,V).
+In other words, we claim that the desired set of tensors is precisely the image of T,V
+under E,. For example, if t = 37, then we claim that the corresponding space {$(e,)}
+is spanned by all tensors of the form
+X@y@zt+y@x@z—-zZ@y@x—z@x@y
+while if t= 13 we would get the space spanned by all tensors of the form
+x@y@z+z@y@x—y@x@z—-z@y®@x.
+To prove the claim, we first point out that for any zeS,
+7B, = B, if and only if weR,, i. if and only if x{t} = {t}.
+Thus the map of S,-B, > M, sending 7B, into {nt} = x{t} is well defined. This extends to
+an identification of the space {(S,-B,)} of all expressions (.,<s,4,7)"B, > F(M,) sending
+(La,7). B, into Ya,6,,. Under this map, E, = A," B, goes into e,. Now F, is spanned by
+all linear combinations of te, as t ranges over all of S,. Since F, is irreducible, this
+means that we can identify F, with the space of all left multiples of E, in the ‘group
+ring’ F(S,) of S,, ie. with the set of all expressions f-E,, where f = Ya,t.
+We let L, denote this space. In Chapter 2 we proved that multiplication by E,on F,
+carries every element into some multiple of e,, hence left multiplication by E, on L,
+carries every element into some multiple of E,. In particular,
+E? =c,E,
+where c, is some constant. We claim that c, #0. In fact, let f, = dim L, = dim F,.
+We claim that
+rt
+Indeed, consider the operation « of right multiplication by E, on the group ring, i.e.
+af) =fE,.
+Then «(F(S,)) < L, and, for each gE,eL,,
+7
+a(gE,) = gE,E, = c,gE,.

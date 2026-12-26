@@ -1,0 +1,59 @@
+<div data-bbox="25 9 74 27" data-label="Page-Header">164</div>
+<div data-bbox="251 9 740 27" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="25 46 972 87" data-label="Text">
+<p>(Notice that <math>k \in H'</math>, and so acts on <math>V'</math> via <math>s'</math>, and <math>g_i^{-1}kg_i \in H''</math>, and so acts on <math>V''</math> via <math>s''</math>, so that (11.8) makes sense.)</p>
+</div>
+<div data-bbox="25 89 972 129" data-label="Text">
+<p>Putting the various identifications together into (11.6) we obtain the following formula (due to Mackey):</p>
+</div>
+<div data-bbox="120 141 972 180" data-label="Text">
+<p>the representation of <math>G</math> on <math>\text{Hom}(\Gamma(E'), \Gamma(E''))</math> is equivalent to the direct sum of the induced representations: (11.9)</p>
+</div>
+<div data-bbox="377 192 609 212" data-label="Equation-Block">
+<math display="block">(s^1 \uparrow G) \oplus \cdots \oplus (s'' \uparrow G)</math>
+</div>
+<div data-bbox="120 224 875 284" data-label="Text">
+<p>where the sum is taken over all <math>H'</math>, <math>H''</math> double cosets in <math>G</math>, and where the <math>s^i</math> are the representations given by (11.8) on the subgroups, <math>G_i</math>, defined by (11.7)</p>
+</div>
+<div data-bbox="25 295 972 356" data-label="Text">
+<p>Let us be given two representations, <math>r^1</math> and <math>r^2</math>, of the group <math>G</math> on the vector spaces <math>W_1</math> and <math>W_2</math>. We denoted by <math>\text{Hom}_G(W_1, W_2)</math> the subspace of <math>\text{Hom}(W_1, W_2)</math> consisting of those <math>T</math> which satisfy</p>
+</div>
+<div data-bbox="348 367 640 389" data-label="Equation-Block">
+<math display="block">r_g^2 T = Tr_g^2 \quad \text{for all } g \in G.</math>
+</div>
+<div data-bbox="25 398 972 521" data-label="Text">
+<p>Thus <math>\text{Hom}_G(W_1, W_2)</math> consists of all invariant elements of <math>\text{Hom}(W_1, W_2)</math> under the action of <math>G</math> given by the representation <math>\text{Hom}(r^1, r^2)</math>. We wish to use (11.9) to compute <math>\text{Hom}_G(\Gamma(E'), \Gamma(E''))</math>. Now (11.9) identifies the representation space <math>\text{Hom}(\Gamma(E'), \Gamma(E''))</math> as a direct sum. The space of invariants in a direct sum is the direct sum of the invariant elements in each summand. So to apply (11.9) we need a little lemma telling us how to compute the invariant elements in an induced representation.</p>
+</div>
+<div data-bbox="25 522 972 561" data-label="Text">
+<p>Let <math>s</math> be a representation of a subgroup <math>H</math> of the group <math>G</math>. Then there is a vector space identification</p>
+</div>
+<div data-bbox="385 574 972 593" data-label="Equation-Block">
+<math display="block">\text{Inv}_G(s \uparrow G) = \text{Inv}_H s, \quad (11.10)</math>
+</div>
+<div data-bbox="25 604 972 665" data-label="Text">
+<p>where the left-hand side is the space of invariant elements in the induced representation, <math>\Gamma(E)</math> under the action of the group, <math>G</math>, and the right-hand side denotes the invariant elements under <math>H</math> of the representation <math>s</math>.</p>
+</div>
+<div data-bbox="25 687 862 707" data-label="Text">
+<p><i>Proof</i> Let <math>f</math> be an element of <math>\Gamma(E)</math>. To say that <math>f</math> is invariant means that</p>
+</div>
+<div data-bbox="407 718 580 738" data-label="Equation-Block">
+<math display="block">af(a^{-1}x) = f(x)</math>
+</div>
+<div data-bbox="25 742 59 758" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="446 760 593 779" data-label="Equation-Block">
+<math display="block">f(ax) = af(x)</math>
+</div>
+<div data-bbox="25 790 972 871" data-label="Text">
+<p>for all <math>a \in G</math>. Since <math>G</math> acts transitively on <math>M = G/H</math>, this shows that an invariant <math>f</math> is determined by its values at one point, say the point <math>x = H</math>. Taking <math>a \in H</math> shows that <math>f(x)</math> must be invariant. We thus have a map, <math>f \rightsquigarrow f(x)</math> of <math>\text{Inv}_G(s \uparrow G) \rightsquigarrow \text{Inv}_H s</math>, and it is easy to see this is a bijection.</p>
+</div>
+<div data-bbox="54 872 922 892" data-label="Text">
+<p>If we now plug (11.10) into (11.9), we get the Mackey formula for invariants:</p>
+</div>
+<div data-bbox="171 902 972 924" data-label="Equation-Block">
+<math display="block">\text{Hom}_G(\Gamma(E'), \Gamma(E'')) \sim \text{Hom}_{G_1}(V', V'') \oplus \cdots \oplus \text{Hom}_{G_n}(V', V''), \quad (11.11)</math>
+</div>
+<div data-bbox="120 933 875 975" data-label="Text">
+<p>where the subgroup <math>G_i</math> is given by (11.7), and where <math>k \in G_i</math> acts on <math>V'</math> via <math>s'_k</math> and on <math>V''</math> via <math>s''(g_i^{-1}kg_i)</math>.</p>
+</div>

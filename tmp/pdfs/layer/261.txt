@@ -1,0 +1,39 @@
+51 The representation of GI(V ) 247
+symmetric tensors and the space A?V consists of anti-symmetric tensors. The space
+S?V is spanned by vectors of the form 4(x @y + y @x) and is a direct sum of }n(n + 1)
+copies of the trivial irreducible representation of S, while A?V is spanned by tensors
+of the form 3(x@y — y@x) and is thus a direct sum of $n(n — 1) copies of the sgn
+representation of S,. Here n=dim V. Notice that if dimV =1 then there are no
+anti-symmetric tensors, ie. A?V=0. If A is a linear transformation on V then A acts
+on VV by sending x @y into Ax @ Ay (and extending linearly to all tensors). This
+action commutes with the action of S,. In fact,
+A(12)x @y = Aly @ x) = Ay @ Ax = (12)Ax @ Ay = (12)A(x @y).
+Thus the group, Gi(V), of all linear transformations of V, acts on V@V in such a
+way that all of its elements commute with the action of $3. In particular, each of the
+spaces S?V and A?V is invariant under the action of Gi(V). It is not hard to check
+directly that the representation of GI(V) on each of these subspaces is irreducible.
+The purpose of the present section is to develop the corresponding facts when the
+two-fold tensor product, V @ V, is replaced by the r-fold tensor product V@---@V.
+Let T,V denote the space V@---@V (r times). Thus T,V is spanned by the
+decomposable tensors vy, @ :-- @v,. The group S, acts on the set of such decomposable
+tensors by
+SV, @ ++ OV) =V5-1(1)@  @Vs-1—, SES,-
+In other words, regard the set of entries v,,..., v, occurring in the decomposable tensor
+as a function from the r-element set {1,...,r} to V and let S, act as it usually does on
+functions. From this point of view it is clear that we do indeed have a group action,
+but we repeat the proof:
+S(e(V, @ ++ @V,)) = (¥,-1(2) @ + OV)
+= Vn ts-1) @ 7 OVe-1g-1(07)
+= (st)(V; ® + @y,).
+We emphasize that the elements of S, permute the positions of the vectors occurring in
+the tensor product but do not change the vectors themselves. For example, when r = 3,
+(123)(x @y @z)=z@x@y.
+It is clear that this action of S, on decomposable tensors extends by linearity to give a
+representation of S, on T,V.
+If A is a linear transformation on V we define the transformation T,A on T,V by
+T,Alv, @-- @Y,) = AV, @-@ Av,
+for decomposable tensors and extending by linearity to all of T,V. It is clear that every
+transformation of the form T,A commutes with the action of any seS,.
+It is also clear that
+T,AB = T,AT,B
+So we get a representation of Gi(V) on T,V. The main task of the next two sections is to

@@ -1,0 +1,39 @@
+292 The irreducible representations of SU(n)
+Thus
+Top (C)® Tpal€’)
+contains a non-trivial subspace which transforms as the
+(trivial) representation under S3, i.e. contains symmetric tensors. Thus
+SC? @C?) = S(C*)@S(C?) + Taal) ®T,(C?).
+a(C7)~Vy
+Now
+T,
+|
+as a representation of SU(2), and this is the spin of the nucleon. This suggests that the
+baryon decouplet and the octet both fit together as S3(C? @ C?) according to the above
+decomposition. This is given striking confirmation from the study of nucleon magnetic
+moments, which will also allow us to compute quark masses. We first need to make
+some preliminary remarks.
+In (classical, non-relativistic) electromagnetic theory, the magnetic energy of a small
+magnet in the presence of magnetic field B is given by
+Ema = — HB
+where pt is the magnetic (dipole) moment. Now the magnetic field B (at a given point) is
+an element of A(R) ~ su(2) = 0(3). So, in quantum mechanics, # should be considered
+as a representation operator corresponding to the (coadjoint) representation of SU(2)
+on su(2)* ~ su(2). Since the angular momentum is also such a representation operator,
+we expect that
+H=ps
+where yp is a scalar and J is the angular momentum. Indeed, in classical physics, a
+magnet is considered as coming from a small current loop: if a particle of charge q
+moves with velocity v in a circular orbit of radius r, the particle revolves v/2zr times/s
+and hence produces a current qv/2zr. The magnetic moment of such a magnet is given
+by
+1 1
+—current x area = —qur
+c 2c
+(pointing in the direction perpendicular to the plane). The angular momentum of a
+particle moving in such a circle is
+mor
+(pointing in the same direction). So classically we have
+q
+=ily
+BF me

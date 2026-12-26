@@ -1,0 +1,40 @@
+Bravais lattices and crystal classes 319
+a ee ee
+~~ & & &
+a
+A & & &
+1 2
+(a) (6)
+Fig. A.6
+VV VV
+VW WW
+WV NV
+VV VV
+the orthorhombic case drawn on p. 317, with the understanding that the outside figure
+is meant to now be a cube.
+We summarize our results in the Table 47. We have not derived the results in the last
+column. They can be easily obtained by examining the representations of the various
+subgroups of the seven listed groups in terms of the Bravais lattices. The detailed list of
+arithmetical classes can be found in the book by Burkhardt.
+We close this section with a brief discussion of why the knowledge of (F, L) still does
+not determine the crystallographic group. Consider the patterns shown in Fig. A.6 in
+the plane. Both patterns admit the same set of translations as symmetries. The first
+pattern (a) also admits the linear transformation, t, as a symmetry, where t is a
+1 0
+0 -1
+symmetry of the second pattern (b), but only the glide reflection
+(C2) )G)*G)
+For both cases, the group F consists of J and t and it acts in the same way on L.
+But in the first case, the group of all symmetries actually contains a subgroup
+isomorphic to F. In the second case, the group, G, of all symmetries does not contain
+a subgroup isomorphic to F, even though F = G/L.
+From an abstract point of view, it turns out that the question boils down to the
+following: given a group F which acts as automorphisms of some commutative group,
+N, in how many different (i.e. non-isomorphic) ways can we find a group G which has N
+as a normal commutative subgroup with G/N ~ F and such that the induced action of
+G/N on N is the specified action of F on N. Such a group, G, is called an extension of the
+group F by N. The general analysis of the problem of group extensions, together with
+some of the key tools in the theory, was developed by Frobenius as an outgrowth of
+his study of the crystallographic groups. The subject is now part of the theory of
+cohomology of groups, a branch of homologial algebra.
+reflection about the x axis, =( ) The reflection, t, does not occur as a

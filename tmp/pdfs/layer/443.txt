@@ -1,0 +1,108 @@
+Jacobi's identity, 236
+kaon, 279
+Klein-Gordan equation, 226
+K-meson, 278
+Laguerre polynomials, 193
+lambda hyperon, 220
+lattice, 31, 308
+lattice basis, 31
+law of corresponding angles, 16
+law of rational indices, 20, 33
+Lefschetz fixed point forumula, 415
+lepton, 157, 276
+Lie algebra, 236
+Littlewood—Richardson rule, 341
+Lorentz boost, 10
+Lorentz group, 6
+Lorentz metric, 6
+Lorentz transformation, 7
+Mackey decomposition formula, 162
+Mackey double coset formula, 164
+Mackey formula for invariants, 164
+magic numbers, 209
+mass acquisition, 308
+mass shell, 225
+maximal weight vector, 264
+Maxwell's equations, 227
+mean ergodic theorem, 360
+meson, 157, 276
+Minkowski space, 7
+monoclinic lattice, 315
+morphism, 24, 49
+multiplier, 157
+Murnaghan-Nakayam rule, 90, 350
+normal subgroup, 135
+number of orbits = dim Hom, 64
+octahedral group, 16, 30
+orbit, 13
+orbits of SI(2, C) in R', 145
+orthogonal group, 3
+orthogonality relations
+characters, 58
+matrix elements, 56
+orthorhombic lattice, 317
+parity operator, 151
+choices for cover, 152
+parity violation, 155
+partition pair, 331
+Pauli exclusion principle, 201
+Pauli matrices, 7
+perturbation theory, 120
+Peter—Weyl theorem, 179, 366
+pion, 218
+pion—nucleon scattering, 218
+polarizability tensor, 134
+Index 429
+primitive cell, 311
+principal bundle, 112
+projective representation, 157
+proper Lorentz group, 11
+quark masses, 297
+Radon transform, 319
+regular representation, 64
+representation, 48
+representation operator, 118
+representations of SU(2), 181
+representative function, 178
+representative operator, 118
+resonance detection, 284
+resonances, 220
+root, 268
+root vector, 268
+scalar operators, 119
+Schoenflies notation, 29
+Schur’s lemma, 55
+selection rule, 119
+seven crystal systems, 314
+shell model of nucleus, 208
+similar representations, 49
+skew hook, 90
+special linear group, 2
+special unitary group, 4
+spherical harmonics, 188
+Steno, 16
+strangeness, 279
+strong interaction, 156
+subgroup, 3
+subrepresentation, 49
+support, 408
+symmetric group, 5
+table salt, 16
+tableau, 81
+tabloid, 79
+tensor operator, 118
+tetragonal lattice, 316
+tetrahedral group, 30
+transitive group action, 14
+triclinic lattice, 314
+unitary group, 4
+weak interaction, 156
+weight vector, 268
+Weyl equation, 233
+Wigner’s classification, 147-50
+Wigner’s fixed point formula, 102
+Wigner’s theorem, 354
+Young diagram, 78
+Young tableau, 81
+Young tabloid, 79
+Young’s rule, 341

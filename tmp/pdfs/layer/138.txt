@@ -1,0 +1,43 @@
+124 Molecular vibrations and vector bundles
+We can thus determine which of the irreducible components of a vibrating molecule
+makes its appearance as a fundamental transition.
+Thus, for example, in a molecule like methane, whose symmetry group is T,, we have
+computed the decomposition of the character of the nine-dimensional space of
+vibrations as
+tat 2 t+ 245.
+Here 7; is the character of the R° actions. So, although there will generically be four
+frequencies, only two of them will be observed as absorption lines corresponding to
+transitions from the ground state to a fundamental state.
+The transitions we have described so far have to do with absorption. Experimentally,
+a red-hot body emits infra-red radiation which is collimated and passed through a
+sample of the substance to be studied. It is then dispersed by a prism or grating and the
+amount of radiation in each small portion of the spectrum is measured. This is
+compared to the amount emitted. In this way, one detects the absorption spectrum.
+There is another procedure discovered by Raman in 1928 which, fortunately, has
+different selection rules. In Raman spectroscopy, an intense monochromatic beam of
+light, of (any) frequency v, is brought to bear on the sample and observations are made
+at right angles to the beam. Most of the scattered light has the same frequency, v, as the
+incident beam. But there will be a small amount of light at frequency v — vp (and less at
+v + vp), Where vg is known as the Raman line. The displacement vp is independent of
+the incident frequency and is associated with a ‘tensor’ operator, i.e. a representative
+operator, transforming according to the representation on the space of symmetric
+tensors S?(R°). Again, at room temperatures, the only important Raman transitions
+will be from the ground state to the fundamental state. So we must compare the
+fundamental state with S?(R°) to check which Raman lines will be observed. For
+example, we have seen that the representation of T, on R? @ R® has character
+B=ttbtistiss
+and we know that x, is the character of T, on the three-dimensional space of anti-
+symmetric tensors. So the representation on S?(R*) has character
+Mithatis.
+So all ground state to fundamental transitions can occur in Raman spectroscopy.
+The combination of infra-red and Raman spectroscopy can be very effective. For
+example, suppose that we have a molecule of the form AB, and we consider three
+possible shapes (Fig. 3.10). We can evaluate the number of fundamental eigenvalues
+and which are infra-red or Raman admissible. We let the reader check that we obtain
+Table 20 (we have already worked out the result for T,).
+In principle, we should be able to distinguish experimentally between these (or
+other) alternatives. (In practice, the experimental results may not be clear cut.)
+In the next section we shall sketch the proof that the infra-red selection rules are
+associated to vector operators. We refer the reader to specialized treatises for the proof
+that the Raman selection rules are associated to S?(IR*) second order perturbation
+theory.

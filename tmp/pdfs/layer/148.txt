@@ -1,0 +1,40 @@
+134 Molecular vibrations and vector bundles
+of an ambient electromagnetic field. Suppose that we let Q,,,, denote the probability of
+spontaneous transition from the state ¢,, to the state $,, where we assume that E,, > E,.
+Then the expected number of systems making the transition from the state ,, to the
+state , as a result of both spontaneous and induced emission will be given by
+Nin{Qnin + BranP(mn) }s
+while the expected number of systems making the reverse transition as a result of
+absorption of radiation is
+NBrmPW mn) = Ny BrnP( mn):
+At equilibrium, the number of expected transitions in both directions should be equal,
+yielding the equation
+BnnP(mn)
+~ bya / kT = Benn) _
+oP Mel AT Ot Banna)
+or
+Qnn/ Bron = [EXP (AVinn/KT) — 1] 0(Vnn)-
+In the above expression, we can substitute the Planck law of radiation,
+p(v) = (8hv3/c3) [exp (hv/kT) — 1] 7!
+to obtain
+Onn = (87ChV? /C3) Bryn = (1627 Vinn/C?H) || Bdrm Pn > I?- (7.3)
+Thus, to within the accuracy of the approximations that we have been using, the
+probability for spontaneous emission depends on only the matrix element of the dipole
+moment between the stationary states. It is not difficult to check that a rough estimate
+of the next terms in the expansion of the electromagnetic field shows that they can be
+expected to be of much smaller magnitude than (ca), where ¢ is the electronic charge
+and a is of the size of a typical radius. If we use this expression for our estimate of the
+order of magnitude of the dipole transitions, we see that the next order terms are
+considerably smaller. Of course, some of the matrix elements will vanish on account of
+selection rules. However, the contribution of the ‘dipole transitions’ will predominate.
+We will not present a detailed discussion of the theory of Raman scattering. Roughly
+speaking, the transitions are due to the interaction with the ambient electromagnetic
+field of the dipole moments induced by the field. This depends on the so-called
+polarizability tensor of the molecule, which measures its response to the electromagne-
+tic field. This is a symmetric tensor, which is why the representation space associated
+with the Raman effect is S?(R°).
+The actual analysis of real spectra is, of course, much more complicated than the
+simple scheme described above and requires much experience and intuition. As some
+allowed fundamental lines may in fact be relatively weak, there will be confusion with
+overtone transitions. The practice of spectroscopy thus becomes a profession which
+cannot be adequately described within the confines of a book like this.

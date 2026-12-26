@@ -1,0 +1,36 @@
+28 Basic definitions and examples
+since aa‘ = I, Also,
+det (I — a‘) = det (J — a)' = det (J — a).
+Furthermore, det a = 1 by hypothesis. Thus,
+det (a — I) = det (I — a) = det (— I) det (a — I).
+But det (—J) = —1, so det (a — I) = —det (a — I) or det (a — I) = 0. Inn dimensions we
+have det (— /) =(—1)"so the above proof works whenever n is odd: any a in SO(n) withn
+odd leaves invariant at least one non-zero vector. (Rotations in the plane show that this
+is not true when n is even.)
+Now let G be a finite subgroup of SO(3). Each a # ¢ in G leaves precisely one line of
+vectors pointwise fixed, and hence has precisely two fixed points on the unit sphere, M.
+Thus, the formula #Y = ),+.#FP(a) simplifies to #Y = 2(#G — 1).
+Let
+n=#G
+r=#(orbits of G on P)
+n,=#G,,, where meith orbit.
+Then
+An=-=Y 7-1)
+i=1N;
+or, dividing by n,
+2 rd
+2-“=r-Y-.
+We shall see that this equation imposes severe restrictions on r, n and n;.
+Since P consists of points which are held fixed by at least one element of G apart from
+the identity, we can be sure that G,, # {e} for me P; hence #G,, > 2. Thus all the n; are
+> 2, and the right-hand side of the above expression is not less than r — (r/2). It follows
+that r/2 <2, and sor <4. There are at most three orbits. But r = 1 is also excluded since
+n, <n and thus
+22ay-b
+n ny
+is impossible; thus r = 2 or r= 3. We consider the two cases separately.
+Suppose that r= 2. Then
+Since n; < n, this can only happen if n =n, =nj. This implies that G,, = G for each pole.
+Thus all rotations are about a fixed axis. The group G thus consists of all rotations
+through angles 2z/n about fixed axis. As an abstract group, it is the cyclic group of order
+n. There are two systems of notation in use to describe the various finite subgroups of

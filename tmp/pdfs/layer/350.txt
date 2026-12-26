@@ -1,0 +1,35 @@
+336 Appendix C
+Let t,, be the last t, that occurs in the above equation. Then all the tabloids s
+that enter into the equation are <t,,. The above equation can thus not hold unless
+a,, = 0. Continuing we find that all the a, =0.
+The set S(0, A) consists of all sequences and C?* = {e} so e, = t. Thus the e®* span
+Fy,,, Suppose we know that the e/’ span F,, ,, teT(4’,4).. In the sequence
+90> Faw. Fira 4 Fy, 70 (C.1)
+We have already verified that Re?’ = e", where z is obtained from t by moving all
+the unenclosed numbers in the cth row of t to the (c — 1)st row, where c is the first row
+which is not entirely enclosed. We will have proved that the e!?” span and that the
+sequence is exact provided we can prove the following lemma.
+Lemma
+The following gives a one-to-one correspondence between S(A’, 4) — S(a(d’, 4)) and
+S(r(a', 4)): change all bad c’s to (c — 1)s.
+Since we know that the e?* span, we can use the lemma inductively to conclude that
+e?* span F,,, for all (2’,4) and that the sequence 0 Fyyy, 4) > Fy, Fy,a) 79 i
+exact. Indeed, we know that R is surjective and F,,,,,)< ker R. We know that the
+et’ are linearly independent. Hence
+dim Fy, + dim Fy, <dimF,. ,
+Vv WV I
+#S(r(’, A) + #S(a(d’, 2)) = #S(Z, A).
+Our induction hypothesis is that we have equality on the right-hand column and the
+lemma asserts that we have equality on the bottom row. Hence all the inequalities must
+be equalities, proving simultaneously that (C.1) is exact and that the ef?) and ef"
+span their respective spaces.
+Before proving the lemma, let us illustrate how the procedure works for the case of
+(2,2) tabloids. Here are the (2,2) sequences listed in order and the corresponding
+tableaux:
+zair 34
+2121 a
+2112 7
+1221 a:
+tai 3
+1122 2
+34

@@ -1,0 +1,37 @@
+4.2 The Peter-Weyl theorem 177
+x=sinOsiny cos
+y=sinOsiny sing
+so that
+a=cos@+isin@cosy
+B=sinOsinype'*.
+Here 0<0<2,0<W<za, and 0<¢<2z. Now, if u and v are any real functions
+d(u+ iv) A d(u— iv) = —2idu a do
+so
+da A dé = — 2id(cos 8) A d(sin A cos w)
+=2isinddé ~ sinOdcosy
+= —2isin? Osiny dO a dy.
+Thus
+daa dB a di= —da na daa dB
+= 2isin? Osinw dd a dy ~ ipdd
+since the other terms in df will disappear when multiplied by d@ ~ dy. Thus
+1
+parr Bn da= —2sin? Osinw dO a dy a dd.
+We can multiply this expression by any constant. We choose the constant so that the
+total volume is unity and so
+1
+Q= > ysin* Osiny dd» dy a do
+7
+gives the Haar measure.
+If (f1, f2)¢ denotes the corresponding L, inner product for functions on G = SU(2),
+then
+Sv fe= [ fi=55 | S:(0. v, O28, W, #) sin? 6 sin y dO 0 dy do.
+G
+Recall that f is called a central function if f(A) depends only on the conjugacy class
+of A. Now the conjugacy class of AeSU(2) determines and is determined by
+trA =a+4%=2cos6. Thus, a function f is central if and only if it depends only on
+cos 0. Thus, for central functions,
+(fifade -2(" £1(0)f2(0) sin? 0 dé.
+0
+4.2 The Peter—Weyl theorem
+Let G be a topological group. By a representation we mean a continuous homomorph-
+ism, p, of G into Hom(V, V), where V is a vector space. In case V is finite dimensional,

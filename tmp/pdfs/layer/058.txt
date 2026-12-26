@@ -1,0 +1,31 @@
+44 Basic definitions and examples
+(Ww) Cen = 6/m (b.) T=23
+Ure res rat r8,
+—1,56,53,83, 88, 7]
+a
+UU, 2r6, 273,73, 37y, 37] Zincite U1, 473, 473, 372,
+1,456,483, 37%)
+(y) D3y = 62m (d') Ty = 43m
+©® ©
+© ©
+©®
+UL 273, 379, Ths 283, 37] Benitotite (1, Brs, 3rp, 654, 6ty] Tetrahedrite
+(x) Cg, =
+(2) De = 62 (e') 0= 43
+No substance is
+definitely known
+to crystallize with
+this symmetry
+group
+U, 2r6, 278,78, 373,372] Lithium iodate (1, 674, 372, 875, 6ry]
+(a') Den = 6/mmm (f') On = m3m
+U, 276, 272, 73, 373, 379,
+1,256,253, Ths 37a 37y]
+[1 8r5, 675,674,372,
+Beryl =I, 65,,85¢, 30, 3%) ‘Silver
+Fig. 1.19 (cont.)
+12 pentagons. This is not an accident. It is a consequence of a theorem of Euler. A
+famous formula of Euler, perhaps the first formula in topology, says the following:
+let us call a polyhedral surface simple if it can be mapped in a one-to-one bicontinuous
+fashion onto the surface of a sphere. The surface itself is polyhedral; that is, it is built
+up of polygons. So it has (two-dimensional) faces, (one-dimensional) edges, and (zero-

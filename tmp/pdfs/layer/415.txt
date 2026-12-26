@@ -1,0 +1,43 @@
+A history of 19th century spectroscopy 401
+fundamental paper on the structure of the atom. Schuster brought Rutherford to
+Manchester. Indeed, Schuster, who was professor at Manchester, was greatly
+impressed by Rutherford’s work on alpha particles, done at McGill University in
+Montreal. Schuster visited Rutherford in 1906, and later wrote him offering to resign
+his chair at Manchester if Rutherford would take his place, and at the same time offered
+to finance personally a readership in mathematical physics. Rutherford came to
+Manchester in 1907 to take Schuster’s chair and Bohr took up the readership in
+mathematical physics in 1913. Schuster was still quite active in the physics department
+through this whole period.)
+The quantum hypothesis of Planck, and Einstein’s theory of the photoelectric effect,
+in which light of frequency v is made up of photons, each of energy hv, were well known
+to the community of physicists. What remained was to connect these ideas to
+spectroscopy. The first step in this direction was taken in conjunction with molecular
+spectroscopy.
+In 1886, Deslandres, a junior colleague of Cornu at the Ecole Polytechnique, used
+the new Rowland concave grating to examine the band spectra of molecules. He
+observed that the bands really consist of many lines when examined under high
+resolution. These lines are spaced regularly. Over the next few years it was observed
+that in the infra-red region, the spectra of diatomic molecules have an even simpler
+appearance. In the far infra-red, there is a series of lines whose frequencies are more
+or less separated by constant differences, Av. In the near infra-red there are bands,
+but each band consists of a family of lines whose frequencies are also separated
+by the same difference, Av (except that one line in the middle is usually missing).
+Now although nothing was known about the structure of atoms, it was assumed that
+molecules were made up of atoms, in particular diatomic molecules of two atoms.
+Thus, molecules had two types of ‘degrees of freedom’ not available to atoms, rotations
+of the molecule about the center of mass of the constituent atoms, and vibration of
+the atoms about their equilibrium position. These degrees of freedom played an
+important role in the current theories of the specific heats of gases. In 1912, Niels
+Bjerrum applied these ideas to the infra-red spectra, relating the lines in the far infra-red
+to molecular rotations, and the near infra-red bands to the combination of vibrations
+and rotations. Following the ideas of Planck and Einstein, and a suggestion of Nernst
+that molecular rotations should be quantized, he assumed that the rotational energy
+must be a multiple of hv, where v is the number of revolutions per second. Now if / is the
+moment of inertia of the rotating molecule, its rotational energy is
+41(2nv)?
+which must be a multiple of hv. Combining the rotational and vibrational energies gave,
+according to a principle due to Rayleigh, a family of oscillations whose frequencies
+are of the form
+Vo + Vy
+where y, is the nth rotational frequency. In 1913, Ehrenfest, in discussing quantum
+statistics, showed that angular momentum should be quantized as multiples of $hv, and

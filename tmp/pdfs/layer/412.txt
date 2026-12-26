@@ -1,0 +1,42 @@
+398 Appendix F
+obtained by setting n = | in the running term for the principal series. Also, Rydberg and
+Schuster independently observed that v?, — v5, =v?=—vj{. All this led to the
+conclusion that the wave numbers for the different series could be written as differences:
+— RR
+(1+P) (n+8)?
+R R
+yP =
+"“(1+S? (n+P)
+R R
+yt = - .
+"(1+P) (n+D)?
+Soon after the discovery of the fundamental series in 1908 by Bergmann, Runge
+pointed out that its wave numbers could also be written as differences:
+ya RR
+""(24+D? (n+F)
+Ritz introduced the shorthand notation for the above formulas:
+vi=1P—nS, vi=1P—nD
+ve=1S—nP and vi=2D—nF.
+These formulas led Rydberg and Ritz to suggest that the numbers | and 2 occurring in
+the above formulas should be allowed to be replaced by an arbitrary positive integer to
+give a new series; thus, for example, 3P — nS, 4S — nP, etc. This suggestion was known
+as the Ritz combination principle. Applied to the hydrogen atom, it suggested that in
+addition to the Balmer series, R(1/2?—1/n?), n=3,4,5,... one should have an
+arbitrary series of the form R(1/m? — 1/n?),n=m+1,m+2,..... In the course of time
+various series of this kind were discovered in the hydrogen spectrum: the Lyman series
+(m= 1) by Lyman (1906); the Paschen series (m = 3) (1908); the Brackett series (m = 4)
+(1923); the Pfund series (m = 5) (1924); the Humphreys series (m = 6) (1953).
+In an expression such as mS —nP, the term nP is only approximately given as
+R/(n+ P)?; the actual term in the denominator was found to be somewhat more
+complicated, and various expressions were offered for it. Also, the Rydberg constant, R,
+was found to vary slightly from element to element. Furthermore, various series of lines
+appeared as doublets or triplets, so that an expression such as >P was introduced to
+indicate a triplet, and >P, °P,, and >P, a numerical value corresponding to the three
+lines of the triplet, with n3P ,, for example, standing for a term whose approximate value
+was given as R/(n + >P,)?. The various spectral lines could then be given as differences
+of the form m3P, — n°D,, for example. The important point was that the wave numbers
+of the spectral lines were analyzed as differences of various expressions such as n3P,
+called terms. The description of the spectrum as differences of terms was known as term
+analysis, and it became a matter of importance to attach physical significance to the
+terms themselves rather than to the lines. Before turning to this development, we should
+mention a very pregnant observation of Lord Rayleigh, in 1896, the full import of which

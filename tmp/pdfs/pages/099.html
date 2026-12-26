@@ -1,0 +1,60 @@
+<div data-bbox="25 6 66 24" data-label="Page-Header">2.8</div>
+<div data-bbox="231 6 760 27" data-label="Page-Header">The representations of the symmetric group</div>
+<div data-bbox="933 6 968 25" data-label="Page-Header">85</div>
+<div data-bbox="25 42 456 61" data-label="Text">
+<p>Thus we can rewrite (2) as saying that</p>
+</div>
+<div data-bbox="375 73 610 95" data-label="Equation-Block">
+<math display="block">A_t \delta_{\{s\}} = 0 \quad \text{if} \quad \mu \not\leq \lambda</math>
+</div>
+<div data-bbox="25 104 217 123" data-label="Text">
+<p>and if <math>\mu = \lambda</math> then</p>
+</div>
+<div data-bbox="266 135 716 179" data-label="Equation-Block">
+<math display="block">A_t \delta_{\{s\}} = \begin{cases} 0 &amp; \text{if } \{s\} \neq \sigma\{t\} \text{ for some } \sigma \in C_t \\ \text{sgn}(\sigma)e_t &amp; \text{if } \{s\} = \sigma\{t\} \text{ for } \sigma \in C_t. \end{cases}</math>
+</div>
+<div data-bbox="25 188 174 207" data-label="Text">
+<p>Suppose that</p>
+</div>
+<div data-bbox="435 213 546 233" data-label="Equation-Block">
+<math display="block">A_t \delta_{\{s\}} \neq 0.</math>
+</div>
+<div data-bbox="23 240 963 323" data-label="Text">
+<p>Under this hypothesis, we claim that two numbers <math>x</math> and <math>y</math> which lie in the same row of <math>s</math> cannot lie in the same column of <math>t</math>. For to say that <math>x</math> and <math>y</math> lie in the same row of <math>s</math> implies that <math>(xy)\{s\} = \{s\}</math>. If <math>x</math> and <math>y</math> lie in the same column of <math>t</math>, then <math>(xy) \in C_t</math>, and, since <math>\text{sgn}(xy) = -1</math>, we could have</p>
+</div>
+<div data-bbox="123 339 906 372" data-label="Equation-Block">
+<math display="block">A_t = \sum_{\pi \in C_t} \text{sgn}(\pi)\pi = \sum_{\pi \in C_t} \text{sgn}(\pi \cdot (xy))\pi \cdot (xy) = - \sum \text{sgn}(\pi)\pi(xy) = - A_t(xy).</math>
+</div>
+<div data-bbox="29 391 89 407" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="244 421 747 442" data-label="Equation-Block">
+<math display="block">A_t \delta_{\{s\}} = - A_t(xy)\delta_{\{s\}} = - A_t \delta_{(xy)\{s\}} = - A_t \delta_{\{s\}}</math>
+</div>
+<div data-bbox="27 452 533 473" data-label="Text">
+<p>contradicting the assumption that <math>A_t \delta_{\{s\}} \neq 0</math>.</p>
+</div>
+<div data-bbox="27 472 970 617" data-label="Text">
+<p>This implies that <math>\lambda \geq \mu</math>. If <math>\lambda = \mu</math>, all numbers in the first row of <math>s</math> occur in different columns of <math>t</math>. So we can find some <math>\pi \in C_t</math> such that <math>\pi t</math> has the same first row as <math>s</math>. All elements of the second row of <math>s</math> occur in different columns of <math>\pi t</math> and below the first row. So we can find a <math>\pi' \in C_{\pi t} = C_t</math>, leaving the numbers in the first row of <math>s</math> fixed with <math>\pi'\pi t</math> having the same first two rows, as <math>s</math>, etc. This shows that <math>\{s\} = \{\sigma t\}</math> for some <math>\sigma \in C_t</math>. But then <math>A_t \delta_{\{s\}} = \text{sgn}(\sigma)e_t</math>. Thus we have proved (2). We conclude that for any <math>\{s\}</math> whatsoever in <math>M_\lambda</math>, we have</p>
+</div>
+<div data-bbox="239 629 754 695" data-label="Equation-Block">
+<math display="block">\begin{aligned} e_t &amp; \quad \text{if} \quad \{s\} = \sigma\{t\} &amp; &amp; \text{sgn}(\sigma) = 1 \\ A_t \delta_{\{s\}} = 0 &amp; \quad \text{if} \quad \{s\} \neq \sigma\{t\} &amp; &amp; \\ -e_t &amp; \quad \text{if} \quad \{s\} = \sigma\{t\} &amp; &amp; \text{sgn}(\sigma) = -1. \end{aligned}</math>
+</div>
+<div data-bbox="27 704 970 745" data-label="Text">
+<p>Now every <math>f \in \mathcal{F}(M_\lambda)</math> is a linear combination of the <math>\delta_{\{s\}}</math> as <math>\{s\}</math> ranges over the <math>\lambda</math> tabloids. Hence (3).</p>
+</div>
+<div data-bbox="54 757 315 776" data-label="Text">
+<p>(3) For any <math>f \in \mathcal{F}(M_\lambda)</math>,</p>
+</div>
+<div data-bbox="435 787 555 806" data-label="Equation-Block">
+<math display="block">A_t f = c_f e_t</math>
+</div>
+<div data-bbox="25 816 653 838" data-label="Text">
+<p>where <math>c_f</math> is a scalar, i.e. <math>A_t f</math> is a multiple of <math>e_t</math> for any <math>f</math>.</p>
+</div>
+<div data-bbox="27 838 970 882" data-label="Text">
+<p>Let us put a scalar product <math>(\cdot)</math> on <math>\mathcal{F}(M_\lambda)</math> by taking the <math>\delta_{\{t\}}</math> as an orthonormal basis. This is clearly <math>S_n</math> invariant. Now for any <math>u, v \in \mathcal{F}(M_\lambda)</math>,</p>
+</div>
+<div data-bbox="191 897 804 975" data-label="Equation-Block">
+<math display="block">\begin{aligned} (A_t u, v) &amp;= \sum_{\pi \in C_t} (\text{sgn}(\pi)\pi u, v) \\ &amp;= \sum_{\pi \in C_t} (u, \text{sgn}(\pi^{-1})\pi^{-1}v), \text{ since } \text{sgn}(\pi) = \text{sgn}(\pi^{-1}) \end{aligned}</math>
+</div>

@@ -1,0 +1,40 @@
+3.7 The semiclassical theory of radiation 133
+where, as usual, E,, — E,, = hv,,,. Averaging over possible directions of polarization, u
+(and arbitrary initial phases), gives, for the induced transition probability per unit time,
+under the assumption of homogeneous radiation,
+WT vey
+7h?
+VAL? 1 <Bbms n> ll? (7.2)
+where <Bd,,,,€C° is the expectation value of the vector operator B between the
+states ¢,, and ¢, and || < B¢,,, ¢, > || is the length of this expectation. Formula (7.1) shows
+that the transition probabilities for induced emission or absorption is given by a vector
+operator, as indicated at the beginning of this section. We can give an intuitive
+interpretation of (7.2) as follows: it follows from the equation E = —(1/c)0A/ét — d@,
+with @ =0 and A = || A°||ucos 270p,t, that
+2
+E= amy AP || usin 27Vypqt,
+for radiation of frequency v,,,. We can then rewrite (7.1) as
+3y2 CE Bbm bP
+where denotes the time average, since the average value of sin? 2rv,,,t is +. Now,
+classically, E-B is the energy of the dipole f in the electric field, E. Thus, we can say that
+within the approximations that we have adopted it is the ‘electric dipole energy’ which
+is responsible for the transitions from one stationary state to another with correspond-
+ing absorption or emission of light.
+Let us return to the formulas for induced emission and absorption, (7.1) and (7.2). The
+time average of the density of radiation associated with a plane wave is, according to
+classical electromagnetic theory, given by (1/87) || E°||?, where E = E° sin 2avt. Taking
+the time average of (7.2) then gives us a formula relating the transition probabilities,
+Pin; from the state ¢,, to the state d,, and the density, p(v,,,,), of radiation at frequency
+Vmn- Namely,
+2:
+Pra = BynP (mn) WHEE By =F 7 1 BOm 4) I
+The coefficients, B,., = Bam, até known as the Einstein transition probability coeffi-
+cients. They were introduced by Einstein in 1917 as part of an argument relating
+induced absorption and emission with spontaneous emission, using thermodynamic
+considerations and the Planck radiation law. We sketch his argument. According to the
+Boltzmann distribution law, the probability for a system to be in a state of energy E,, is
+proportional to exp — E,,/kT, where k is Boltzmann’s constant and T is the absolute
+temperature. If N,,, denotes the number of systems in the state with energy E,,, then we
+expect that
+Ny/ Ny = &XP — (Em — E,)/KT= exp — hVuq/kT.
+Now a system in an excited state can be expected to emit radiation even in the absence

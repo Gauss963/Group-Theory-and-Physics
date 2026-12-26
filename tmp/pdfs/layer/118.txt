@@ -1,0 +1,28 @@
+104 Molecular vibrations and vector bundles
+(a)
+(b)
+Fig. 38
+dimensional subspaces can be identified as being given by an infinitesimal rotation of
+the molecule as a whole. It is an instructive exercise for the reader to verify that the
+group T, acting on the space of infinitesimal rotations has character x4. (The space of
+infinitesimal rotations can be identified with the space of antisymmetric 3 x 3 matrices.
+These can be identified with vectors in three-space only if a choice of orientation is
+made. Reversing the orientation changes the identification by a factor of — 1. That is
+why the character x, differs from yx; by a factor of — 1 precisely on the orientation
+reversing elements.) Thus the character of this eight-dimensional representation is
+Nat Kat Xs- .
+We draw two linearly independent displacements in the two-dimensional invariant
+subspace in Figs. 3.8(a) and (b).
+The rigid translation of the molecule as a whole, where we draw the same vector in
+three-space at each molecule, clearly gives a three-dimensional invariant subspace with
+character y,. Actually, for physical reasons, we will want to separate the translations
+and the rotations of the molecule from the other displacements. This leaves us with a
+nine-dimensional space of vibrations, with character
+Mat ko +2%s
+There is no preferred way of picking the two three-dimensional vibrating subspaces.
+3.3. Induced representations
+Let EM be a homogeneous vector bundle for the group G and let N be a subset
+of M. We can form z~'N=\)xewEx, which is now a vector bundle over N, which
+we denote by Ey. If N is mapped onto itself by all elements of G, i.e. is stable under
+G, then Ey is clearly a homogeneous vector bundle for G. We can identify (Ey) with
+a subspace of T(E), namely the subspace consisting of all sections which vanish

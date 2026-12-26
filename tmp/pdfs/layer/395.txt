@@ -1,0 +1,15 @@
+Compact groups, Haar measure, Peter-Weyl theorem 381
+valued functions on G, namely L?(E) is the subspace consisting of those p¢L?(G) which
+satisfy
+g(gh)=r,9(9) for heH.
+It then follows directly that the representation of G on L?(E) is completely reducible, so
+that Proposition E.2 applies. We conclude that the induced representation, i.e. the
+representation of G on L?(E), decomposes into a direct sum of finite-dimensional
+irreducible subspaces, each occurring with finite multiplicity. In Appendix G we shall
+show how to introduce the notion of a character for the representation of G on L?(E),
+and we will be able to conclude that the Frobenius reciprocity theorem holds for
+induced representations of compact groups. (Actually, in Appendix G, we will be
+discussing a more restrictive class of groups — the Lie groups, to be defined below.
+However, an examination of our argument will show it to be valid in the more general
+case considered here.) A direct proof of the Frobenius reciprocity theorem is also quite
+easy, but we will not present it here.

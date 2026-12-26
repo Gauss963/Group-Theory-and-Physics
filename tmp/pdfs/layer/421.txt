@@ -1,0 +1,36 @@
+Appendix G
+CHARACTERS AND FIXED POINT
+FORMULAS FOR LIE GROUPS
+In this appendix we will show how to extend a good bit of the formalism of Chapters 2
+and 3 for the case of Lie groups. If G is a Lie group and M is a differentiable manifold,
+then when we talk of an action of G on M we require that the map G x M > M giving
+the action be smooth. Similarly, in our definition of a vector bundle over a
+differentiable manifold we require that E be a differentiable manifold and that the
+projection, z, be smooth. The main result of this section will be to derive a formula
+which generalizes the Frobenius fixed point character formula, (2.3), Chapter 3. Since,
+as we have already remarked, the character of any infinite-dimensional representation
+cannot be a function, we must first introduce the class of objects to which our group
+characters belong. For the representations of interest to us, the characters turn out to
+be what are known as ‘generalized functions’ or ‘distributions’ and we must begin with
+the definition and study of certain properties of these objects. It will turn out that a
+study of the functorial properties of these objects, that is how they behave under
+smooth maps, together with some standard theorems about smooth maps themselves,
+will allow us to go quite far in generalizing the results of Section 3.2. We will thus begin
+this appendix with a rather lengthy detour into the geometrical theory of generalized
+functions. It should be pointed out that the methods of this appendix are quite different
+in spirit from those of the bulk of this book in that the notion of orthogonality does not
+play an important role.
+Let M be a smooth manifold. We let C®(M) denote the space of all smooth (ie. C*)
+functions on M. The space C®(M) is a vector space, and it also carries a topology: the
+topology of uniform convergence together with each finite number of derivatives on
+each compact subset of M. (Here derivatives are relative to some local coordinate
+system. For any compact subset, K, we cover K by a finite number of coordinate charts
+and require that we have convergence, together with derivatives up to a given order on
+each set UN K for U belonging to the cover. The topology so obtained is seen to be
+independent of the various choices.)
+We let C2(M) denote the space of smooth functions with compact support. It also is
+a vector space, it is a subspace of C*(M). However, we put a stronger topology on
+C2(M) than the one inherited from C*(M). For u, to converge in Cf(M) we require, in
+addition to convergence in C*(M) that there be some fixed compact set, K, such that all
+the u, have their support lying in K.
+A distribution on M is defined to be a continuous linear function on the space C(M).

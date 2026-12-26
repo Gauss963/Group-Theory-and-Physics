@@ -1,0 +1,38 @@
+411 Representations of su(2) 243
+100
+BO)=]0 1 4 >
+001
+1
+there exists a unique smooth curve A(t) in SU(2) with A(0) = (5 :) and 1(A(t)) = B(t).
+Thus t induces an isomorphism between the Lie algebra of SU(2) and the Lie algebra of
+SO(3). From this we see that the Lie algebra does not determine the Lie group. We also
+see that not every representation of the Lie algebra g of a group G comes from a
+representation of the group; the half integral spin representations of the Lie algebra of
+SO(3) do not give rise to representations of SO(3).
+Let us consider the representation p of SU(2) on (smooth) functions on R*:
+[o(A) fv) = f(e(A)-*0).
+Taking
+(3 0
+2
+2 9
+and
+t(exp OX) = Rj,
+rotation through angle @ about the z axis. Thus
+é é
+— p(X ,)=x—-y—
+b(X;) yy Vay
+with similar formulas for 6(X) and p(X). Thus
+P(A) = B(X7) + 6(X3) + A(X)
+or
+p(A) = — As.
+From this formula we see immediately that the possible eigenvalues of Ag: are
+—m(m + 1). (The fact that all such eigenvalues actually occur, and the decomposition of
+L?(S?) into irreducibles, each occurring with multiplicity one, require some more
+refined argument such as the one we presented in Section 4.4.)
+In quantum mechanics, the self-adjoint operator
+h
+7 PX)
+is called the angular momentum about the z axis, and
+— h?p(A)
+is called the total angular momentum.
+In much of the physical literature, the various facts about the representations of the

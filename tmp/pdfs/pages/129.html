@@ -1,0 +1,63 @@
+<div data-bbox="25 11 67 31" data-label="Page-Header">3.5</div>
+<div data-bbox="394 11 594 31" data-label="Page-Header">Tensor products</div>
+<div data-bbox="915 9 964 28" data-label="Page-Header">115</div>
+<div data-bbox="348 66 640 89" data-label="Section-Header">
+<h3>3.5 Tensor products</h3>
+</div>
+<div data-bbox="25 109 964 151" data-label="Text">
+<p>Let <math>(\rho_1, V_1)</math> and <math>(\rho_2, V_2)</math> be representations of the same group <math>G</math>. We can construct a representation <math>\rho_1 \otimes \rho_2</math> on the space <math>V_1 \otimes V_2</math> by defining*</p>
+</div>
+<div data-bbox="341 163 644 182" data-label="Equation-Block">
+<math display="block">(\rho_1 \otimes \rho_2)(a) = \rho_1(a) \otimes \rho_2(a).</math>
+</div>
+<div data-bbox="25 193 964 255" data-label="Text">
+<p>It is easy to check that this is indeed a representation of <math>G</math>, which is called the tensor product of the two original representations. Let <math>\chi_1</math> and <math>\chi_2</math> be the characters of <math>\rho_1</math> and <math>\rho_2</math>. Since</p>
+</div>
+<div data-bbox="378 267 609 284" data-label="Equation-Block">
+<math display="block">\text{tr}(A \otimes B) = \text{tr} A \cdot \text{tr} B</math>
+</div>
+<div data-bbox="25 296 967 483" data-label="Text">
+<p>for any linear transformations <math>A</math> and <math>B</math> on <math>V_1</math> and <math>V_2</math>, we conclude that the character of <math>\rho_1 \otimes \rho_2</math> is simply the product function <math>\chi_1 \chi_2</math>. In many applications, it is necessary to decompose <math>V_1 \otimes V_2</math> into irreducibles under <math>G</math>. Using the character tables, we have the tools at our disposal to solve this problem. For example, suppose we consider the group <math>S_4 = T_d</math>, whose character table is given in Table 9. Suppose we take <math>V_1 = V_2 = \mathbb{R}^3</math> with the representation given by the standard action of <math>T_d</math>, whose character is <math>\chi_5</math>, corresponding to the last row of the table. The character of the representation on <math>V_1 \otimes V_2 = \mathbb{R}^3 \otimes \mathbb{R}^3</math> is then <math>\chi_5^2</math>, which take on the values <math>(9, 0, 1, 1, 1)</math> (in the order of conjugacy classes listed in Table 9). A direct computation then shows that</p>
+</div>
+<div data-bbox="192 493 794 514" data-label="Equation-Block">
+<math display="block">(\chi_5^2, \chi_1) = (1/24)(1 \cdot 9 \cdot 1 + 8 \cdot 0 \cdot 1 + 3 \cdot 1 \cdot 1 + 6 \cdot 1 \cdot 1 + 6 \cdot 1 \cdot 1) = 1</math>
+</div>
+<div data-bbox="25 526 183 545" data-label="Text">
+<p>and similarly,</p>
+</div>
+<div data-bbox="431 556 554 577" data-label="Equation-Block">
+<math display="block">(\chi_5^2, \chi_2) = 1</math>
+</div>
+<div data-bbox="431 582 556 603" data-label="Equation-Block">
+<math display="block">(\chi_5^2, \chi_3) = 0</math>
+</div>
+<div data-bbox="431 607 554 628" data-label="Equation-Block">
+<math display="block">(\chi_5^2, \chi_4) = 1</math>
+</div>
+<div data-bbox="25 630 73 647" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="431 649 561 670" data-label="Equation-Block">
+<math display="block">(\chi_5^2, \chi_5) = 1.</math>
+</div>
+<div data-bbox="25 672 61 689" data-label="Text">
+<p>So</p>
+</div>
+<div data-bbox="367 691 620 712" data-label="Equation-Block">
+<math display="block">\chi_5^2 = \chi_1 + \chi_2 + \chi_4 + \chi_5,</math>
+</div>
+<div data-bbox="25 721 820 742" data-label="Text">
+<p>and this yields the corresponding decomposition of the space <math>\mathbb{R}^3 \otimes \mathbb{R}^3</math>.</p>
+</div>
+<div data-bbox="25 743 964 782" data-label="Text">
+<p>Suppose that we are given a bilinear map <math>f: V_1 \times V_2 \rightarrow W</math> which commutes with the action of <math>G</math> in that</p>
+</div>
+<div data-bbox="310 795 676 815" data-label="Equation-Block">
+<math display="block">f(\rho_1(a)v_1, \rho_2(a)v_2) = \rho(a)f(v_1, v_2)</math>
+</div>
+<div data-bbox="25 825 964 846" data-label="Text">
+<p>where <math>\rho</math> is a given representation of <math>G</math> on <math>W</math>. Any such bilinear map corresponds to a</p>
+</div>
+<div data-bbox="124 876 877 960" data-label="Footnote">
+<p>* The relation with the definition of tensor product given in Section 2.6 is the following. There we defined the ‘external’ tensor product of two representations of two groups. Applying that definition here would give us a representation of <math>G \times G</math>. Restricting to the ‘diagonal’ subgroup <math>\{(a, a)\}</math> which is isomorphic to <math>G</math> gives the tensor product here.</p>
+</div>

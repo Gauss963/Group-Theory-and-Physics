@@ -1,0 +1,23 @@
+2.8 The representations of the symmetric group 79
+and similarly (5,2) =(5,2,0,0) (we usually drop the zeros) is
+oo0000
+O00
+Given 2 =(A,,...,4,) with 4; > 4;,, and A, +--- +4, =n, we recover v; by setting
+For example, the first diagram corresponds to v, = 1, v. = 1, v3 =0, v4 = 1; the second
+tov, =3, v2 =2. Clearly v, + 2v, + --» + nv, =n. Thus the number of conjugacy classes
+of S,, which is the same as the number of inequivalent irreducible representations of
+S,, is the same as the number of Young diagrams. Our task is to attach a distinct
+irreducible representation on each Young diagram.
+From now on we consider a fixed n. We put a partial order on the diagrams by
+saying that A> yp if, for all i, the total number of boxes in the first i rows of 4 is no
+less than the total number of boxes in the first i rows of ys ie. if
+A 2h
+Ay tA > Mr t Me
+Ay +Ay +432 My + Uy + Hs, ete.
+For example, the partial ordering (down is decreasing) for S, is given by:
+(6)
+mah
+(2,1,1,1,1)
+(11,1, 1,1, 1)
+By a Young tabloid corresponding to the diagram 4=(A,,...,4,) we mean a
+decomposition of the set {1,...,} into a union of disjoint sets where the first set

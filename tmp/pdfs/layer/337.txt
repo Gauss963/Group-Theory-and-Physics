@@ -1,0 +1,40 @@
+Tensor product 323
+where ¢;; is the bilinear function determined by
+g,(v, w)= vw, if v= ve, +--+ Ulm
+wa wi fy tot Wah
+The ¢;; are clearly linearly independent and span Y; they form a basis of Y. The dual
+basis of Z = Y* is just b(e;, f;) = e,® f;. Thus,
+if e,,....,@, is a basis of V and f,,..., f, is a basis of W, then
+{e@ fi}
+gives a basis in V@ W. In particular
+dim(V @ W) = (dim V)(dim W).
+i= 1,...,m
+Jahn
+Here is another construction of V @ W. It is more direct — and abstract — but has the
+disadvantage of invoking some infinite-dimensional spaces. For any set M, let F(M)
+denote the vector space of all formal linear combinations of elements of M. Thus an
+element of F(M) is a finite expression of the form
+4p, + °° Fg Py
+where the m; are elements of M and the g,,, are scalars. We add two such expressions by
+adding the coefficients. If M were a finite set, F(M) would simply be the space of all
+functions on M, the function f corresponds to the formal expression
+Y fim.
+meM
+If M is not finite, then F(M) can be thought of as the space of all functions on M which
+vanish except on a finite number of points. (Here we are identifying meM with the
+function 6,,, where 6,,(n) = 0 if n 4 mand 6,,(m) = 1. Thus the most general element of
+F(M)is a finite linear combination of the 6,,. The map M > F(M) sending m— 6,, gives
+M as a subspace of F(M).)
+The space F(M) is ‘universal’ with respect to maps of M into vector spaces: given any
+map $:M > U, where U is a vector space, there is a unique linear map, L,:F(M)— U
+such that
+L5°5q = $m).
+Indeed, this last equation defines L, on the elements 6,, and hence L, extends by
+linearity to all of F(M).
+Now let us get back to our problem. Take M = V x W. If ¢ is any map of the set
+Vx W-lU, there is an L,:F(V x W)—>U which is linear and satisfies L,°6,, = $(m)
+for all meV x W. If f:V x WU is bilinear, then L, must vanish on all the elements
+(os +2.) — Stor.) — F¢o2.m)
+S(o,w1 +2) — Se,wn) ~ S¢v.w2)
+Siro.) ~ POv,)
+Seer — Pv,

@@ -1,0 +1,38 @@
+206 Compact groups and Lie groups
+must be isomorphic to
+Vi@V;
+under SO(3) x SU(2). This space is 10 = 5 x 2 dimensional. Now consider the following
+two possibilities:
+(a) e, = ‘maximal eigenvector’ with eigenvalue exp 2i0
+Ff; = ‘minimal eigenvector’ with eigenvalue exp — 2i0
+and
+(b)  e = ‘intermediate eigenvector’ with eigenvalue 1
+2 = ‘maximal eigenvector’ with eigenvalue exp 2i0.
+In both cases, e@e® f has eigenvalue exp 2i0 and clearly A(t,) and A(t.) are linearly
+independent for u =f and v = | and also for u= | and v=f. More precisely, taking
+=e: @e, @f, @T@l@t
+1 =. @2@f,@T@l@t.
+The elements A(t,) and A(t.) span a two-dimensional space of eigenvectors for
+Rj, x U, with eigenvalue exp 2i0-exp id while for
+=e, @e, @f,@1@Tt@l
+t4=€2@e@f,@t@l@t
+the elements A(t3) and-A(t,) span a two-dimensional space with eigenvalue exp 2i0-exp
+—i@. Now the space V, contains only a one-dimensional space of eigenvectors of any
+given eigenvalue, so V, @ V, also contains only a one-dimensional space of eigenvec-
+tors with eigenvalue exp 2i0-expig. Thus, in addition to V,@ V;, our 16-dimensional
+space must contain some other space of the form V, ® V,, where p > 1 and s > 4; since
+V, ® V; is already six dimensional, we must have p = | and s = }. We have thus proved
+that
+A3(V, @Vs)=Vo@Vj + V2@V,+Vi@Vy
+under the group SO(3) x SU(2). We would therefore expect that the 20-fold degeneracy
+in A3(V,@ V,) should split into a four-fold, ten-fold, and six-fold degeneracy when we
+pass from H, to H.
+So far, we have been considering the ‘spin’ of the electron as merely modifying the
+multiplicity of the eigenvalues of H, and affecting the Pauli exclusion principle. We have
+not taken into account that there might be some ‘spin dependent forces’.
+This approximation is known as the Russel—Saunders (or L-S) approximation. For
+the case we are studying, nitrogen, it turns out that in this approximation the
+Vo@Va= A (Vy) @S°(Vi)
+space has the lowest energy.
+More generally, the L-S approximation can be used to give a theoretical explanation
+for Hund’s rules (1925) in spectroscopy which say that:

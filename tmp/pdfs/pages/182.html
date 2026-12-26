@@ -1,0 +1,65 @@
+<div data-bbox="28 9 77 28" data-label="Page-Header">168</div>
+<div data-bbox="255 9 743 29" data-label="Page-Header">Molecular vibrations and vector bundles</div>
+<div data-bbox="31 48 717 67" data-label="Text">
+<p>or the trivial representation. It then follows from (11.17) that</p>
+</div>
+<div data-bbox="391 77 609 98" data-label="Equation-Block">
+<math display="block">A \otimes F(M_\lambda) = \tilde{F}(M_\lambda)</math>
+</div>
+<div data-bbox="31 100 78 116" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="391 119 613 140" data-label="Equation-Block">
+<math display="block">A \otimes \tilde{F}(M_\lambda) = F(M_\lambda).</math>
+</div>
+<div data-bbox="31 151 444 171" data-label="Text">
+<p>It therefore follows from (11.16) that</p>
+</div>
+<div data-bbox="427 175 970 196" data-label="Equation-Block">
+<math display="block">A \otimes F^\lambda = F^\lambda. \quad (11.18)</math>
+</div>
+<div data-bbox="31 202 970 244" data-label="Text">
+<p>In particular, the characters of the representations <math>F^\lambda</math> and <math>F^{\lambda'}</math> agree on even elements and differ by a sign on odd elements.</p>
+</div>
+<div data-bbox="153 282 845 304" data-label="Section-Header">
+<h3>3.12 Exchange forces and induced representations</h3>
+</div>
+<div data-bbox="31 325 970 468" data-label="Text">
+<p>One of the main computational problems in approximate methods of quantum mechanics is finding the eigenvalues of a linear operator <math>T</math> on a finite-dimensional vector space <math>W</math>. In this section we describe a method for calculating the eigenvalues of <math>T</math> under the assumptions that <math>W = \Gamma(E)</math>, where <math>E \rightarrow M</math> is a homogeneous vector bundle for a group <math>G</math>, induced from a representation of a subgroup <math>H</math>. Here <math>G</math> acts transitively on <math>M</math>, and <math>H</math> is the isotropy group of a point of <math>M</math>, and it is assumed that <math>T</math> commutes with the action of <math>G</math>.</p>
+</div>
+<div data-bbox="31 471 970 531" data-label="Text">
+<p>The simplest non-trivial case is when <math>G = S_2</math>, <math>H = \{e\}</math>, so that <math>M</math> is the two-element set and the representation of <math>H</math> is trivial. In this case <math>\Gamma(E)</math> is two dimensional and the representation of <math>G</math> sends (12) into</p>
+</div>
+<div data-bbox="446 542 552 585" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 596 247 614" data-label="Text">
+<p>The condition that</p>
+</div>
+<div data-bbox="427 615 577 658" data-label="Equation-Block">
+<math display="block">T = \begin{pmatrix} x &amp; y \\ z &amp; w \end{pmatrix}</math>
+</div>
+<div data-bbox="31 668 755 689" data-label="Text">
+<p>commutes with the action of <math>G</math> then requires <math>x = w</math> and <math>z = y</math> so</p>
+</div>
+<div data-bbox="424 699 579 742" data-label="Equation-Block">
+<math display="block">T = \begin{pmatrix} x &amp; y \\ y &amp; x \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 752 188 769" data-label="Text">
+<p>We can write</p>
+</div>
+<div data-bbox="353 774 646 793" data-label="Equation-Block">
+<math display="block">x = t(e) \quad \text{and} \quad y = t((12)).</math>
+</div>
+<div data-bbox="31 803 970 887" data-label="Text">
+<p>In case <math>T</math> is a matrix of 'forces' the element <math>y = t((12))</math> is called the 'exchange force'. The eigenvectors of <math>T</math> are <math>\begin{pmatrix} 1 \\ 1 \end{pmatrix}</math> and <math>\begin{pmatrix} -1 \\ -1 \end{pmatrix}</math> and these, of course, span the subspaces transforming according to the character</p>
+</div>
+<div data-bbox="370 900 626 931" data-label="Equation-Block">
+<math display="block">\chi_1 = \chi_{\square\square} \quad \text{and} \quad \chi_2 = \chi_{\square}.</math>
+</div>
+<div data-bbox="31 929 399 948" data-label="Text">
+<p>Finally, the eigenvalues of <math>T</math> are</p>
+</div>
+<div data-bbox="319 961 677 981" data-label="Equation-Block">
+<math display="block">x + y = \chi_1(e)t(e) + \chi_1((12))t((12))</math>
+</div>

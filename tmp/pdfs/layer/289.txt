@@ -1,0 +1,14 @@
+5.9 Strangeness 275
+10
+(-Z)  (-pD (on) (em)
+(-1, 0) (1, 0)
+(0,-2)
+Fig.5.5
+15
+Fig. 5.6
+This is indicated in the graph (Fig. 5.4) by a circle around the dot at the origin. Some
+more diagrams are shown in Figs. 5.5 and 5.6.
+5.9 Strangeness
+It is now time to return to the study of elementary particles. We begin with a rapid
+review of what we have presented so far. By the end of the 1930s, it was recognized that
+there are four types of forces of nature:

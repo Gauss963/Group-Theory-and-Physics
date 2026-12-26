@@ -1,0 +1,65 @@
+<div data-bbox="27 12 77 31" data-label="Page-Header">180</div>
+<div data-bbox="301 12 691 33" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="27 49 970 110" data-label="Text">
+<p>Let us show how the fact that irreducible characters have unit length in <math>L^2(G)</math> determines the possible form for characters of <math>SU(2)</math>. Indeed, let <math>(\rho, V)</math> be some irreducible unitary representation of <math>SU(2)</math>. Then</p>
+</div>
+<div data-bbox="418 120 575 164" data-label="Equation-Block">
+<math display="block">\rho \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix}</math>
+</div>
+<div data-bbox="27 176 968 216" data-label="Text">
+<p>is a unitary matrix, so <math>V</math> decomposes into a direct sum of eigenspaces. So we can find a basis <math>v_1, \dots, v_n</math> of <math>V</math> such that</p>
+</div>
+<div data-bbox="355 226 636 269" data-label="Equation-Block">
+<math display="block">\rho \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix} v_j = \lambda_j(\theta) v_j.</math>
+</div>
+<div data-bbox="27 281 545 301" data-label="Text">
+<p>By the representation property, we must have</p>
+</div>
+<div data-bbox="366 311 626 332" data-label="Equation-Block">
+<math display="block">\lambda_j(\theta_1 + \theta_2) = \lambda_j(\theta_1) \lambda_j(\theta)</math>
+</div>
+<div data-bbox="27 335 58 350" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="461 354 600 374" data-label="Equation-Block">
+<math display="block">\lambda_j = \exp ic_j \theta</math>
+</div>
+<div data-bbox="27 385 846 405" data-label="Text">
+<p>for some integer <math>c_j</math>. If <math>\chi</math> denotes the character of the representation, then</p>
+</div>
+<div data-bbox="403 415 589 437" data-label="Equation-Block">
+<math display="block">\chi(\theta) = \sum \exp ic_j \theta</math>
+</div>
+<div data-bbox="27 447 967 507" data-label="Text">
+<p>Our problem is to determine the possibilities for the <math>c_j</math>. For example, since <math>\chi</math> is a function of <math>\cos \theta</math>, we know that for each <math>c_j</math> that occurs, <math>-c_j</math> must also occur. Now consider the condition</p>
+</div>
+<div data-bbox="313 519 696 615" data-label="Equation-Block">
+<math display="block">\begin{aligned} 1 = (\chi, \chi) &amp;= \frac{2}{\pi} \int_0^\pi \chi(\theta) \bar{\chi}(\theta) \sin^2 \theta d\theta \\ &amp;= \frac{1}{\pi} \int_0^{2\pi} \chi(\theta) \overline{\chi(\theta)} \sin^2 \theta d\theta. \end{aligned}</math>
+</div>
+<div data-bbox="27 623 98 640" data-label="Text">
+<p>Write</p>
+</div>
+<div data-bbox="214 643 777 663" data-label="Equation-Block">
+<math display="block">\sin^2 \theta = \frac{1}{2}(1 - \cos 2\theta) = \frac{1}{4}(2 - \exp 2i\theta - \exp(-2i\theta))</math>
+</div>
+<div data-bbox="27 668 58 683" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="83 683 917 728" data-label="Equation-Block">
+<math display="block">1 = (\chi, \chi) = \frac{1}{4} \cdot \frac{1}{\pi} \sum_{j=1}^n \sum_{k=1}^n \int_0^{2\pi} \exp ic_j \theta \cdot \exp(-ic_k \theta) (2 - \exp 2i\theta - \exp(-2i\theta)) d\theta.</math>
+</div>
+<div data-bbox="27 735 964 777" data-label="Text">
+<p>Now <math>\int_0^{2\pi} \exp mi\theta d\theta = 0</math> if <math>m \neq 0</math> and <math>= 2\pi</math> if <math>m = 0</math>. So in evaluating the above expression, we multiply out and only keep terms which multiply to one. We have</p>
+</div>
+<div data-bbox="119 787 707 826" data-label="Text">
+<p><math>n</math> terms where <math>j = k</math> each giving <math>\frac{1}{4} \cdot \frac{1}{\pi} \cdot 2\pi \cdot 2</math> yielding <math>n</math>;</p>
+</div>
+<div data-bbox="118 841 608 862" data-label="Text">
+<p><math>2a</math> terms from <math>j \neq k</math> where <math>c_j = c_k</math> giving <math>2a</math>;</p>
+</div>
+<div data-bbox="118 868 872 929" data-label="Text">
+<p><math>2b</math> terms where <math>j \neq k</math> and <math>c_j = c_k + 2</math> each yielding <math>\frac{1}{4} \cdot \frac{1}{\pi} \cdot 2\pi \cdot (-1)</math> yielding <math>-b</math>.</p>
+</div>
+<div data-bbox="25 940 963 962" data-label="Text">
+<p>So <math>(\chi | \chi) = n + 2a - b</math>. Now <math>b</math> can be at most <math>n - 1</math>, so <math>n - b + 2a \geq 1 + 2a</math> and this can</p>
+</div>

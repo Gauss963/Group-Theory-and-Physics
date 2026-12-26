@@ -1,0 +1,37 @@
+3.5 Tensor products 115
+3.5 Tensor products
+Let (p;, V,) and (p2, V2) be representations of the same group G. We can construct a
+representation p,; @ 2 on the space V, @ V, by defining*
+(0: ® p2)(a) = p;(a)® p2(a).
+It is easy to check that this is indeed a representation of G, which is called the tensor
+product of the two original representations. Let 7, and , be the characters of p, and
+P2. Since
+tr(A@B)=trAtrB
+for any linear transformations A and B on V, and V,, we conclude that the character of
+P; @ pz is simply the product function 7, x. In many applications, it is necessary to
+decompose V, ® V; into irreducibles under G. Using the character tables, we have the
+tools at our disposal to solve this problem. For example, suppose we consider the group
+S4 = Tg, whose character table is given in Table 9. Suppose we take V, = V, = R* with
+the representation given by the standard action of Ty, whose character is 7s,
+corresponding to the last row of the table. The character of the representation on
+V, @ V, =R° @R? is then 73, which take on the values (9,0, 1, 1, 1) (in the order of
+conjugacy classes listed in Table 9). A direct computation then shows that
+(3X1) = (1/24)(1-9-1 + 8-0-1 + 3-11 + O11 + O11) =1
+and similarly,
+(3.42) =1
+(13,43) =0
+(6.44) =1
+and
+(sds
+So
+B=ttbtiatis
+and this yields the corresponding decomposition of the space R*@ R°.
+Suppose that we are given a bilinear map f:V, x V.— W which commutes with the
+action of G in that
+F(P1(@)1, P2(4)v2) = pla) fr, P2)
+where p is a given representation of G on W. Any such bilinear map corresponds to a
+* The relation with the definition of tensor product given in Section 2.6 is the
+following. There we defined the ‘external’ tensor product of two represent-
+ations of two groups. Applying that definition here would give us a
+representation of G x G. Restricting to the ‘diagonal’ subgroup {(a,a)}
+which is isomorphic to G gives the tensor product here.

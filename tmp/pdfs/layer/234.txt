@@ -1,0 +1,34 @@
+220 Compact groups and Lie groups
+200
+atp
+100
+Cross section, mb
+n L tL n 4
+100 200 300 400 500 600
+Kinetic energy, MeV
+Fig. 4.17
+peak at about 180 MeV. Around this range the scattering cross sections are given as
+o(x*p—+x*p)~ 195mb
+o(x- p> p)~ 23mb
+o(n-p—p°n)~ 45mb
+so the ratios are quite close to 9:1:2. This suggests that | A(3)| >| A(4)|. We interpret
+this as saying that short lived particles corresponding to the } representation of SU(2)
+have been created, which then decay into a pion and a nucleon. These particles have
+a lifetime of about 10~?3s and were on this account sometimes called resonances
+rather than particles. We shall return to the significance of the lifetime 10~?*s later.
+These particles are called A**,A*, A° and A~, and are eigenvectors of p;(U,) in V3.
+As a second example of the use of isospin we consider a weak interaction among
+hadrons, the decay of the lambda hyperon:
+A°>p+nx- and A°>n+7?
+with a mean decay time of 2.5 x 1071°s. (This relatively ‘long’ life for the A° is
+indicative of the fact that it is a weak interaction decay.) Now A° is an isosinglet
+while the representation corresponding to the decay product is V7, @V,=V,+ V,
+so the decay cannot be given by an SU(2) morphism. As it is usually phrased, isospin
+is not conserved by this weak interaction. However, the percentages of the two decay
+modes are measured to be around 64% for px™ and 36% for nz°. These numbers are
+close to 4 and 4. So one is tempted to look for an explanation in terms of Clebsch-
+Gordan coefficients: Now the basis of the V, component of V,@ V, is given, as we
+have seen, by
+Ip. +3>=@)n* @n—G)*x°@p
+and
+Ip. —3> = (90° @n— (Ga @p.

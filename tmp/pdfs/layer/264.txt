@@ -1,0 +1,39 @@
+250 The irreducible representations of SU(n)
+Now S'Hom(V, V) is spanned by elements of the form A@A®@---@A and the image
+under ¢ of such an element is just T,A. Thus the set of elements of the form T,A, as A
+ranges over Hom(V, V) spans Homs,(T,V, T,V). The group G/(V) consists of those A in
+Hom(V, V) which are invertible. The set of linear combinations of T,A, as A ranges
+over GI(V), will span a subspace of Homg,(T,V, T,V). On the other hand, any linear
+transformation can be approximated as closely as we like by an invertible transform-
+ation. Hence every element of Homs,(T,V,T,V) can be approximated by a linear
+combination of T,A as the A range over Gi(V) and hence the subspace spanned by
+these linear combinations must already be the whole space. We have thus proved
+the space of linear combinations of T,A, AeGI(V) is all of
+Homs,(T,V,T,V).
+5.3. Decomposition of T,V into irreducibles
+Let F,,...,F, be the various inequivalent irreducible representations of S,. We can
+decompose T,V into a direct sum of irreducibles under S, and collect together all the
+irreducibles equivalent to a given irreducible representation. That is, we can write
+TV =W,OW,®--OW,
+where W, is a direct sum of m, irreducible subspaces all equivalent to F,, W, is a
+direct sum of m, irreducible subspaces all equivalent to F,, etc., with possibly some
+of the m;=0, in which case the corresponding W; do not occur. No element of
+Hom,,(T,V,7T,V) can carry any vector in W, out of W; so that every element of
+Homs,(T,V, T,V) is a direct sum of operators on each W,, and commuting with S,
+there. Conversely, given an element of Homs,(W;, W;) for each i, we can take the
+direct sum of these operators to get an operator of T,V which commutes with S,.
+Thus Hom,,(T,V, T,V) = ® Homs,(W;, W;).
+Let us write
+W,=U,@ F;
+where U; = C™. By equation (6.6) of Chapter 2 we know that the linear combinations
+of the linear transformations coming from elements of S, on F; span all of Hom(F;, F)).
+Thus, if LeHoms (W;, W;), then L must commute with all transformations of the form
+1@Q, where Q is any transformation of F;. (Let us drop the subscript i temporarily
+in the discussion, since the argument holds for every i.) Now any transformation of
+the form P @I commutes with all I @Q, since
+(PONT@Q)(u® f) =(P@NU@Of) = Pu@OQf
+=(1@Q)(Pu® f)
+=(1@Q)(P@1N(u® f).
+Conversely, if f,,...,fy is a basis of F, then we may write
+Lu®f)=LLiym®fj
+as the most general operator on U@F, where L,,¢Hom (U,U). Let 1, be the

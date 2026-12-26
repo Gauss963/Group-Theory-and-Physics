@@ -1,0 +1,39 @@
+252 The irreducible representations of SU(n)
+We can describe the Clebsch-Gordan decomposition for these irreducible represent-
+ations of G/(V) in terms of the corresponding representations of S,
+Let  parametrize the various irreducible representations of S,, and let v para-
+metrize the various irreducible representations of S,. Let F, be a representation of
+Sn+n and regard S,, x S, as a subgroup of S,,4,. Suppose that for each 1
+F,\Sm x S,=> a, F, @F,.
+We claim that then
+U,@U,=YajU,
+is the Clebsch-Gordan decomposition for GI(V). Indeed, let | =m +n and write
+TV =@W,=@U,@F, under S,
+= @U,@(Gai F,@F,) under S,, x S,.
+On the other hand, T,V = T,,V @T,V so, under S,, x S,, we have
+TV =(@W,)@(@W,)=(@U,@F,)@(@U,@F,)
+= ©U,@U,@F,@F,.
+Comparing the ‘coefficients’ of the unique irreducible representation F,@F, of
+S,, * S, gives the desired result.
+We thus see that the Clebsch-Gordan decomposition for these representations of
+GI(V) can be completely determined from facts about the representation theory of the
+various symmetric groups.
+5.4 Computational rules
+The following computational rules are easy to state but relatively hard to prove. Proofs
+will be given in Appendix C. We will provide rules for
+(i) dim F,, where F, is the irreducible representation of S, associated with the
+diagram A (we have already described this in Chapter 2); and
+(ii) dim U,, where U, is the irreducible representation of GI(V) associated with 4 and
+dim V =d.
+(iii) The Clebsch-Gordan decomposition:
+U, @U, =F aj,U,.
+Recall that for any node in a Young diagram its ‘hook length’ is the sum of the nodes to
+the right of its plus the nodes underneath it plus one. Here is a Young diagram with the
+hook length printed at each node:
+6431
+421
+1
+Then for a Young diagram 4 with n nodes
+n!
+T[@u hook lengths)’
+dim F,=

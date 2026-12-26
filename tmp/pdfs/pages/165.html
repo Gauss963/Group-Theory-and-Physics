@@ -1,0 +1,75 @@
+<div data-bbox="20 9 77 29" data-label="Page-Header">3.10</div>
+<div data-bbox="451 9 533 29" data-label="Page-Header">Parity</div>
+<div data-bbox="915 9 963 26" data-label="Page-Header">151</div>
+<div data-bbox="22 46 396 65" data-label="Text">
+<p>the operator of spatial inversion:</p>
+</div>
+<div data-bbox="368 78 618 158" data-label="Equation-Block">
+<math display="block">\mathcal{P} = \begin{pmatrix} x_0 \\ x_1 \\ x_2 \\ x_3 \end{pmatrix} \rightarrow \begin{pmatrix} x_0 \\ -x_1 \\ -x_2 \\ -x_3 \end{pmatrix}.</math>
+</div>
+<div data-bbox="22 169 964 209" data-label="Text">
+<p>In terms of <math>2 \times 2</math> matrices, the operation <math>\mathcal{P}</math> has a very simple expression. For any matrix</p>
+</div>
+<div data-bbox="418 220 570 264" data-label="Equation-Block">
+<math display="block">M = \begin{pmatrix} c &amp; d \\ f &amp; g \end{pmatrix}</math>
+</div>
+<div data-bbox="22 274 410 294" data-label="Text">
+<p>let <math>M^a</math> denote its 'cofactor matrix'</p>
+</div>
+<div data-bbox="384 305 601 348" data-label="Equation-Block">
+<math display="block">M^a = \begin{pmatrix} g &amp; -d \\ -f &amp; c \end{pmatrix}</math>
+</div>
+<div data-bbox="22 353 55 368" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="360 368 626 411" data-label="Equation-Block">
+<math display="block">MM^a = (\det M) \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="22 414 73 432" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="322 433 534 454" data-label="Equation-Block">
+<math display="block">(M_1 M_2)^a = M_2^a M_1^a</math>
+</div>
+<div data-bbox="22 465 500 486" data-label="Text">
+<p>for any two matrices <math>M_1</math> and <math>M_2</math>. Now if</p>
+</div>
+<div data-bbox="346 495 644 538" data-label="Equation-Block">
+<math display="block">X = \begin{pmatrix} x_0 - x_3 &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; x_0 + x_3 \end{pmatrix}</math>
+</div>
+<div data-bbox="22 541 81 558" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="338 559 709 602" data-label="Equation-Block">
+<math display="block">X^a = \begin{pmatrix} x_0 + x_3 &amp; -x_1 - ix_2 \\ -x_1 + ix_2 &amp; x_0 - x_3 \end{pmatrix}.</math>
+</div>
+<div data-bbox="22 612 966 654" data-label="Text">
+<p>So we see that when we represent points of Minkowski space as self-adjoint <math>2 \times 2</math> matrices, we have</p>
+</div>
+<div data-bbox="431 665 561 685" data-label="Equation-Block">
+<math display="block">\mathcal{P}(X) = X^a.</math>
+</div>
+<div data-bbox="22 696 444 717" data-label="Text">
+<p>Notice that <math>A^a = A^{-1}</math> if <math>\det A = 1</math>, so</p>
+</div>
+<div data-bbox="366 736 651 779" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{P}(AXA^*) &amp;= (A^*)^a X^a A^a \\ &amp;= A^{*-1} X^a A^{-1} \end{aligned}</math>
+</div>
+<div data-bbox="22 794 193 814" data-label="Text">
+<p>for <math>A \in Sl(2, \mathbb{C})</math>.</p>
+</div>
+<div data-bbox="22 812 964 855" data-label="Text">
+<p>Notice that if the group <math>H</math> in our semidirect <math>H \oplus N</math> product is enlarged from <math>H = Sl(2, \mathbb{C})</math> so as to include <math>\mathcal{P}</math>, then we see from the preceding equation that</p>
+</div>
+<div data-bbox="419 863 578 882" data-label="Equation-Block">
+<math display="block">\mathcal{P}A = A^{*-1} \mathcal{P}</math>
+</div>
+<div data-bbox="22 890 60 906" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="385 904 969 925" data-label="Equation-Block">
+<math display="block">(\mathcal{P}A\mathcal{P}^{-1})X = A^{*-1}X \tag{10.1}</math>
+</div>
+<div data-bbox="22 937 412 958" data-label="Text">
+<p>for <math>A \in Sl(2, \mathbb{C})</math> and <math>X</math> self-adjoint.</p>
+</div>

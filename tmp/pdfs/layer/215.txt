@@ -1,0 +1,39 @@
+46 The periodic table 201
+where H; is the space of all states of the ith electron. Of course, since the electrons are
+indistinguishable — all of these Hs are isomorphic — this is of the form
+H@H®--@H
+where H is the single electron state space.
+Now the symmetric group S,, acts on the space H @ --- @ H (n times) by interchanging
+the order in the tensor product. For example
+(12)(¥ @9)=9@yv
+illustrates the action of S, on H @ H. A detailed study of this action will be given at the
+beginning of Chapter 5. We discuss there how the n-fold tensor product decomposes
+into irreducibles under S,. The Schrodinger equation is clearly invariant under
+interchanges of the electrons, i.e. under the action of S,. Therefore its eigenspaces are
+made up of (irreducible) invariant subspaces of S,. There are two invariant subspaces of
+H®---@H which are particularly easy to describe. One is the space S"(H) of totally
+symmetric elements, the ones which transform according to the trivial representation of
+S,, i.e. those which satisfy
+mt=t forall zeS,,.
+For example, in H @ H all linear combinations of elements of the form
+P@V+V~@o
+give S?(H).
+The other is the space of A”(H) of totally anti-symmetric elements, the ones which
+transform according to the sign (sgn) representation of S,, i.e. the elements which satisfy
+ot =(sgno)t.
+For n=2, A(H) will be spanned by elements of the form
+Y@e—e@y.
+When n > 2 there will be other representations of S,, and, correspondingly, other types
+of subspaces of H @ ---@H. We shall describe them all in Chapter 5.
+We can now state one of the most remarkable facts in (relativistic) quantum
+mechanics, the ‘spin statistics theorem’. It asserts that if we are given a system of n
+identical particles of spin s, the only allowable states in H@---@H are the totally
+symmetric states S"(H), if s=0,1,2,... and the totally anti-symmetric states, A"(H) if
+s=4,3,.... The integer spin particles, which obey the symmetric ‘statistics’ are called
+bosons while the half integer spin particles obeying the anti-symmetric statistics are
+called fermions.
+The electrons are spin 4 particles and hence are fermions. This means, for example,
+that y @ y is not an admissible state, or for that matter neither is @Y @ 93@---,.A
+repeated y in a tensor product will give zero when anti-symmetrized. This is the famous
+Pauli exclusion principle: two electrons cannot occupy the same state.
+Suppose that W,,...,W, are atomic orbitals. Then their anti-symmetric tensor

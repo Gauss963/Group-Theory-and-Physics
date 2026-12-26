@@ -1,0 +1,44 @@
+A history of 19th century spectroscopy 391
+frequencies near v, but opaque to all other frequencies. Since the energy (and hence the
+intensity) of the radiation is greater in A than in B, radiation would flow from A to B,
+causing A to cool off and B to heat up, causing a temperature difference between
+A and B to arise without any work being done on the system, contradicting the
+second law of thermodynamics. We thus obtain a universal function, F(v, T),
+representing the amount of steady state energy present in radiation at frequency v and
+temperature T. Now consider a wall made of some substance which absorbs radiation
+at a certain rate, i.e. let a= a(v, T) be the fraction of the radiation absorbed (per unit
+area and unit time in homogeneous radiation) so that aF(v, T) represents the amount of
+energy absorbed and converted into heat. On the other hand, the substance is also
+emitting radiation at frequency v at a certain rate, e(v, T). In order for equilibrium to be
+maintained, the energy emitted must equal the amount absorbed, so that we must have
+£ = F(y,T).
+a
+This is the law of Balfour Stewart and Kirchhoff. In particular, if we have a perfectly
+‘black’ body, one which absorbs all the radiation impinging on it so that a= 1, its
+emissivity is given by F(v, T). A black body can be constructed as follows. Suppose we
+make a box and put a very small hole in it. Any light entering the hole will be absorbed
+by the walls, possibly after many reflections. One can thus hope to empirically measure
+the function F. Starting with the emissivity, F, of a perfectly black body, one can also
+deduce the law of Balfour Stewart and Kirchhoff as follows. Suppose we consider the
+exchange of energy between a surface element of some body A and a perfectly black
+body B. We may assume that the sizes and geometrical arrangements are such that F
+units of radiation pass per unit time from B to A. The energy passing from A to the
+black body will consist of two parts: the emitted radiation, e, and the reflected part, r.
+Since the bodies are in equilibrium, we must have F = e + r. If we consider a system in
+which all the rays are traversed in the opposite direction, the r is the part of the
+radiation that is reflected at A to fall somewhere on the black body, so that r = F —aF,
+where a is the fraction absorbed. Thus F = e + F — aF, or e/a = F, which is the law of
+Balfour Stewart and Kirchhoff. Kirchhoff was immediately aware of the significance of
+his result for deducing the presence of various elements in the atmospheres of the sun
+and the stars. He describes an experiment that he performed, similar to the one
+performed by Foucault and described above, and goes on to conclude that
+‘,.the dark lines of the solar spectrum which are not evoked by the
+atmosphere of the earth, exist in consequence of the presence in the
+incandescent atmosphere of the sun, of those substances which in the
+spectrum of a flame produce bright lines at the same place. We may
+assume that the bright lines agreeing with the D in the spectrum of a
+flame always arise from sodium contained in it; the dark lines D in the
+solar spectrum allow us, therefore, to conclude that there exists
+sodium in the sun’s atmosphere. Brewster has found bright lines in the
+spectrum of saltpeter at the place of Fraunhofer’s lines A, a, B; these
+lines point to the existence of potassium in the sun’s atmosphere.

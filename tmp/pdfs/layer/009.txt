@@ -1,0 +1,34 @@
+PREFACE
+Group theory is one of the great achievements of 19th century mathematics. It
+emerged as a unifying idea drawing on four different sources: number theory, the
+theory of equations, geometry, and crystallography. The early motivation from
+number theory stemmed from the work of Euler, Legendre and Gauss on power
+residues. In the theory of equations, the study of various permutation groups became
+increasingly important through the work of Lagrange, Ruffini, Gauss, Abel, Cauchy,
+and especially Galois. The discovery of new types of geometries — including
+non-Euclidean, affine, projective etc.—led, eventually, to the famous Erlangen
+program of Klein, which proposed that the true study of any geometry lies in an
+analysis of its group of motions. In crystallography, the possible symmetries of the
+internal structure of a crystal were enumerated long before there was any possibility
+of its physical determination (by X-ray analysis).
+The definition of an abstract group was proposed by Cayley in two remarkable
+papers in 1854, reflecting perhaps some influence of Boole (for abstract formulation)
+and Hamilton’s quaternions (for the existence of algebras with noncommutative
+multiplication). This definition was not immediately appreciated by the mathematical
+community. In 1870, Kronecker (independently of Cayley) introduced the axioms for
+an abstract commutative group. When Cayley reiterated his definition in 1878, the
+reception was much warmer. In the period from 1870 to 1900, enormous progress
+was made in group theory. For example, the idea of a continuous group was introduced
+and studied by Lie; this led to a wealth of applications to geometry and differential
+equations, culminating in the classification by Killing and Cartan of the simple finite
+dimensional Lie groups. The theory of finite groups was greatly advanced through
+the work of Jordan, Hélder and Burnside.
+The theory of group representations was created by Frobenius, Schur and Burnside
+in the last decade of the 19th century, although some of the ideas were anticipated
+in Jordan’s monumental Traité des substitutions of 1870. Their theory for finite groups
+was extended to compact groups and brought into fruitful contact with Lie theory
+in a series of fundamental papers by Hermann Wey] in the 1920s. Almost all the key
+mathematical ideas presented in this book were developed during this period; thus,
+some 70 to 120 years ago. (The one principal exception is our description of Wigner’s
+seminal paper, extending Frobenius’s method to obtain the representations of the
+Poincaré group. This paper appeared around 50 years ago.) Of course, there has been

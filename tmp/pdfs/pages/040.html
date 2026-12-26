@@ -1,0 +1,56 @@
+<div data-bbox="28 12 64 30" data-label="Page-Header">26</div>
+<div data-bbox="313 12 687 32" data-label="Page-Header">Basic definitions and examples</div>
+<div data-bbox="26 48 416 67" data-label="Text">
+<p>belongs to the fixed point set of <math>a</math>:</p>
+</div>
+<div data-bbox="267 78 726 99" data-label="Equation-Block">
+<math display="block">\sigma^{-1}(a) = \{a\} \times FP(a) = \{(a, m) \mid m \in FP(a)\}.</math>
+</div>
+<div data-bbox="26 110 969 171" data-label="Text">
+<p>We can thus think of our diagram (*) as saying that <math>Z</math> is ‘fibered’ over <math>M</math>, the fiber over an individual point <math>m</math> being its isotropy group, and also is fibered over <math>G</math>, the fiber over each group element being its fixed point set.</p>
+</div>
+<div data-bbox="26 173 969 212" data-label="Text">
+<p>Notice that <math>e \in G_m</math> for every <math>m</math>, that is <math>\{e\} \times M \subset Z</math>. For an application in the next section, it is convenient to remove this subset from <math>Z</math>. Let</p>
+</div>
+<div data-bbox="267 224 729 244" data-label="Equation-Block">
+<math display="block">Y = Z - \{e\} \times M = \{(a, m) \mid am = m, a \neq e\}.</math>
+</div>
+<div data-bbox="26 255 967 296" data-label="Text">
+<p>We let <math>\rho_1</math> and <math>\sigma_1</math> denote the restrictions of <math>\rho</math> and <math>\sigma</math> to <math>Y</math>. So <math>\rho_1(a, m) = m</math> and <math>\sigma_1(a, m) = a</math>. As before, <math>\sigma_1^{-1}(a) = \{a\} \times FP(a)</math>, while</p>
+</div>
+<div data-bbox="217 311 794 333" data-label="Equation-Block">
+<math display="block">\rho_1^{-1}(m) = (G_m - \{e\}) \times \{m\} = \{(a, m) \mid am = m, a \neq e\}.</math>
+</div>
+<div data-bbox="26 349 969 389" data-label="Text">
+<p>As a simple example, let <math>G</math> be the group of symmetries of the equilateral triangle; let <math>M</math> be the set of three vertices of the triangle. Then <math>Z</math> consists of six elements:</p>
+</div>
+<div data-bbox="420 404 571 465" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;(e, 1), ((23), 1) \\ &amp;(e, 2), ((13), 2) \\ &amp;(e, 3), ((12), 3). \end{aligned}</math>
+</div>
+<div data-bbox="26 481 969 522" data-label="Text">
+<p>The mapping <math>\rho^{-1}</math> assigns to each vertex of the triangle the pairs of elements involving that vertex: e.g.</p>
+</div>
+<div data-bbox="357 533 636 553" data-label="Equation-Block">
+<math display="block">\rho^{-1}(1) = \{(e, 1), ((23), 1)\}.</math>
+</div>
+<div data-bbox="26 564 818 585" data-label="Text">
+<p>The mapping <math>\sigma^{-1}</math> assigns to each group element its fixed point set, so</p>
+</div>
+<div data-bbox="375 601 674 621" data-label="Equation-Block">
+<math display="block">\sigma^{-1}(e) = \{(e, 1), (e, 2), (e, 3)\}</math>
+</div>
+<div data-bbox="343 633 634 652" data-label="Equation-Block">
+<math display="block">\sigma^{-1}((23)) = \{((23), 1)\}, \text{ etc.}</math>
+</div>
+<div data-bbox="26 668 969 688" data-label="Text">
+<p><math>\sigma^{-1}((123))</math> and <math>\sigma^{-1}((132))</math> are the empty set, since these rotations have no fixed points.</p>
+</div>
+<div data-bbox="26 689 969 750" data-label="Text">
+<p>To construct <math>Y</math> in these examples, we delete <math>(e, 1)</math>, <math>(e, 2)</math> and <math>(e, 3)</math> from <math>Z</math>, leaving just three elements. Then <math>\rho_1^{-1}(1)</math> is the single element <math>((23), 1)</math>, for example, and <math>\sigma_1^{-1}(e)</math> is empty.</p>
+</div>
+<div data-bbox="26 751 970 937" data-label="Text">
+<p>Suppose that <math>G</math> is a <i>finite</i> group, and that each <math>a \neq e</math> has only finitely many fixed points. (For example, we might take <math>G</math> to be a finite subgroup of the group <math>SO(3)</math> and take <math>M</math> to be the unit sphere <math>S^2</math> in <math>\mathbb{R}^3</math>. If a point <math>m \in S^2</math> is fixed by <math>a \in G</math>, then <math>s = -m</math> is also left fixed by <math>a</math>. But if any other point is left fixed, then <math>a</math> leaves two linearly independent vectors fixed, and hence must leave the entire plane through these vectors pointwise fixed. Since <math>a</math> is orthogonal, it must carry the line perpendicular to this plane into itself, and since the determinant of <math>a</math> is 1, it must be the identity on this line, i.e. <math>a = e</math>. Thus, any <math>a \neq e</math> in <math>G</math> can have at most two fixed points. (In the next section we shall see that each <math>a \neq e</math> in <math>SO(3)</math> has exactly two fixed points on <math>M</math>.))</p>
+</div>
+<div data-bbox="55 937 970 957" data-label="Text">
+<p>In any event, under our hypothesis it is clear that <math>Y</math> is a <i>finite</i> set. We can count the</p>
+</div>

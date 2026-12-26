@@ -1,0 +1,79 @@
+5 CONTENTS
+9 Preface
+15 1 Basic definitions and examples
+15 1.1 Groups: definition and examples
+20 1.2 Homomorphisms: the relation between SL(2, C) and the Lorentz group
+26 1.3 The action of a group on a set
+28 1.4 Conjugation and conjugacy classes
+30 1.5 Applications to crystallography
+35 1.6 The topology of SU(2) and SO(3)
+38 1.7 Morphisms
+41 1.8 The classification of the finite subgroups of SO(3)
+47 1.9 The classification of the finite subgroups of 0(3)
+57 1.10 The icosahedral group and the fullerenes
+62 2 Representation theory of finite groups
+62 2.1 Definitions, examples, irreducibility
+66 2.2 Complete reducibility
+69 2.3 Schufs lemma
+72 2.4 Characters and their orthogonality relations
+74 2.5 Action on function spaces
+78 2.6 The regular representation
+83 2.7 Character tables
+90 2.8 The representations of the symmetric group
+108 3 Molecular vibrations and homogeneous vector bundles
+108 3.1 Small oscillations and group theory
+111 3.2 Molecular displacements and vector bundles
+118 3.3 Induced representations
+126 3.4 Principal bundles
+129 3.5 Tensor products
+130 3.6 Representative operators and quantum mechanical selection rules
+143 3.7 The semiclassical theory of radiation
+149 3.8 Semidirect products and their representations
+157 3.9 Wignefs classification of the irreducible representation of the Poincare group
+164 3.10 Parity
+175 3.11 The Mackey theorems on induced representations, with applications to the symmetric group
+182 3.12 Exchange forces and induced representations
+186 4 Compact groups and Lie groups
+187 4.1 Haar measure
+191 4.2 The Peter-Weyl theorem
+195 4.3 The irreducible representations of SU(2)
+199 4.4 The irreducible representations of SO(3) and spherical harmonics
+204 4.5 The hydrogen atom
+212 4.6 The periodic table
+222 4.7 The shell model of the nucleus
+227 4.8 The Clebsch-Gordan coefficients and isospin
+239 4.9 Relativistic wave equations
+248 4.10 Lie algebras
+252 4.11 Representations of su⑵
+260 5 The irreducible representations of SU(ri)
+260 5.1 The representation of Gl(V) on the r-fold tensor product
+262 5.2 Gl(V) spans HomSr (TrV, TrV)
+264 5.3 Decomposition of TrV into irreducibles
+266 5.4 Computational rules
+268 5.5 Description of tensors belonging to
+272 5.6 Representations of Gl(V) and Sl(V) on UA
+277 5.7 Weight vectors
+280 5.8 Determination of the irreducible finite-dimensional repre¬sentations of Sl(d9 C)
+289 5.9 Strangeness
+298 5.10 The eight-fold way
+302 5.11 Quarks
+311 5.12 Color and beyond
+314 5.13 Where do we stand?
+323 Appendix A The Bravais lattices and the arithmetical crystal classes
+323 A.l The lattice basis and the primitive cell
+325 A.2 The 14 Bravais lattices
+334 Appendix B Tensor product
+341 Appendix C Integral geometry and the representations of the symmetric group
+344 C.l Partition pairs
+352 C.2 Proof of the main combinatorial lemma
+354 C.3 The Littlewood-Richardson rule and Young's rule
+358 C.4 The ring of virtual representation of all the Sn
+362 C.5 Dimension formulas
+364 C.6 The Murnaghan-Nakayama rule
+365 C.7 Characters of Gl(V)
+368 Appendix D Wignefs theorem on quantum mechanical symmetries
+373 Appendix E Compact groups, Haar measure, and the Peter-Weyl theorem
+396 Appendix F A history of 19 th century spectroscopy
+421 Appendix G Characters and fixed point formulas for Lie groups
+438 Further reading
+442 Index

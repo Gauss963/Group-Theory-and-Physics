@@ -1,0 +1,43 @@
+19 Classification of finite subgroups of O(3) 35
+and
+B,B,€T so B,B,>B,B,=(—B,)(—B,).
+Since O also has 24 elements, we see that O is also isomorphic to S,. Thus O and T, are
+isomorphic as abstract groups, and they are both isomorphic to S,. However, they are
+not conjugate in R*: there cannot exist any matrix REGL(3, R) with
+ROR"! =T,
+since all elements of O, and hence of ROR™', have positive determinant, while T,
+contains some elements with negative determinant. We say that we have two
+inequivalent representations of S4 on R*: as all symmetries of the tetrahedron and as all
+rotational symmetries of the cube. The theory of representations will be developed in
+the next chapter.
+The preceding analysis applies more generally: for any G containing an element a
+with deta = —1 there are two possibilities:
+(a) the matrix —IeG (where J is the identity matrix); or
+(b) —1¢G. .
+Let G, denote the subgroup consisting of a with deta = +1 and let G_ denote the
+set of elements with deta=—1. In case (a) we have G_=(—J)G, and so G is
+completely determined once we know G,. In case (b) consider the set
+GY =G,U(-NG_.
+We claim that G” is a group. Indeed, the product of any two elements of G, isin G,.
+The product of an element, a, of G. and (— I)b of (— I)G_ equals (— Nabe(—1)G_, and
+(—Db(—Dc = be is in G, for b and c in G_. Thus, G” is a group, and clearly all the
+elements of GY have positive determinant. Furthermore, G, is a normal subgroup of
+index* two in GY .(To say a subgroup H is normal means that aHa~' = H inallainG.)
+Given G” and its normal subgroup, G ,, we can recover G: we write GY = G, UaG,,
+where a¢G,, and we set G_ =(— I)aG,. Since we know all finite groups of rotations
+(Le. of orthogonal matrices with determinant + 1), then we can apply the preceding
+analysis to obtain the list of all finite subgroups of O(3). In this section, we shall
+restrict our attention to the groups arising in crystallography. In Section 1.10 we shall
+make a special study of the icosahedral group.
+From the 11 rotation groups listed at the end of the preceding section, we obtain 11
+non-rotation groups by including —J. In addition, we must check for the normal
+subgroups of index two in each rotation group in order to construct non-rotation
+groups which do not include —J. We now carry out this procedure explicitly for each
+rotation group. 7
+Starting with C,, which consists of the identity alone, we obtain, by including — J, the
+two-element group called C;,. This is isomorphic, as an abstract group, to C2, but C, and
+C, are not conjugate subgroups of 0(3).
+The next rotation group, C,, consists of the identity J and a 180° rotation R,. The
+identity alone constitutes a normal subgroup of index 2, which we use as G; the 180°
+* The index of a subgroup H of a group G is the number of elements in
+G/H; index H = #(G/H).

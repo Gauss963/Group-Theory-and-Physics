@@ -1,0 +1,33 @@
+60 Representation theory of finite groups
+where T;;¢Hom(W, W). So
+Ter yqw(A)(Wy, W2) = T(rw(a)Wi,rw(a)W2)
+= (Ty irw(awy + Ty 2rw(a)W2, Toit w(a)Wi + T22Pw(a)wo)
+while
+Twewl@)T(W1, Wo)
+= (rw(A(Ty Wi + Ty 2W2)stw(@)(T21W1 + T22W2))
+= (wa) Ty Wy + (Q)T; 2Wo, wa) Tr W 1 + Pw(@)T22W2).
+So TeHom,(V, V) if and only if each T,;¢Hom,(W, W). By Schur’s lemma, each T;;
+ranges over a one-dimensional space, hence dim Hom, (W @ W, W@ W) =4=2 x 2.
+For any representation, we may make the decomposition
+U=(U,®-- OU, ) OU p, +1 O- ®Up, +p.) O--(-- Uy, 4 py)
+where the first p, spaces are all equivalent to the irreducible representation W,, the next
+P2 Spaces are all equivalent to the irreducible representation W, etc.,and W,,..., W, are
+inequivalent irreducible representations of G. We may make the same decomposition
+V=(Vi@--O®Vq,)OVa, 41 OB OV 4, 4g) O-
+for V. By Schur’s lemma, any TeHom,(U, V) when applied to any ueU, ®---@U,,
+must give Tu lying in V,®---@®V,,. Then the same argument as in the special case
+shows that
+dim Hom, (U, V) = pid; + P2d2 + °° + Pde (4.11)
+In particular, if U = V,
+dim Hom, (V, V) = p7 + +: + pis
+where p; is the number of times that the ith irreducible representation occurs in V.
+2.5 Action on function spaces
+Suppose that we are given an action of the group G on the set M. Let ¥(M) denote the
+vector space of all complex-valued functions on M. Define an action of G on F(M) by
+(af)(x) = f(a“ *x).
+Put another way, we define af by
+af = fea”,
+where, on the right, we are considering the element a“ ' as a transformation of M into
+itself. To verify that this is indeed a group action, observe that
+bf = foo"
+0 albf) = (bf)oa-! =(fob- Noa! = fold tea") = fo(ab)! =(ab)f.

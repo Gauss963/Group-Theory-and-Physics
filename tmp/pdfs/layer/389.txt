@@ -1,0 +1,40 @@
+Compact groups, Haar measure, Peter-Weyl theorem 375
+Let us choose h to be a non-negative continuous function with support in U, and with
+Jgh(g) dg = 1. Then it is easy to see that
+(Rif Ma) — f(a)| = \(h fla) — f(a) <5
+If v is continuous we have
+|hxv(a)| <|h|| lof}.
+Now choose a representative function, p, such that
+é
+-Pll<-
+If PSs
+Then
+é
+| f(a) — hx p(a)| <| f(a) — hx f(a)| + |h* f(a) — hx p(a)| S545
+proving the proposition with q = hp.
+As an immediate corollary we obtain
+Proposition E.5
+Acompact group is commutative if and only if all its irreducible representations are one
+dimensional.
+Proof If G is compact, then every irreducible representation must be finite dimen-
+sional. If G is not commutative, we can find a and b in G with ab # ba, and hence
+a continuous function f, with f(ab) # f(ba). If all irreducible representations were
+one dimensional, all representative functions would be central, so that f could not
+be approximated by representative functions.
+Let us give some examples of non-finite compact groups. The most familiar example
+is the group C,, = O*(2) of rotations in the plane. Its elements consist of rotations
+through angle 0, where @ is determined mod 2z. In other words, the group is R/27Z. If
+we use @ (mod 2z) to parametrize the group then it is clear that the Haar measure is
+(1/2x) d0. The group is commutative so that all its irreducible representations are one
+dimensional. Any one-dimensional represention is given by a C-valued continuous
+function, g, satisfying p(0, + 02) = o(0,)o(02) and (0 + 27) = e(6). The only such
+functions are the exponential functions, 7":
+7'(0) = exp ind.
+The orthogonality relations between the characters reduce to the usual orthogonality
+relations between exponentials. The coefficients in (E.14) are the usual Fourier
+coefficients. The right-hand side of the first equation in (E.15) is the standard Fourier
+series expansion of f, and (E.15) asserts that the Fourier series converges in L?, with the
+second assertion in (E.15) being the Plancharel formula for Fourier series. Proposition
+E4 is then (a version of) the Weirstrass approximation theorem. The equation
+Cx =7"*" tells us all there is to know about the tensor product of two
+representations.
