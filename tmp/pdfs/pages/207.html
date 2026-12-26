@@ -1,0 +1,69 @@
+<div data-bbox="25 12 67 31" data-label="Page-Header">4.5</div>
+<div data-bbox="375 12 616 32" data-label="Page-Header">The hydrogen atom</div>
+<div data-bbox="918 12 967 29" data-label="Page-Header">193</div>
+<div data-bbox="25 49 970 108" data-label="Text">
+<p>The series always converges, but, as <math>v \rightarrow \infty</math>, the limiting ratio of the coefficients is the same as that in the series expansion of <math>e^x</math>, so <math>(\exp -x/2)x^{\beta/2}u = R</math> cannot be in <math>L^2(\mathbb{R}^+)</math> unless</p>
+</div>
+<div data-bbox="421 114 569 133" data-label="Equation-Block">
+<math display="block">v + \beta - \alpha = 0</math>
+</div>
+<div data-bbox="25 145 758 167" data-label="Text">
+<p>for some <math>v</math> in which case all the <math>a_\mu = 0</math> for <math>\mu &gt; v</math>. This shows that</p>
+</div>
+<div data-bbox="307 177 685 196" data-label="Equation-Block">
+<math display="block">\alpha - \beta \quad \text{must be a positive integer}</math>
+</div>
+<div data-bbox="25 209 111 226" data-label="Text">
+<p>or that</p>
+</div>
+<div data-bbox="370 239 620 258" data-label="Equation-Block">
+<math display="block">n \geq l + 1 \text{ is an integer,}</math>
+</div>
+<div data-bbox="25 270 263 289" data-label="Text">
+<p>as was to be proved.</p>
+</div>
+<div data-bbox="25 291 969 373" data-label="Text">
+<p>By the uniqueness theorem of differential equations we know that (5.8) has exactly one polynomial solution (up to constant factor). They are known as the associated Laguerre polynomials. An easy closed form for them can be found as follows. Consider the differential equation</p>
+</div>
+<div data-bbox="384 382 967 419" data-label="Equation-Block">
+<math display="block">x \frac{dy}{dx} + (x - \alpha)y = 0. \quad (5.9)</math>
+</div>
+<div data-bbox="25 434 387 453" data-label="Text">
+<p>One solution of this equation is</p>
+</div>
+<div data-bbox="443 464 561 483" data-label="Equation-Block">
+<math display="block">y = x^\alpha e^{-x}.</math>
+</div>
+<div data-bbox="25 496 617 517" data-label="Text">
+<p>Define the Laguerre polynomials <math>L_\alpha</math> by the equation</p>
+</div>
+<div data-bbox="373 527 967 565" data-label="Equation-Block">
+<math display="block">L_\alpha(x) = e^x \frac{d^\alpha}{dx^\alpha} (x^\alpha e^{-x}). \quad (5.10)</math>
+</div>
+<div data-bbox="25 581 441 601" data-label="Text">
+<p>Differentiating (5.9) <math>\alpha + 1</math> times gives</p>
+</div>
+<div data-bbox="314 611 967 650" data-label="Equation-Block">
+<math display="block">x \frac{d^2 z}{dx^2} + (x + 1) \frac{dz}{dx} + (\alpha + 1)z = 0 \quad (5.11)</math>
+</div>
+<div data-bbox="25 667 99 684" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="311 696 676 735" data-label="Equation-Block">
+<math display="block">z = \frac{d^\alpha y}{dx^\alpha} = \frac{d^\alpha}{dx^\alpha} (x^\alpha e^{-x}) = e^{-x} L_\alpha(x).</math>
+</div>
+<div data-bbox="25 750 968 791" data-label="Text">
+<p>Substituting this value of <math>z</math> in (5.11) gives us the differential equation for the Laguerre polynomials</p>
+</div>
+<div data-bbox="324 801 967 840" data-label="Equation-Block">
+<math display="block">x \frac{d^2 L_\alpha}{dx^2} + (1 - x) \frac{d L_\alpha}{dx} + \alpha L_\alpha = 0. \quad (5.12)</math>
+</div>
+<div data-bbox="54 854 674 875" data-label="Text">
+<p>Now define the associated Laguerre polynomials <math>L_\alpha^\beta</math> by</p>
+</div>
+<div data-bbox="425 885 565 924" data-label="Equation-Block">
+<math display="block">L_\alpha^\beta = \frac{d^\beta}{dx^\beta} L_\alpha.</math>
+</div>
+<div data-bbox="25 937 969 961" data-label="Text">
+<p>Differentiating (5.12) <math>\beta</math> times with respect to <math>x</math> gives us exactly (5.8). So the <math>L_\alpha^\beta</math> are</p>
+</div>

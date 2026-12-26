@@ -1,0 +1,60 @@
+<div data-bbox="28 17 69 35" data-label="Page-Header">4.6</div>
+<div data-bbox="384 16 610 36" data-label="Page-Header">The periodic table</div>
+<div data-bbox="920 16 970 33" data-label="Page-Header">205</div>
+<div data-bbox="28 52 970 116" data-label="Text">
+<p>dimensional, <math>\wedge^3(V_{\frac{1}{2}}) = \{0\}</math> so this space does not make its appearance. We must still look for a 16-dimensional complement to the four-dimensional subspace <math>V_0 \otimes V_{\frac{3}{2}}</math> of <math>\wedge^3(V_1 \otimes V_{\frac{1}{2}})</math>.</p>
+</div>
+<div data-bbox="56 115 972 134" data-label="Text">
+<p>Let <math>e</math> and <math>f</math> be elements of <math>V</math> and let <math>u</math> and <math>v</math> be elements of <math>W</math>. Consider the element</p>
+</div>
+<div data-bbox="359 147 635 165" data-label="Equation-Block">
+<math display="block">t = e \otimes e \otimes f \otimes u \otimes v \otimes u.</math>
+</div>
+<div data-bbox="31 178 800 197" data-label="Text">
+<p>Let us completely anti-symmetrize <math>t</math> – that is, construct the element</p>
+</div>
+<div data-bbox="371 210 625 250" data-label="Equation-Block">
+<math display="block">A(t) = \frac{1}{6} \sum_{\pi \in S_3} (\text{sgn } \pi)(\pi t).</math>
+</div>
+<div data-bbox="31 253 146 271" data-label="Text">
+<p>Explicitly,</p>
+</div>
+<div data-bbox="210 277 817 348" data-label="Equation-Block">
+<math display="block">\begin{aligned} 6A(t) &amp;= e \otimes e \otimes f \otimes u \otimes v \otimes u + f \otimes e \otimes e \otimes u \otimes u \otimes v \\ &amp;\quad + e \otimes f \otimes e \otimes v \otimes u \otimes u - e \otimes e \otimes f \otimes v \otimes u \otimes u \\ &amp;\quad - f \otimes e \otimes e \otimes u \otimes v \otimes u - e \otimes f \otimes e \otimes u \otimes u \otimes v. \end{aligned}</math>
+</div>
+<div data-bbox="31 360 972 380" data-label="Text">
+<p>Clearly <math>A(t)</math> is completely anti-symmetric. Suppose we take <math>e</math> to be the eigenvector of</p>
+</div>
+<div data-bbox="323 396 658 439" data-label="Equation-Block">
+<math display="block">R_{2\theta}^z = \tau(U) = \tau \left( \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix} \right)</math>
+</div>
+<div data-bbox="28 454 970 536" data-label="Text">
+<p>with eigenvalue <math>\exp 2i\theta</math> – the ‘maximal eigenvalue’ in <math>V_1</math> – and take <math>f</math> to be the eigenvector with eigenvalue 1. Similarly, take <math>u = \uparrow</math> the ‘maximal eigenvector’ in <math>V_{\frac{1}{2}}</math> and <math>v = \downarrow</math>, the minimal eigenvector. Then the element <math>t</math> – and hence also <math>A(t)</math> – is an eigenvalue of</p>
+</div>
+<div data-bbox="252 543 740 587" data-label="Equation-Block">
+<math display="block">R_{2\theta}^z \times U_{\phi} = \tau \left( \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix} \right) \times \begin{pmatrix} e^{i\phi} &amp; 0 \\ 0 &amp; e^{-i\phi} \end{pmatrix}</math>
+</div>
+<div data-bbox="28 600 970 705" data-label="Text">
+<p>with eigenvalue <math>\exp 4i\theta \cdot \exp i\phi</math>. As far as the <math>\theta</math> dependence is concerned, this 4 is the highest exponent we can achieve. (We might try to take <math>e = f =</math> maximal eigenvector for <math>R_{2\theta}^z</math>. Then <math>t</math> would be an eigenvector with eigenvalue <math>\exp 6i\theta \cdot \exp i\phi</math>. But because <math>t</math> is completely symmetric in its <math>V_1</math> component, when we apply the anti-symmetrization, <math>A</math> to <math>t</math>, the effect is to completely anti-symmetrize the <math>V_{\frac{1}{2}}</math> component:</p>
+</div>
+<div data-bbox="244 715 743 736" data-label="Equation-Block">
+<math display="block">t = e \otimes e \otimes e \otimes A(u \otimes v \otimes u) \in S^3(V_1) \otimes \wedge^3(V_{\frac{1}{2}}).</math>
+</div>
+<div data-bbox="31 747 489 767" data-label="Text">
+<p>But since <math>V_{\frac{1}{2}}</math> is two dimensional, <math>At = 0</math>.</p>
+</div>
+<div data-bbox="28 767 970 826" data-label="Text">
+<p>Thus, as far as the <math>SO(3)</math> factor is concerned, the space <math>\wedge^3(V_1 \otimes V_{\frac{1}{2}})</math> contains at least one copy of <math>V_2</math>. As far as the <math>SU(2)</math> (the second factor in our group <math>SO(3) \times SU(2)</math>) is concerned, we have</p>
+</div>
+<div data-bbox="432 841 637 861" data-label="Equation-Block">
+<math display="block">V_{\frac{1}{2}} \otimes V_{\frac{1}{2}} = V_1 + V_0</math>
+</div>
+<div data-bbox="31 868 97 886" data-label="Text">
+<p>hence</p>
+</div>
+<div data-bbox="375 893 700 916" data-label="Equation-Block">
+<math display="block">V_{\frac{1}{2}} \otimes V_{\frac{1}{2}} \otimes V_{\frac{1}{2}} = V_{\frac{3}{2}} + V_{\frac{1}{2}} + V_{\frac{1}{2}}.</math>
+</div>
+<div data-bbox="31 921 970 964" data-label="Text">
+<p>The <math>V_{\frac{3}{2}} = S^3(V_{\frac{1}{2}})</math> is completely symmetric and hence only occurs as a factor in <math>\wedge^3(V_1) \otimes S^3(V_{\frac{1}{2}})</math>. Thus, the space spanned by all linear combinations of <math>\rho(a \times b)A(t)</math></p>
+</div>

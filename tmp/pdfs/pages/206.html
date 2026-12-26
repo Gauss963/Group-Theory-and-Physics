@@ -1,0 +1,77 @@
+<div data-bbox="21 6 71 25" data-label="Page-Header">192</div>
+<div data-bbox="295 6 687 27" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="21 43 533 62" data-label="Text">
+<p>and a new independent variable <math>x</math> defined by</p>
+</div>
+<div data-bbox="415 73 567 114" data-label="Equation-Block">
+<math display="block">r = \frac{nh^2}{8\pi^2\mu e^2} x.</math>
+</div>
+<div data-bbox="21 128 243 147" data-label="Text">
+<p>Then (5.5) becomes</p>
+</div>
+<div data-bbox="260 157 964 200" data-label="Equation-Block">
+<math display="block">\frac{d^2R}{dx^2} + \frac{2}{x} \frac{dR}{dx} + \left( -\frac{1}{4} + \frac{n}{x} - \frac{l(l+1)}{x^2} \right) R = 0. \quad (5.6)</math>
+</div>
+<div data-bbox="21 212 727 232" data-label="Text">
+<p>We wish to show that (5.6) implies that <math>n</math> is an integer <math>\geq l+1</math>.</p>
+</div>
+<div data-bbox="49 233 463 251" data-label="Text">
+<p>If we look for a solution of the form</p>
+</div>
+<div data-bbox="370 264 614 283" data-label="Equation-Block">
+<math display="block">R = u(x)x^l \exp(-x/2)</math>
+</div>
+<div data-bbox="21 295 629 314" data-label="Text">
+<p>we find that <math>u(x)</math> must satisfy the differential equation</p>
+</div>
+<div data-bbox="266 325 964 365" data-label="Equation-Block">
+<math display="block">x \frac{d^2u}{dx^2} + (2l+2-x) \frac{du}{dx} + (n-l-1)u = 0. \quad (5.7)</math>
+</div>
+<div data-bbox="21 383 130 401" data-label="Text">
+<p>If we put</p>
+</div>
+<div data-bbox="341 412 642 431" data-label="Equation-Block">
+<math display="block">\beta = 2l+1 \quad \text{and} \quad \alpha = n+l</math>
+</div>
+<div data-bbox="21 445 249 464" data-label="Text">
+<p>we get the equation</p>
+</div>
+<div data-bbox="285 475 964 514" data-label="Equation-Block">
+<math display="block">x \frac{d^2u}{dx^2} + (\beta+1-x) \frac{du}{dx} + (\alpha-\beta)u = 0. \quad (5.8)</math>
+</div>
+<div data-bbox="21 528 963 568" data-label="Text">
+<p>Now <math>0</math> is a regular singular point of this equation so we can look for our solution as a series</p>
+</div>
+<div data-bbox="349 579 633 600" data-label="Equation-Block">
+<math display="block">u = a_0 x^L + a_1 x^{L+1} + \dots</math>
+</div>
+<div data-bbox="21 611 571 631" data-label="Text">
+<p>Substituting into (5.8) gives the indicial equation</p>
+</div>
+<div data-bbox="421 643 563 661" data-label="Equation-Block">
+<math display="block">L(L+\beta) = 0</math>
+</div>
+<div data-bbox="21 677 54 692" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="375 705 608 724" data-label="Equation-Block">
+<math display="block">L = 0 \quad \text{or} \quad L = -\beta.</math>
+</div>
+<div data-bbox="21 735 963 776" data-label="Text">
+<p>Now <math>\beta \geq 1</math> so <math>x^{-\beta}</math> is not even locally square integrable at <math>x=0</math>. So we must discard this solution and examine the case <math>L=0</math>, so</p>
+</div>
+<div data-bbox="383 790 601 808" data-label="Equation-Block">
+<math display="block">u = a_0 + a_1 x + \dots</math>
+</div>
+<div data-bbox="21 819 583 839" data-label="Text">
+<p>Substituting into (5.8) gives the recursion formula</p>
+</div>
+<div data-bbox="288 851 695 870" data-label="Equation-Block">
+<math display="block">(v + \beta + 1)(v + 1)a_{v+1} = (v + \beta - \alpha)a_v</math>
+</div>
+<div data-bbox="21 883 107 900" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="412 913 572 954" data-label="Equation-Block">
+<math display="block">\lim_{v \rightarrow \infty} \frac{a_{v+1}}{a_v} = \frac{1}{v}.</math>
+</div>

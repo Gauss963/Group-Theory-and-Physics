@@ -1,0 +1,47 @@
+<div data-bbox="23 11 73 29" data-label="Page-Header">190</div>
+<div data-bbox="299 11 690 31" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="334 57 660 78" data-label="Section-Header">
+<h2>4.5 The hydrogen atom</h2>
+</div>
+<div data-bbox="25 100 969 161" data-label="Text">
+<p>The best known use of (4.7) is the method of ‘separation of variables’ in elementary quantum mechanics, in the study of the central potential problem. One wants to analyse the operator</p>
+</div>
+<div data-bbox="340 167 967 209" data-label="Equation-Block">
+<math display="block">H = \frac{-\hbar^2}{2\mu} \Delta + V, \quad \hbar = \frac{\hbar}{2\pi} \quad (5.1)</math>
+</div>
+<div data-bbox="25 221 968 345" data-label="Text">
+<p>where <math>\mu</math> is the (reduced) mass and <math>V = V(r)</math> is a spherically symmetric potential. Introducing polar coordinates means that we can identify <math>L^2(\mathbb{R}^3)</math> with <math>L^2(\mathbb{R}^+) \hat{\otimes} L^2(S)</math>. The fact that <math>H</math> commutes with <math>SO(3)</math> implies that <math>H</math> leaves invariant each of the subspaces <math>L^2(\mathbb{R}^+) \otimes \tilde{H}_l</math>. Furthermore, the contribution of the <math>\tilde{H}_l</math> component is just a constant and so the eigenvalue problem for <math>H</math> is restricted to each of these spaces. Indeed, by (4.1)</p>
+</div>
+<div data-bbox="352 356 636 398" data-label="Equation-Block">
+<math display="block">\Delta = \frac{1}{r^2} \frac{\partial}{\partial r} \left( r^2 \frac{\partial}{\partial r} \right) + \frac{1}{r^2} \Delta_{S^2}</math>
+</div>
+<div data-bbox="25 406 968 449" data-label="Text">
+<p>and therefore by (4.7) <math>H</math> reduces to the operator <math>K_l \otimes \text{id}</math> when restricted to <math>L^2(\mathbb{R}^+) \otimes \tilde{H}_l</math> where <math>K_l</math> is the ordinary differential operator</p>
+</div>
+<div data-bbox="274 458 967 501" data-label="Equation-Block">
+<math display="block">K_l = \frac{-\hbar^2}{2\mu r^2} \left[ \frac{\partial}{\partial r} \left( r^2 \frac{\partial}{\partial r} \right) - l(l+1) \right] + V(r). \quad (5.2)</math>
+</div>
+<div data-bbox="25 512 968 615" data-label="Text">
+<p>Let us denote the eigenvalues of <math>K_l</math> by <math>\lambda_{l1} \leq \lambda_{l2} \leq \dots \leq \lambda_{ln} \leq \dots</math>. Then the discrete spectrum (the set of eigenvalues) of <math>H</math> is parametrized by the double index <math>l, n</math>. The multiplicity of each <math>\lambda_{l,n}</math> will be <math>2l+1</math>. Of course, if some of the <math>\lambda_{l,n}</math>’s coincide, there will be higher ‘degeneracy’. This is precisely what happens for the case of the hydrogen atom where the potential is</p>
+</div>
+<div data-bbox="427 625 967 662" data-label="Equation-Block">
+<math display="block">V(r) = \frac{-e^2}{r}. \quad (5.3)</math>
+</div>
+<div data-bbox="25 678 740 698" data-label="Text">
+<p>In that case it turns out that the eigenvalues of <math>K_l</math> are given by</p>
+</div>
+<div data-bbox="330 708 967 750" data-label="Equation-Block">
+<math display="block">\frac{-2\pi^2 \mu e^4}{n^2 h^2} \quad n = l+1, l+2, \dots \quad (5.4)</math>
+</div>
+<div data-bbox="25 763 964 803" data-label="Text">
+<p>as we shall sketch below. Thus the eigenvalue (5.4) occurs for <math>l = 0, 1, \dots, n-1</math> and hence has multiplicity</p>
+</div>
+<div data-bbox="334 814 653 832" data-label="Equation-Block">
+<math display="block">1 + 3 + 5 + \dots + 2n - 1 = n^2.</math>
+</div>
+<div data-bbox="25 846 424 865" data-label="Text">
+<p>The energy levels are as in Fig. 4.1.</p>
+</div>
+<div data-bbox="25 866 964 948" data-label="Text">
+<p>There is, in fact, a group theoretical explanation for these ‘accidental degeneracies’ involving the group <math>SO(4)</math>. We shall sketch the principal ideas in Section 4.8. Let us briefly recall here the computations leading to (5.4). Since these are standard, the reader may prefer to skip them and go directly to Section 4.6.</p>
+</div>
