@@ -1,2 +1,9 @@
 note: Running TeX ...
 note: Rerunning TeX because "book.toc" changed ...
+note: Running xdvipdfmx ...
+note: Writing `build/cover.aux` (798 B)
+note: Writing `build/book.log` (45.1103515625 KiB)
+note: Writing `build/book.toc` (5.5966796875 KiB)
+note: Writing `build/book.pdf` (1.3775568008422852 MiB)
+note: Writing `build/book.aux` (31.4375 KiB)
+note: Writing `build/book.out` (13.5146484375 KiB)

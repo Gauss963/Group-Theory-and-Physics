@@ -3,3 +3,4 @@ chapter	title	file	first_scan	last_scan	first_pdf	last_pdf	tags	figures	standalo
 2	Representation theory of finite groups	chapter2.tex	62	107	61	102	29	82	42
 3	Molecular vibrations and homogeneous vector bundles	chapter3.tex	108	185	103	174	79	73	72
 4	Compact groups and Lie groups	chapter4.tex	186	259	175	244	84	13	70
+5	The irreducible representations of SU(n)	chapter5.tex	260	322	245	303	32	94	59

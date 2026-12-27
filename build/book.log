@@ -1284,7 +1284,8 @@ gures/young-253-2) (figures/young-253-2) (figures/young-253-2)
 (figures/young-295-8) (figures/young-295-9) (figures/young-296-1)
 (figures/young-296-2) [276] [277] (figures/young-297-1) (figures/young-298-1)
 (figures/young-298-2) [278] [279] [280] [281] [282] [283] [284] [285] [286])
-[287])
-! Emergency stop
-*** (job aborted, no legal \end found)
-Output written on book.xdv (302 pages, 7529860 bytes).
+[287] [288] (book.aux (cover.aux))
+Package rerunfilecheck Info: File `book.out' has not changed.
+(rerunfilecheck)             Checksum: A442DE5ED404EA177928D6A61570DE22;13839.
+ )
+Output written on book.xdv (303 pages, 7553476 bytes).

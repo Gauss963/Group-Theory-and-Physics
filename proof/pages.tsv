@@ -258,3 +258,66 @@ scan	folio	title	section	anchor_pdf	first_pdf	last_pdf	file	line	tags	drawings	a
 257	243	Compact groups and Lie groups	4.11	241	241	242	chapter4.tex	1615			729.7
 258	244	Compact groups and Lie groups	4.11	242	242	243	chapter4.tex	1643			707.2
 259	245	Compact groups and Lie groups	4.11	243	243	244	chapter4.tex	1668			698.7
+260	246	The irreducible representations of SU(n)	5.1	245	245	245	chapter5.tex	1			242.2
+261	247	The irreducible representations of SU(n)	5.1	245	245	246	chapter5.tex	13			684.1
+262	248	The irreducible representations of SU(n)	5.2	246	246	247	chapter5.tex	34			629.9
+263	249	The irreducible representations of SU(n)	5.2	247	247	248	chapter5.tex	58			507.7
+264	250	The irreducible representations of SU(n)	5.3	248	248	249	chapter5.tex	84			523.9
+265	251	The irreducible representations of SU(n)	5.3	249	249	250	chapter5.tex	103			440.3
+266	252	The irreducible representations of SU(n)	5.4	250	250	251	chapter5.tex	129		young-252-1	397.4
+267	253	The irreducible representations of SU(n)	5.4	251	251	252	chapter5.tex	159		young-253-1,young-253-2,young-253-3,young-253-4,young-253-5,young-253-6,young-253-7,young-253-8,young-253-9,young-253-10,young-253-11	410.2
+268	254	The irreducible representations of SU(n)	5.5	252	252	252	chapter5.tex	182		young-254-1,young-254-2,young-254-3,young-254-4,young-254-5,young-254-6,young-254-7,young-254-8	272.1
+269	255	The irreducible representations of SU(n)	5.5	253	253	253	chapter5.tex	199		young-255-1,young-255-2	82.8
+270	256	The irreducible representations of SU(n)	5.5	253	253	254	chapter5.tex	223		young-256-1	745.2
+271	257	The irreducible representations of SU(n)	5.5	254	254	255	chapter5.tex	249		young-257-1,young-257-2,young-257-3	680.2
+272	258	The irreducible representations of SU(n)	5.6	255	255	256	chapter5.tex	273		young-258-1,young-258-2,young-258-3,young-258-4,young-258-5,young-258-6,young-258-7,young-258-8,young-258-9,young-258-10,young-258-11,young-258-12,young-258-13	626.2
+273	259	The irreducible representations of SU(n)	5.6	256	256	257	chapter5.tex	297			506.2
+274	260	The irreducible representations of SU(n)	5.6	257	257	258	chapter5.tex	313			431.6
+275	261	The irreducible representations of SU(n)	5.6	258	258	259	chapter5.tex	342			443.9
+276	262	The irreducible representations of SU(n)	5.6	259	259	260	chapter5.tex	355			399.6
+277	263	The irreducible representations of SU(n)	5.7	260	260	261	chapter5.tex	378	7.1,7.2,7.3		309.4
+278	264	The irreducible representations of SU(n)	5.7	261	261	262	chapter5.tex	404		young-264-1,young-264-2,young-264-3,young-264-4	199.9
+279	265	The irreducible representations of SU(n)	5.7	262	262	262	chapter5.tex	428			143.2
+280	266	The irreducible representations of SU(n)	5.8	263	263	263	chapter5.tex	452	8.1,8.2		82.8
+281	267	The irreducible representations of SU(n)	5.8	263	263	264	chapter5.tex	477	8.3,8.4		732.0
+282	268	The irreducible representations of SU(n)	5.8	264	264	265	chapter5.tex	502	8.5		668.0
+283	269	The irreducible representations of SU(n)	5.8	265	265	266	chapter5.tex	532			643.2
+284	270	The irreducible representations of SU(n)	5.8	266	266	267	chapter5.tex	564	8.6	young-270-1,young-270-2,young-270-3	587.6
+285	271	The irreducible representations of SU(n)	5.8	267	267	268	chapter5.tex	586		Table 38,young-271-1,young-271-2,young-271-3,young-271-4,young-271-5,young-271-6	547.2
+286	272	The irreducible representations of SU(n)	5.8	268	268	269	chapter5.tex	613		Fig. 5.1,Table 39,young-272-1,young-272-2,young-272-3,Fig. 5.2	427.1
+287	273	The irreducible representations of SU(n)	5.8	269	269	270	chapter5.tex	636		Table 40,young-273-1,young-273-2,young-273-3,young-273-4,young-273-5,young-273-6,Fig. 5.3	510.1
+288	274	The irreducible representations of SU(n)	5.8	270	270	271	chapter5.tex	658		Table 41,young-274-1,young-274-2,young-274-3,young-274-4,young-274-5,young-274-6,young-274-7,young-274-8,Fig. 5.4	392.7
+289	275	The irreducible representations of SU(n)	5.9	271	271	272	chapter5.tex	682		Fig. 5.5,Fig. 5.6	321.7
+290	276	The irreducible representations of SU(n)	5.9	272	272	273	chapter5.tex	697			542.8
+291	277	The irreducible representations of SU(n)	5.9	273	273	274	chapter5.tex	730		Table 42,Table 43	637.0
+292	278	The irreducible representations of SU(n)	5.9	274	274	275	chapter5.tex	776		associated-production	427.5
+293	279	The irreducible representations of SU(n)	5.9	275	275	276	chapter5.tex	791		Fig. 5.7	358.6
+294	280	The irreducible representations of SU(n)	5.9	276	276	277	chapter5.tex	806		Table 44	556.9
+295	281	The irreducible representations of SU(n)	5.9	277	277	278	chapter5.tex	846			317.2
+296	282	The irreducible representations of SU(n)	5.9	278	278	279	chapter5.tex	873		Fig. 5.8,Fig. 5.9	648.0
+297	283	The irreducible representations of SU(n)	5.9	279	279	280	chapter5.tex	888		Table 45	426.4
+298	284	The irreducible representations of SU(n)	5.10	280	280	281	chapter5.tex	915		Fig. 5.10,Fig. 5.11	324.9
+299	285	The irreducible representations of SU(n)	5.10	280	280	281	chapter5.tex	934		Fig. 5.12	659.2
+300	286	The irreducible representations of SU(n)	5.10	281	281	282	chapter5.tex	956		Fig. 5.13,Fig. 5.14	756.6
+301	287	The irreducible representations of SU(n)	5.10	282	282	283	chapter5.tex	973		Fig. 5.15,Fig. 5.16	722.3
+302	288	The irreducible representations of SU(n)	5.11	283	283	284	chapter5.tex	988		Fig. 5.17,omega-decay	655.5
+303	289	The irreducible representations of SU(n)	5.11	284	284	285	chapter5.tex	1001		Table 46,young-289-1,young-289-2,young-289-3,young-289-4	633.8
+304	290	The irreducible representations of SU(n)	5.11	285	285	287	chapter5.tex	1030		Fig. 5.18,Fig. 5.19,Fig. 5.20	737.0
+305	291	The irreducible representations of SU(n)	5.11	287	287	287	chapter5.tex	1048		young-291-6,young-291-7,young-291-8,young-291-9,young-291-10,young-291-11,young-291-12,young-291-13,young-291-14,young-291-15,young-291-16,young-291-17,young-291-18,young-291-19,young-291-20,young-291-21,young-291-22,young-291-23,young-291-24,young-291-25,young-291-26,young-291-27,young-291-28,young-291-1,young-291-2,young-291-3,young-291-4,young-291-5	158.7
+306	292	The irreducible representations of SU(n)	5.11	288	288	288	chapter5.tex	1063		young-292-2,young-292-3,young-292-1,young-292-4,young-292-5,young-292-6	82.8
+307	293	The irreducible representations of SU(n)	5.11	288	288	289	chapter5.tex	1086		young-293-1,young-293-2	719.1
+308	294	The irreducible representations of SU(n)	5.11	289	289	290	chapter5.tex	1113		young-294-6,young-294-7,young-294-8,young-294-9,young-294-10,young-294-11,young-294-12,young-294-13,young-294-14,young-294-1,young-294-2,young-294-3,young-294-4,young-294-5,young-294-15,young-294-16,young-294-17,young-294-18,young-294-19	666.4
+309	295	The irreducible representations of SU(n)	5.11	290	290	291	chapter5.tex	1137		young-295-10,young-295-1,young-295-2,young-295-3,young-295-4,young-295-5,young-295-6,young-295-7,young-295-8,young-295-9	559.3
+310	296	The irreducible representations of SU(n)	5.11	291	291	292	chapter5.tex	1159		young-296-1,young-296-2	536.9
+311	297	The irreducible representations of SU(n)	5.12	292	292	293	chapter5.tex	1177		young-297-1	640.3
+312	298	The irreducible representations of SU(n)	5.12	293	293	294	chapter5.tex	1204		young-298-1,young-298-2	566.7
+313	299	The irreducible representations of SU(n)	5.12	294	294	295	chapter5.tex	1221			496.6
+314	300	The irreducible representations of SU(n)	5.13	295	295	296	chapter5.tex	1229			403.5
+315	301	The irreducible representations of SU(n)	5.13	296	296	297	chapter5.tex	1249			285.1
+316	302	The irreducible representations of SU(n)	5.13	297	297	298	chapter5.tex	1258	13.1,13.2		198.4
+317	303	The irreducible representations of SU(n)	5.13	298	298	298	chapter5.tex	1267	13.3		111.7
+318	304	The irreducible representations of SU(n)	5.13	298	298	299	chapter5.tex	1283	13.4,13.5,13.6,13.7		741.1
+319	305	The irreducible representations of SU(n)	5.13	299	299	300	chapter5.tex	1302	13.8,13.9,13.10,13.11,13.12,13.13		625.8
+320	306	The irreducible representations of SU(n)	5.13	300	300	301	chapter5.tex	1324	13.14,13.15,13.16,13.17,13.18,13.19		639.2
+321	307	The irreducible representations of SU(n)	5.13	301	301	302	chapter5.tex	1346	13.20,13.21,13.22		559.1
+322	308	The irreducible representations of SU(n)	5.13	302	302	303	chapter5.tex	1369	13.23		506.1

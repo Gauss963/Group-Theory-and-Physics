@@ -44,3 +44,17 @@ section	title	chapter	scan	folio	pdf	file	line
 4.9	Relativistic wave equations	4	239	225	225	chapter4.tex	1182
 4.10	Lie algebras	4	248	234	234	chapter4.tex	1405
 4.11	Representations of su(2)	4	252	238	238	chapter4.tex	1520
+5	The irreducible representations of SU(n)	5	260	246	245	chapter5.tex	2
+5.1	The representation of Gl(V) on the r-fold tensor product	5	260	246	245	chapter5.tex	8
+5.2	Gl(V) spans HomSr(Tr V,Tr V)	5	262	248	246	chapter5.tex	38
+5.3	Decomposition of Tr V into irreducibles	5	264	250	248	chapter5.tex	90
+5.4	Computational rules	5	266	252	251	chapter5.tex	145
+5.5	Description of tensors belonging to Wλ	5	268	254	252	chapter5.tex	190
+5.6	Representations of Gl(V) and Sl(V) on Uλ	5	272	258	256	chapter5.tex	294
+5.7	Weight vectors	5	277	263	260	chapter5.tex	390
+5.8	Determination of the irreducible finite-dimensional representations of Sl(d,C)	5	280	266	263	chapter5.tex	464
+5.9	Strangeness	5	289	275	272	chapter5.tex	694
+5.10	The eight-fold way	5	298	284	280	chapter5.tex	917
+5.11	Quarks	5	302	288	284	chapter5.tex	998
+5.12	Color and beyond	5	311	297	293	chapter5.tex	1201
+5.13	Where do we stand?	5	314	300	295	chapter5.tex	1243

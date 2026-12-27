@@ -44,3 +44,17 @@
 \contentsline {section}{\numberline {4.9}Relativistic wave equations}{210}{section.4.9}%
 \contentsline {section}{\numberline {4.10}Lie algebras}{219}{section.4.10}%
 \contentsline {section}{\numberline {4.11}Representations of $su(2)$}{223}{section.4.11}%
+\contentsline {chapter}{\numberline {5}The irreducible representations of $SU(n)$}{230}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The representation of $Gl(V)$ on the $r$-fold tensor product}{230}{section.5.1}%
+\contentsline {section}{\numberline {5.2}$Gl(V)$ spans $\Hom _{S_r}(T_r V,T_r V)$}{231}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Decomposition of $T_r V$ into irreducibles}{233}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Computational rules}{236}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Description of tensors belonging to $W_\lambda $}{237}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Representations of $Gl(V)$ and $Sl(V)$ on $U_\lambda $}{241}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Weight vectors}{245}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Determination of the irreducible finite-dimensional representations of $Sl(d,\mathbb C)$}{248}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Strangeness}{257}{section.5.9}%
+\contentsline {section}{\numberline {5.10}The eight-fold way}{265}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Quarks}{269}{section.5.11}%
+\contentsline {section}{\numberline {5.12}Color and beyond}{278}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Where do we stand?}{280}{section.5.13}%
