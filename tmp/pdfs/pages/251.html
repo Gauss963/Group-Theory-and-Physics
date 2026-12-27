@@ -1,0 +1,66 @@
+<div data-bbox="28 9 83 28" data-label="Page-Header">4.10</div>
+<div data-bbox="418 9 573 30" data-label="Page-Header">Lie algebras</div>
+<div data-bbox="918 9 970 28" data-label="Page-Header">237</div>
+<div data-bbox="26 46 970 127" data-label="Text">
+<p>finite-dimensional vector space <math>W</math>. If <math>A(t) = \exp tX</math> is a one parameter subgroup of <math>G</math>, then <math>\rho(A(t))</math> is a one parameter subgroup of linear transformations of <math>W</math>, and, since <math>W</math> is finite dimensional, there is some linear transformation, which we shall denote by <math>\dot{\rho}(X)</math> such that</p>
+</div>
+<div data-bbox="371 140 970 159" data-label="Equation-Block">
+<math display="block">\rho(\exp tX) = \exp t\dot{\rho}(X). \quad (10.7)</math>
+</div>
+<div data-bbox="28 171 532 190" data-label="Text">
+<p>Of course it follows from (10.7) that we have</p>
+</div>
+<div data-bbox="361 203 970 240" data-label="Equation-Block">
+<math display="block">\dot{\rho}(X) = \frac{d}{dt} \rho(\exp tX)|_{t=0}. \quad (10.8)</math>
+</div>
+<div data-bbox="53 255 694 275" data-label="Text">
+<p>Let <math>Z = \alpha X + \beta Y</math>, where <math>\alpha</math> and <math>\beta</math> are real numbers. Then</p>
+</div>
+<div data-bbox="350 286 643 305" data-label="Equation-Block">
+<math display="block">A(t) = \exp t\alpha X \cdot \exp t\beta Y \in G</math>
+</div>
+<div data-bbox="28 316 970 357" data-label="Text">
+<p>for all <math>t</math>. Now <math>\rho(A(t))</math> is differentiable and is tangent to <math>\rho(B(t)) = \rho(\exp tZ)</math>. On the other hand,</p>
+</div>
+<div data-bbox="374 369 721 389" data-label="Equation-Block">
+<math display="block">\rho(A(t)) = \rho(\exp t\alpha X)\rho(\exp t\beta Y).</math>
+</div>
+<div data-bbox="28 392 176 410" data-label="Text">
+<p>So, by (10.8),</p>
+</div>
+<div data-bbox="320 410 970 430" data-label="Equation-Block">
+<math display="block">\dot{\rho}(\alpha X + \beta Y) = \alpha\dot{\rho}(X) + \beta\dot{\rho}(Y). \quad (10.9)</math>
+</div>
+<div data-bbox="28 441 884 462" data-label="Text">
+<p>In other words the map <math>X \rightsquigarrow \dot{\rho}(X)</math> is linear. Also for <math>A \in G</math> and <math>Y \in g</math> we have</p>
+</div>
+<div data-bbox="279 473 713 492" data-label="Equation-Block">
+<math display="block">\rho(A)\rho(\exp tY)\rho(A^{-1}) = \rho(\exp tAYA^{-1})</math>
+</div>
+<div data-bbox="28 505 373 524" data-label="Text">
+<p>so differentiating at <math>t = 0</math> gives</p>
+</div>
+<div data-bbox="333 534 970 555" data-label="Equation-Block">
+<math display="block">\dot{\rho}(AYA^{-1}) = \rho(A)\dot{\rho}(Y)\rho(A^{-1}). \quad (10.10)</math>
+</div>
+<div data-bbox="28 566 719 587" data-label="Text">
+<p>Taking <math>A = \exp tX</math> in (10.10) and differentiating at <math>t = 0</math> gives</p>
+</div>
+<div data-bbox="354 597 970 617" data-label="Equation-Block">
+<math display="block">\dot{\rho}([X, Y]) = [\dot{\rho}(X), \dot{\rho}(Y)]. \quad (10.11)</math>
+</div>
+<div data-bbox="28 627 970 666" data-label="Text">
+<p>Let <math>g</math> be any Lie algebra and <math>W</math> any vector space. A linear map <math>r: g \rightarrow \text{Hom}(W, W)</math> which satisfies</p>
+</div>
+<div data-bbox="361 679 970 698" data-label="Equation-Block">
+<math display="block">r([X, Y]) = [r(X), r(Y)] \quad (10.12)</math>
+</div>
+<div data-bbox="28 710 970 771" data-label="Text">
+<p>is called a representation of the Lie algebra. We have shown that every finite-dimensional representation <math>\rho</math> of a Lie group <math>G</math> determines a representation <math>\dot{\rho}</math> of its Lie algebra. The converse is not necessarily true.</p>
+</div>
+<div data-bbox="28 772 970 917" data-label="Text">
+<p>In case we are given representation of <math>G</math> on an infinite-dimensional topological vector space, <math>W</math>, the situation is somewhat more complicated because the one parameter groups do not necessarily have the simple form <math>\exp At</math>, where <math>A</math> is a continuous linear operator. Let us call a vector, <math>\mathbf{w}</math>, in <math>W</math> <i>differentiable</i>, if the function <math>a \rightsquigarrow \rho(a)\mathbf{w}</math> is a differentiable function from <math>G</math> to <math>W</math>. We claim that the differentiable vectors are dense in <math>W</math>. Indeed, let <math>f</math> be any function on <math>G</math> which is differentiable and has compact support, and consider the vector</p>
+</div>
+<div data-bbox="323 930 569 975" data-label="Equation-Block">
+<math display="block">\mathbf{w}_f = \int_G f(g)\rho(g)\mathbf{w} dg.</math>
+</div>

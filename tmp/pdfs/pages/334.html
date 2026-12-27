@@ -1,0 +1,51 @@
+<div data-bbox="421 49 581 71" data-label="Section-Header">
+<h2 style="text-align: center;">Appendix B</h2>
+<hr/>
+</div>
+<div data-bbox="415 119 586 175" data-label="Section-Header">
+<h3 style="text-align: center;">TENSOR<br/>PRODUCT</h3>
+<hr/>
+</div>
+<div data-bbox="29 279 973 383" data-label="Text">
+<p>The notion of the tensor product of two (or more) vector spaces is essential to much of what we do in this book. It is a basic notion in the theory of vector spaces, but as it does not appear in many of the elementary linear algebra texts, we give a brief introduction to the subject here. For a full development, we refer to the book <i>Multilinear algebra</i> by Graeb.</p>
+</div>
+<div data-bbox="57 384 883 403" data-label="Text">
+<p>Let <math>V</math> and <math>W</math> be vector spaces, and let <math>U</math> be a third vector space. A map</p>
+</div>
+<div data-bbox="421 413 580 433" data-label="Equation-Block">
+<math display="block">f: V \times W \rightarrow U</math>
+</div>
+<div data-bbox="29 444 243 462" data-label="Text">
+<p>is called <i>bilinear</i> if</p>
+</div>
+<div data-bbox="311 475 683 520" data-label="Equation-Block">
+<math display="block">\begin{aligned} f(v_1 + v_2, w) &amp;= f(v_1, w) + f(v_2, w) \\ f(v, w_1 + w_2) &amp;= f(v, w_1) + f(v, w_2) \end{aligned}</math>
+</div>
+<div data-bbox="29 527 80 545" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="367 554 688 573" data-label="Equation-Block">
+<math display="block">f(av, w) = af(v, w) = f(v, aw).</math>
+</div>
+<div data-bbox="29 584 970 624" data-label="Text">
+<p>In other words, <math>f</math> is called bilinear if it is linear in <math>v</math> when <math>w</math> is held fixed, and is linear in <math>w</math> when <math>v</math> is held fixed.</p>
+</div>
+<div data-bbox="29 625 970 666" data-label="Text">
+<p>A familiar example, where <math>V = W = U</math> is the ‘vector product’ in ordinary three-dimensional space.</p>
+</div>
+<div data-bbox="29 667 970 728" data-label="Text">
+<p>Starting with <math>V</math> and <math>W</math> we wish to construct a vector space <math>Z</math> and a bilinear map <math>b: V \times W \rightarrow Z</math> which is ‘universal’ in the following sense. Suppose that <math>f: V \times W \rightarrow U</math> is any bilinear map. Then there exists a <i>unique</i> linear map <math>l: Z \rightarrow U</math> such that</p>
+</div>
+<div data-bbox="453 739 547 758" data-label="Equation-Block">
+<math display="block">f = l \circ b.</math>
+</div>
+<div data-bbox="29 768 247 787" data-label="Text">
+<p>Diagrammatically,</p>
+</div>
+<div data-bbox="433 794 574 876" data-label="Diagram"><img/></div>
+<div data-bbox="29 901 780 921" data-label="Text">
+<p>for any <math>f</math> there is a unique linear <math>l</math> making the diagram commute.</p>
+</div>
+<div data-bbox="29 921 970 962" data-label="Text">
+<p>Notice that if <math>b</math> and <math>Z</math> exist, they are unique up to isomorphism. Indeed, suppose <math>b'</math> and <math>Z'</math> were a second ‘universal’ bilinear map. Then taking <math>U = Z'</math> and <math>f = b'</math> in the</p>
+</div>

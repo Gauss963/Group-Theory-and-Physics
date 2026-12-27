@@ -1,0 +1,53 @@
+<div data-bbox="175 11 826 32" data-label="Page-Header">Compact groups, Haar measure, Peter–Weyl theorem</div>
+<div data-bbox="922 11 972 29" data-label="Page-Header">363</div>
+<div data-bbox="26 49 175 68" data-label="Text">
+<p><math>h_k</math>, such that</p>
+</div>
+<div data-bbox="304 71 972 116" data-label="Equation-Block">
+<math display="block">\sup_{g \in G} \left| \sum a_k f(h_k^{-1} g) - \int_G f(g) dg \right| &lt; \varepsilon. \quad (\text{E.6})</math>
+</div>
+<div data-bbox="26 127 972 217" data-label="Text">
+<p>Now we could just as well have started our whole procedure with a map <math>\tilde{T}</math> given by <math>\tilde{T}f(g) = \sum \frac{1}{2^j} f(gp_j)</math> for a suitable dense sequence of elements, <math>p_j</math>. The arguments would have gone exactly as before, and we would end up with some integral, <math>\bar{\int}</math>, satisfying (E.4), (E.2), (E.5), and with (E.3) replaced by</p>
+</div>
+<div data-bbox="346 224 648 272" data-label="Equation-Block">
+<math display="block">\bar{\int}_G f(p^{-1} g) dg = \bar{\int}_G f(g) dg</math>
+</div>
+<div data-bbox="26 291 326 311" data-label="Text">
+<p>and with (E.6) replaced by</p>
+</div>
+<div data-bbox="313 320 972 367" data-label="Equation-Block">
+<math display="block">\sup_{g \in G} \left| \sum b_k f(gq_k) - \bar{\int}_G f(g) dg \right| &lt; \varepsilon. \quad (\text{E.7})</math>
+</div>
+<div data-bbox="26 389 972 430" data-label="Text">
+<p>That is, left multiplication is replaced everywhere by right multiplication. Now (E.6) and (E.7) imply that</p>
+</div>
+<div data-bbox="283 439 709 484" data-label="Equation-Block">
+<math display="block">\sup_{g \in G} \left| \sum a_j b_k f(g_j^{-1} gq_k) - \int_G f(g) dg \right| &lt; \varepsilon</math>
+</div>
+<div data-bbox="26 484 74 502" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="283 511 709 558" data-label="Equation-Block">
+<math display="block">\sup_{g \in G} \left| \sum a_j b_k f(g_j^{-1} gq_k) - \bar{\int}_G f(g) dg \right| &lt; \varepsilon</math>
+</div>
+<div data-bbox="26 569 112 587" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="364 597 627 644" data-label="Equation-Block">
+<math display="block">\int_G f(g) dg = \bar{\int}_G f(g) dg,</math>
+</div>
+<div data-bbox="26 665 972 729" data-label="Text">
+<p>and therefore <math>\int_G f(g) dg</math> is also left invariant, i.e. (E.1) holds. Notice that (E.2), (E.3), (E.4) and (E.5) uniquely characterize the integral <math>\int</math>, as do (E.1), (E.2), (E.4) and (E.5). Indeed, if <math>\bar{\int}</math> is some other integral satisfying (E.2)–(E.5) we have</p>
+</div>
+<div data-bbox="257 738 736 782" data-label="Equation-Block">
+<math display="block">\int_G f(g) dg - \varepsilon \leq \sum b_j f(gq_j) \leq \int_G f(g) dg + \varepsilon</math>
+</div>
+<div data-bbox="26 792 972 834" data-label="Text">
+<p>for any real valued function, <math>f</math>, and suitable <math>b_j</math> with <math>\sum b_j = 1</math> and suitable group elements, <math>q_j</math>. Applying the integral <math>\bar{\int}</math> to this inequality yields</p>
+</div>
+<div data-bbox="334 851 656 897" data-label="Equation-Block">
+<math display="block">\left| \int_G f(g) dg - \bar{\int}_G f(g) dg \right| \leq \varepsilon.</math>
+</div>
+<div data-bbox="26 915 972 960" data-label="Text">
+<p>Since this holds for all <math>f</math> and for all <math>\varepsilon</math> we conclude that <math>\int = \bar{\int}</math>. A similar argument shows that (E.1) works as well as (E.3). We have thus established the existence and uniqueness</p>
+</div>

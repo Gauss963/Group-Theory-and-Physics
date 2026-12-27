@@ -1,0 +1,23 @@
+<div data-bbox="189 6 809 29" data-label="Page-Header">Characters and fixed point formulas for Lie groups</div>
+<div data-bbox="922 9 972 28" data-label="Page-Header">421</div>
+<div data-bbox="27 45 976 211" data-label="Text">
+<p>restriction of <math>\psi</math> to <math>H</math>. We can evaluate the left-hand side by writing it as the trace of the operator <math>K_{\bar{\psi}}</math>. In computing this trace, we will get the same answer whether we compute it on <math>L^2(E)</math> or on <math>C^\infty(E)</math>. But on <math>L^2(E)</math> we already know that <math>K_{\bar{\psi}} = (1/d)P_{\psi}</math>, where <math>d</math> is the dimension of the irreducible representation corresponding to <math>\psi</math>, i.e. <math>d = \psi(e)</math>, and <math>P_{\psi}</math> is the projection onto the sum of subspaces isomorphic to the <math>\psi</math> representation. Thus <math>\text{tr } K_{\bar{\psi}}</math> gives precisely the number of times that <math>\psi</math> representations occur in the induced representation. This completes the proof of the Frobenius reciprocity theorem for compact Lie groups.</p>
+</div>
+<div data-bbox="27 212 976 356" data-label="Text">
+<p>Let us now return to the more general case where we do not necessarily assume that <math>G</math> is compact, and examine the question of the nature of the singularities of the character, <math>\chi</math>. Since <math>\chi</math> is the push forward of a smooth section on <math>W</math>, its singularities are certainly no worse than those of the push forward of a measure, which is always a measure. We can ask whether the measure is absolutely continuous relative to Haar measure, i.e. whether the generalized function, <math>\chi</math>, is actually locally integrable. For this we use the following criterion due to Dave Schaeffer:</p>
+</div>
+<div data-bbox="122 367 881 491" data-label="Text">
+<p>Let <math>F: X \rightarrow Y</math> be a smooth map, and let <math>A_F \subset X</math> be the set of critical points of <math>f</math>, i.e. the set of <math>x</math> at which <math>df_x</math> is not surjective. If <math>A_F</math> has measure zero, then for any smooth density <math>\rho</math> on <math>X</math>, the generalized density, <math>F_*\rho</math> is an absolutely continuous measure on <math>Y</math>. If <math>A_F</math> is not of measure zero, then we can always find a smooth <math>\rho</math> with <math>F_*\rho</math> not absolutely continuous.</p>
+</div>
+<div data-bbox="27 502 974 607" data-label="Text">
+<p>The proof is quite easy. Let <math>C_F = F(A_F)</math>, and <math>C_{F,\rho} = F(A_F \cap \text{supp } \rho)</math>. By Sard's theorem, we know that <math>C_F</math> has measure zero, and so <math>C_{F,\rho}</math> is compact and of measure zero. We know that <math>\rho</math> is smooth on <math>Y - C_{F,\rho}</math> since <math>F</math> is a submersion of <math>A_F</math>. To show that <math>F_*\rho</math> is absolutely continuous, it therefore suffices to show that <math>F_*\rho</math> assigns measure zero to <math>C_{F,\rho}</math>. But</p>
+</div>
+<div data-bbox="293 614 712 717" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_{C_{F,\rho}} F_*\rho &amp;= \int_{F^{-1}(C_{F,\rho})} \rho \\ &amp;= \int_{A_F} \rho + \int_{(X - A_F) \cap F^{-1}(C_{F,\rho})} \rho. \end{aligned}</math>
+</div>
+<div data-bbox="27 729 974 792" data-label="Text">
+<p>The first integral vanishes since <math>A_F</math> has measure zero, and the second integral vanishes since <math>F</math> is a submersion on <math>X \rightarrow A_F</math>. Conversely, if <math>A_F</math> does not have measure zero then we can find a smooth density such that the first integral is not zero.</p>
+</div>
+<div data-bbox="27 792 976 959" data-label="Text">
+<p>Let us apply this criterion to the case of characters on analytic groups. (Actually all Lie groups are analytic. Rather than prove this fact, we simply observe that all the groups that arise as algebraic matrix groups that we shall consider are obviously analytic.) In this case, where <math>G</math> and <math>H</math> are analytic groups, the manifold <math>W</math> is analytic, and so the set of singular points for the projection <math>\tilde{\pi}_G</math> is an analytic subvariety. In this case (assume for simplicity that <math>W</math> is connected) either the set of singular points is a proper analytic subvariety, and hence of measure zero, which will happen if there is at least one regular point, or <math>\tilde{\pi}_G</math> is singular at all points, in which case <math>\chi</math> is concentrated on</p>
+</div>

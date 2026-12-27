@@ -1,0 +1,47 @@
+<div data-bbox="28 9 78 27" data-label="Page-Header">214</div>
+<div data-bbox="304 7 694 28" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="28 45 720 64" data-label="Text">
+<p>orthonormal basis in this model consisting of eigenvectors of</p>
+</div>
+<div data-bbox="404 74 591 118" data-label="Equation-Block">
+<math display="block">\rho_s \begin{pmatrix} e^{i\theta} &amp; 0 \\ 0 &amp; e^{-i\theta} \end{pmatrix}.</math>
+</div>
+<div data-bbox="28 129 973 211" data-label="Text">
+<p>If we are given any other representation <math>(\sigma, W)</math> equivalent to <math>(\rho_s, W_s)</math>, then the image of <math>|s, s\rangle</math> in <math>W</math> under any equivalence is determined up to a phase factor by requiring it to be of unit length. Fixing this phase factor then determines an orthonormal basis in <math>W</math>. Thus, for example, in the right-hand side of</p>
+</div>
+<div data-bbox="359 222 634 241" data-label="Equation-Block">
+<math display="block">V_1 \otimes V_1 = V_0 + V_1 + V_2,</math>
+</div>
+<div data-bbox="28 252 973 333" data-label="Text">
+<p>fixing three phase factors, one each for <math>V_0, V_1</math> and <math>V_2</math>, determines an orthonormal basis of the right-hand side. On the other hand, the orthonormal basis for each of the factors <math>V_1</math> determines an orthonormal basis of the left-hand side and we can ask for the matrix which gives the change of basis.</p>
+</div>
+<div data-bbox="28 334 973 438" data-label="Text">
+<p>Let us illustrate this computation for the case of <math>V_{\frac{1}{2}}</math> and <math>V_1</math>, together with some mathematical consequences, before we describe the general case. We shall use some alternative notation whose physical meaning we will explain. But for the moment, everything we do is strictly mathematics. So, in addition to the <math>|s, j\rangle</math> nomenclature, let us introduce names for the basis elements with <math>s = \frac{1}{2}</math> and <math>s = 1</math> as</p>
+</div>
+<div data-bbox="429 448 566 495" data-label="Equation-Block">
+<math display="block">\begin{aligned} p &amp;= |\frac{1}{2}, \frac{1}{2}\rangle \\ n &amp;= |\frac{1}{2}, -\frac{1}{2}\rangle \end{aligned}</math>
+</div>
+<div data-bbox="30 504 78 521" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="414 532 566 603" data-label="Equation-Block">
+<math display="block">\begin{aligned} \pi^+ &amp;= |1, 1\rangle \\ \pi^0 &amp;= |1, 0\rangle \\ \pi^- &amp;= |1, -1\rangle \end{aligned}</math>
+</div>
+<div data-bbox="30 614 797 637" data-label="Text">
+<p>so that <math>p, n</math> form a basis <math>V_{\frac{1}{2}}</math> and <math>\pi^+, \pi^0, \pi^-</math> form a basis of <math>V_1</math>. Thus</p>
+</div>
+<div data-bbox="249 645 747 666" data-label="Equation-Block">
+<math display="block">p \otimes \pi^+, p \otimes \pi^0, p \otimes \pi^-, n \otimes \pi^+, n \otimes \pi^0, n \otimes \pi^-</math>
+</div>
+<div data-bbox="28 678 973 780" data-label="Text">
+<p>form an orthonormal basis of <math>V = V_{\frac{1}{2}} \otimes V_1</math>. For any linear operator <math>A</math> on <math>V = V_{\frac{1}{2}} \otimes V_1</math> we can compute its matrix elements with respect to this basis, which we shall denote by the following notation: <math>A_{u-v} = (Av, u)</math> for any basis elements <math>u, v</math>, etc., where <math>(\cdot, \cdot)</math> denotes the scalar product; in other words, <math>A_{u-v}</math> is the coefficient of <math>u</math> in the basis expansion of <math>Av</math>. So, for example,</p>
+</div>
+<div data-bbox="287 792 697 813" data-label="Equation-Block">
+<math display="block">A_{p \otimes \pi^- \leftarrow p \otimes \pi^0} = (A(p \otimes \pi^0), p \otimes \pi^-) \text{ etc.}</math>
+</div>
+<div data-bbox="28 822 973 925" data-label="Text">
+<p>Now if <math>A</math> is an <math>SU(2)</math> morphism, then these 36 coefficients depend really on only two parameters. To see this explicitly, we must pass from the above basis to a basis adapted to the direct sum decomposition <math>V = V_{\frac{1}{2}} \oplus V_{\frac{1}{2}}</math>. Once we have chosen such a basis, we let <math>C</math> denote the change of basis matrix so that <math>A = CBC^{-1}</math>, where, by Schur's lemma, the <math>6 \times 6</math> matrix <math>B</math> is of the form</p>
+</div>
+<div data-bbox="424 931 575 975" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} \lambda I_4 &amp; 0 \\ 0 &amp; \mu I_2 \end{pmatrix},</math>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="21 13 63 32" data-label="Page-Header">4.9</div>
+<div data-bbox="326 13 656 32" data-label="Page-Header">Relativistic wave equations</div>
+<div data-bbox="912 10 960 28" data-label="Page-Header">231</div>
+<div data-bbox="19 47 256 67" data-label="Text">
+<p><math>f: M_m \rightarrow \mathbb{C}^4</math>, where if</p>
+</div>
+<div data-bbox="303 79 674 123" data-label="Equation-Block">
+<math display="block">s \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} A^* = [(A, \phi(A))],</math>
+</div>
+<div data-bbox="19 134 73 150" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="311 162 660 205" data-label="Equation-Block">
+<math display="block">f \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} A^* = \tau(A) \phi(A).</math>
+</div>
+<div data-bbox="19 223 700 242" data-label="Text">
+<p>We can now translate (9.23) into a condition on <math>\phi</math>: by (9.22)</p>
+</div>
+<div data-bbox="96 257 883 354" data-label="Equation-Block">
+<math display="block">\begin{aligned} \gamma \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} A^* f \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} A^* &amp;= \tau(A) \gamma \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} \tau(A^{-1}) \tau(A) \phi(A) \\ &amp;= \tau(A) \gamma \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} \phi(A). \end{aligned}</math>
+</div>
+<div data-bbox="21 366 676 389" data-label="Text">
+<p>So (9.23) becomes (after multiplying on the left by <math>\tau(A)^{-1}</math>)</p>
+</div>
+<div data-bbox="353 402 628 444" data-label="Equation-Block">
+<math display="block">\gamma \begin{pmatrix} m &amp; 0 \\ 0 &amp; m \end{pmatrix} \phi(A) = m \phi(A)</math>
+</div>
+<div data-bbox="21 460 52 476" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="263 487 706 569" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 &amp; 0 &amp; m &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; m \\ m &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; m &amp; 0 &amp; 0 \end{pmatrix} \begin{pmatrix} \phi_1 \\ \phi_2 \\ \phi_3 \\ \phi_4 \end{pmatrix}(A) = m \begin{pmatrix} \phi_1 \\ \phi_2 \\ \phi_3 \\ \phi_4 \end{pmatrix}(A),</math>
+</div>
+<div data-bbox="23 586 966 674" data-label="Text">
+<p>i.e. <math>\phi_1(A) = \phi_3(A)</math> and <math>\phi_2(A) = \phi_4(A)</math>. Thus <math>\phi(A)</math> lies in the diagonal sub-bundle <math>\phi = \begin{pmatrix} \Psi \\ \Psi \end{pmatrix}</math>, where <math>\Psi</math> is a section of <math>E_{\frac{1}{2}}</math>. We have thus identified solutions of (9.23) with sections of the bundle <math>E_{\frac{1}{2}} \rightarrow M_m</math> as promised.</p>
+</div>
+<div data-bbox="52 672 894 693" data-label="Text">
+<p>Taking the Fourier transform of (9.23) gives the celebrated Dirac equation</p>
+</div>
+<div data-bbox="395 703 965 746" data-label="Equation-Block">
+<math display="block">\frac{h}{i} \gamma \left( \frac{\partial}{\partial x} \right) w = m w. \quad (9.25)</math>
+</div>
+<div data-bbox="52 761 922 781" data-label="Text">
+<p>Let us consider the (limiting) case of <math>m = 0</math> of the Dirac equation (9.23). Thus</p>
+</div>
+<div data-bbox="439 792 965 812" data-label="Equation-Block">
+<math display="block">\gamma(p)u = 0. \quad (9.26)</math>
+</div>
+<div data-bbox="25 823 965 864" data-label="Text">
+<p>Again, multiplying by <math>\gamma(p)</math> we see that <math>u</math> must be supported on <math>M_0</math>, and a more careful argument shows that</p>
+</div>
+<div data-bbox="418 875 571 895" data-label="Equation-Block">
+<math display="block">u = f \delta(\|p\|^2)</math>
+</div>
+<div data-bbox="25 905 613 927" data-label="Text">
+<p>where <math>f</math> is a function from <math>M_0</math> to <math>\mathbb{C}^4</math> which satisfies</p>
+</div>
+<div data-bbox="425 937 965 958" data-label="Equation-Block">
+<math display="block">\gamma(p)f(p) = 0. \quad (9.27)</math>
+</div>

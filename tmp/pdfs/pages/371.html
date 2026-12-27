@@ -1,0 +1,81 @@
+<div data-bbox="178 14 824 34" data-label="Page-Header">
+<p>Wigner's theorem on quantum mechanical symmetries</p>
+</div>
+<div data-bbox="922 14 970 32" data-label="Page-Header">
+<p>357</p>
+</div>
+<div data-bbox="27 50 970 216" data-label="Text">
+<p><math>\langle U\xi, U\eta \rangle = \theta_\xi(\langle \xi, \eta \rangle)</math> and that <math>U(\xi + \eta) = U\xi + U\eta</math>. These assertions all involve just two vectors at a time. We can thus restrict attention to a subspace of <math>C</math> of dimension (at most) 2. Let <math>\psi_1</math> and <math>\psi_2</math> be two orthonormal vectors in <math>C</math>, and let <math>C'</math> be the subspace spanned by these two vectors. (In case <math>\mathcal{H}</math> is two dimensional, so that <math>C</math> is one dimensional, let <math>C'</math> denote all of <math>C</math>, which is now spanned by a single unit vector, <math>\psi_1</math>.) Suppose that <math>\xi = \beta_1\psi_1 + \beta_2\psi_2</math> (where we suppress the <math>\psi_2</math> term if <math>\dim \mathcal{H} = 1</math> in this and in all that follows). Then <math>U\xi = \beta_1'U\psi_1 + \beta_2'U\psi_2</math> with <math>|\beta_1'| = |\beta_1|</math> and <math>|\beta_2'| = |\beta_2|</math>. Suppose that <math>\beta_1 \neq 0</math>. Then</p>
+</div>
+<div data-bbox="258 223 736 246" data-label="Equation-Block">
+<math display="block">\langle \beta_1\psi_1, \overline{\beta_1}^{-1}\psi_1 \rangle = \langle \xi, \overline{\beta_1}^{-1}\psi_1 \rangle = \beta_1^{-1}\beta_1 = 1</math>
+</div>
+<div data-bbox="27 256 970 298" data-label="Text">
+<p>is real, and so <math>\langle U\xi, U\overline{\beta_1}^{-1}\psi_1 \rangle = \theta_{\psi_1}(\beta_1)\overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})}</math> but <math>U(\overline{\beta_1}^{-1}\psi_1) = \theta_{\psi_1}(\overline{\beta_1}^{-1})U\psi_1</math> and so we conclude that</p>
+</div>
+<div data-bbox="332 310 668 334" data-label="Equation-Block">
+<math display="block">\overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})} \cdot \beta_1' = \overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})} \theta_{\psi_1}(\beta_1)</math>
+</div>
+<div data-bbox="27 338 186 357" data-label="Text">
+<p>implying that</p>
+</div>
+<div data-bbox="426 363 567 384" data-label="Equation-Block">
+<math display="block">\beta_1' = \theta_{\psi_1}(\beta_1),</math>
+</div>
+<div data-bbox="27 394 651 414" data-label="Text">
+<p>and this equation clearly holds also if <math>\beta_1 = 0</math>. Similarly,</p>
+</div>
+<div data-bbox="426 425 567 445" data-label="Equation-Block">
+<math display="block">\beta_2' = \theta_{\psi_2}(\beta_2).</math>
+</div>
+<div data-bbox="27 456 707 477" data-label="Text">
+<p>If we take <math>\xi = \psi_1 + \psi_2</math> we have <math>U(\psi_1 + \psi_2) = \psi_1' + \psi_2'</math>, while</p>
+</div>
+<div data-bbox="183 487 811 509" data-label="Equation-Block">
+<math display="block">U(\beta\xi) = \theta_\xi(\beta)U(\xi) = \theta_\xi(\beta)(\psi_1' + \psi_2') = \theta_{\psi_1}(\beta)\psi_1' + \theta_{\psi_2}(\beta)\psi_2'</math>
+</div>
+<div data-bbox="27 515 235 533" data-label="Text">
+<p>which proves that</p>
+</div>
+<div data-bbox="419 536 579 557" data-label="Equation-Block">
+<math display="block">\theta_{\psi_1}(\beta) = \theta_{\psi_2}(\beta)</math>
+</div>
+<div data-bbox="27 567 525 589" data-label="Text">
+<p>for all <math>\beta</math>. Thus, setting <math>\theta(\beta) = \theta_{\psi_1}(\beta)</math> we have</p>
+</div>
+<div data-bbox="291 599 708 619" data-label="Equation-Block">
+<math display="block">U(\beta_1\psi_1 + \beta_2\psi_2) = \theta(\beta_1)\psi_1 + \theta(\beta_2)\psi_2.</math>
+</div>
+<div data-bbox="27 630 769 650" data-label="Text">
+<p>If we take <math>\beta = i</math>, then <math>|\theta(\beta)| = |i| = 1</math> and <math>\text{Re } \theta(i) = \text{Re } i = 0</math>, so that</p>
+</div>
+<div data-bbox="332 660 667 680" data-label="Equation-Block">
+<math display="block">\text{either } \theta(i) = i \quad \text{or} \quad \theta(i) = -i.</math>
+</div>
+<div data-bbox="27 691 970 732" data-label="Text">
+<p>Now <math>\text{Re } \theta(\overline{\beta})\theta(\lambda) = \text{Re } \langle U\lambda\psi_1, U\beta\psi_1 \rangle = \text{Re } \langle \lambda\psi_1, \beta\psi_1 \rangle = \text{Re } \overline{\beta}\lambda</math>. But <math>\text{Re } \overline{i}\lambda = \text{Im } \lambda</math> so we conclude that</p>
+</div>
+<div data-bbox="360 740 634 760" data-label="Equation-Block">
+<math display="block">\text{either } \theta(\lambda) = \lambda \text{ for all } \lambda</math>
+</div>
+<div data-bbox="360 762 640 781" data-label="Equation-Block">
+<math display="block">\text{or } \theta(\lambda) = \overline{\lambda} \text{ for all } \lambda</math>
+</div>
+<div data-bbox="27 793 970 839" data-label="Text">
+<p>For either of these possibilities we have <math>\theta(\alpha + \beta) = \theta(\alpha) + \theta(\beta)</math>, <math>\theta(\alpha\beta) = \theta(\alpha)\theta(\beta)</math> and <math>\theta(\overline{\alpha}) = \overline{\theta(\alpha)}</math>. If we write</p>
+</div>
+<div data-bbox="237 847 764 867" data-label="Equation-Block">
+<math display="block">\xi = \alpha_1\psi_1 + \alpha_2\psi_2 \quad \text{and} \quad \eta = \beta_1\psi_1 + \beta_2\psi_2</math>
+</div>
+<div data-bbox="27 868 87 885" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="220 882 824 902" data-label="Equation-Block">
+<math display="block">U\xi = \theta(\alpha_1)\psi_1' + \theta(\alpha_2)\psi_2' \quad \text{and} \quad U\eta = \theta(\beta_1)\psi_1' + \theta(\beta_2)\psi_2'</math>
+</div>
+<div data-bbox="27 910 243 929" data-label="Text">
+<p>and it follows that</p>
+</div>
+<div data-bbox="135 940 546 961" data-label="Equation-Block">
+<math display="block">U(\xi + \eta) = U\xi + U\eta, \quad U\lambda\xi = \theta(\lambda)U\xi</math>
+</div>

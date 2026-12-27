@@ -1,0 +1,57 @@
+<div data-bbox="25 14 67 33" data-label="Page-Header">4.9</div>
+<div data-bbox="329 15 660 35" data-label="Page-Header">Relativistic wave equations</div>
+<div data-bbox="915 14 966 32" data-label="Page-Header">225</div>
+<div data-bbox="274 71 712 93" data-label="Section-Header">
+<h2>4.9 Relativistic wave equations</h2>
+</div>
+<div data-bbox="23 114 966 258" data-label="Text">
+<p>In Section 3.9 we classified all the irreducible representations of the Poincaré group (assuming Mackey's theorem about the irreducible representations of semidirect products of topological groups). The most familiar of these representations were known before Wigner's general classification. They were realized on spaces of solutions of certain partial differential equations. We wish to explain these realizations. In this section we will make free use of the Fourier transform and of basic notions in the theory of distributions (generalized functions).</p>
+</div>
+<div data-bbox="23 259 964 320" data-label="Text">
+<p>Let us begin with the simplest case — the representations with <math>m^2 &gt; 0</math> and <math>s = 0</math>. The representation is on the space of all (complex-valued) functions on <math>M_m^+</math>, where <math>M_m^+</math> is the 'positive mass shell' by</p>
+</div>
+<div data-bbox="342 335 637 357" data-label="Equation-Block">
+<math display="block">M_m^+ = \{p \mid \|p\|^2 &gt; 0, p_0 &gt; 0\}.</math>
+</div>
+<div data-bbox="23 372 966 434" data-label="Text">
+<p>The functions must be square integrable with respect to the invariant measure <math>d\mu_m</math>. If we use <math>p_1, p_2, p_3</math> as coordinates on <math>M_m^+</math>, then (up to an arbitrary multiplicative constant)</p>
+</div>
+<div data-bbox="343 452 962 492" data-label="Equation-Block">
+<math display="block">d\mu_m = \frac{1}{p_0} dp_1 \wedge dp_2 \wedge dp_3. \quad (9.1)</math>
+</div>
+<div data-bbox="23 509 962 571" data-label="Text">
+<p>This can be intuitively seen as follows. Consider the small region between <math>M_m^+</math> and <math>M_{m+\epsilon}^+</math>. The four-dimensional volumes between these two mass shells over any small region is conserved. The height of such a region is given by</p>
+</div>
+<div data-bbox="244 582 739 603" data-label="Equation-Block">
+<math display="block">d\|p\|^2 = 2(p_0 dp_0 - p_1 dp_1 - p_2 dp_2 - p_3 dp_3)</math>
+</div>
+<div data-bbox="23 612 962 653" data-label="Text">
+<p>so that the invariant three-dimensional volume will be given up to a constant by a three-form <math>\omega</math> such that</p>
+</div>
+<div data-bbox="144 666 849 687" data-label="Equation-Block">
+<math display="block">\omega \wedge (p_0 dp_0 - p_1 dp_1 - p_2 dp_2 - p_3 dp_3) = dp_0 \wedge dp_1 \wedge dp_2 \wedge dp_3.</math>
+</div>
+<div data-bbox="23 687 110 706" data-label="Text">
+<p>Clearly</p>
+</div>
+<div data-bbox="360 708 623 749" data-label="Equation-Block">
+<math display="block">\omega = \frac{1}{p_0} dp_1 \wedge dp_2 \wedge dp_3</math>
+</div>
+<div data-bbox="23 761 172 780" data-label="Text">
+<p>does the job.</p>
+</div>
+<div data-bbox="23 781 964 822" data-label="Text">
+<p>In terms of the theory of distributions, we can rephrase the above argument by saying that we are looking at the <math>\delta</math>-measure given by</p>
+</div>
+<div data-bbox="414 831 964 852" data-label="Equation-Block">
+<math display="block">\delta(\|p\|^2 - m^2). \quad (9.2)</math>
+</div>
+<div data-bbox="23 863 717 885" data-label="Text">
+<p>(see Appendix G for a discussion of the notion of <math>\delta</math>-measure.)</p>
+</div>
+<div data-bbox="52 885 492 905" data-label="Text">
+<p>The Hilbert space structure is given by</p>
+</div>
+<div data-bbox="356 913 964 959" data-label="Equation-Block">
+<math display="block">(f_1, f_2) = \int_{M_m} f_1 \bar{f}_2 d\mu_m. \quad (9.3)</math>
+</div>

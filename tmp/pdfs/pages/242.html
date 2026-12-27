@@ -1,0 +1,63 @@
+<div data-bbox="25 8 75 26" data-label="Page-Header">228</div>
+<div data-bbox="301 8 693 28" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="25 44 972 147" data-label="Text">
+<p>Thus we must have <math>\|p\|^2 = 0</math>. So <math>u</math> must be supported on <math>M_0 = \{p \mid \|p\|^2 = 0\}</math>. Strictly speaking, of course, we must regard <math>u</math> as a generalized (or distributional) section of <math>W</math> and interpret (9.13) and (9.14) in the weak sense, i.e. by integrating against a 'test section'. See Appendix G for details. This argument (which is similar to that above) we leave to the reader. It gives the stronger result that</p>
+</div>
+<div data-bbox="418 159 571 179" data-label="Equation-Block">
+<math display="block">u = f\delta(\|p\|^2)</math>
+</div>
+<div data-bbox="25 190 970 252" data-label="Text">
+<p>where now <math>f</math> is a section of <math>M_0 \times W \rightarrow M_0</math>. But not all sections will do. Equations (9.13) and (9.14) imply that <math>f</math> must be a section of the sub-bundle <math>E \rightarrow M_0 \times W</math>, where, for each <math>p \in M_0</math>, <math>E_p \subset W = \Lambda^2(V^*)</math> is the subspace consisting of all <math>\alpha</math> satisfying</p>
+</div>
+<div data-bbox="455 263 970 281" data-label="Equation-Block">
+<math display="block">p \wedge \alpha = 0 \tag{9.15}</math>
+</div>
+<div data-bbox="25 285 73 301" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="440 305 970 323" data-label="Equation-Block">
+<math display="block">p \wedge *\alpha = 0. \tag{9.16}</math>
+</div>
+<div data-bbox="25 334 970 481" data-label="Text">
+<p>Since (9.15) and (9.16) are conditions which involve only linear algebra and the metric on <math>V^*</math> (which determines the <math>*</math> operator) they are invariant under the Lorentz group, so the vector bundle <math>E</math> is in fact a Lorentz (and hence Poincaré) invariant sub-bundle. To see what bundle this is, it is enough to examine the action of the isotropy group of some <math>p</math> on <math>E_p</math>. Let us choose <math>p = e_0 + e_3 = \begin{pmatrix} 2 &amp; 0 \\ 0 &amp; 0 \end{pmatrix}</math>, so the isotropy group consist of all matrices of the form</p>
+</div>
+<div data-bbox="423 491 569 535" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; b \\ 0 &amp; e^{-i\theta} \end{pmatrix}.</math>
+</div>
+<div data-bbox="25 547 354 566" data-label="Text">
+<p>Condition (9.15) implies that</p>
+</div>
+<div data-bbox="249 578 703 623" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha &amp;= (e_0 + e_3) \wedge [r(e_0 - e_3) + x_1 e_1 + x_2 e_2] \\ &amp;= 2re_0 \wedge e_3 + (e_0 + e_3) \wedge (x_1 e_1 + x_2 e_2). \end{aligned}</math>
+</div>
+<div data-bbox="25 625 90 642" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="235 645 693 664" data-label="Equation-Block">
+<math display="block">*\alpha = 2re_1 \wedge e_2 + (e_0 + e_3) \wedge (x_1 e_2 - x_2 e_1)</math>
+</div>
+<div data-bbox="25 669 58 685" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="291 687 701 706" data-label="Equation-Block">
+<math display="block">(e_0 + e_3) \wedge *\alpha = 2r(e_0 + e_3) \wedge e_1 \wedge e_2.</math>
+</div>
+<div data-bbox="25 718 478 737" data-label="Text">
+<p>So condition (9.16) implies that <math>r = 0</math> so</p>
+</div>
+<div data-bbox="337 749 970 768" data-label="Equation-Block">
+<math display="block">\alpha = (e_0 + e_3) \wedge (x_1 e_1 + x_2 e_2). \tag{9.17}</math>
+</div>
+<div data-bbox="25 780 656 801" data-label="Text">
+<p>Now <math>x_1 e_1 + x_2 e_2</math> corresponds to the self-adjoint matrix</p>
+</div>
+<div data-bbox="373 810 620 853" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 0 &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; 0 \end{pmatrix}</math>
+</div>
+<div data-bbox="25 856 75 873" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="237 873 756 975" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; b \\ 0 &amp; e^{-i\theta} \end{pmatrix} \begin{pmatrix} 0 &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; 0 \end{pmatrix} \begin{pmatrix} e^{-i\theta} &amp; 0 \\ \bar{b} &amp; e^{i\theta} \end{pmatrix}</math>
+<math display="block">\begin{pmatrix} y &amp; e^{2i\theta}(x_1 + ix_2) \\ e^{-2i\theta}(x_1 - ix_2) &amp; 0 \end{pmatrix}</math>
+</div>

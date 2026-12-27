@@ -1,0 +1,38 @@
+<div data-bbox="25 8 76 27" data-label="Page-Header">240</div>
+<div data-bbox="301 8 693 29" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="25 46 973 128" data-label="Text">
+<p>the group <math>Sl(2, \mathbb{R})</math> is not compact and its representation theory is considerably more complicated. For instance, none of its non-trivial finite-dimensional representations is unitary, and it has a continuous family of infinite-dimensional irreducible unitary representations.</p>
+</div>
+<div data-bbox="25 129 970 170" data-label="Text">
+<p>The key use of the bracket relations (11.2) is via the following simple observation. Let <math>r</math> be a representation of <math>sl(2, \mathbb{C})</math> on some vector space, <math>V</math>.</p>
+</div>
+<div data-bbox="120 181 970 241" data-label="Text">
+<p>Let <math>v_\lambda \in V</math> be an eigenvector of <math>r(H)</math> with eigenvalue <math>\lambda</math>. Then <math>r(E_+)v_\lambda</math> is (11.3) an eigenvector of <math>r(H)</math> with eigenvalue <math>\lambda + 1</math> and <math>r(E_-)v_\lambda</math> is an eigenvector of <math>r(H)</math> with eigenvalue <math>\lambda - 1</math>.</p>
+</div>
+<div data-bbox="25 263 970 324" data-label="Text">
+<p><i>Proof</i> By (11.2) we know that <math>r(H)r(E_+) = r(E_+)r(H) + r([H, E_+]) = r(E_+)r(H) + r(E_+)</math>. Applying this to the vector <math>v_\lambda</math> shows that <math>r(E_+)v_\lambda</math> is an eigenvector of <math>r(H)</math> with eigenvalue <math>\lambda + 1</math>, and a similar argument works for <math>r(E_-)v</math>.</p>
+</div>
+<div data-bbox="25 325 970 531" data-label="Text">
+<p>Let <math>V</math> be a finite-dimensional complex vector space on which we are given a representation of the Lie algebra <math>su(2)</math>. Then <math>H</math> has at least one eigenvalue. Let <math>v_m</math> be an eigenvector corresponding to the maximum eigenvalue, <math>m</math>. Then we must have <math>r(E_+)v_m = 0</math>. Let us set <math>v_{m-1} = r(E_-)v_m</math>, <math>v_{m-2} = r(E_-)v_{m-1}</math>, etc. so that <math>v_{m-k} = r(E_-)^k v_m</math>. By the finite dimensionality of <math>V</math>, there will be some value of <math>k</math> such that <math>r(E_-)^k v_m \neq 0</math> but <math>r(E_-)^{k+1} v_m = 0</math>. The set of vectors <math>v_m, v_{m-1}, \dots, v_{m-k}</math> is clearly stable under <math>H</math> and <math>E_-</math>. Also <math>r(E_+)v_{m-i-1} = r(E_+)r(E_-)v_{m-i} = r(E_-)r(E_+)v_{m-i} + 2Hv_{m-i}</math>, which proves, by induction, that <math>r(E_+)v_{m-i-1}</math> is a multiple of <math>v_{m-i}</math>. In particular, the space spanned by the <math>v_{m-i}</math> is an invariant subspace for <math>su(2)</math>. If we assume that <math>V</math> is irreducible, this must be all of <math>V</math>.</p>
+</div>
+<div data-bbox="55 532 454 550" data-label="Text">
+<p>Relative to this basis we know that</p>
+</div>
+<div data-bbox="186 567 968 640" data-label="Equation-Block">
+<math display="block">\begin{aligned} r(E_-)v_{m-i} &amp;= v_{m-i-1} \quad 0 &lt; i &lt; k \quad r(E_-)v_{m-k} = 0 \\ r(H)v_{m-i} &amp;= (m-i)v_{m-i} \\ r(E_+)v_{m-i} &amp;= a_{m-i}v_{m-i+1} \quad 0 &lt; i &lt; k \quad r(E_+)v_m = 0. \end{aligned} \quad (11.4)</math>
+</div>
+<div data-bbox="25 653 968 715" data-label="Text">
+<p>We must determine the possible values of <math>m</math> and <math>k</math> and of the <math>a_{m-i}</math>, and this will fix the possible representations. For this purpose, it is convenient to introduce the 'Casimir operator'</p>
+</div>
+<div data-bbox="334 716 657 736" data-label="Equation-Block">
+<math display="block">\Delta = \frac{1}{2}(E_- E_+ + E_+ E_-) + H^2.</math>
+</div>
+<div data-bbox="25 747 970 852" data-label="Text">
+<p>When we write such an expression involving products of elements of a Lie algebra, the rules for commuting a product are given by the bracket relations; for example, <math>E_- E_+ = E_+ E_- - [E_+, E_-]</math> and so on. In any representation, <math>r</math>, of the algebra, the expression <math>r(\Delta)</math> is obtained by forming the corresponding product and sum of the <math>r(x)</math> occurring on the right, so that, for example,</p>
+</div>
+<div data-bbox="260 861 734 883" data-label="Equation-Block">
+<math display="block">r(\Delta) = \frac{1}{2}(r(E_-)r(E_+) + r(E_+)r(E_-)) + r(H)^2.</math>
+</div>
+<div data-bbox="25 893 968 955" data-label="Text">
+<p>The general theory of such expressions is treated in texts on Lie algebras. They are elements of the 'universal enveloping algebra' of a Lie algebra. For the present, it is clear enough how to compute with the specific operator, <math>\Delta</math>:</p>
+</div>

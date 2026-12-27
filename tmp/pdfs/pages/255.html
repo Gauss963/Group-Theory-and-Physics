@@ -1,0 +1,69 @@
+<div data-bbox="28 10 82 28" data-label="Page-Header">4.11</div>
+<div data-bbox="345 10 648 30" data-label="Page-Header">Representations of <math>su(2)</math></div>
+<div data-bbox="918 10 967 27" data-label="Page-Header">241</div>
+<div data-bbox="296 45 610 117" data-label="Equation-Block">
+<math display="block">\begin{aligned}\Delta &amp;= \frac{1}{2}(E_- E_+ + E_+ E_-) + H^2 \\ &amp;= E_- E_+ + H(H + 1) \\ &amp;= E_+ E_- + H(H - 1)\end{aligned}</math>
+</div>
+<div data-bbox="25 121 70 138" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="275 140 752 158" data-label="Equation-Block">
+<math display="block">\Delta H = H\Delta, \quad \Delta E_+ = E_+ \Delta \quad \text{and} \quad \Delta E_- = E_- \Delta.</math>
+</div>
+<div data-bbox="25 171 967 314" data-label="Text">
+<p>The last three equations say that <math>r(\Delta)</math> commutes with all the operators <math>r(X)</math> for <math>X</math> in <math>su(2)</math>. If <math>V</math> is irreducible, this implies that <math>r(\Delta)</math> must be a scalar matrix. (If we go back and examine the proof of Schur's lemma, we see that it works just as well for irreducible representations of a Lie algebra as for irreducible representations of a Lie group. In fact, all we needed was some family of operators acting irreducibly on a finite-dimensional vector space <math>V</math>, which commute with some linear transformation, <math>\phi</math>, to conclude that <math>\phi</math> must be a scalar matrix, if we are over the complex numbers.) Now</p>
+</div>
+<div data-bbox="195 325 788 345" data-label="Equation-Block">
+<math display="block">r(\Delta)v_m = [r(E_-)r(E_+) + r(H)(r(H) + 1)]v = m(m+1)v_m</math>
+</div>
+<div data-bbox="25 358 175 377" data-label="Text">
+<p>showing that</p>
+</div>
+<div data-bbox="398 390 587 408" data-label="Equation-Block">
+<math display="block">r(\Delta) = m(m+1)I.</math>
+</div>
+<div data-bbox="25 420 246 438" data-label="Text">
+<p>On the other hand,</p>
+</div>
+<div data-bbox="366 452 620 470" data-label="Equation-Block">
+<math display="block">E_+ E_- = \Delta - H(H - 1)</math>
+</div>
+<div data-bbox="25 474 108 490" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="104 500 874 519" data-label="Equation-Block">
+<math display="block">r(E_+)v_{m-i-1} = r(E_+)r(E_-)v_{m-i} = [m(m+1) - (m-i)(m-i-1)]v_{m-i}.</math>
+</div>
+<div data-bbox="22 534 847 554" data-label="Text">
+<p>If we take <math>i = k</math> in the above equation, so that <math>r(E_-)v_{m-k} = 0</math>, we see that</p>
+</div>
+<div data-bbox="449 564 530 581" data-label="Equation-Block">
+<math display="block">2m = k</math>
+</div>
+<div data-bbox="22 595 519 614" data-label="Text">
+<p>so the possible values of <math>m</math> are half integers:</p>
+</div>
+<div data-bbox="392 624 588 645" data-label="Equation-Block">
+<math display="block">m = 0, \frac{1}{2}, 1, \frac{3}{2}, 2, \dots</math>
+</div>
+<div data-bbox="22 655 964 739" data-label="Text">
+<p>We shall now drop the <math>r</math>'s and write <math>E_+v</math> instead of <math>r(E_+)v_j</math>. Also to obtain a more symmetrical form for the operators <math>E_+</math> and <math>E_-</math>, it is more convenient to replace the vectors <math>v_j</math> by <math>w_j</math>, where the <math>w_j</math> are scalar multiples of the <math>v_j</math> (so that we still have <math>Hv_j = jv_j</math>, <math>j = m, m-1, m-2, \dots, -m</math>) and where the <math>w_j</math> are so chosen that</p>
+</div>
+<div data-bbox="376 750 607 768" data-label="Equation-Block">
+<math display="block">E_-w_j = (m+j)w_{j-1},</math>
+</div>
+<div data-bbox="25 783 258 801" data-label="Text">
+<p>so that we may take</p>
+</div>
+<div data-bbox="298 811 688 832" data-label="Equation-Block">
+<math display="block">w_m = v_m, \quad w_{m-1} = (2m)^{-1}v_{m-1}, \text{ etc.}</math>
+</div>
+<div data-bbox="25 836 88 852" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="89 853 901 926" data-label="Equation-Block">
+<math display="block">\begin{aligned}E_+w_j &amp;= (m+j+1)^{-1}E_+E_-w_{j+1} = (m+j+1)^{-1}[\Delta - H(H-1)]w_{j+1} \\ &amp;= (m+j+1)^{-1}[m(m+1) - j(j+1)]w_{j+1} \\ &amp;= (m-j)w_{j+1}.\end{aligned}</math>
+</div>
+<div data-bbox="25 937 388 956" data-label="Text">
+<p>To summarize, we have proved:</p>
+</div>

@@ -1,0 +1,69 @@
+<div data-bbox="28 11 69 30" data-label="Page-Header">5.2</div>
+<div data-bbox="305 9 684 31" data-label="Page-Header"><math>Gl(V)</math> spans <math>\text{Hom}_{S_r}(T_r V, T_r V)</math></div>
+<div data-bbox="918 9 970 27" data-label="Page-Header">249</div>
+<div data-bbox="26 47 972 151" data-label="Text">
+<p>Indeed, let <math>W</math> denote the subspace spanned by all the <math>v^r</math>. We must show that <math>W = S^r V</math>. For this it suffices to show that all the elements <math>e_1^{k_1} \cdots e_r^{k_r}</math> lie in <math>W</math>. But the limit of elements in <math>W</math> lie in <math>W</math> since <math>W</math> is a subspace. So if we apply the differential operator <math>(\partial/\partial a_1)^{k_1} \cdots (\partial/\partial a_n)^{k_n}</math> to the above formula for <math>v^r</math> we find that a non-zero multiple of <math>e_1^{k_1} \cdots e_n^{k_n}</math> and hence <math>e_1^{k_1} \cdots e_n^{k_n}</math> itself lies in <math>W</math>.</p>
+</div>
+<div data-bbox="26 151 972 233" data-label="Text">
+<p>We now turn to the question of describing all elements of <math>\text{Hom}(T_r V, T_r V)</math> which commute with <math>S_r</math>. For this purpose it is convenient to make the following identification. The space <math>\text{Hom}(V, V)</math> of all linear transformations of <math>V</math> is itself a vector space so we can form its 'tensor power'</p>
+</div>
+<div data-bbox="93 244 900 264" data-label="Equation-Block">
+<math display="block">T_r(\text{Hom}(V, V)) = \text{Hom}(V, V) \otimes \text{Hom}(V, V) \otimes \cdots \otimes \text{Hom}(V, V) \quad (r \text{ times}).</math>
+</div>
+<div data-bbox="26 275 724 296" data-label="Text">
+<p>We can define the map <math>\phi: T_r(\text{Hom}(V, V)) \rightarrow \text{Hom}(T_r V, T_r V)</math> by</p>
+</div>
+<div data-bbox="225 307 763 326" data-label="Equation-Block">
+<math display="block">\phi(\mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r)(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_1 \mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_r \mathbf{v}_r</math>
+</div>
+<div data-bbox="26 337 972 377" data-label="Text">
+<p>on decomposable elements, and extending by linearity (in the <math>\mathbf{A}</math>'s and in the <math>\mathbf{v}</math>'s). It is clear that</p>
+</div>
+<div data-bbox="187 380 797 399" data-label="Equation-Block">
+<math display="block">\phi(\mathbf{A}_1 \mathbf{B}_1 \otimes \cdots \otimes \mathbf{A}_r \mathbf{B}_r) = \phi(\mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r) \phi(\mathbf{B}_1 \otimes \cdots \otimes \mathbf{B}_r)</math>
+</div>
+<div data-bbox="26 409 972 555" data-label="Text">
+<p>where the multiplications on the left are in <math>\text{Hom}(V, V)</math> and the multiplication on the right is in <math>\text{Hom}(T_r V, T_r V)</math>. It is easy to see that the map <math>\phi</math> is injective, and since <math>\text{Hom}(T_r V, T_r V)</math> and <math>T_r \text{Hom}(V, V)</math> both have the same dimension, <math>n^2r</math>, we see that <math>\phi</math> is an isomorphism. The symmetric group acts on <math>T_r V</math>. Thus each element of <math>S_r</math> defines an element of <math>\text{Hom}(T_r V, T_r V)</math>; and in particular each <math>s</math> in <math>S_r</math> acts on <math>\text{Hom}(T_r V, T_r V)</math> by conjugation, sending <math>Y \in \text{Hom}(T_r V, T_r V)</math> into <math>sYs^{-1}</math>. The symmetric group also acts on <math>T_r \text{Hom}(V, V)</math> when we regard <math>\text{Hom}(V, V)</math> as a vector space. We claim that</p>
+</div>
+<div data-bbox="187 565 796 586" data-label="Equation-Block">
+<math display="block">\phi(sX) = s\phi(X)s^{-1} \quad \text{for any } X \in T_r \text{Hom}(V, V) \text{ and } s \in S_r.</math>
+</div>
+<div data-bbox="26 597 972 638" data-label="Text">
+<p>To prove this, it suffices to check it on decomposable <math>X = \mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r</math> and evaluate both sides on decomposable <math>\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r</math>. Now</p>
+</div>
+<div data-bbox="448 650 740 670" data-label="Equation-Block">
+<math display="block">sX = \mathbf{A}_{s^{-1}(1)} \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}</math>
+</div>
+<div data-bbox="26 673 55 687" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="289 690 784 711" data-label="Equation-Block">
+<math display="block">\phi(sX)\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r = \mathbf{A}_{s^{-1}(1)}\mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}\mathbf{v}_r</math>
+</div>
+<div data-bbox="26 713 89 729" data-label="Text">
+<p>while</p>
+</div>
+<div data-bbox="297 732 679 753" data-label="Equation-Block">
+<math display="block">s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{v}_{s(1)} \otimes \cdots \otimes \mathbf{v}_{s(r)}</math>
+</div>
+<div data-bbox="26 755 55 770" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="248 772 736 794" data-label="Equation-Block">
+<math display="block">\phi(X)s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_1 \mathbf{v}_{s(1)} \otimes \cdots \otimes \mathbf{A}_r \mathbf{v}_{s(r)}</math>
+</div>
+<div data-bbox="26 795 109 812" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="235 814 783 835" data-label="Equation-Block">
+<math display="block">s\phi(X)s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_{s^{-1}(1)}\mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}\mathbf{v}_r</math>
+</div>
+<div data-bbox="26 846 258 864" data-label="Text">
+<p>as was to be proved.</p>
+</div>
+<div data-bbox="26 865 972 928" data-label="Text">
+<p>Now an element <math>Y</math> of <math>\text{Hom}(T_r V, T_r V)</math> commutes with all <math>s \in S_r</math>, i.e. belongs to <math>\text{Hom}_{S_r}(T_r V, T_r V)</math> if and only if <math>sYs^{-1} = Y</math> for all <math>s \in S_r</math>. If <math>Y = \phi(X)</math> this means that <math>sX = X</math> for all <math>s \in S_r</math>; in other words that <math>X</math> lies in <math>S^r(\text{Hom}(V, V))</math>. We thus see that</p>
+</div>
+<div data-bbox="277 938 703 959" data-label="Equation-Block">
+<math display="block">\text{Hom}_{S_r}(T_r V, T_r V) = \phi(S^r(\text{Hom}(V, V))).</math>
+</div>

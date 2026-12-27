@@ -1,0 +1,60 @@
+<div data-bbox="21 8 62 26" data-label="Page-Header">5.8</div>
+<div data-bbox="254 8 723 28" data-label="Page-Header">Irreducible representations of <math>Sl(d, \mathbb{C})</math></div>
+<div data-bbox="914 8 963 26" data-label="Page-Header">267</div>
+<div data-bbox="21 43 949 64" data-label="Text">
+<p>zero. Let <math>E_{ij}</math> denote the matrix which has 1 in the <math>(i, j)</math>th position and 0 elsewhere.</p>
+</div>
+<div data-bbox="49 64 382 85" data-label="Text">
+<p>Thus <math>E_{ij} \in sl(d, \mathbb{C})</math> if <math>i \neq j</math> while</p>
+</div>
+<div data-bbox="341 96 640 115" data-label="Equation-Block">
+<math display="block">e_i = E_{ii} - E_{i+1, i+1} \in sl(d, \mathbb{C}).</math>
+</div>
+<div data-bbox="21 126 889 147" data-label="Text">
+<p>It is clear that the <math>E_{ij}</math>, all <math>i \neq j</math>, and <math>e_i</math> (<math>i = 1, \dots, d-1</math>) form a basis of <math>sl(d, \mathbb{C})</math>.</p>
+</div>
+<div data-bbox="49 147 425 167" data-label="Text">
+<p>Now matrix multiplication yields</p>
+</div>
+<div data-bbox="400 179 556 199" data-label="Equation-Block">
+<math display="block">E_{ij} E_{kl} = \delta_{jk} E_{il}</math>
+</div>
+<div data-bbox="21 201 53 217" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="365 220 963 240" data-label="Equation-Block">
+<math display="block">[E_{ij}, E_{kl}] = \delta_{jk} E_{il} - \delta_{il} E_{kj}. \quad (8.3)</math>
+</div>
+<div data-bbox="21 240 175 260" data-label="Text">
+<p>In particular,</p>
+</div>
+<div data-bbox="325 260 963 281" data-label="Equation-Block">
+<math display="block">[\sum X_i E_{ii}, E_{kl}] = (X_k - X_l) E_{kl}. \quad (8.4)</math>
+</div>
+<div data-bbox="21 290 963 373" data-label="Text">
+<p>Let <math>n_+</math> denote the space of strictly upper triangular matrices, i.e. matrices whose non-zero entries all lie above the main diagonal. It is clear that <math>n_+</math> is a subalgebra of <math>sl(d, \mathbb{C})</math>. If <math>X \in n_+</math>, then <math>\exp X = I + X + \frac{1}{2}X^2 \cdots</math> is in <math>N_+</math>. This sum is finite since <math>X^d = 0</math>. Conversely, suppose that <math>C = I + L \in N_+</math>. Then</p>
+</div>
+<div data-bbox="309 383 671 404" data-label="Equation-Block">
+<math display="block">\log C = L - \frac{1}{2}L^2 + \cdots \text{ (finite sum)}</math>
+</div>
+<div data-bbox="21 415 963 581" data-label="Text">
+<p>is in <math>n_+</math> and <math>\exp(\log C) = C</math>. Thus <math>n_+</math> is the Lie algebra of <math>N_+</math>. Similarly, we let <math>h</math> denote the set of diagonal matrices in <math>sl(d, \mathbb{C})</math>. It is the Lie algebra of <math>H</math>. Finally, we let <math>n_-</math> consist of all lower triangular matrices. It is the Lie algebra of <math>N_-</math>. Notice that <math>h</math> is a maximal commutative subalgebra of <math>g = sl(d, \mathbb{C})</math>, in the sense that any two elements of <math>h</math> commute and any <math>X \in g</math> commuting with all elements of <math>h</math> must belong to <math>h</math>. Also, each of the spaces <math>\{E_{ij}\}</math> is a one-dimensional simultaneous eigenspace under bracket by <math>X \in h</math>. This is the content of (8.4). The subalgebra <math>h</math> is called a <i>Cartan subalgebra</i> of <math>g</math>.</p>
+</div>
+<div data-bbox="21 582 960 623" data-label="Text">
+<p>Recall that a representation <math>(R, V)</math> of the Lie algebra <math>g</math> is a linear map <math>R: g \rightarrow \text{Hom}(V, V)</math> such that</p>
+</div>
+<div data-bbox="295 634 684 653" data-label="Equation-Block">
+<math display="block">R(X)R(Y) - R(Y)R(X) = R([X, Y])</math>
+</div>
+<div data-bbox="21 665 959 706" data-label="Text">
+<p>for all <math>X</math> and <math>Y</math> in <math>g</math>. Any representation <math>(\rho, V)</math> of <math>G</math> gives rise to a representation <math>(\dot{\rho}, V)</math> of <math>g</math> by the formula</p>
+</div>
+<div data-bbox="353 719 621 755" data-label="Equation-Block">
+<math display="block">\dot{\rho}(X) = \frac{d}{dt} \rho(\exp tX)|_{t=0}.</math>
+</div>
+<div data-bbox="21 770 960 832" data-label="Text">
+<p>Not every representation of <math>g</math> comes from a representation of <math>G</math>. A subspace <math>W \subset V</math> is called invariant if <math>R(X)W \subset W</math> for all <math>X \in g</math>. The representation is called irreducible if it has no proper invariant subspaces.</p>
+</div>
+<div data-bbox="21 832 962 955" data-label="Text">
+<p>Suppose that <math>(\rho, V)</math> is a representation of <math>G</math> and <math>W</math> is an invariant subspace for <math>\rho</math>. Then clearly <math>W</math> is an invariant subspace for the representation <math>\dot{\rho}</math> of <math>g</math>. Conversely, suppose that <math>W</math> is an invariant subspace for <math>\dot{\rho}</math>. In particular, <math>\dot{\rho}(L)W \subset W</math> for all <math>L \in n_+</math> and so <math>\rho(C_+)W \subset W</math> for all <math>C_+ \in N_+</math>. Similarly, <math>W</math> is invariant under all of <math>H</math> and under all of <math>N_-</math>. Hence <math>\rho(C_- \delta C_+)W \subset W</math> and hence by continuity <math>\rho(a)W \subset W</math> for all <math>a \in G</math>. Thus</p>
+</div>

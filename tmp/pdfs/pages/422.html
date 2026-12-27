@@ -1,0 +1,35 @@
+<div data-bbox="28 13 78 31" data-label="Page-Header">408</div>
+<div data-bbox="424 13 573 33" data-label="Page-Header">Appendix G</div>
+<div data-bbox="28 45 973 210" data-label="Text">
+<p>If <math>\gamma</math> is a distribution, we define its support as follows: a point <math>x \in M</math> does <i>not</i> belong to <math>\text{supp } \gamma</math> if there is some neighborhood, <math>U</math>, of <math>x</math> such that <math>\langle \gamma, u \rangle = 0</math> for any function, <math>u</math>, with <math>\text{supp } u \subset U</math>. Here <math>\langle \gamma, u \rangle</math> denotes the value of <math>\gamma</math> on the function <math>u</math>. Thus <math>\text{supp } \gamma</math> is a closed set. Suppose that <math>\gamma</math> is a distribution with compact support. Then we can extend <math>\gamma</math> so as to be defined on all of <math>C^\infty(M)</math>: choose some smooth function, <math>\phi</math>, of compact support such that <math>\phi = 1</math> on some neighborhood of <math>\text{supp } \gamma</math>. Then define <math>\langle \gamma, u \rangle = \langle \gamma, \phi u \rangle</math> for any smooth function, <math>u</math>. It is easy to see that this definition is independent of the choice of <math>\phi</math>.</p>
+</div>
+<div data-bbox="28 212 973 253" data-label="Text">
+<p>Let <math>f: M \rightarrow N</math> be a smooth map, where <math>M</math> and <math>N</math> are smooth manifolds. Then <math>f</math> induces a continuous linear map, <math>f^*</math>, from <math>C^\infty(N) \rightarrow C^\infty(M)</math> given by</p>
+</div>
+<div data-bbox="437 265 563 283" data-label="Equation-Block">
+<math display="block">f^*u = u \circ f.</math>
+</div>
+<div data-bbox="28 295 973 335" data-label="Text">
+<p>If <math>\gamma</math> is a distribution of compact support on <math>M</math>, then we define the distribution, <math>f_*\gamma</math>, of compact support on <math>N</math> by the formula</p>
+</div>
+<div data-bbox="381 347 970 367" data-label="Equation-Block">
+<math display="block">\langle f_*\gamma, u \rangle = \langle \gamma, f^*u \rangle. \quad (\text{G.1})</math>
+</div>
+<div data-bbox="28 378 973 563" data-label="Text">
+<p>The map <math>f_*</math> is the adjoint of the map <math>f^*</math>. It defines a continuous linear map (relative to the weak topology) of the space of distributions of compact support on <math>M</math> to distributions of compact support on <math>M</math>. A smooth map, <math>f</math>, is called <i>proper</i>, if <math>f^{-1}(K)</math> is compact for any compact subset, <math>K</math>, of <math>N</math>. If <math>f</math> is proper, then <math>f^*u</math> will have compact support if <math>u</math> has compact support. Then we can use (G.1) to define <math>f_*\gamma</math> for any distribution, <math>\gamma</math>. In short, under smooth maps, smooth functions ‘pull back’ and distributions of compact support ‘push forward’. Under proper smooth maps, functions of compact support pull back to have compact support and all distributions push forward.</p>
+</div>
+<div data-bbox="28 565 970 605" data-label="Text">
+<p>The maps <math>f^*</math> and <math>f_*</math> are functorial in the sense that if <math>f_1: M_1 \rightarrow M_2</math> and <math>f_2: M_2 \rightarrow M_3</math> are smooth maps, then</p>
+</div>
+<div data-bbox="244 616 970 638" data-label="Equation-Block">
+<math display="block">(f_2 \circ f_1)^* = f_1^* \circ f_2^* \quad \text{and} \quad (f_2 \circ f_1)_* = f_2 \circ f_1 \circ f_2^*. \quad (\text{G.2})</math>
+</div>
+<div data-bbox="28 648 970 730" data-label="Text">
+<p>A particularly nice class of distributions on a manifold, <math>M</math>, are the smooth <i>densities</i>. We recall that a density, <math>\rho</math>, on a manifold is an object which, in terms of any local coordinate chart, <math>U</math>, is given by a function, <math>\rho_{U'}</math> and, when we change to some other coordinate chart, <math>U'</math>, the transition rule is</p>
+</div>
+<div data-bbox="410 743 589 764" data-label="Equation-Block">
+<math display="block">\rho_U = \rho_{U'} |dy/dx|</math>
+</div>
+<div data-bbox="28 772 973 938" data-label="Text">
+<p>where <math>y</math> denotes the coordinates on <math>U'</math> and <math>x</math> the coordinates on <math>U</math> and where <math>dy/dx</math> denotes the Jacobian determinant. This, of course, is how an integrand changes in the change of variables formula for an integral. We say that <math>\rho</math> vanishes at some point if <math>\rho_U</math> vanishes at that point, relative to some, and then hence to any choice of local coordinate chart. Thus we can define the support of a density as the closure of the set of points where it does not vanish. Similarly, we say that a density is smooth if each of the functions <math>\rho_U</math> is smooth, and it suffices to verify this condition for some coordinate cover. If <math>\rho</math> is a smooth density and if <math>f</math> is a smooth function, then <math>f\rho</math> is again a smooth density.</p>
+</div>

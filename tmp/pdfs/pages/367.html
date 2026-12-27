@@ -1,0 +1,36 @@
+<div data-bbox="261 15 741 35" data-label="Page-Header">
+<p><i>Integral geometry and symmetric group</i></p>
+</div>
+<div data-bbox="922 15 970 32" data-label="Page-Header">
+<p>353</p>
+</div>
+<div data-bbox="29 51 853 70" data-label="Text">
+<p>which we have already evaluated in our proof of (C.20) as being equal to</p>
+</div>
+<div data-bbox="396 83 598 125" data-label="Equation-Block">
+<math display="block">\frac{1}{\prod(\text{hook lengths})}.</math>
+</div>
+<div data-bbox="27 135 970 197" data-label="Text">
+<p>We must check that the numerator in (C.27) divides <math>P(d)</math>, or, what is the same, that if a power of <math>(d + r)</math> divides the numerator in (C.27) then it also divides <math>P(d)</math>. So let us examine what powers of <math>(d + r)</math> divide the numerator in (C.27).</p>
+</div>
+<div data-bbox="27 198 970 570" data-label="Text">
+<p>Let us distinguish between the cases <math>r \geq 0</math> and <math>r &lt; 0</math>. For <math>r \geq 0</math>, the entries in the numerator of (C.27) giving rise to factors of <math>(d + r)</math> come from positions in the diagram which are on the diagonal <math>r</math> units to the right (or above) the main diagonal of the diagram. The number of such factors which occur is equal to the number of rows which contain this diagonal term. If the first <math>p</math> rows contain entries from this diagonal, then an examination of (C.28) shows that the first <math>p</math> rows of the matrix contains common factors of <math>(d + r)</math>. This proves that the appropriate power of <math>(d + r)</math> divides <math>P(d)</math> for <math>r \geq 0</math>. The proof for <math>r &lt; 0</math> is a bit more tricky, and we follow James (1978). Let us first check what power of <math>(d + r)</math> divides the numerator in (C.27). Again, it is the number of rows in the diagram that contain the entries from the diagonal <math>j - i = r</math>. This diagonal now lies to the left (and below) the main diagonal, so the first <math>-r</math> rows do not contribute. Let <math>q</math> be the largest integer such that <math>\lambda_q \geq q + r</math>, then the entries giving <math>(d + r)</math> will occur in the rows from <math>-r + 1</math> through <math>q</math>, so the power of <math>(d + r)</math> that divides the numerator of (C.27) is <math>p = q + r</math>. We must show that the determinant on the right-hand side of (C.26) has a zero of order at least <math>p</math> at the value <math>d = r</math>, or, what amounts to the same thing, that the rank of the matrix occurring on the right is at most <math>k + r</math>, when we set <math>d = r</math>. To prove this, we prove the following fact inductively. For any integer <math>0 &lt; s \leq k</math> we may replace the columns <math>j = s, s + 1, \dots, k</math> by the entries</p>
+</div>
+<div data-bbox="388 580 606 624" data-label="Equation-Block">
+<math display="block">\binom{d + \lambda_i + j - i - s}{d - s}</math>
+</div>
+<div data-bbox="27 635 970 696" data-label="Text">
+<p>by performing elementary column operations. Indeed, for <math>s = 1</math>, we have our original matrix. So we may assume it true for <math>s</math>. But for any column to the right of <math>s</math>, subtracting the <math>(j - 1)</math>st column from the <math>j</math>th gives, by identity of binomial coefficients,</p>
+</div>
+<div data-bbox="123 706 871 751" data-label="Equation-Block">
+<math display="block">\binom{\lambda_i + d + j - i - s}{d - s} - \binom{\lambda_i + d + j - 1 - s}{d - s} = \binom{\lambda_i + d + j - i - s - 1}{d - s - 1}</math>
+</div>
+<div data-bbox="27 762 668 781" data-label="Text">
+<p>proving our assertion. Now take <math>s = r</math> and <math>d = -r</math>. Then</p>
+</div>
+<div data-bbox="188 791 806 835" data-label="Equation-Block">
+<math display="block">\binom{\lambda_i - r + j - i - r}{r - r} = \binom{\lambda_i + j - i}{0} = \frac{1}{0} \text{ if } \lambda_i + j - i \geq 0 \text{ if } \lambda_i + j - i &lt; 0</math>
+</div>
+<div data-bbox="27 847 970 930" data-label="Text">
+<p>so the matrix in (C.26) (with <math>d = r</math>) (is column equivalent to) a matrix with a block of all 1's in the upper right-hand corner, the block having <math>q</math> rows and <math>k + 1 + r</math> columns. Thus the rank of the matrix is at most <math>-r - 1 + (k - q + 1) = k - q - r</math> so the nullity is <math>p = q + r</math> at least, which is what we had to prove. This completes the proof of (C.27)</p>
+</div>

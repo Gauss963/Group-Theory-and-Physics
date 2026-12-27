@@ -1,0 +1,65 @@
+<div data-bbox="31 14 81 32" data-label="Page-Header">226</div>
+<div data-bbox="307 14 697 33" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="27 50 883 70" data-label="Text">
+<p>Now instead of thinking of <math>f</math> as a function defined on <math>M_m^+</math>, we can think of</p>
+</div>
+<div data-bbox="389 81 969 101" data-label="Equation-Block">
+<math display="block">u = f\delta(\|p\|^2 - m^2) \quad (9.4)</math>
+</div>
+<div data-bbox="27 111 969 174" data-label="Text">
+<p>as a function defined on all of momentum space, <math>V^*</math>. Since the support of <math>\delta(\|p\|^2 - m^2)</math> is <math>M_m^+ \cup M_m^-</math>, we assume that <math>f</math> is defined to be zero on <math>M_m^-</math>. Now a necessary and sufficient condition for a distribution to be of the form (9.4) is</p>
+</div>
+<div data-bbox="394 186 969 205" data-label="Equation-Block">
+<math display="block">(\|p\|^2 - m^2)u = 0. \quad (9.5)</math>
+</div>
+<div data-bbox="27 217 600 235" data-label="Text">
+<p>Let us consider the inverse Fourier transform of <math>u</math>,</p>
+</div>
+<div data-bbox="264 247 969 290" data-label="Equation-Block">
+<math display="block">w = \frac{1}{(2\pi)^2} \int (\exp ip \cdot x)u(p) d^4p, \quad w = F^{-1}u \quad (9.6)</math>
+</div>
+<div data-bbox="268 300 969 343" data-label="Equation-Block">
+<math display="block">u = \frac{1}{(2\pi)^2} \int (\exp -ip \cdot x)w(x) d^4x, \quad u = Fw. \quad (9.7)</math>
+</div>
+<div data-bbox="27 353 969 393" data-label="Text">
+<p>Here <math>x \in V</math>, where <math>V</math> denotes Minkowski space and <math>p \in V^*</math> is an energy momentum vector. Then the Fourier transform of</p>
+</div>
+<div data-bbox="418 406 575 447" data-label="Equation-Block">
+<math display="block">\frac{\partial w}{\partial x_j} \text{ is } ip_j u</math>
+</div>
+<div data-bbox="27 458 756 479" data-label="Text">
+<p>so <math>(\|p\|^2 - m^2)</math> is the Fourier transform of <math>-(\square^2 + m^2)w</math>, where</p>
+</div>
+<div data-bbox="332 485 969 526" data-label="Equation-Block">
+<math display="block">\square^2 = \frac{\partial^2}{\partial x_0^2} - \frac{\partial}{\partial x_1^2} - \frac{\partial}{\partial x_2^2} - \frac{\partial}{\partial x_3}. \quad (9.8)</math>
+</div>
+<div data-bbox="27 536 936 555" data-label="Text">
+<p>Thus <math>u</math> satisfies (9.5) if and only if <math>w</math> is a solution of the Klein–Gordan equation</p>
+</div>
+<div data-bbox="402 566 969 586" data-label="Equation-Block">
+<math display="block">(\square^2 + m^2)w = 0. \quad (9.9)</math>
+</div>
+<div data-bbox="27 597 970 680" data-label="Text">
+<p>Let <math>\rho_{m,0}^+</math> denote the positive mass spin zero irreducible representation of the Poincaré group that we are studying. Let <math>\rho</math> denote the usual representation of the Poincaré group function on Minkowski space, <math>V</math>. Let <math>K</math>–<math>G_m</math> denote the space of solutions of the Klein–Gordan. Then it is easy to check that</p>
+</div>
+<div data-bbox="356 689 969 711" data-label="Equation-Block">
+<math display="block">F^{-1}\rho_{m,0}^+(a)u = \rho(a)F^{-1}u. \quad (9.10)</math>
+</div>
+<div data-bbox="27 723 779 741" data-label="Text">
+<p>Thus the Fourier transform is a morphism for the Poincaré group.</p>
+</div>
+<div data-bbox="27 743 969 846" data-label="Text">
+<p>Thus we can regard <math>\rho_{m,0}</math> as acting on the space of solutions of the Klein–Gordan equation. Of course we do not want <i>all</i> solutions. First of all, we are only interested in the <i>positive energy</i> solutions, i.e. those <math>w</math> for which <math>Fw</math> has its support in <math>M_m^+</math>. Secondly, we want to only consider those <math>w \in K</math>–<math>G_m</math> for which the corresponding <math>u = Fw</math> is given by (9.4) with <math>F</math> square integrable. For such <math>w</math>, one defines the scalar product <math>(w_1, w_2)</math></p>
+</div>
+<div data-bbox="307 846 969 889" data-label="Equation-Block">
+<math display="block">(w_1, w_2) = (f_1, f_2) = \int_{M_m^+} f_1 f_2 d\mu_m \quad (9.11)</math>
+</div>
+<div data-bbox="27 890 100 907" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="369 908 618 929" data-label="Equation-Block">
+<math display="block">f_i \delta(\|p\|^2 - m^2) = Fw_i.</math>
+</div>
+<div data-bbox="27 940 967 961" data-label="Text">
+<p>It is slightly awkward to express the scalar product (9.11) directly in terms of <math>w_1</math> and <math>w_2</math>.</p>
+</div>

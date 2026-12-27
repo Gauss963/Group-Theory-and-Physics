@@ -1,0 +1,53 @@
+<div data-bbox="22 11 73 30" data-label="Page-Header">416</div>
+<div data-bbox="418 13 568 33" data-label="Page-Header">Appendix G</div>
+<div data-bbox="22 49 970 89" data-label="Text">
+<p>Now suppose that <math>G</math> is a Lie group which acts on the compact manifold, <math>X</math>, so that we are given a smooth map.</p>
+</div>
+<div data-bbox="410 102 569 120" data-label="Equation-Block">
+<math display="block">f: G \times X \rightarrow X.</math>
+</div>
+<div data-bbox="22 132 704 151" data-label="Text">
+<p>We assume that the action is locally transitive, which means</p>
+</div>
+<div data-bbox="346 164 637 184" data-label="Equation-Block">
+<math display="block">df_{(e,x)}: TG_e \times TX_x \rightarrow TX_x</math>
+</div>
+<div data-bbox="22 194 970 234" data-label="Text">
+<p>maps <math>TG_e \times \{0\}</math> surjectively into <math>TX_x</math>. From the fact that <math>f</math> defines a group action, it is clear that this implies that</p>
+</div>
+<div data-bbox="340 247 641 267" data-label="Equation-Block">
+<math display="block">df_{(g,x)}: TG_g \times TX_x \rightarrow TX_{gx}</math>
+</div>
+<div data-bbox="22 277 940 299" data-label="Text">
+<p>(where, as usual, we write <math>gx</math> for <math>f(g,x)</math>) maps <math>TG_g \times \{0\}</math> surjectively onto <math>TX_{gx}</math>.</p>
+</div>
+<div data-bbox="22 298 970 338" data-label="Text">
+<p>Consider the submanifold, graph <math>f \subset G \times X \times X</math>, consisting of all points of the form <math>(g, x, f(g, x))</math>. We define the diagonal map, <math>\Delta: G \times X \rightarrow G \times X \times X</math> by the formula</p>
+</div>
+<div data-bbox="400 350 581 368" data-label="Equation-Block">
+<math display="block">\Delta(g, x) = (g, x, x)</math>
+</div>
+<div data-bbox="22 379 970 421" data-label="Text">
+<p>and observe that the transitivity implies that <math>\Delta</math> is transversal to graph <math>f</math>. Thus <math>\Delta^{-1}</math> (graph <math>f</math>) is a submanifold, <math>W</math>, of <math>G \times X</math> which we shall call the isotropy bundle. As a set</p>
+</div>
+<div data-bbox="375 432 608 451" data-label="Equation-Block">
+<math display="block">W = \{(g, x) | g \cdot x = x\}.</math>
+</div>
+<div data-bbox="22 463 970 525" data-label="Text">
+<p>The tangent space to <math>W</math> at <math>(g, x) \in W</math> consists of those <math>(\eta, \xi)</math> such that <math>df_{(g,x)}(\eta, \xi) = \xi</math>. The transitivity implies that for any <math>\xi</math> we can find an <math>\eta</math> such that <math>df_{(g,x)}\eta = \xi</math>. Thus <math>f|_W: W \rightarrow X</math> is a submersion.</p>
+</div>
+<div data-bbox="22 524 970 565" data-label="Text">
+<p>The map <math>f^*: C^\infty(X) \rightarrow C^\infty(G \times X)</math> has a kernel, <math>\kappa</math>, which is a <math>\delta</math> section of <math>\square X</math> along graph <math>f</math>. We can form</p>
+</div>
+<div data-bbox="466 577 518 594" data-label="Equation-Block">
+<math display="block">\Delta^* \kappa</math>
+</div>
+<div data-bbox="22 607 652 627" data-label="Text">
+<p>which is a <math>\delta</math> section of <math>\square X</math> along <math>W</math>. We can then form</p>
+</div>
+<div data-bbox="334 639 970 659" data-label="Equation-Block">
+<math display="block">\chi = \tilde{\pi}_{G_*} \Delta^* \kappa; \quad \tilde{\pi}_G(g, x) = g^{-1} \quad (\text{G.13})</math>
+</div>
+<div data-bbox="22 671 970 919" data-label="Text">
+<p>which is a well defined generalized function on <math>G</math>. We want to think of <math>\chi</math> as the character of the action of <math>G</math> on <math>C^\infty(X)</math>, and we now examine in what sense this interpretation is valid. Suppose, for the moment, that <math>\kappa</math> was a smooth kernel, <math>k(g, x, y)dy</math>. (Of course this could never be the case for a kernel arising from <math>f^*</math> unless <math>X</math> was discrete.) Then the right-hand side of (G.8) would be the function <math>\chi(g) = \int_X k(g^{-1}, x, x)dx = \text{tr } K_g</math>, where <math>K_g</math> is the operator whose kernel is <math>k_g(x, y)dy = k(g^{-1}, x, y)dy</math>. So in a very formal sense, (G.8) gives the trace of the action of <math>g</math> on <math>C^\infty(X)</math>. Of course such a trace will not exist in the ordinary sense, since <math>C^\infty(X)</math> is not finite dimensional (unless <math>X</math> is discrete) and <math>g</math> will not be of trace class (since, for example, <math>e</math> acts as the identity). On the other hand, let <math>\rho</math> be a smooth density of compact support on <math>G</math>, and let us evaluate <math>\langle \chi, \rho \rangle</math>. Let us write (to conform to standard usage) <math>\rho = udg</math>, where <math>u</math> is a <math>C^\infty</math> function on <math>G</math> of compact support and <math>dg</math> is Haar</p>
+</div>

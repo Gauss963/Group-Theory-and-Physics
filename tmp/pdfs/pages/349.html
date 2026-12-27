@@ -1,0 +1,39 @@
+<div data-bbox="260 16 740 36" data-label="Page-Header">
+<p><i>Integral geometry and symmetric group</i></p>
+</div>
+<div data-bbox="922 16 972 33" data-label="Page-Header">
+<p>335</p>
+</div>
+<div data-bbox="59 52 343 70" data-label="Text">
+<p>Here is another example:</p>
+</div>
+<div data-bbox="260 83 723 235" data-label="Table">
+<table border="1">
+<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+<tr><td>3</td><td>2</td><td>1</td><td>1</td><td>3</td><td>2</td><td>1</td><td>4</td><td>2</td><td>4</td><td>3</td><td>4</td><td>3</td><td>1</td><td>2</td></tr>
+<tr><td>b</td><td>b</td><td>g</td><td>g</td><td>b</td><td>g</td><td>g</td><td>b</td><td>g</td><td>b</td><td>g</td><td>g</td><td>g</td><td>g</td><td>g</td></tr>
+<tr><td>3</td><td>4</td><td>7</td><td>14</td><td>6</td><td>9</td><td>15</td><td>2</td><td>11</td><td>13</td><td>5</td><td>1</td><td></td><td></td></tr>
+<tr><td>12</td><td></td><td>10</td><td>8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
+<div data-bbox="29 249 973 517" data-label="Text">
+<p>There are four good 1's, three good 2's, two good 3's and one good 4. Notice that the numbers in the enclosed region are all increasing from left to right and from top down. (The numbers outside decrease from left to right in rows.) A moment's reflection shows that this is true in general. For any <math>\lambda</math> sequence, let <math>\lambda''_1 = \lambda''_1(s) = \lambda_1</math> denote the number of good 1's, let <math>\lambda''_2 = \lambda''_2(s)</math> denote the number of good 2's, etc. Then <math>\lambda''_1 \geq \lambda''_2 \geq \lambda''_3 \dots</math> (by the defining properties of good and bad) and the tableau we construct from <math>s</math> increases from left to right and down columns in the enclosed region of the partition pair <math>(\lambda'', \lambda)</math>. (For example, if the second position in the third row is enclosed, it is filled by the second good 3. This means that an earlier number is placed to the left of it since it is the <i>second</i> good 3. It also means, by the defining property of <i>good</i>, that the second good 2 must have occurred earlier, so the number immediately above must also be smaller. It is clear that the same argument works for the <math>k</math>th good <math>i</math>, proving our contention.)</p>
+</div>
+<div data-bbox="29 518 973 599" data-label="Text">
+<p>Let <math>S(\lambda', \lambda)</math> denote the set of <math>\lambda</math> sequences with <i>at least</i> <math>\lambda'_i</math> good <math>i</math>'s i.e. <math>\lambda''_i(s) \geq \lambda'_i</math>. Let <math>T(\lambda', \lambda)</math> denote the corresponding set of tableaux. Thus every <math>t \in T(\lambda', \lambda)</math> is 'standard inside <math>\lambda''</math>, i.e. increasing from left to right and from top down in the enclosed region given by <math>\lambda'</math>.</p>
+</div>
+<div data-bbox="29 600 973 682" data-label="Text">
+<p>Our main task is to prove that the <math>\{e_n, t \in T(\lambda', \lambda)\}</math> form a basis of <math>F_{\lambda', \lambda}</math>. The proof splits into two parts. By use of a partial order on tabloids, it will be relatively easy to show that the <math>e_t</math> are linearly independent. A much more delicate combinatorial argument, followed by an induction, will show that they actually span.</p>
+</div>
+<div data-bbox="29 684 973 786" data-label="Text">
+<p>We order the <math>\lambda</math> tabloids as follows. We say that <math>\underline{t} &lt; \underline{t'}</math> if the number 1 occurs in a later row of <math>\underline{t}</math> than of <math>\underline{t'}</math>. If 1 occurs in the same row of both, then <math>\underline{t} &lt; \underline{t'}</math> if the number 2 occurs in a later row of <math>\underline{t}</math> than of <math>\underline{t'}</math>. If 2 occurs in the same row of both then we look at 3, etc. Of course if every number from 1 to <math>n</math> occurs in the same row of <math>\underline{t}</math> and of <math>\underline{t'}</math> then <math>\underline{t} = \underline{t'}</math>.</p>
+</div>
+<div data-bbox="29 787 973 869" data-label="Text">
+<p>Let <math>\underline{t} \in T(\lambda', \lambda)</math>. Let <math>\sigma \in C_t^{\lambda', \lambda}</math>. Then outside of <math>\lambda'</math>, all the entries of <math>\sigma \underline{t}</math> agree with the entries of <math>\underline{t}</math>. If <math>\sigma \neq e</math>, then at least one column of <math>\sigma \underline{t}</math> is not increasing from top down, so <math>\sigma \underline{t} &lt; \underline{t}</math>. Thus all the tabloids <math>\underline{S}</math> which enter into the expression for <math>e_t^{\lambda', \lambda}</math> are <math>&lt; t</math> (except for <math>\underline{t}</math> itself).</p>
+</div>
+<div data-bbox="29 869 973 909" data-label="Text">
+<p>This implies that all the <math>e_t^{\lambda', \lambda}(t \in T(\lambda', \lambda))</math> are linearly independent. Indeed, suppose that there were some linear relation</p>
+</div>
+<div data-bbox="342 919 650 943" data-label="Equation-Block">
+<math display="block">\sum a_\alpha e_{t_\alpha}^{\lambda', \lambda} = 0 \quad t_\alpha \in T(\lambda', \lambda).</math>
+</div>

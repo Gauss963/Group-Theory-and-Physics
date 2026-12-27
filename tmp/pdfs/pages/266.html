@@ -1,0 +1,69 @@
+<div data-bbox="35 8 85 27" data-label="Page-Header">
+<p>252</p>
+</div>
+<div data-bbox="254 8 753 30" data-label="Page-Header">
+<p><i>The irreducible representations of <math>SU(n)</math></i></p>
+</div>
+<div data-bbox="30 47 970 88" data-label="Text">
+<p>We can describe the Clebsch–Gordan decomposition for these irreducible representations of <math>Gl(V)</math> in terms of the corresponding representations of <math>S_r</math>.</p>
+</div>
+<div data-bbox="30 89 972 151" data-label="Text">
+<p>Let <math>\mu</math> parametrize the various irreducible representations of <math>S_m</math> and let <math>v</math> parametrize the various irreducible representations of <math>S_n</math>. Let <math>F_\lambda</math> be a representation of <math>S_{m+n}</math> and regard <math>S_m \times S_n</math> as a subgroup of <math>S_{m+n}</math>. Suppose that for each <math>\lambda</math></p>
+</div>
+<div data-bbox="342 160 650 183" data-label="Equation-Block">
+<math display="block">F_\lambda | S_m \times S_n = \sum a_{\mu v}^\lambda F_\mu \otimes F_v.</math>
+</div>
+<div data-bbox="30 188 251 206" data-label="Text">
+<p>We claim that then</p>
+</div>
+<div data-bbox="388 213 607 236" data-label="Equation-Block">
+<math display="block">U_\mu \otimes U_v = \sum a_{\mu v}^\lambda U_\lambda</math>
+</div>
+<div data-bbox="30 244 933 265" data-label="Text">
+<p>is the Clebsch–Gordan decomposition for <math>Gl(V)</math>. Indeed, let <math>l = m + n</math> and write</p>
+</div>
+<div data-bbox="236 274 751 321" data-label="Equation-Block">
+<math display="block">\begin{aligned} T_l V &amp;= \oplus W_\lambda = \oplus U_\lambda \otimes F_\lambda \quad \text{under } S_l \\ &amp;= \oplus U_\lambda \otimes (\oplus a_{\mu v}^\lambda F_\mu \otimes F_v) \quad \text{under } S_m \times S_n. \end{aligned}</math>
+</div>
+<div data-bbox="30 330 773 352" data-label="Text">
+<p>On the other hand, <math>T_l V = T_m V \otimes T_n V</math> so, under <math>S_m \times S_n</math>, we have</p>
+</div>
+<div data-bbox="202 360 794 407" data-label="Equation-Block">
+<math display="block">\begin{aligned} T_l V &amp;= (\oplus W_\mu) \otimes (\oplus W_v) = (\oplus U_\mu \otimes F_\mu) \otimes (\oplus U_v \otimes F_v) \\ &amp;= \oplus U_\mu \otimes U_v \otimes F_\mu \otimes F_v. \end{aligned}</math>
+</div>
+<div data-bbox="30 416 972 457" data-label="Text">
+<p>Comparing the ‘coefficients’ of the unique irreducible representation <math>F_\mu \otimes F_v</math> of <math>S_m \times S_n</math> gives the desired result.</p>
+</div>
+<div data-bbox="30 458 972 519" data-label="Text">
+<p>We thus see that the Clebsch–Gordan decomposition for these representations of <math>Gl(V)</math> can be completely determined from facts about the representation theory of the various symmetric groups.</p>
+</div>
+<div data-bbox="322 543 671 565" data-label="Section-Header">
+<h3>5.4 Computational rules</h3>
+</div>
+<div data-bbox="30 587 969 627" data-label="Text">
+<p>The following computational rules are easy to state but relatively hard to prove. Proofs will be given in Appendix C. We will provide rules for</p>
+</div>
+<div data-bbox="30 628 969 669" data-label="Text">
+<p>(i) <math>\dim F_\lambda</math>, where <math>F_\lambda</math> is the irreducible representation of <math>S_n</math> associated with the diagram <math>\lambda</math> (we have already described this in Chapter 2); and</p>
+</div>
+<div data-bbox="30 670 969 709" data-label="Text">
+<p>(ii) <math>\dim U_\lambda</math>, where <math>U_\lambda</math> is the irreducible representation of <math>Gl(V)</math> associated with <math>\lambda</math> and <math>\dim V = d</math>.</p>
+</div>
+<div data-bbox="55 712 524 731" data-label="Text">
+<p>(iii) The Clebsch–Gordan decomposition:</p>
+</div>
+<div data-bbox="385 740 607 763" data-label="Equation-Block">
+<math display="block">U_\mu \otimes U_v = \sum a_{\mu v}^\lambda U_\lambda.</math>
+</div>
+<div data-bbox="30 772 969 834" data-label="Text">
+<p>Recall that for any node in a Young diagram its ‘hook length’ is the sum of the nodes to the right of its plus the nodes underneath it plus one. Here is a Young diagram with the hook length printed at each node:</p>
+</div>
+<div data-bbox="427 840 561 897" data-label="Equation-Block">
+<math display="block">\begin{array}{cccc} 6 &amp; 4 &amp; 3 &amp; 1 \\ 4 &amp; 2 &amp; 1 &amp; \\ \hline &amp; 1 &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="30 907 504 927" data-label="Text">
+<p>Then for a Young diagram <math>\lambda</math> with <math>n</math> nodes</p>
+</div>
+<div data-bbox="300 933 636 976" data-label="Equation-Block">
+<math display="block">\dim F_\lambda = \frac{n!}{\prod (\text{all hook lengths})}.</math>
+</div>

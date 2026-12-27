@@ -1,0 +1,68 @@
+<div data-bbox="28 12 79 32" data-label="Page-Header">230</div>
+<div data-bbox="303 12 694 32" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="28 50 84 66" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="319 76 716 120" data-label="Equation-Block">
+<math display="block">X^a = \begin{pmatrix} x_0 - x_3 &amp; -(x_1 + ix_2) \\ -(x_1 - ix_2) &amp; x_0 + x_3 \end{pmatrix}</math>
+</div>
+<div data-bbox="28 136 956 156" data-label="Text">
+<p>so the operation <math>X \rightarrow X^a</math> reduces to spatial inversion in this case, as we have seen.</p>
+</div>
+<div data-bbox="56 157 430 176" data-label="Text">
+<p>For any self-adjoint <math>2 \times 2</math> matrix</p>
+</div>
+<div data-bbox="345 187 652 230" data-label="Equation-Block">
+<math display="block">P = \begin{pmatrix} P_0 + iP_3 &amp; P_1 + iP_2 \\ P_1 - iP_2 &amp; P_0 - P_3 \end{pmatrix}</math>
+</div>
+<div data-bbox="28 248 377 267" data-label="Text">
+<p>define the <math>4 \times 4</math> matrix <math>\gamma(P)</math> by</p>
+</div>
+<div data-bbox="398 277 970 320" data-label="Equation-Block">
+<math display="block">\gamma(P) = \begin{pmatrix} 0 &amp; P \\ P^a &amp; 0 \end{pmatrix}. \quad (9.19)</math>
+</div>
+<div data-bbox="28 322 92 339" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="390 341 970 387" data-label="Equation-Block">
+<math display="block">\begin{aligned} \gamma(P)^2 &amp;= \det PI \\ &amp;= \|P\|^2 I. \end{aligned} \quad (9.20)</math>
+</div>
+<div data-bbox="28 399 627 419" data-label="Text">
+<p>Given any <math>A \in Sl(2, \mathbb{C})</math>, define the <math>4 \times 4</math> matrix <math>\tau(A)</math> by</p>
+</div>
+<div data-bbox="381 429 970 472" data-label="Equation-Block">
+<math display="block">\tau(A) = \begin{pmatrix} A &amp; 0 \\ 0 &amp; A^{*-1} \end{pmatrix}. \quad (9.21)</math>
+</div>
+<div data-bbox="28 484 764 503" data-label="Text">
+<p>It is clear that <math>\tau</math> is a homomorphism, and it is easy to check that</p>
+</div>
+<div data-bbox="345 514 970 534" data-label="Equation-Block">
+<math display="block">\gamma(APA^*) = \tau(A)\gamma(P)\tau(A)^{-1}. \quad (9.22)</math>
+</div>
+<div data-bbox="54 546 930 565" data-label="Text">
+<p>Let <math>U: V^* \rightarrow \mathbb{C}^4</math> be a (generalized) function. We want to consider the equation</p>
+</div>
+<div data-bbox="404 577 970 596" data-label="Equation-Block">
+<math display="block">\gamma(p)u(p) = mu(p). \quad (9.23)</math>
+</div>
+<div data-bbox="28 608 970 649" data-label="Text">
+<p>Multiplying both sides of this equation by <math>\gamma(p)</math> and applying (9.20) shows that we must have <math>\text{supp } u \subset M_{m^2}</math> and a more refined argument, as usual, shows that</p>
+</div>
+<div data-bbox="390 659 603 679" data-label="Equation-Block">
+<math display="block">u = f\delta(\|p\|^2 - m^2)</math>
+</div>
+<div data-bbox="28 691 713 711" data-label="Text">
+<p>where <math>f: M_m \rightarrow \mathbb{C}^4</math> is an ordinary function which must satisfy</p>
+</div>
+<div data-bbox="402 727 970 746" data-label="Equation-Block">
+<math display="block">\gamma(p)f(p) = mf(p). \quad (9.24)</math>
+</div>
+<div data-bbox="54 764 590 783" data-label="Text">
+<p>Let <math>\rho</math> denote the restriction of <math>\tau</math> to <math>SU(2)</math>. Thus</p>
+</div>
+<div data-bbox="401 798 589 841" data-label="Equation-Block">
+<math display="block">\rho(A) = \begin{pmatrix} A &amp; 0 \\ 0 &amp; A \end{pmatrix}</math>
+</div>
+<div data-bbox="28 854 970 959" data-label="Text">
+<p>so <math>\rho</math> is the direct sum of two copies of the <math>s = \frac{1}{2}</math> representation of <math>SU(2)</math>. Let <math>E_\rho \rightarrow M_m</math> be the vector bundle induced by the representation <math>\rho</math>, so that <math>E_\rho = E_{\frac{1}{2}} \oplus E_{\frac{1}{2}}</math>, with the obvious notation. We are now in the situation described at the end of Section 3.3. The representation, <math>\rho</math>, of <math>SU(2)</math> giving rise to the vector bundle <math>E_\rho</math>, extends to the representation <math>\tau</math> of <math>Sl(2, \mathbb{C})</math>. Thus a section, <math>s</math>, of <math>E_\rho</math> corresponds to a function,</p>
+</div>

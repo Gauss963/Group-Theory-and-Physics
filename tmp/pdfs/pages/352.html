@@ -1,0 +1,47 @@
+<div data-bbox="28 14 77 33" data-label="Page-Header">338</div>
+<div data-bbox="422 14 571 35" data-label="Page-Header">Appendix C</div>
+<div data-bbox="28 51 970 91" data-label="Text">
+<p>Now for any <math>\pi \in S_n</math>, we have <math>\pi e_i = e_{\pi i}</math> and so is an integer combination of tabloids. Hence</p>
+</div>
+<div data-bbox="118 94 970 135" data-label="Text">
+<p>in the basis given by (C.3) all of the matrix entries of <math>\rho_\lambda(\pi)</math> are (C.4) integers for all <math>\pi \in S_n</math>.</p>
+</div>
+<div data-bbox="28 143 510 161" data-label="Text">
+<p>From this follows the remarkable fact that</p>
+</div>
+<div data-bbox="191 168 970 188" data-label="Text">
+<p>all the entries in the character table of <math>S_n</math> are integers. (C.5)</p>
+</div>
+<div data-bbox="192 247 808 268" data-label="Section-Header">
+<h2>C.2 Proof of the main combinatorial lemma</h2>
+</div>
+<div data-bbox="28 290 972 538" data-label="Text">
+<p>We recall the setup. We are considering a partition pair <math>(\lambda', \lambda)</math> and <math>c</math> is an integer such that <math>\lambda'_i = \lambda_i</math> for all <math>i &lt; c</math> while <math>\lambda'_c &lt; \lambda_c</math>. The set <math>S(\lambda', \lambda)</math> is the set of all <math>\lambda</math> sequences with at least <math>\lambda'_1</math> good 1's, <math>\lambda'_2</math> good 2's etc. In particular, if <math>s \in S(\lambda', \lambda)</math> all of the <math>(c-1)</math>'s in <math>s</math> are good. A sequence belonging to <math>S(\lambda', \lambda) - S(a(\lambda', \lambda))</math> has exactly <math>\lambda'_c</math> good <math>c</math>'s and <math>\lambda_c - \lambda'_c</math> bad <math>c</math>'s. We change each such sequence into a <math>\mu</math> sequence where <math>r(\lambda', \lambda) = (\mu', \mu)</math>, by changing all the bad <math>c</math>'s to <math>(c-1)</math>'s and leaving all the remaining entries untouched. This defines a map from <math>S(\lambda', \lambda) - S(a(\lambda', \lambda))</math> into <math>S(0, \mu) -</math> the set of <math>\mu</math> sequences. The assertion of the lemma is that this defines a one-to-one map between <math>S(\lambda', \lambda) - S(a(\lambda', \lambda))</math> and <math>S(r(\lambda', \lambda))</math>. The first thing that must be proved is that the image actually lies in <math>S(r(\lambda', \lambda))</math>. Since we have not changed anything outside of the <math>(c-1)</math>st and <math>c</math>th rows, what we must show is that the modified sequence has at least <math>\lambda_{c-1}</math> good <math>(c-1)</math>'s and that the remaining <math>\lambda'_c</math> <math>c</math>'s are all good.</p>
+</div>
+<div data-bbox="28 539 972 703" data-label="Text">
+<p>Consider what happens when we change a bad <math>c</math> to a <math>c-1</math>, one at a time from the right. Such a change does not affect the quality of any good <math>c</math>. Indeed, if the <math>c-1</math> that is produced is bad, then the quality of no later <math>c-1</math> is changed, and so neither is the quality of any <math>c</math>. If the <math>c-1</math> produced is good, some later <math>c-1</math> might become bad, but the total number of good <math>(c-1)</math>'s before each position does not decrease. Thus, after changing all the bad <math>c</math>'s to <math>(c-1)</math>'s the remaining <math>c</math>'s will be all good. Also, the total number of good <math>(c-1)</math>'s is at least equal to <math>\lambda'_{c-1}</math>. This proves that we do get a map from <math>S(\lambda', \lambda) - S(a(\lambda', \lambda))</math> to <math>S(r(\lambda', \lambda))</math>.</p>
+</div>
+<div data-bbox="28 704 972 745" data-label="Text">
+<p>We now prove that the map is one-to-one. Replace all the <math>(c-1)</math>'s by left-hand parentheses and all the <math>c</math>'s by right-hand parentheses. Thus, the sequence</p>
+</div>
+<div data-bbox="337 756 664 773" data-label="Equation-Block">
+<math display="block">1 \ 1 \ 2 \ 1 \ 3 \ 3 \ 1 \ 2 \ 4 \ 2 \ 3 \ 2 \ 1</math>
+</div>
+<div data-bbox="28 781 269 799" data-label="Text">
+<p>where <math>c = 3</math> becomes</p>
+</div>
+<div data-bbox="410 808 593 827" data-label="Equation-Block">
+<math display="block">1 \ 1 \ (1))1(4( \ ))1.</math>
+</div>
+<div data-bbox="28 839 806 858" data-label="Text">
+<p>All that matters are the parentheses, so we can simplify the above to</p>
+</div>
+<div data-bbox="441 870 559 889" data-label="Equation-Block">
+<math display="block">( \ ))(( \ ))(</math>
+</div>
+<div data-bbox="28 899 970 939" data-label="Text">
+<p>Write <math>p = \lambda_c - \lambda'_c</math> and <math>q = \lambda_{c-1} + \lambda_c - 2\lambda'_c</math>, so that <math>p = 1</math> and <math>q = 3</math> in our example. We can write this as</p>
+</div>
+<div data-bbox="433 943 567 962" data-label="Equation-Block">
+<math display="block">\pi_0)\pi_1(\pi_2(\pi_3</math>
+</div>

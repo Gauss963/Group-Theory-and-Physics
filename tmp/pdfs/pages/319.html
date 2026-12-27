@@ -1,0 +1,60 @@
+<div data-bbox="23 10 77 28" data-label="Page-Header">5.13</div>
+<div data-bbox="365 10 613 29" data-label="Page-Header">Where do we stand?</div>
+<div data-bbox="912 10 963 29" data-label="Page-Header">305</div>
+<div data-bbox="23 48 666 68" data-label="Text">
+<p>maps <math>f: P_K \rightarrow U</math> which satisfy the equivariance condition</p>
+</div>
+<div data-bbox="300 77 965 98" data-label="Equation-Block">
+<math display="block">f(pa) = a^{-1}f(p), \quad \forall a \in K, \quad p \in P_K \quad (13.8)</math>
+</div>
+<div data-bbox="23 109 183 127" data-label="Text">
+<p>and such that</p>
+</div>
+<div data-bbox="402 139 965 158" data-label="Equation-Block">
+<math display="block">f(P_K) \subset U - S. \quad (13.9)</math>
+</div>
+<div data-bbox="23 169 964 189" data-label="Text">
+<p>In view of the decomposition (13.7), condition (13.9) implies that we can write <math>f</math> as</p>
+</div>
+<div data-bbox="434 200 542 219" data-label="Equation-Block">
+<math display="block">f = (g, r),</math>
+</div>
+<div data-bbox="23 229 967 353" data-label="Text">
+<p>where <math>g: P_K \rightarrow \Gamma</math> and <math>r: P_K \rightarrow K/H</math>, where each of the components <math>g</math> and <math>r</math> satisfies the equivariance condition (13.8). Since the action of <math>K</math> on <math>\Gamma</math> is trivial, condition (13.8) simply says that <math>g</math> is a <math>\Gamma</math>-valued function on <math>M</math>. For <math>r</math>, condition (13.8) says that <math>r</math> is a section of the bundle associated to the homogeneous space <math>K/H</math>. Now a section of this bundle is the same as a reduction of the principal bundle, <math>P_K</math>, to an <math>H</math> sub-bundle. Indeed, define the sub-bundle <math>P_H</math> by</p>
+</div>
+<div data-bbox="281 362 965 384" data-label="Equation-Block">
+<math display="block">P_H^r = r^{-1}(H) = \{p \in P_K \mid r(p) \in H \in K/H\}. \quad (13.10)</math>
+</div>
+<div data-bbox="23 394 967 560" data-label="Text">
+<p>Note that <math>P_K = P_H \times_H K</math>. This explains why we say that we have reduced the structure group of <math>P_K</math> to <math>H</math>. This observation is the starting point of the theory of 'Cartan connections'. The group <math>\text{Gau}(P_K)</math> acts on all geometric objects, in particular on the space of all smooth sections of the bundle associated to <math>K/H</math>, i.e. on the space of all reductions to an <math>H</math> sub-bundle. We will assume that this space is non-empty, and that <math>\text{Gau}(P_K)</math> acts transitively on it. For example, in the case that <math>H = e</math> is the trivial subgroup, this action is always transitive. Indeed, let <math>r_i</math>, <math>i = 1, 2</math>, be two maps <math>r_i: P_K \rightarrow K</math> satisfying (13.8). If we then define <math>\tau: P_K \rightarrow K</math> by</p>
+</div>
+<div data-bbox="389 568 593 589" data-label="Equation-Block">
+<math display="block">\tau(p) = r_1(p)r_2(p)^{-1}</math>
+</div>
+<div data-bbox="23 600 790 620" data-label="Text">
+<p>then <math>\tau</math> satisfies (13.5) and hence defines an element of <math>\text{Gau}(P_K)</math>. Also</p>
+</div>
+<div data-bbox="301 629 682 650" data-label="Equation-Block">
+<math display="block">r_1(p\tau(p)) = r_2(p)r_1(p)^{-1}r_1(p) = r_2(p)</math>
+</div>
+<div data-bbox="23 661 337 681" data-label="Text">
+<p>and so <math>\psi_\tau</math> carries <math>r_1</math> into <math>r_2</math>.</p>
+</div>
+<div data-bbox="23 682 967 784" data-label="Text">
+<p>Under our assumptions of the existence of a cross section, <math>r</math>, and the transitivity of the action of <math>\text{Gau}(P_K)</math>, all of the bundles <math>P_H^r</math> are carried into one another by an element of <math>\text{Gau}(P_K)</math>. In particular, they define the same abstract principal <math>H</math> bundle which we will denote by <math>P_H</math>. From this point of view, the choice of an <math>f \in \mathcal{B}(U)</math> and the decomposition <math>f = (g, r)</math> then determines a specific embedding</p>
+</div>
+<div data-bbox="431 795 965 814" data-label="Equation-Block">
+<math display="block">r: P_H \rightarrow P_K \quad (13.11)</math>
+</div>
+<div data-bbox="23 824 967 866" data-label="Text">
+<p>with <math>r(P_H) = P_H^r</math>. If <math>F</math> is any representation space of <math>K</math>, it becomes a representation space of <math>H</math> by restriction. Hence <math>r</math> determines a pullback map</p>
+</div>
+<div data-bbox="384 876 965 895" data-label="Equation-Block">
+<math display="block">r^*: \mathcal{A}^*P_K \rightarrow \mathcal{A}^*P_H, \quad (13.12)</math>
+</div>
+<div data-bbox="23 905 964 926" data-label="Text">
+<p>which is consistent with the various geometrical Lagrangians, so that, for example,</p>
+</div>
+<div data-bbox="322 936 965 956" data-label="Equation-Block">
+<math display="block">\|r^*\omega\|^2(q) = \|\omega\|^2(r(q)), \quad q \in P_H. \quad (13.13)</math>
+</div>

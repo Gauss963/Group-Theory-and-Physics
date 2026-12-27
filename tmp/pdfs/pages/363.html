@@ -1,0 +1,55 @@
+<div data-bbox="264 8 744 29" data-label="Page-Header">
+<p><i>Integral geometry and symmetric group</i></p>
+</div>
+<div data-bbox="926 8 977 27" data-label="Page-Header">
+<p>349</p>
+</div>
+<div data-bbox="34 45 373 64" data-label="Text">
+<p>Thus we can rewrite (C.16) as</p>
+</div>
+<div data-bbox="30 75 977 264" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ (1/n!) \dim F_\lambda &amp;= \det \left( \begin{array}{ccc|c} 1 &amp; &amp; 1 &amp; 1 \\ \hline (h_{11} - k + 1)! &amp; \cdots &amp; (h_{11} - 1)! &amp; h_{11}! \\ \vdots &amp; &amp; \vdots &amp; \vdots \\ 1 &amp; \cdots &amp; 1 &amp; 1 \\ \hline (h_{k1} - k + 1)! &amp; \cdots &amp; (h_{k1} - 1)! &amp; h_{k1}! \end{array} \right) \\
+ &amp;= \frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} h_{11}(h_{11} - 1) \cdots (h_{11} - k + 2) \cdots h_{11} &amp; 1 &amp; \\ \vdots &amp; &amp; \vdots \\ h_{k1}(h_{k1} - 1) \cdots (h_{k1} - k + 2) \cdots h_{k1} &amp; 1 &amp; \end{array} \right). \quad (\text{C.17})
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="32 272 977 313" data-label="Text">
+<p>Now, we can manipulate this determinant in several ways. By adding columns successively from right to left we get the Vendermonde determinant</p>
+</div>
+<div data-bbox="265 317 977 390" data-label="Equation-Block">
+<math display="block">
+ \det \left( \begin{array}{ccc|c} h_{11}^{k-1} &amp; \cdots &amp; h_{11} &amp; 1 \\ \vdots &amp; &amp; \vdots &amp; \vdots \\ h_{k1}^{k-1} &amp; \cdots &amp; h_{k1} &amp; 1 \end{array} \right) = \prod_{i &lt; j} (h_{i1} - h_{j1}) \quad (\text{C.18})
+ </math>
+</div>
+<div data-bbox="32 393 63 407" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="357 409 977 467" data-label="Equation-Block">
+<math display="block">
+ \dim F_\lambda = \frac{n! \prod_{i &lt; j} (h_{i1} - h_{j1})}{\prod h_{i1}!}. \quad (\text{C.19})
+ </math>
+</div>
+<div data-bbox="32 477 977 518" data-label="Text">
+<p>This expresses <math>\dim F_\lambda</math> in terms of the first column hook lengths. We claim that further manipulation of the determinant in (C.17) will prove that</p>
+</div>
+<div data-bbox="349 529 977 572" data-label="Equation-Block">
+<math display="block">
+ \dim F_\lambda = \frac{n!}{\prod (\text{hook lengths})}. \quad (\text{C.20})
+ </math>
+</div>
+<div data-bbox="28 588 977 630" data-label="Text">
+<p>We will prove this by induction on the size of the diagram. Pulling out a factor of <math>(1/h_{c1})</math> from each row, we can rewrite the middle expression in (C.17) as</p>
+</div>
+<div data-bbox="183 644 811 798" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ &amp;\frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} (h_{11} - 1) \cdots (h_{11} - k + 1) \cdots &amp; h_{11} - 1 &amp; 1 \\ (h_{k1} - 1) \cdots (h_{i1} - k + 1) \cdots &amp; h_{k1} - 1 &amp; 1 \end{array} \right) \\
+ &amp;= \frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} 1 &amp; \cdots &amp; 1 &amp; \\ \hline (h_{11} - k)! &amp; \cdots &amp; (h_{11} - 1)! &amp; \\ 1 &amp; \cdots &amp; 1 &amp; \\ \hline (h_{k1} - k)! &amp; \cdots &amp; (h_{k1} - k)! &amp; \end{array} \right).
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="28 811 977 934" data-label="Text">
+<p>By our induction hypothesis this last determinant is the reciprocal of the product of the hook lengths of the diagram obtained from <math>\lambda</math> by removing all the entries in the first column, in other words, it is the reciprocal of the product of all the hook lengths except those of the first column. Taking into account the factor in front of the determinant, which is the reciprocal of the product of the first column hook lengths, we complete the proof of (C.19).</p>
+</div>

@@ -1,0 +1,32 @@
+<div data-bbox="25 11 76 29" data-label="Page-Header">412</div>
+<div data-bbox="421 13 571 32" data-label="Page-Header">Appendix G</div>
+<div data-bbox="25 47 967 108" data-label="Text">
+<p>case <math>W = f^{-1}(0)</math> consists of a discrete set of points. Let <math>x = (x_1, \dots, x_l)</math> denote local coordinates about each of these points, <math>p</math>, and let <math>\delta_p</math> be the delta function given by each of these points. Then the above formula becomes.</p>
+</div>
+<div data-bbox="356 129 627 162" data-label="Equation-Block">
+<math display="block">f^* \delta = \sum_{f(p)=0} |y'(p)|^{-1} \delta_p.</math>
+</div>
+<div data-bbox="25 170 967 438" data-label="Text">
+<p>If <math>k</math> is not necessarily zero, we have seen that the local expression for <math>f^* \delta</math> is of the form <math>s \otimes |dx|^{-1}</math>, where <math>x = (x_1, \dots, x_k)</math> are normal coordinates to <math>W</math>; i.e. if we replace <math>x</math> by other normal coordinates, <math>\bar{x}</math>, we must replace <math>s</math> by <math>\bar{s} = s |\det(\partial x / \partial \bar{x})|</math>. We can give a slightly more invariant interpretation to such an object as follows. Let <math>W</math> be a properly immersed submanifold of <math>M</math>. At each point <math>p \in W</math> we have the identification <math>\square T_p M \approx \square T_p W \otimes \square N_p W</math>, where <math>N_p W = T_p M / T_p W</math> denotes the normal space to <math>W</math>. Suppose that <math>\sigma</math> is a smooth section of the bundle <math>\square^{-1} N_p W</math> along <math>W</math>. If <math>\rho</math> is a smooth density of compact support on <math>M</math>, then at each point <math>p</math> of <math>W</math> we can write <math>\rho_p = \rho_{1p} \otimes \rho_{2p}</math>, where <math>\rho_{1p} \in \square T_p W</math> and <math>\rho_{2p} \in \square N_p W</math>. We can multiply <math>\rho_{2p}</math> with <math>\sigma_p</math> to get a number, and so obtain an element of <math>\square T_p W</math>. In this way we can multiply <math>\rho</math> and <math>\sigma</math> to obtain a smooth density on <math>W</math> which we can denote by <math>\rho \sigma</math>. Since <math>\rho</math> has compact support and <math>W</math> is properly immersed, <math>\rho \sigma</math> has compact support on <math>W</math>, and can be integrated. We can therefore define</p>
+</div>
+<div data-bbox="408 450 581 493" data-label="Equation-Block">
+<math display="block">\langle \sigma, \rho \rangle = \int_W \rho \sigma.</math>
+</div>
+<div data-bbox="22 504 967 607" data-label="Text">
+<p>In this way, a smooth section of <math>\square^{-1}(NW)</math> defines a generalized function on <math>M</math> (supported along <math>W</math>). Such a generalized function will be called a <math>\delta</math> function along <math>W</math>, or a <math>W - \delta</math> function. Thus, if <math>f: M \rightarrow \mathbb{R}^l</math> is a submersion, the generalized function <math>f^* \delta</math> is a <math>W - \delta</math> function, where <math>W = f^{-1}(0)</math> which is given in terms of coordinates, <math>y</math>, on <math>\mathbb{R}^l</math> and local normal coordinates, <math>x</math>, along <math>W</math> by the local expression</p>
+</div>
+<div data-bbox="326 617 964 638" data-label="Equation-Block">
+<math display="block">f^* \delta(x, z) = |y'|^{-1} \delta(x) \otimes dx^{-1}, \quad (\text{G.6})</math>
+</div>
+<div data-bbox="24 649 964 691" data-label="Text">
+<p>where the expression on the right means that when applied to <math>w(z, x) dz dx</math> it gives <math>\int |y'(z, 0)|^{-1} w(z, 0) dz</math>.</p>
+</div>
+<div data-bbox="24 691 964 752" data-label="Text">
+<p>We have seen how to pull back generalized functions under submersions. Suppose that <math>X</math>, <math>Y</math>, and <math>Z</math> are smooth manifolds, with <math>f: X \rightarrow Y</math> and <math>g: Y \rightarrow Z</math> both submersions. Then <math>gf: X \rightarrow Z</math> is clearly a submersion, and we clearly have</p>
+</div>
+<div data-bbox="419 763 565 782" data-label="Equation-Block">
+<math display="block">(gf)^* = f^* g^*</math>
+</div>
+<div data-bbox="22 796 964 960" data-label="Text">
+<p>when applied to generalized functions on <math>Z</math>. This suggests a way for defining pull backs for certain generalized sections even in the case where <math>f</math> is not necessarily a submersion. Indeed, suppose that <math>w = hg^*v</math> is a generalized function on <math>Y</math>, where <math>v</math> is a generalized function on <math>Z</math> and where <math>h</math> is a smooth function on <math>Y</math>. Suppose that the map <math>gf: X \rightarrow Z</math> is a submersion (at least on the inverse image of the support of <math>h</math>) even though <math>f</math> itself need not be a submersion. Then we would define <math>f^*w</math> as <math>(f^*h)((gf)^*v)</math>. One should check that this definition does not depend on the explicit description of the generalized function, <math>w</math>, as <math>w = hg^*v</math>. This can be done in a number</p>
+</div>

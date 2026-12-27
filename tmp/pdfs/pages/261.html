@@ -1,0 +1,51 @@
+<div data-bbox="28 15 68 34" data-label="Page-Header">5.1</div>
+<div data-bbox="322 13 672 34" data-label="Page-Header">The representation of <math>Gl(V)</math></div>
+<div data-bbox="918 12 968 30" data-label="Page-Header">247</div>
+<div data-bbox="26 49 970 215" data-label="Text">
+<p>symmetric tensors and the space <math>\wedge^2 V</math> consists of anti-symmetric tensors. The space <math>S^2 V</math> is spanned by vectors of the form <math>\frac{1}{2}(\mathbf{x} \otimes \mathbf{y} + \mathbf{y} \otimes \mathbf{x})</math> and is a direct sum of <math>\frac{1}{2}n(n+1)</math> copies of the trivial irreducible representation of <math>S_2</math> while <math>\wedge^2 V</math> is spanned by tensors of the form <math>\frac{1}{2}(\mathbf{x} \otimes \mathbf{y} - \mathbf{y} \otimes \mathbf{x})</math> and is thus a direct sum of <math>\frac{1}{2}n(n-1)</math> copies of the sgn representation of <math>S_2</math>. Here <math>n = \dim V</math>. Notice that if <math>\dim V = 1</math> then there are no anti-symmetric tensors, i.e. <math>\wedge^2 V = 0</math>. If <math>A</math> is a linear transformation on <math>V</math> then <math>A</math> acts on <math>V \otimes V</math> by sending <math>\mathbf{x} \otimes \mathbf{y}</math> into <math>A\mathbf{x} \otimes A\mathbf{y}</math> (and extending linearly to all tensors). This action commutes with the action of <math>S_2</math>. In fact,</p>
+</div>
+<div data-bbox="148 226 847 245" data-label="Equation-Block">
+<math display="block">A(12)\mathbf{x} \otimes \mathbf{y} = A(\mathbf{y} \otimes \mathbf{x}) = A\mathbf{y} \otimes A\mathbf{x} = (12)A\mathbf{x} \otimes A\mathbf{y} = (12)A(\mathbf{x} \otimes \mathbf{y}).</math>
+</div>
+<div data-bbox="28 256 970 380" data-label="Text">
+<p>Thus the group, <math>Gl(V)</math>, of all linear transformations of <math>V</math>, acts on <math>V \otimes V</math> in such a way that all of its elements commute with the action of <math>S_2</math>. In particular, each of the spaces <math>S^2 V</math> and <math>\wedge^2 V</math> is invariant under the action of <math>Gl(V)</math>. It is not hard to check directly that the representation of <math>Gl(V)</math> on each of these subspaces is irreducible. The purpose of the present section is to develop the corresponding facts when the two-fold tensor product, <math>V \otimes V</math>, is replaced by the <math>r</math>-fold tensor product <math>V \otimes \cdots \otimes V</math>.</p>
+</div>
+<div data-bbox="28 380 970 442" data-label="Text">
+<p>Let <math>T_r V</math> denote the space <math>V \otimes \cdots \otimes V</math> (<math>r</math> times). Thus <math>T_r V</math> is spanned by the decomposable tensors <math>\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r</math>. The group <math>S_r</math> acts on the set of such decomposable tensors by</p>
+</div>
+<div data-bbox="255 454 741 474" data-label="Equation-Block">
+<math display="block">s(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{v}_{s^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{s^{-1}(r)}, \quad s \in S_r.</math>
+</div>
+<div data-bbox="28 484 970 566" data-label="Text">
+<p>In other words, regard the set of entries <math>\mathbf{v}_1, \dots, \mathbf{v}_r</math> occurring in the decomposable tensor as a function from the <math>r</math>-element set <math>\{1, \dots, r\}</math> to <math>V</math> and let <math>S_r</math> act as it usually does on functions. From this point of view it is clear that we do indeed have a group action, but we repeat the proof:</p>
+</div>
+<div data-bbox="257 578 746 642" data-label="Equation-Block">
+<math display="block">\begin{aligned} s(t(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r)) &amp;= s(\mathbf{v}_{t^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{t^{-1}(r)}) \\ &amp;= \mathbf{v}_{t^{-1}s^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{t^{-1}s^{-1}(r)} \\ &amp;= (st)(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r). \end{aligned}</math>
+</div>
+<div data-bbox="28 652 970 694" data-label="Text">
+<p>We emphasize that the elements of <math>S_r</math> permute the positions of the vectors occurring in the tensor product but do not change the vectors themselves. For example, when <math>r = 3</math>,</p>
+</div>
+<div data-bbox="344 706 650 725" data-label="Equation-Block">
+<math display="block">(123)(\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z}) = \mathbf{z} \otimes \mathbf{x} \otimes \mathbf{y}.</math>
+</div>
+<div data-bbox="28 736 970 776" data-label="Text">
+<p>It is clear that this action of <math>S_r</math> on decomposable tensors extends by linearity to give a representation of <math>S_r</math> on <math>T_r V</math>.</p>
+</div>
+<div data-bbox="55 777 970 799" data-label="Text">
+<p>If <math>A</math> is a linear transformation on <math>V</math> we define the transformation <math>T_r A</math> on <math>T_r V</math> by</p>
+</div>
+<div data-bbox="306 809 691 829" data-label="Equation-Block">
+<math display="block">T_r A(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = A\mathbf{v}_1 \otimes \cdots \otimes A\mathbf{v}_r</math>
+</div>
+<div data-bbox="28 840 970 881" data-label="Text">
+<p>for decomposable tensors and extending by linearity to all of <math>T_r V</math>. It is clear that every transformation of the form <math>T_r A</math> commutes with the action of any <math>s \in S_r</math>.</p>
+</div>
+<div data-bbox="55 881 272 898" data-label="Text">
+<p>It is also clear that</p>
+</div>
+<div data-bbox="407 912 587 931" data-label="Equation-Block">
+<math display="block">T_r AB = T_r A T_r B</math>
+</div>
+<div data-bbox="28 943 970 964" data-label="Text">
+<p>so we get a representation of <math>Gl(V)</math> on <math>T_r V</math>. The main task of the next two sections is to</p>
+</div>

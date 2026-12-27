@@ -1,0 +1,45 @@
+<div data-bbox="188 12 806 33" data-label="Page-Header">
+<p><i>Characters and fixed point formulas for Lie groups</i></p>
+</div>
+<div data-bbox="920 12 970 30" data-label="Page-Header">
+<p>415</p>
+</div>
+<div data-bbox="26 48 270 66" data-label="Text">
+<p>or, more precisely, as</p>
+</div>
+<div data-bbox="425 79 566 99" data-label="Equation-Block">
+<math display="block">h^*u = \pi_{Z_*}u\kappa</math>
+</div>
+<div data-bbox="26 109 970 131" data-label="Text">
+<p>where <math>\kappa</math> is the <math>\delta</math> section of <math>\square X</math> associated to graph <math>h</math> whose local expression is given by</p>
+</div>
+<div data-bbox="377 142 970 162" data-label="Equation-Block">
+<math display="block">\kappa = [(x - h(z))^*\delta]dx, \quad (G.10)</math>
+</div>
+<div data-bbox="26 172 609 192" data-label="Text">
+<p>with <math>x - h(z)</math> the locally defined map of <math>Z \times X \rightarrow \mathbb{R}^l</math>.</p>
+</div>
+<div data-bbox="26 192 967 253" data-label="Text">
+<p>Suppose that <math>Z = X</math> is compact, and <math>\kappa = kdx</math> is a smooth kernel. Then <math>C_0^\infty(X) = C^\infty(X)</math>, and the map <math>K: C^\infty(X) \rightarrow C^\infty(X)</math> is compact, and has a trace which is easily seen to be given by</p>
+</div>
+<div data-bbox="387 259 600 303" data-label="Equation-Block">
+<math display="block">\text{tr } K = \int_X k(x, x)dx.</math>
+</div>
+<div data-bbox="26 312 260 331" data-label="Text">
+<p>We can write this as</p>
+</div>
+<div data-bbox="414 344 967 364" data-label="Equation-Block">
+<math display="block">\text{tr } K = \pi_*\Delta^*\kappa, \quad (G.11)</math>
+</div>
+<div data-bbox="26 375 970 832" data-label="Text">
+<p>where <math>\Delta: X \rightarrow X \times X</math> is the diagonal map, <math>\Delta(x) = (x, x)</math>, and <math>\pi</math> maps <math>X</math> onto a point, <math>\pi: X \rightarrow \text{pt.}</math>, so that <math>\pi_*</math> is just integration over <math>X</math>. Now the right-hand side of (G.6) might be defined for certain <math>\kappa</math> which are not necessarily smooth, in which case we shall take the right-hand side to be the <i>definition</i> of <math>\text{tr } K</math>. The map <math>\pi_*</math> is always well defined since <math>X</math> is compact. The problem is that <math>\Delta^*</math> need not be defined. If <math>\kappa</math> is a <math>\delta</math> section of <math>\square X</math> associated with a submanifold <math>W</math>, of <math>X \times X</math>, and if the map <math>\Delta</math> is transversal to <math>W</math>, then we know that <math>\Delta^*\kappa</math>, and hence <math>\text{tr } K</math> is defined by (G.6). Let us apply this remark to the case where <math>W = \text{graph } h</math> for some map, <math>h: X \rightarrow X</math>. What is the condition that <math>\Delta</math> be transversal to graph <math>h</math>? A point, <math>p \in X</math> will belong to <math>\Delta^{-1}</math> (graph <math>h</math>) if and only if <math>(p, p) \in \text{graph } h</math>, i.e. if and only if <math>h(p) = p</math>. At such points, the vectors of the form <math>(\xi, \xi)</math>, <math>\xi \in TX_p</math> which form the image of <math>TX_p</math> under <math>d\Delta_p</math>, and the vectors of the form <math>(\xi, dh_p\xi)</math>, which span the tangent space to graph <math>h</math> at the point <math>(p, p)</math> must span all of the tangent space to <math>X \times X</math>. This is easily seen to be equivalent to the condition that the map <math>(\text{id} - dh_p)</math> of <math>TX_p</math> into itself be invertible. A fixed point of <math>h</math> satisfying this condition is called a <i>regular</i> fixed point. (Notice that a regular fixed point is necessarily isolated.) A map, all of whose fixed points are regular, is called a <i>Lefschetz</i> map. We have shown that (G.11) gives a definition of <math>\text{tr } h^*</math> if <math>h</math> is a Lefschetz map. Let us compute <math>\text{tr } h^*</math>. Since <math>X</math> is compact and the fixed points are isolated, there are only finitely many fixed points. Let <math>x = (x_1, \dots, x_l)</math> be local coordinates about one of the fixed points, <math>p</math>, so that <math>x - h(x)</math> gives normal coordinates to graph <math>h</math> near <math>(p, p)</math>. Then by (G.10) and (G.7) we see that the local expression for <math>\Delta^*\kappa</math> near each fixed point is</p>
+</div>
+<div data-bbox="409 847 572 889" data-label="Equation-Block">
+<math display="block">\frac{\delta(x)dx}{|\det(\text{id} - dh_p)|}</math>
+</div>
+<div data-bbox="26 900 384 920" data-label="Text">
+<p>so that integrating over <math>X</math> gives</p>
+</div>
+<div data-bbox="333 936 967 978" data-label="Equation-Block">
+<math display="block">\text{tr } h^* = \sum_{h(p)=p} \frac{1}{|\det(\text{id} - dh_p)|}. \quad (G.12)</math>
+</div>

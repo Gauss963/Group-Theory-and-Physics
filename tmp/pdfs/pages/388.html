@@ -1,0 +1,59 @@
+<div data-bbox="31 12 80 31" data-label="Page-Header">374</div>
+<div data-bbox="425 12 573 33" data-label="Page-Header">Appendix E</div>
+<div data-bbox="28 48 973 90" data-label="Text">
+<p>is a superposition of the matrix function <math>r_{jl}^i(g)</math>, and there are only <math>n_i^2</math> linearly independent such functions. This completes the proof of the Peter–Weyl theorem.</p>
+</div>
+<div data-bbox="28 91 973 175" data-label="Text">
+<p>There are a number of immediate corollaries and minor improvements of the Peter–Weyl theorem which are worth recording. We recall that a function, <math>f</math>, is called a central function if it satisfies <math>f(ab) = f(ba)</math>, i.e. if it is constant on conjugacy classes. For a central function, <math>f</math>, the operator <math>C_f = \int_G f(a)r_{a^{-1}} da</math> satisfies</p>
+</div>
+<div data-bbox="139 184 857 228" data-label="Equation-Block">
+<math display="block">C_f r_b = \int_G f(a)r_{a^{-1}b} da = \int_G f(ba)r_{a^{-1}} da = \int_G f(ab)r_{a^{-1}} da = r_b C_f.</math>
+</div>
+<div data-bbox="28 237 806 259" data-label="Text">
+<p>By Schur’s lemma, if <math>r</math> is irreducible then <math>C_f</math> is a scalar operator and</p>
+</div>
+<div data-bbox="297 269 697 289" data-label="Equation-Block">
+<math display="block">\text{tr } C_f = (f, \chi), \text{ so } C_f = (1/\chi(e))(f, \chi)I.</math>
+</div>
+<div data-bbox="28 299 827 320" data-label="Text">
+<p>Writing this out as an equation for the matrix entries with <math>\chi = \chi^k</math> gives</p>
+</div>
+<div data-bbox="379 331 612 372" data-label="Equation-Block">
+<math display="block">(f, r_{ij}^k) = \frac{1}{n_k} \delta_{ij}(f, \chi^k).</math>
+</div>
+<div data-bbox="28 384 488 404" data-label="Text">
+<p>If we now apply (E.14) and (E.15) we get</p>
+</div>
+<div data-bbox="242 413 973 443" data-label="Equation-Block">
+<math display="block">\text{if } f \text{ is a central function then } f = \sum_k (f, \chi^k) \chi^k. \quad (\text{E.19})</math>
+</div>
+<div data-bbox="28 451 973 596" data-label="Text">
+<p>The equality in (E.15) and (E.19) are in the sense of <math>L^2(G)</math>, the series converge in the norm of the Hilbert space. If <math>f</math> is a continuous function, it need not be true that the series converge in the sup norm. Nevertheless, the representative functions are dense in the sup norm: This is the content of the next proposition, which asserts that any continuous function can be uniformly approximated by representative functions. But, as we mentioned, the specific ‘Fourier series’ given by the right-hand side in (E.15) or (E.19) need not converge in the uniform (sup) norm.</p>
+</div>
+<div data-bbox="28 618 203 637" data-label="Section-Header">
+<h3>Proposition E.4</h3>
+</div>
+<div data-bbox="28 639 973 679" data-label="Text">
+<p>Given any continuous function, <math>f</math>, on the compact group, <math>G</math>, and given any <math>\varepsilon &gt; 0</math>, there exists a representative function, <math>q</math>, such that</p>
+</div>
+<div data-bbox="386 691 613 722" data-label="Equation-Block">
+<math display="block">\sup_{g \in G} |f(g) - q(g)| &lt; \varepsilon.</math>
+</div>
+<div data-bbox="28 742 973 783" data-label="Text">
+<p><i>Proof</i> If <math>h</math> is any continuous function on <math>G</math> and <math>p \in V \otimes V^*</math> is a representative function, then, letting <math>r</math> denote the regular representation of <math>G</math> on <math>L^2(G)</math>, we have</p>
+</div>
+<div data-bbox="422 794 572 813" data-label="Equation-Block">
+<math display="block">R_h p \in V \otimes V^*.</math>
+</div>
+<div data-bbox="28 824 729 845" data-label="Text">
+<p>On the other hand, if <math>v</math> denotes any element of <math>L^2(G)</math>, we have</p>
+</div>
+<div data-bbox="200 854 794 898" data-label="Equation-Block">
+<math display="block">(R_h v)(a) = \int_G h(g) v(g^{-1}a) dg = \int_G h(ag^{-1}) v(g) dg = h^* v.</math>
+</div>
+<div data-bbox="28 908 685 929" data-label="Text">
+<p>Suppose we choose some neighborhood, <math>U</math>, of <math>e</math> such that</p>
+</div>
+<div data-bbox="324 938 672 960" data-label="Equation-Block">
+<math display="block">|f(x) - f(y)| &lt; \varepsilon \quad \text{for } xy^{-1} \in U.</math>
+</div>

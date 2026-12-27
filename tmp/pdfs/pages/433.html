@@ -1,0 +1,41 @@
+<div data-bbox="186 3 803 25" data-label="Page-Header">Characters and fixed point formulas for Lie groups</div>
+<div data-bbox="918 3 970 23" data-label="Page-Header">419</div>
+<div data-bbox="25 39 973 103" data-label="Text">
+<p>of <math>C_0^\infty(E) \rightarrow C^{-\infty}(E)</math>, where <math>C^{-\infty}(E)</math> denotes the space of generalized sections of <math>E</math>. If <math>\kappa</math> is a smooth kernel and <math>K</math> is the corresponding linear map, then <math>K</math> is again compact, and it is easy to see that <math>\text{tr } K</math> is now given by</p>
+</div>
+<div data-bbox="369 112 620 156" data-label="Equation-Block">
+<math display="block">\text{tr } K = \int_M \text{tr } k(x, x) dx,</math>
+</div>
+<div data-bbox="25 167 973 208" data-label="Text">
+<p>where <math>k(x, x) \in \text{Hom}(E_x, E_x)</math> and so its trace is defined. For a general kernel, we do essentially the same thing, replace (G.6) by</p>
+</div>
+<div data-bbox="402 220 973 239" data-label="Equation-Block">
+<math display="block">\text{tr } K = \pi_* \text{tr } \Delta^* \kappa, \quad (\text{G.17})</math>
+</div>
+<div data-bbox="25 250 973 477" data-label="Text">
+<p>provided that <math>\Delta^* \kappa</math> is defined. If <math>\Delta^* \kappa</math> is defined, it will be a generalized section of the bundle <math>\text{Hom}(E, E) \otimes \square TM</math> on the diagonal, where <math>\text{Hom}(E, E)</math> is now a bundle over <math>M</math> whose fiber over each point <math>x</math> is <math>\text{Hom}(E_x, E_x)</math>. Now <math>\text{tr}</math> is a well defined bundle map from this bundle into the trivial bundle over <math>M</math>. If <math>b: E \rightarrow F</math> is a bundle map between two vector bundles over <math>M</math>, and <math>s</math> is a generalized section of <math>E</math>, then it is clear how to define the generalized section <math>bs</math> of <math>F</math>. Since <math>\text{tr}</math> defines a bundle map from <math>\text{Hom}(E, E) \otimes \square TM</math> to <math>\square TM</math>, we see that <math>\text{tr } \Delta^* \kappa</math> is a generalized density on <math>M</math>, provided that <math>\Delta^* \kappa</math> is well defined. In particular, suppose that <math>h</math> is an automorphism of the bundle <math>E</math> over <math>M</math>, and that the induced map of <math>M</math> into itself, which we shall also denote by <math>h</math>, is a Leschetz map. Then <math>h</math> induces a kernel which is a <math>\delta</math> section, and an operator, <math>h^*</math>, where</p>
+</div>
+<div data-bbox="345 487 638 508" data-label="Equation-Block">
+<math display="block">(h^*s)(x) = r(h(x))^{-1} s(h(x)),</math>
+</div>
+<div data-bbox="25 519 973 622" data-label="Text">
+<p>where <math>r(x): E_x \rightarrow E_{h(x)}</math> is the linear map on the fibers given by <math>h</math>. We then obtain a formula similar to (G.12) except that the 1 occurring in the numerator must be replaced by <math>\text{tr } r(x)^{-1}</math>. Suppose that the group <math>G</math> acts as a group of automorphisms of <math>E</math> in such a fashion that it acts transitively on <math>M</math>. The previous discussion again applies: we define the character of the induced action of <math>G</math> on the sections of <math>E</math> by</p>
+</div>
+<div data-bbox="410 634 970 653" data-label="Equation-Block">
+<math display="block">\chi = \tilde{\pi}_{G^*} \text{tr } \Delta^* \kappa, \quad (\text{G.18})</math>
+</div>
+<div data-bbox="25 664 973 725" data-label="Text">
+<p>where <math>\kappa</math> is the kernel on <math>G \times M \times M</math> corresponding to the induced action of <math>G</math> on sections of <math>E</math>. For any smooth function <math>u</math> on <math>G</math> of compact support the operator <math>K_u</math> is compact and</p>
+</div>
+<div data-bbox="394 735 970 756" data-label="Equation-Block">
+<math display="block">\langle \chi, u dg \rangle = \text{tr } K_u. \quad (\text{G.19})</math>
+</div>
+<div data-bbox="25 767 970 809" data-label="Text">
+<p>If <math>a \in G</math> is such that the map <math>f_{a^{-1}}: M \rightarrow M</math> is Leschetz, then <math>\chi</math> is smooth near <math>a</math> and we have the Frobenius fixed point formula</p>
+</div>
+<div data-bbox="329 819 970 861" data-label="Equation-Block">
+<math display="block">\chi(g) = \sum_{ax=x} \frac{\text{tr } a: E_x \rightarrow E_x}{|\det(\text{id} - df_{a^{-1}})|}. \quad (\text{G.20})</math>
+</div>
+<div data-bbox="25 871 970 954" data-label="Text">
+<p>Suppose that <math>M = G/H</math>, where <math>H</math> is a closed subgroup, and that the vector bundle <math>E</math> comes from a representation of <math>H</math> whose character is <math>\sigma</math>. Then, as in the proof of (3.3), Chapter 3, we can write any <math>x</math> as <math>gH</math>, and <math>x</math> will be a fixed point of <math>a</math> if <math>g^{-1}ag \in H</math>, in which case the numerator is just <math>\sigma(g^{-1}ag)</math>. To compute the denominator, we observe</p>
+</div>

@@ -1,0 +1,65 @@
+<div data-bbox="395 9 579 30" data-label="Page-Header">Tensor product</div>
+<div data-bbox="915 9 967 28" data-label="Page-Header">325</div>
+<div data-bbox="23 46 967 87" data-label="Text">
+<p>For fixed <math>v'</math> and <math>w', f</math> is bilinear in <math>v</math> and <math>w</math>, hence defines a linear function <math>l_{(v', w')}</math> on <math>V \otimes W</math> satisfying</p>
+</div>
+<div data-bbox="327 99 653 118" data-label="Equation-Block">
+<math display="block">l_{(v', w')}(v \otimes w) = (v, v')_V(w, w')_W.</math>
+</div>
+<div data-bbox="23 129 967 169" data-label="Text">
+<p>For fixed <math>v</math> and <math>w</math>, this expression is (anti) bilinear in <math>v'</math> and <math>w'</math>. Since every <math>\alpha \in V \otimes W</math> is a finite sum of elements of the form <math>v \otimes w</math>, we conclude that</p>
+</div>
+<div data-bbox="451 183 532 201" data-label="Equation-Block">
+<math display="block">l_{v', w'}(\alpha)</math>
+</div>
+<div data-bbox="23 211 967 251" data-label="Text">
+<p>is (anti) bilinear in <math>v'</math> and <math>w'</math>, for any fixed <math>\alpha</math> in <math>V \otimes W</math>. Thus there is an (anti) linear function <math>l^\alpha</math> on <math>V \otimes W</math> such that</p>
+</div>
+<div data-bbox="382 263 600 283" data-label="Equation-Block">
+<math display="block">l^\alpha(v' \otimes w') = l_{v', w'}(\alpha).</math>
+</div>
+<div data-bbox="23 288 87 305" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="465 311 517 330" data-label="Equation-Block">
+<math display="block">l^\alpha(\beta)</math>
+</div>
+<div data-bbox="23 342 678 362" data-label="Text">
+<p>is linear in <math>\alpha</math> and (anti) linear in <math>\beta</math>. It is easy to check that</p>
+</div>
+<div data-bbox="400 373 580 393" data-label="Equation-Block">
+<math display="block">(\alpha, \beta)_{V \otimes W} = l^\alpha(\beta)</math>
+</div>
+<div data-bbox="23 403 595 423" data-label="Text">
+<p>defines a scalar product on <math>V \otimes W</math>. To summarize:</p>
+</div>
+<div data-bbox="115 434 869 475" data-label="Text">
+<p>there is a unique scalar product <math>(\cdot)_{V \otimes W}</math> defined on <math>V \otimes W</math> which has the property that</p>
+</div>
+<div data-bbox="292 486 688 507" data-label="Equation-Block">
+<math display="block">(v \otimes w, v' \otimes w')_{V \otimes W} = (v, v')_V(w, w')_W.</math>
+</div>
+<div data-bbox="23 517 967 578" data-label="Text">
+<p>Here is one further identification involving tensor products which is very useful. Let <math>V</math> and <math>W</math> be vector spaces. For each <math>v \in V</math> and <math>\mu \in W^*</math>, consider the rank 1 linear transformation <math>T_v^*: W \rightarrow V</math> defined by</p>
+</div>
+<div data-bbox="397 590 585 609" data-label="Equation-Block">
+<math display="block">T_v^*(w) = \langle \mu, w \rangle_v.</math>
+</div>
+<div data-bbox="23 619 967 681" data-label="Text">
+<p>Here <math>\langle \mu, w \rangle</math> denotes the value of the linear function <math>\mu \in W^*</math> on the vector <math>w \in W</math>. The map <math>T_v^*</math> clearly depends linearly on <math>v</math> for fixed <math>\mu</math> and linearly on <math>\mu</math> for fixed <math>v</math>. Thus we have a unique linear map</p>
+</div>
+<div data-bbox="354 692 627 712" data-label="Equation-Block">
+<math display="block">i: V \otimes W^* \rightarrow \text{Hom}(W, V)</math>
+</div>
+<div data-bbox="23 717 188 736" data-label="Text">
+<p>determined by</p>
+</div>
+<div data-bbox="378 741 602 760" data-label="Equation-Block">
+<math display="block">i(v \otimes \mu)w = \langle \mu, w \rangle_v.</math>
+</div>
+<div data-bbox="23 771 970 853" data-label="Text">
+<p>It is easy to check that the map <math>i</math> is an injection. It maps <math>V \otimes W^*</math> onto the subspace of <math>\text{Hom}(W, V)</math> consisting of those linear transformations of finite rank. If <math>W</math> of <math>V</math> is finite dimensional, this is all of <math>\text{Hom}(W, V)</math>. If <math>V</math> and <math>W</math> are both infinite dimensional, this is a proper subspace.</p>
+</div>
+<div data-bbox="23 853 970 958" data-label="Text">
+<p>There are a number of extensions and modifications of the notion of tensor product which we now briefly describe. Suppose that instead of just two vector spaces <math>V</math> and <math>W</math> we had <math>k</math> vector spaces <math>V_1, \dots, V_k</math>. We can then define a <math>k</math>-linear (or multilinear) map <math>f: V_1 \times \dots \times V_k \rightarrow U</math> to be a map which is linear in any one of the variables when all the others are held fixed. Then there is a ‘universal’ space <math>V_1 \otimes \dots \otimes V_k</math> and multilinear map</p>
+</div>

@@ -1,0 +1,33 @@
+<div data-bbox="168 9 820 31" data-label="Page-Header">
+<p><i>Compact groups, Haar measure, Peter–Weyl theorem</i></p>
+</div>
+<div data-bbox="915 9 964 28" data-label="Page-Header">
+<p>371</p>
+</div>
+<div data-bbox="23 49 967 90" data-label="Text">
+<p>under all <math>(g, g)</math>. We still must prove that irreducibles of <math>G \times G</math> are tensor products of irreducibles of <math>G</math>. This follows from proposition E.3.</p>
+</div>
+<div data-bbox="23 111 204 130" data-label="Section-Header">
+<p><b>Proposition E.3.</b></p>
+</div>
+<div data-bbox="23 132 967 214" data-label="Text">
+<p>Let <math>r</math> be an irreducible unitary representation of the topological group <math>G_1 \times G_2</math> on a finite-dimensional vector space <math>W</math>, where <math>G_1</math> and <math>G_2</math> are topological groups and <math>G_1 \times G_2</math> is given the product topology. Then <math>r \sim r_1 \otimes r_2</math>, where <math>r_i</math> is an irreducible unitary representation of <math>G_i</math>, <math>i = 1, 2</math>.</p>
+</div>
+<div data-bbox="23 235 967 547" data-label="Text">
+<p><i>Proof</i> Consider the restriction of <math>r</math> to the group <math>G_1</math>, considered as the subgroup <math>G_1 \times \{e\}</math> of <math>G_1 \times G_2</math>. The space <math>W</math> decomposes into a direct sum of irreducibles, <math>W = V_1 \oplus \dots \oplus V_k</math> under <math>G_1</math>. We claim that all the <math>V_i</math> are equivalent as representation spaces of <math>G_1</math>. Indeed, let <math>W_1</math> be the sum of <math>G_1</math>-invariant subspaces, <math>U</math>, such that <math>\text{Hom}_G(V_1, U) = \{0\}</math>, so that <math>W_1</math> is the maximal such subspace. It is clear that <math>W_1</math> is <math>G_1</math> invariant, and we claim that it is also <math>G_2</math> invariant. Indeed, <math>r_{(e,h)}</math> commutes with all <math>r_{(g,e)}</math> and so <math>r_{(e,h)}T \in \text{Hom}_{G_1}(V_1, r_{(e,h)}U)</math> if and only if <math>T \in \text{Hom}_{G_1}(V_1, U)</math>. Thus <math>W_1</math> is <math>G_1 \times G_2</math> invariant, and since <math>V_1 \cap W_1 = \{0\}</math>, we conclude that <math>W_1 = \{0\}</math>. Thus all the <math>V_i</math> are equivalent. Let <math>U_2 = \text{Hom}_{G_1}(V_1, W)</math>. By Schur's lemma we know that <math>\dim U_2 = k</math>, and by the above considerations we know that <math>G_2</math> acts on <math>U_2</math> by sending <math>T \sim \rightarrow r_{(e,h)}T</math>. We have the obvious evaluation map of <math>V_1 \otimes U_2 \rightarrow W</math> sending <math>v \otimes T \sim \rightarrow Tv</math>, <math>v \in V_1</math> and <math>T \in U_2</math>. The group <math>G_1</math> acts on <math>V_1</math> and the group <math>G_2</math> acts on <math>U_2</math> so that <math>G_1 \times G_2</math> acts on <math>V_1 \otimes U_2</math>. It is easy to check that the evaluation map is equivariant with respect to the action of <math>G_1 \times G_2</math> on both sides, and is non-trivial. It is therefore surjective, and the representation of <math>G_2</math> on <math>U_2</math> is irreducible, proving the proposition.</p>
+</div>
+<div data-bbox="23 548 967 733" data-label="Text">
+<p>Let us now see where we stand in the proof of the Peter–Weyl theorem. It is easy to check that the functions <math>f_{u \otimes v} *</math> are precisely the matrix elements for the representation of <math>G</math> on <math>V \otimes V^*</math>, when we take <math>u</math> and <math>v</math> to be basis elements of <math>V</math>. Thus the irreducible subspaces of <math>L^2(G)</math> consist precisely of the representative functions for the various irreducible representations, and thus we have proved (1). We have also proved (2). We have proved that each finite-dimensional irreducible representation occurs in <math>L^2(G)</math> with a multiplicity equal to its dimension, which is the assertion or (4), provided that we know (3), i.e. that each irreducible representation is finite dimensional. Since (3) is a consequence of (5), it suffices for us to prove (5).</p>
+</div>
+<div data-bbox="23 755 967 795" data-label="Text">
+<p><i>Proof of (5)</i> For any pair of continuous functions, <math>f_1</math> and <math>f_2</math>, on <math>G</math> we define their convolution, <math>f_1 * f_2</math> by the formula</p>
+</div>
+<div data-bbox="314 805 666 850" data-label="Equation-Block">
+<math display="block">(f_1 * f_2)(a) = \int_G f(ag^{-1})f_2(g)dg.</math>
+</div>
+<div data-bbox="23 880 580 900" data-label="Text">
+<p>If <math>r</math> is any unitary representation of <math>G</math> and we set</p>
+</div>
+<div data-bbox="390 920 590 965" data-label="Equation-Block">
+<math display="block">R_r = \int_G f(a)r_a da</math>
+</div>

@@ -1,0 +1,71 @@
+<div data-bbox="27 9 77 27" data-label="Page-Header">322</div>
+<div data-bbox="421 9 568 29" data-label="Page-Header">Appendix B</div>
+<div data-bbox="27 46 970 86" data-label="Text">
+<p>Indeed, suppose that <math>f: V \times W \rightarrow U</math> is a bilinear map, where <math>U</math> is some vector space. For each <math>v \in U^*</math> we get a bilinear function</p>
+</div>
+<div data-bbox="450 99 543 116" data-label="Equation-Block">
+<math display="block">v \circ f \in Y,</math>
+</div>
+<div data-bbox="27 129 559 148" data-label="Text">
+<p>We have thus defined a linear map, <math>l^*: U^* \rightarrow Y</math>:</p>
+</div>
+<div data-bbox="431 160 561 178" data-label="Equation-Block">
+<math display="block">l^*(v) = v \circ f.</math>
+</div>
+<div data-bbox="25 191 970 231" data-label="Text">
+<p>Therefore, we get its adjoint, <math>l^{**}: Z = Y^* \rightarrow U^{**}</math>. By definition if we evaluate <math>l^{**}</math> on the particular element <math>b(v, w) \in Y^*</math> we get</p>
+</div>
+<div data-bbox="342 243 651 339" data-label="Equation-Block">
+<math display="block">\begin{aligned} l^{**}(b(v, w))(v) &amp;= b(v, w)(l^*(v)) \\ &amp;= (l^*(v))(v, w) \\ &amp;= (v \circ f)(v, w) \\ &amp;= v(f(v, w)). \end{aligned}</math>
+</div>
+<div data-bbox="25 351 970 392" data-label="Text">
+<p>In other words, <math>l^{**}(b(v, w))</math> is that linear function on <math>U^*</math> which assigns to each <math>v</math> the number <math>v(f(v, w))</math>. Now recall that there is a canonical injection</p>
+</div>
+<div data-bbox="437 402 556 422" data-label="Equation-Block">
+<math display="block">U \xrightarrow{l} U^{**}</math>
+</div>
+<div data-bbox="27 434 853 453" data-label="Text">
+<p>where each <math>u \in U</math> is identified with the linear function <math>i(u)</math> on <math>U^*</math> given by</p>
+</div>
+<div data-bbox="391 465 620 508" data-label="Equation-Block">
+<math display="block">\begin{aligned} i(u)(v) &amp;= v(u) &amp; u \in U \\ &amp; &amp; v \in U^*. \end{aligned}</math>
+</div>
+<div data-bbox="27 509 240 526" data-label="Text">
+<p>We can thus write</p>
+</div>
+<div data-bbox="371 530 621 549" data-label="Equation-Block">
+<math display="block">l^{**}(b(v, w)) = i(f(v, w)).</math>
+</div>
+<div data-bbox="25 561 970 602" data-label="Text">
+<p>Using <math>i</math>, we can write <math>l^{**} = i \circ l</math>, where <math>l</math> is well defined as a map of <math>Z \rightarrow U</math>. Thus we have found a map <math>l: Z \rightarrow U</math> satisfying</p>
+</div>
+<div data-bbox="450 613 542 632" data-label="Equation-Block">
+<math display="block">l \circ b = f.</math>
+</div>
+<div data-bbox="27 644 850 664" data-label="Text">
+<p>Suppose there were two such maps. Then the difference, <math>m</math>, would satisfy</p>
+</div>
+<div data-bbox="319 676 673 694" data-label="Equation-Block">
+<math display="block">(m \circ b)(v, w) = 0, \quad \text{for all } v, w \in V.</math>
+</div>
+<div data-bbox="27 697 64 714" data-label="Text">
+<p>So</p>
+</div>
+<div data-bbox="337 717 656 735" data-label="Equation-Block">
+<math display="block">m^*(v)(b(v, w)) = 0 \quad \text{all } v \in U^*.</math>
+</div>
+<div data-bbox="27 747 970 808" data-label="Text">
+<p>Thus <math>m^*(v) \in Y</math> is that bilinear function on <math>V \times W</math> which assigns 0 to all pairs <math>(v, w)</math>. Thus <math>m^*(v)</math> is the zero bilinear function. Thus <math>m^*</math> sends all of <math>U^*</math> into 0 so is the zero linear map; thus <math>m = 0</math>. This proves the uniqueness of <math>l</math>.</p>
+</div>
+<div data-bbox="27 809 970 848" data-label="Text">
+<p>The space <math>Z</math> is called the <i>tensor product</i> of the spaces <math>V</math> and <math>W</math> and is denoted by <math>V \otimes W</math>. We shall also use the notation</p>
+</div>
+<div data-bbox="413 861 580 879" data-label="Equation-Block">
+<math display="block">b(v, w) = v \otimes w.</math>
+</div>
+<div data-bbox="27 892 970 954" data-label="Text">
+<p>Suppose that <math>V</math> and <math>W</math> are finite dimensional. Let <math>e_1, \dots, e_m</math> be a basis of <math>V</math> and <math>f_1, \dots, f_n</math> be a basis of <math>W</math>. Then a bilinear function <math>\beta</math> on <math>V \times W</math> is completely determined by its values <math>\beta(e_i, f_j)</math>: we can write</p>
+</div>
+<div data-bbox="406 957 586 979" data-label="Equation-Block">
+<math display="block">\beta = \sum \beta(e_i, f_j) \varepsilon_{ij}</math>
+</div>

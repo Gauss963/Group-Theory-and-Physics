@@ -1,0 +1,44 @@
+<div data-bbox="33 11 83 30" data-label="Page-Header">
+<p>346</p>
+</div>
+<div data-bbox="425 12 574 33" data-label="Page-Header">
+<p>Appendix C</p>
+</div>
+<div data-bbox="33 49 727 68" data-label="Text">
+<p>which according to our conventions is the same as the matrix</p>
+</div>
+<div data-bbox="387 81 596 142" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} [2] &amp; [3] &amp; [4] \\ 1 &amp; [1] &amp; [2] \\ 0 &amp; 0 &amp; 1 \end{pmatrix}.</math>
+</div>
+<div data-bbox="31 158 973 218" data-label="Text">
+<p>Since the ring <math>E</math> is commutative, it makes perfectly good sense to talk of the determinant of any matrix with entries in <math>E</math>, the value of this determinant will then be an element of <math>E</math>. The assertion of the formula of 'determinental form' is that</p>
+</div>
+<div data-bbox="373 229 973 250" data-label="Equation-Block">
+<math display="block">[\lambda] = \det([\lambda_i - i + j]). \quad (\text{C.14})</math>
+</div>
+<div data-bbox="31 261 973 342" data-label="Text">
+<p>(Notice that in computing this determinant, the rows corresponding to <math>\lambda_p = 0</math> make only a trivial contribution of multiplying by 1. That is, in evaluating the determinant we need only consider the top left <math>k \times k</math> matrix, where <math>k</math> is the largest integer such that <math>\lambda_k \neq 0</math>, i.e. the number of rows in the Young diagram.) Thus (C.14) asserts that</p>
+</div>
+<div data-bbox="267 355 727 398" data-label="Equation-Block">
+<math display="block">[(2, 1)] = \det \begin{pmatrix} [2] &amp; [3] \\ 1 &amp; [1] \end{pmatrix} = [2][1] - [3].</math>
+</div>
+<div data-bbox="31 411 973 514" data-label="Text">
+<p>The proof of (C.14) involves applying the Littlewood–Richardson rule. Before embarking on the proof we make a number of remarks and definitions. First of all observe that the integers occurring in the <math>[ \ ]</math> of the <i>last</i> column of the matrix are precisely the hook lengths, <math>h_i</math>, of the <i>first</i> column of the Young diagram. (Recall the definition of hook length from Chapter 2.)</p>
+</div>
+<div data-bbox="31 515 973 618" data-label="Text">
+<p>Now we are going to prove (C.14) by induction on <math>k</math>, the number of non-zero rows in the Young diagram. It is obviously true for <math>k = 0</math> and <math>k = 1</math>. So we assume that the formula is true for diagrams having fewer than <math>k</math> rows, and consider the assertion for a diagram with <math>k</math> rows. We will expand the determinant in (C.14) by the last column. Omitting the last column and the <math>i</math>th row gives a matrix <math>M_i</math> whose diagonal entries are</p>
+</div>
+<div data-bbox="235 628 765 649" data-label="Equation-Block">
+<math display="block">[\lambda_1], \dots, [\lambda_{i-1}], [\lambda_{i+1} - 1][\lambda_{i+2} - 1] \cdots [\lambda_k - 1]</math>
+</div>
+<div data-bbox="31 660 973 701" data-label="Text">
+<p>and the expansion formula for determinants says that the right-hand side of (C.14) is equal to</p>
+</div>
+<div data-bbox="190 711 973 733" data-label="Equation-Block">
+<math display="block">(\det M_k)[h_{k1}] - (\det M_{k-1})[h_{k-1}] + \cdots \pm (\det M_1)[h_{11}]. \quad (\text{C.15})</math>
+</div>
+<div data-bbox="31 743 973 866" data-label="Text">
+<p>Each of the matrices <math>M_i</math> corresponds to a Young diagram, and it is instructive to visualize what this diagram is in terms of our original diagram <math>\lambda</math>. Thus <math>M_k</math> corresponds to the diagram obtained from <math>\lambda</math> by eliminating the last row. We can think of the diagram associated to <math>M_{k-1}</math> as follows: do not touch the first <math>k - 2</math> rows of <math>\lambda</math>. On the <math>(k - 1)</math>st row eliminate all positions starting from the right up to and including the position over the <math>k</math>th row and eliminate the entire <math>k</math>th row.</p>
+</div>
+<div data-bbox="361 877 624 956" data-label="Equation-Block">
+<math display="block">\begin{array}{cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc

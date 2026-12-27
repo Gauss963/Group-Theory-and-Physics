@@ -1,0 +1,29 @@
+<div data-bbox="31 11 80 30" data-label="Page-Header">348</div>
+<div data-bbox="424 13 573 33" data-label="Page-Header">Appendix C</div>
+<div data-bbox="29 50 973 153" data-label="Text">
+<p>occur in terms of the total ordering). We claim that all the other terms cancel. Let us illustrate a piece of this cancellation by looking at the terms coming from <math>\lambda^4</math> and <math>\lambda^3</math> in the above example. From <math>\lambda^4</math> we get <math>\lambda</math> and various other diagrams obtained by adding two 1's to <math>\lambda^4</math>. To <math>\lambda^3</math> we must add five 1's in all ways so that no two 1's lie in the same column. Among the various possibilities, we could use up three of the 1's to get <math>\lambda^4</math>:</p>
+</div>
+<div data-bbox="374 171 621 229" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccccc} X &amp; X &amp; X &amp; X &amp; X &amp; X &amp; X \\ X &amp; X &amp; X &amp; X &amp; X &amp; X &amp; \\ X &amp; 1 &amp; 1 &amp; 1 &amp; &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="29 247 973 496" data-label="Text">
+<p>and the remaining two 1's to obtain all the diagrams we got from <math>\lambda^4</math> with the exception of <math>\lambda</math>, since this would involve two 1's in the same column. As these diagrams coming from <math>\lambda^3</math> all have a minus sign in front of them, we have cancelled all the diagrams coming from <math>\lambda^4</math> except <math>\lambda</math>. We still have some left over diagrams coming from <math>\lambda^3</math>, those for which we did not use the 1's to fill up the third row of <math>\lambda</math>. But these will all be cancelled by those diagrams coming from <math>\lambda^2</math> where we have used some (three) of the <math>h_{2,1} = 8</math> 1's to fill up the second row of <math>\lambda</math>. The general situation should now be clear. Divide the collection of diagrams coming from <math>\lambda^i</math> into two sets, <math>A(i)</math> and <math>B(i)</math>, where <math>A(i)</math> consists of those diagrams whose <math>i</math>th row is at least as long as the <math>i</math>th row of <math>\lambda</math> and <math>B(i)</math> are the others. Then <math>A(i) = B(i+1)</math>, but their elements occur with opposite signs (C.15). Thus all the terms cancel except for <math>A(k)</math> which consists only of <math>\lambda</math>, and which appears with a plus sign. This completes the proof of the determinental form (C.14).</p>
+</div>
+<div data-bbox="321 557 674 577" data-label="Section-Header">
+<h2>C.5 Dimension formulas</h2>
+</div>
+<div data-bbox="29 600 969 661" data-label="Text">
+<p>The dimension of the direct sum of two representations is the sum of their dimensions. Thus the dimension function extends to define an additive function, call it <math>d</math>, on <math>E_n</math> and hence on <math>E</math>,</p>
+</div>
+<div data-bbox="448 672 546 689" data-label="Equation-Block">
+<math display="block">d: E \rightarrow \mathbb{Z}.</math>
+</div>
+<div data-bbox="27 703 969 827" data-label="Text">
+<p>We can thus apply <math>d</math> to (C.14) to compute <math>d([\lambda]) = \dim F_\lambda</math>. On the right-hand side of (C.14) we get a sum of products <math>[\mu_1] \cdots [\mu_k]</math> (with a plus or minus sign in front). A non-zero such product corresponds to the representation of <math>S_n</math> on <math>\mathcal{F}(M_\mu)</math>, and <math>\dim \mathcal{F}(M_\mu) = \#M_\mu = n!/(\mu_1! \cdots \mu_k!)</math>. A zero product will arise if one of the entries has some <math>\mu_j</math> negative. So let us make the convention that <math>1/r! = 0</math> if <math>r &lt; 0</math>. It then follows immediately from (C.14) that</p>
+</div>
+<div data-bbox="323 840 968 884" data-label="Equation-Block">
+<math display="block">\dim F_\lambda = n! \det \left( \frac{1}{(\lambda_i - i + j)!} \right). \quad (\text{C.16})</math>
+</div>
+<div data-bbox="27 898 968 940" data-label="Text">
+<p>We have already remarked that the integers occurring in the last column of the matrix in (C.14) are precisely the hook lengths of the first column in the diagram.</p>
+</div>

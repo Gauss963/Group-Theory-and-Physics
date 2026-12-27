@@ -1,0 +1,71 @@
+<div data-bbox="405 9 588 30" data-label="Page-Header">
+<p>Tensor product</p>
+</div>
+<div data-bbox="925 9 974 27" data-label="Page-Header">
+<p>321</p>
+</div>
+<div data-bbox="31 47 288 66" data-label="Text">
+<p>above diagram, we get</p>
+</div>
+<div data-bbox="434 83 576 170" data-label="Diagram"><img/></div>
+<div data-bbox="31 199 230 219" data-label="Text">
+<p>so <math>l_b: Z \rightarrow Z'</math> with</p>
+</div>
+<div data-bbox="443 229 552 248" data-label="Equation-Block">
+<math display="block">b' = l_{b'} \circ b.</math>
+</div>
+<div data-bbox="31 261 524 280" data-label="Text">
+<p>Similarly we get a linear map <math>l_b: Z' \rightarrow Z</math> with</p>
+</div>
+<div data-bbox="446 291 549 310" data-label="Equation-Block">
+<math display="block">b = l_b \circ b'.</math>
+</div>
+<div data-bbox="31 316 133 334" data-label="Text">
+<p>But then</p>
+</div>
+<div data-bbox="446 341 594 360" data-label="Equation-Block">
+<math display="block">b = (l_b \circ l_{b'}) \circ b.</math>
+</div>
+<div data-bbox="31 365 77 382" data-label="Text">
+<p>But</p>
+</div>
+<div data-bbox="403 386 578 454" data-label="Diagram"><img/></div>
+<div data-bbox="31 460 515 480" data-label="Text">
+<p>then <math>\text{id}</math> and <math>l_b \circ l_b'</math> both satisfy the equation</p>
+</div>
+<div data-bbox="455 491 543 508" data-label="Equation-Block">
+<math display="block">b = l \circ b.</math>
+</div>
+<div data-bbox="31 522 443 542" data-label="Text">
+<p>By the uniqueness, we conclude that</p>
+</div>
+<div data-bbox="441 553 558 572" data-label="Equation-Block">
+<math display="block">l_b \circ l_{b'} = \text{id};</math>
+</div>
+<div data-bbox="31 575 133 594" data-label="Text">
+<p>similarly</p>
+</div>
+<div data-bbox="443 595 557 614" data-label="Equation-Block">
+<math display="block">l_{b'} \circ l_b = \text{id}.</math>
+</div>
+<div data-bbox="31 625 974 666" data-label="Text">
+<p>Thus <math>l_b</math> gives an isomorphism of <math>Z</math> with <math>Z'</math> and <math>b' = l_{b'} \circ b</math>. So, up to isomorphism, <math>(b, Z)</math> are unique.</p>
+</div>
+<div data-bbox="31 667 974 728" data-label="Text">
+<p>Our problem is thus to show that such a <math>(b, Z)</math> actually exists. We shall give two, rather different looking, constructions. Of course, we know by uniqueness that they must give the same final answer.</p>
+</div>
+<div data-bbox="31 728 974 790" data-label="Text">
+<p>Let <math>Y</math> denote the space of all scalar valued bilinear functions on <math>V \times W</math>. Thus <math>\alpha \in Y</math> is a bilinear map of <math>V \times W \rightarrow \mathbb{C}</math>. It is clear that the set of all bilinear functions, <math>\alpha</math>, forms a vector space and this is <math>Y</math>. Now take</p>
+</div>
+<div data-bbox="454 801 547 818" data-label="Equation-Block">
+<math display="block">Z = Y^*.</math>
+</div>
+<div data-bbox="31 831 888 851" data-label="Text">
+<p>So a vector in <math>Z</math> is a linear function on <math>Y</math>. Define the map <math>b: V \times W \rightarrow Z</math> by</p>
+</div>
+<div data-bbox="388 862 612 882" data-label="Equation-Block">
+<math display="block">[b(v, w)](\alpha) = \alpha(v, w).</math>
+</div>
+<div data-bbox="31 894 974 955" data-label="Text">
+<p>That is, <math>b(v, w)</math> is that linear function which assigns to each bilinear function <math>\alpha</math> its value of <math>\alpha</math> at <math>(v, w)</math>. It is clear that <math>b(v, w)</math> is a linear function of <math>\alpha</math> and that it depends bilinearly on <math>v</math> and <math>w</math>. We claim that <math>b</math> and <math>Z</math> give a solution to our universal problem.</p>
+</div>

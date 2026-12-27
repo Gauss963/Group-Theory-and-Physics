@@ -1,0 +1,50 @@
+<div data-bbox="25 9 76 27" data-label="Page-Header">422</div>
+<div data-bbox="422 6 571 27" data-label="Page-Header">Appendix G</div>
+<div data-bbox="25 43 970 102" data-label="Text">
+<p>a proper subset of <math>G</math>. To establish the existence of at least one regular point in a given case, it is convenient to make use of the computation we have already done showing that</p>
+</div>
+<div data-bbox="375 116 691 136" data-label="Equation-Block">
+<math display="block">df_h = \text{Ad } h \quad \text{on} \quad TG_e/TH_e.</math>
+</div>
+<div data-bbox="25 138 151 154" data-label="Text">
+<p>If we write</p>
+</div>
+<div data-bbox="295 157 641 177" data-label="Equation-Block">
+<math display="block">\text{Ad}(\exp s\eta) = \text{id} + sa d\eta + O(s^2)</math>
+</div>
+<div data-bbox="25 188 970 230" data-label="Text">
+<p>the element <math>(\exp s\eta, H)</math> will be regular if, and only if, <math>ad\eta</math> on <math>TG_e/TH_e</math> is invertible (since <math>\text{id} - df_{\exp s\eta}</math>) <math>sa d\eta + O(s^2)</math>) at least for small values of <math>s</math>. Thus,</p>
+</div>
+<div data-bbox="118 240 874 281" data-label="Text">
+<p>if there exists an element <math>\eta</math> in <math>TH_e</math> such that <math>ad\eta</math> is invertible on <math>TG_e/TH_e</math>, then <math>\chi</math> is locally integrable.</p>
+</div>
+<div data-bbox="25 292 970 436" data-label="Text">
+<p>Let us give an illustration of this remark and of the fixed point formula for characters. Let us take <math>G = SL(n, \mathbb{R})</math>. Now any matrix in <math>G</math> can be written as the product <math>ODT</math>, where <math>O</math> is orthogonal, <math>D</math> is diagonal with positive entries, and <math>T</math> is upper triangular with ones on the diagonal. If we let <math>K = SO(n)</math> and <math>A</math> the group of positive diagonal matrices and <math>N</math> the group of upper triangular matrices, we can rephrase the above matrix decomposition as <math>G = KAN</math>. We give the proof of this fact, which is a special case of what is known as the Iwasawa decomposition.</p>
+</div>
+<div data-bbox="25 437 973 520" data-label="Text">
+<p>It is clear from linear algebra that any matrix can be written as the sum of an anti-symmetric matrix, a diagonal matrix and an upper triangular matrix with zeros on the diagonal. Exponentiating gives the desired decomposition for matrices close to the identity. To get it globally, we use the following lemma about topological groups.</p>
+</div>
+<div data-bbox="123 529 878 612" data-label="Text">
+<p>Let <math>G</math> be a connected topological group with <math>G_1</math> and <math>G_2</math> subgroups with <math>G_1</math> compact and <math>G_2</math> connected. Suppose that there are neighborhoods, <math>U_1</math> in <math>G_1</math> and <math>U_2</math> in <math>G_2</math> such that <math>U_1 U_2</math> is a neighborhood of <math>e</math> in <math>G</math>. Then <math>G = G_1 G_2</math>.</p>
+</div>
+<div data-bbox="25 633 973 696" data-label="Text">
+<p><i>Proof</i> For any <math>a</math> in <math>G_1</math>, we can find a neighborhood, <math>W</math>, of <math>e</math> in <math>G_2</math>, so that <math>aWa^{-1} \subset U_1 U_2</math>. Such a <math>W</math> works for all <math>b</math> close to <math>a</math>, and thus, since <math>G_1</math> is compact, we can find a <math>W</math> that works for all <math>a</math> in <math>G_1</math>. Thus <math>WG_1 \subset G_1 G_2</math>, and so</p>
+</div>
+<div data-bbox="267 708 723 728" data-label="Equation-Block">
+<math display="block">(W \cdot W)G_1 = W(WG_1) \subset WG_1 G_2 \subset G_1 G_2</math>
+</div>
+<div data-bbox="25 738 973 779" data-label="Text">
+<p>and so on, so <math>W^k G_1 \subset G_1 G_2</math>. Since <math>G_2</math> is connected, the powers of <math>W</math> exhaust all of <math>G_2</math> so that</p>
+</div>
+<div data-bbox="415 790 576 809" data-label="Equation-Block">
+<math display="block">G_2 G_1 \subset G_1 G_2.</math>
+</div>
+<div data-bbox="25 811 87 828" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="178 831 815 875" data-label="Equation-Block">
+<math display="block">\begin{aligned} G_1(G_1 G_2) &amp;= G_1 G_2 \quad \text{and} \quad G_2(G_1 G_2) \\ &amp;= (G_2 G_1)G_2 \subset G_1 G_2, \quad \text{so } (G_1 G_2)(G_1 G_2) \subset G_1 G_2 \end{aligned}</math>
+</div>
+<div data-bbox="25 892 973 955" data-label="Text">
+<p>and <math>(G_1 G_2)^{-1} = G_2 G_1 \subset G_1 G_2</math>. Thus <math>G_1 G_2</math> is a subgroup and it is open, since it contains <math>U_1 U_2</math>. Since <math>G</math> is connected this implies that <math>G = G_1 G_2</math>. Of course, in general this product decomposition is not unique.</p>
+</div>

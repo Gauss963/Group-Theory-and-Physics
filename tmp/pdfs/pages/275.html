@@ -1,0 +1,36 @@
+<div data-bbox="31 12 73 32" data-label="Page-Header">
+<p>5.6</p>
+</div>
+<div data-bbox="231 12 767 34" data-label="Page-Header">
+<p>Representations of <math>Gl(V)</math> and <math>Sl(V)</math> on <math>U_\lambda</math></p>
+</div>
+<div data-bbox="924 12 973 31" data-label="Page-Header">
+<p>261</p>
+</div>
+<div data-bbox="31 51 977 175" data-label="Text">
+<p>so the conditions that <math>(AC)_{13} = 0</math> and <math>(AC)_{23} = 0</math> are a pair of linear equations for <math>x_{13}</math> and <math>x_{23}</math> which can be solved since <math>\Delta_2(A) \neq 0</math>. Proceeding this way it is clear that the conditions that the entries in the <math>k</math>th column of <math>AC</math> above the diagonal all vanish is a system of linear equations for <math>x_{1k}, \dots, x_{k-1,k}</math> which can be solved since <math>\Delta_{k-1}(A) \neq 0</math>. Thus <math>AC</math> is a lower triangular matrix. Also, <math>\det(AC) = \det A = \Delta_d(A) \neq 0</math>, so that none of the diagonal entries of <math>AC</math> can vanish. Thus we can write</p>
+</div>
+<div data-bbox="345 186 653 205" data-label="Equation-Block">
+<math display="block">AC = C_- \delta \quad C_- \in N_-, \delta \in \hat{H}.</math>
+</div>
+<div data-bbox="31 216 623 237" data-label="Text">
+<p>Letting <math>C_+ = C^{-1}</math> we get the desired decomposition.</p>
+</div>
+<div data-bbox="31 237 977 340" data-label="Text">
+<p>Notice that each of the conditions <math>\Delta_i(A) = 0</math> defines a lower-dimensional set in <math>Sl(s, \mathbb{C})</math> or <math>Gl(d, \mathbb{C})</math>. Thus, given any matrix <math>A</math>, we can always find a matrix <math>A^1</math> arbitrarily close to <math>A</math> and for which the conditions <math>\Delta_i(A^1) \neq 0</math> are all satisfied. In particular, a continuous function on <math>Sl(d, \mathbb{C})</math> or <math>Gl(d, \mathbb{C})</math> is completely determined by its values on all matrices of the form <math>C_- \delta C_+</math>.</p>
+</div>
+<div data-bbox="31 340 977 504" data-label="Text">
+<p>We let <math>B</math> (or <math>B_+</math>) denote the subgroup of all matrices of the form <math>\delta C_+</math>, i.e. of all non-singular upper triangular matrices. If <math>A_1</math> and <math>A_2</math> are two elements of <math>B</math>, then <math>A_1 A_2</math> and <math>A_2 A_1</math> have the same diagonal elements. Thus <math>A_1 A_2 A_1^{-1} A_2^{-1} \in N_+</math>. If <math>C_1</math> and <math>C_2</math> are two elements of <math>N_+</math>, then the entries in <math>C_1 C_2</math> along the diagonal immediately above the main diagonal (i.e. at all the positions <math>i, i+1</math>) are obtained by adding the corresponding entries in <math>C_1</math> and <math>C_2</math>. Thus <math>C_1 C_2</math> and <math>C_2 C_1</math> have the same entries in that diagonal, and <math>C_1 C_2 C_1^{-1} C_2^{-1}</math> has zero there. Let <math>N'_+</math> denote the group of all such matrices, i.e. all matrices of the form</p>
+</div>
+<div data-bbox="395 521 595 643" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 1 &amp; 0 &amp; - &amp; - &amp; - &amp; - \\ &amp; 1 &amp; - &amp; - &amp; - &amp; - \\ &amp; &amp; \cdot &amp; - &amp; - &amp; - \\ &amp; &amp; &amp; \cdot &amp; - &amp; - \\ 0 &amp; &amp; &amp; &amp; \cdot &amp; - \\ &amp; &amp; &amp; &amp; &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="31 660 977 723" data-label="Text">
+<p>If <math>D_1</math> and <math>D_2</math> are two matrices in <math>N'_+</math>, then the same argument shows that <math>D_1 D_2 D_1^{-1} D_2^{-1}</math> has all zeros in the two diagonals above the main diagonal. That is, <math>D_1 D_2 D_1^{-1} D_2^{-1}</math> belong to the subgroup <math>N''_+</math> of all matrices of the form</p>
+</div>
+<div data-bbox="355 736 625 902" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; - &amp; - &amp; - &amp; - &amp; - \\ &amp; 1 &amp; - &amp; - &amp; - &amp; - &amp; - &amp; - \\ &amp; &amp; \cdot &amp; - &amp; - &amp; - &amp; - &amp; - \\ &amp; &amp; &amp; \cdot &amp; - &amp; - &amp; - &amp; - \\ &amp; &amp; &amp; &amp; \cdot &amp; - &amp; - &amp; - \\ &amp; &amp; &amp; &amp; &amp; \cdot &amp; 0 &amp; 0 \\ &amp; &amp; &amp; &amp; &amp; &amp; 1 &amp; 0 \\ 0 &amp; &amp; &amp; &amp; &amp; &amp; &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="31 920 977 960" data-label="Text">
+<p>Continuing this eventually gets us to the trivial, identity subgroup. We claim that this fact implies that</p>
+</div>

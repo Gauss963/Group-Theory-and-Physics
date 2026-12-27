@@ -1,0 +1,63 @@
+<div data-bbox="28 11 70 30" data-label="Page-Header">5.7</div>
+<div data-bbox="408 11 593 31" data-label="Page-Header">Weight vectors</div>
+<div data-bbox="920 11 970 30" data-label="Page-Header">263</div>
+<div data-bbox="26 49 386 68" data-label="Text">
+<p>eigenvectors, i.e. all <math>v</math>, such that</p>
+</div>
+<div data-bbox="427 79 567 98" data-label="Equation-Block">
+<math display="block">\rho(b)v = \lambda(b)v</math>
+</div>
+<div data-bbox="26 110 479 129" data-label="Text">
+<p>is an invariant subspace, hence all of <math>V</math>.</p>
+</div>
+<div data-bbox="54 131 875 151" data-label="Text">
+<p>Now <math>\rho(b) = \lambda(b)I</math> so <math>\det \rho(b) = \lambda(b)^n</math>, where <math>n = \dim V</math>. On the other hand,</p>
+</div>
+<div data-bbox="197 161 796 182" data-label="Equation-Block">
+<math display="block">\det \rho(a_1 a_2 a_1^{-1} a_2^{-1}) = \det \rho(a_1) \rho(a_2) \rho(a_1)^{-1} \rho(a_2)^{-1} = 1.</math>
+</div>
+<div data-bbox="28 193 970 234" data-label="Text">
+<p>Thus <math>\det \rho(b) = 1</math> for all <math>b \in [G, G]</math> and hence for all <math>b \in G^1</math>. Thus <math>\lambda(b)^n = 1</math>. Since <math>G'</math> is connected, this implies that <math>\lambda(b) \equiv 1</math>.</p>
+</div>
+<div data-bbox="28 234 970 275" data-label="Text">
+<p>Thus <math>\rho(b) = I</math> for all <math>b \in G'</math>. This implies that <math>\rho</math> gives a representation of the commutative group <math>G/G'</math>. By Schur's lemma, <math>V</math> must be one dimensional.</p>
+</div>
+<div data-bbox="359 335 634 357" data-label="Section-Header">
+<h2>5.7 Weight vectors</h2>
+</div>
+<div data-bbox="26 378 970 480" data-label="Text">
+<p>Let <math>(\rho, V)</math> be a finite-dimensional representation of the group <math>Sl(d, \mathbb{C})</math>. A vector <math>v \in V</math> is called a <i>weight vector</i> if it is a simultaneous eigenvector for all the elements of the subgroup <math>H</math>, where <math>H</math> denotes the subgroup of <math>\hat{H}</math> consisting of those elements with determinant 1, i.e. <math>\delta_1, \dots, \delta_n = 1</math>. Thus <math>v</math> is a weight vector if there exists some complex-valued function <math>\mu</math> on <math>H</math> such that</p>
+</div>
+<div data-bbox="424 500 565 517" data-label="Equation-Block">
+<math display="block">\rho(\delta)v = \mu(\delta)v</math>
+</div>
+<div data-bbox="25 529 362 549" data-label="Text">
+<p>for all <math>\delta \in H</math>. This implies that</p>
+</div>
+<div data-bbox="394 560 967 579" data-label="Equation-Block">
+<math display="block">\mu(\delta \delta^1) = \mu(\delta) \mu(\delta^1). \quad (7.1)</math>
+</div>
+<div data-bbox="26 597 167 614" data-label="Text">
+<p>Let us write</p>
+</div>
+<div data-bbox="398 625 600 688" data-label="Equation-Block">
+<math display="block">\delta = \begin{pmatrix} \delta_1 &amp; &amp; &amp; \mathbf{0} \\ &amp; \ddots &amp; &amp; \\ \mathbf{0} &amp; &amp; &amp; \delta_d \end{pmatrix}</math>
+</div>
+<div data-bbox="26 703 970 742" data-label="Text">
+<p>Since <math>\delta_1 \dots \delta_d = 1</math>, we can use <math>\delta_1, \dots, \delta_{d-1}</math> as coordinates on <math>H</math> and (7.1) clearly implies that</p>
+</div>
+<div data-bbox="398 756 967 777" data-label="Equation-Block">
+<math display="block">\mu(\delta) = \delta_1^{n_1} \dots \delta_{d-1}^{n_{d-1}} \quad (7.2)</math>
+</div>
+<div data-bbox="25 786 967 825" data-label="Text">
+<p>where the exponents <math>n_1, \dots, n_{d-1}</math> are integers. It is more convenient not to single out the last coordinate and to write</p>
+</div>
+<div data-bbox="402 837 967 858" data-label="Equation-Block">
+<math display="block">\mu(\delta) = \delta_1^{m_1} \dots \delta_d^{m_d} \quad (7.3)</math>
+</div>
+<div data-bbox="24 868 965 910" data-label="Text">
+<p>where the vector <math>\mathbf{m} = (m_1, \dots, m_d)</math> is only determined up to adding a vector <math>\mathbf{r} = (r, \dots, r)</math>, i.e. <math>\mathbf{m}</math> and <math>\mathbf{m} + \mathbf{r}</math> determine the same <math>\mu</math>. The relation between (7.2) and (7.3) is</p>
+</div>
+<div data-bbox="302 921 683 940" data-label="Equation-Block">
+<math display="block">n_i = m_i - m_d \quad \text{for } i = 1, \dots, d-1.</math>
+</div>

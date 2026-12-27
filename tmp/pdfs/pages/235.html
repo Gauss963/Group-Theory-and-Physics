@@ -1,0 +1,36 @@
+<div data-bbox="25 11 66 30" data-label="Page-Header">4.8</div>
+<div data-bbox="224 11 769 31" data-label="Page-Header">The Clebsch–Gordan coefficients and isospin</div>
+<div data-bbox="916 11 964 29" data-label="Page-Header">221</div>
+<div data-bbox="25 47 969 128" data-label="Text">
+<p>The first of these has electric charge <math>+1</math> so is unavailable as a decay product. The squares of the coefficients of <math>|\frac{1}{2}, -\frac{1}{2}\rangle</math> give the right decay percentages. Thus, we get the correct answer if we assume that the change, <math>\Delta I</math>, in the isospin is <math>\frac{1}{2}</math> under a weak interaction.</p>
+</div>
+<div data-bbox="25 130 969 254" data-label="Text">
+<p>We now return to mathematics and illustrate a technique which allows the computation of the Clebsch–Gordan coefficients in general. The reader might not be interested in following all the details of the computation. But he should look at the general discussion of the method, since we shall have occasion to use it again in a more general context in Chapter 5 when we study the irreducible representation of general <math>SU(d)</math>.</p>
+</div>
+<div data-bbox="25 255 969 443" data-label="Text">
+<p>The first observation is that the representations <math>V_s</math> are in fact representations of the group <math>Gl(2, \mathbb{C})</math> or <math>Sl(2, \mathbb{C})</math>, as can be seen from its very construction. In terms of <math>Sl(2, \mathbb{C})</math> we can give an abstract characterization of the ‘maximal weight vectors’ <math>v_s</math>. Indeed, let <math>T_b = \begin{pmatrix} 1 &amp; b \\ 0 &amp; 1 \end{pmatrix} \in Sl(2, \mathbb{C})</math>. Then the line through <math>|s, s\rangle</math> can be characterized in <math>V_s</math> as consisting of the only vectors which are left invariant under <math>\rho_s(T_b)</math> (for all <math>b</math>). The elements in <math>V_s</math> on this line are also eigenvectors of <math>\rho_s(U_\theta)</math> with eigenvalue <math>\exp 2is\theta</math>. Thus the line through <math>v_s</math> in <math>V_{s_1} \otimes V_{s_2}</math> can be characterized as consisting of those vectors which satisfy the two sets of equations</p>
+</div>
+<div data-bbox="101 452 887 474" data-label="Equation-Block">
+<math display="block">(\rho_{s_1} \otimes \rho_{s_2})(T_b)v = v \quad \text{and} \quad (\rho_{s_1} \otimes \rho_{s_2})(U_\theta)(v) = (\exp 2is\theta)v \quad (\text{all } \theta \text{ all } b).</math>
+</div>
+<div data-bbox="25 484 967 587" data-label="Text">
+<p>A possible <math>v_s</math> must satisfy these equations and also <math>\|v_s\| = 1</math> (and so is determined up to phase). In order to make a convenient choice of the <math>v_s</math>, it is convenient for us to have still another model of the spaces <math>V_s</math>. Any homogeneous polynomial <math>f(z, w) = a_0 z^k + a_1 z^{k-1}w + \dots + a_k w^k</math> corresponds to the inhomogeneous polynomial <math>F(y) = a_0 + \dots + a_k y^k</math> by</p>
+</div>
+<div data-bbox="282 599 721 642" data-label="Equation-Block">
+<math display="block">F(y) = f(1, y) \quad \text{and} \quad f(z, w) = z^k F\left(\frac{w}{z}\right).</math>
+</div>
+<div data-bbox="25 656 969 721" data-label="Text">
+<p>If <math>A = \begin{pmatrix} a &amp; b \\ c &amp; d \end{pmatrix} \in Sl(2, \mathbb{C})</math>, then <math>(\rho_s(A)f)(z, w) = f(dz - bw, -cz + aw)</math> for any polynomial <math>f</math> of degree 2s. The corresponding action on <math>F</math> is described by</p>
+</div>
+<div data-bbox="276 733 717 776" data-label="Equation-Block">
+<math display="block">(\rho_s(A)F)(y) = (-cy + d)^{2s} F\left(\frac{dy - b}{-cy + a}\right).</math>
+</div>
+<div data-bbox="25 793 969 833" data-label="Text">
+<p>In this representation, the line through the element <math>|s, s\rangle</math> clearly consists of the constants. In fact, it is clear that we have</p>
+</div>
+<div data-bbox="208 843 788 864" data-label="Equation-Block">
+<math display="block">|s, j\rangle = d(s, j) y^{s-j}, \quad \text{where} \quad d(s, j) = ((s-j)!(s+j)!)^{-\frac{1}{2}}.</math>
+</div>
+<div data-bbox="25 875 969 958" data-label="Text">
+<p>Once we have identified <math>V_s</math> with the space of polynomials (of degree at most 2s) in one variable under the above action, it is clear that we can identify <math>V_{s_1} \otimes V_{s_2}</math> with the space of all polynomials in two variables <math>y_1</math> and <math>y_2</math> of degree at most <math>s_1</math> in <math>y_1</math> and <math>s_2</math> in <math>y_2</math> – we simply identify the element <math>y_1^j \otimes y_2^k</math> with the polynomial <math>y_1^j y_2^k</math>. Under this identification,</p>
+</div>

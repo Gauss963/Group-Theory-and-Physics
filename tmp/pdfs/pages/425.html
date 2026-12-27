@@ -1,0 +1,44 @@
+<div data-bbox="181 14 799 34" data-label="Page-Header">Characters and fixed point formulas for Lie groups</div>
+<div data-bbox="911 14 960 32" data-label="Page-Header">411</div>
+<div data-bbox="315 50 684 167" data-label="Equation-Block">
+<math display="block">\begin{aligned}\langle f_*\rho, u \rangle &amp;= \langle \rho, f^*u \rangle \\ &amp;= \int \rho(z, y)u(y)dz dy \\ &amp;= \int \left( \int \rho(z, y)dz \right) u(y)dy\end{aligned}</math>
+</div>
+<div data-bbox="24 182 60 198" data-label="Text">
+<p>or,</p>
+</div>
+<div data-bbox="389 208 591 251" data-label="Equation-Block">
+<math display="block">f_*\rho = \int \rho(z, y)dz.</math>
+</div>
+<div data-bbox="27 267 967 307" data-label="Text">
+<p>By applying a partition of unity, we conclude that the same is true for any smooth density of compact support, i.e. that</p>
+</div>
+<div data-bbox="120 317 876 462" data-label="Text">
+<p>if <math>f: M \rightarrow N</math> is a smooth submersion and <math>\rho</math> is a smooth density of compact support, then <math>f_*\rho</math> is again a smooth density of compact support and is obtained by integrating <math>\rho</math> over the fibers of the submersion. In particular, <math>f</math> induces a continuous map <math>f_*: C_0^\infty(\square M) \rightarrow C_0^\infty(\square N)</math> and hence, by (G.1), a map of <math>C^{-\infty}(N) \rightarrow C^{-\infty}(M)</math> which we denote by <math>f^*</math>, and which extends the map <math>f^*: C^\infty(N) \rightarrow C^\infty(M)</math>.</p>
+</div>
+<div data-bbox="27 474 967 515" data-label="Text">
+<p>As an example of the pull back of generalized densities, let us consider the case where <math>N = \mathbb{R}^l</math> and we consider the generalized function, <math>\delta</math>, on <math>\mathbb{R}^l</math>, where</p>
+</div>
+<div data-bbox="413 526 581 545" data-label="Equation-Block">
+<math display="block">\langle v dy, \delta \rangle = v(0)</math>
+</div>
+<div data-bbox="26 556 967 659" data-label="Text">
+<p>for any <math>v \in C^\infty(\mathbb{R}^l)</math>, where <math>dy</math> is Euclidean (Lebesgue) measure. Here we assume that <math>f: M \rightarrow \mathbb{R}^l</math> is a submersion, and let <math>W = f^{-1}(0)</math>. Since <math>f</math> is a submersion, <math>W</math> is a submanifold. If <math>y_1, \dots, y_l</math> denote Euclidean coordinates on <math>\mathbb{R}^l</math>, then we can find coordinates <math>z_1, \dots, z_k, y_1, \dots, y_l</math>, about any point of <math>W</math>. If <math>\rho = u dz dy</math> is a density on <math>M</math> which is supported in a neighborhood where these coordinates are defined, then</p>
+</div>
+<div data-bbox="370 673 621 717" data-label="Equation-Block">
+<math display="block">\langle \rho, f^*\delta \rangle = \int u(z, 0)dz.</math>
+</div>
+<div data-bbox="26 733 967 794" data-label="Text">
+<p>Suppose that we had introduced some other local coordinate system <math>z_1, \dots, z_k, x_1, \dots, x_l</math>, in terms of which <math>W</math> is still given by the equations <math>x_i = 0</math> (locally). Then <math>dz dy = |\det(\partial y / \partial x)| dz dx</math>. If, in terms of these coordinates, <math>\rho = w dz dx</math>, then we have</p>
+</div>
+<div data-bbox="335 806 660 825" data-label="Equation-Block">
+<math display="block">w(z, x) = u(z, y(z, x)) |y'(z, x)|,</math>
+</div>
+<div data-bbox="26 836 967 876" data-label="Text">
+<p>where we have written <math>y'</math> for the Jacobian determinant <math>\det(\partial y / \partial x)</math>. In terms of these coordinates, we have</p>
+</div>
+<div data-bbox="305 886 687 930" data-label="Equation-Block">
+<math display="block">\langle \rho, f^*\delta \rangle = \int_W w(z, 0) |y'(z, 0)|^{-1} dz.</math>
+</div>
+<div data-bbox="26 941 964 962" data-label="Text">
+<p>In particular, we can consider the case where <math>\dim M = l = \dim N</math>, so that <math>k = 0</math>. In this</p>
+</div>

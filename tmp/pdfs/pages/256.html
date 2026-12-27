@@ -1,0 +1,75 @@
+<div data-bbox="25 11 76 30" data-label="Page-Header">242</div>
+<div data-bbox="305 11 685 31" data-label="Page-Header">Compact groups and lie groups</div>
+<div data-bbox="25 67 208 86" data-label="Section-Header"><b>Proposition 11.1</b></div>
+<div data-bbox="25 88 972 192" data-label="Text">
+<p>The finite-dimensional irreducible representations of the algebra <math>su(2)</math> are parametrized by <math>m</math> as <math>m</math> ranges over the non-negative half integers. For each value of <math>m</math>, there is a unique irreducible representation on the vector space <math>V_m</math> of dimension <math>2m + 1</math>. The operator <math>\Delta</math> takes on the scalar value <math>m(m + 1)</math> on <math>V_m</math>. We can choose a basis, <math>w_m, w_{m-1}, \dots, w_{-m}</math> of <math>V_m</math> so that</p>
+</div>
+<div data-bbox="192 203 800 224" data-label="Equation-Block">
+<math display="block">Hw_j = jw_j, \quad E_-w_j = (m + j)w_{j-1}, \quad E_+w_j = (m - j)w_{j+1}.</math>
+</div>
+<div data-bbox="25 243 972 325" data-label="Text">
+<p>We can easily check that these representations are precisely of the form <math>\dot{\rho}</math>, where <math>\rho</math> ranges over the irreducible representations of <math>SU(2)</math>. Recall that these are actually representations of <math>Sl(2, \mathbb{C})</math> acting on the space <math>W_m</math> of homogeneous polynomials of degree <math>2m</math>. Any <math>A \in Sl(2, \mathbb{C})</math> sends the polynomial, <math>p</math>, into <math>\rho(A)p</math>, where</p>
+</div>
+<div data-bbox="298 334 691 355" data-label="Equation-Block">
+<math display="block">\rho(A)p(u) = p(A^{-1}u) \quad \text{for any } u \in \mathbb{C}^2.</math>
+</div>
+<div data-bbox="25 367 820 388" data-label="Text">
+<p>If we write <math>u = (x, y)</math>, it is clear that <math>W_m</math> is spanned by the polynomials</p>
+</div>
+<div data-bbox="331 396 658 417" data-label="Equation-Block">
+<math display="block">x^{2m}, x^{2m-1}y, x^{2m-2}y^2, \dots, y^{2m}</math>
+</div>
+<div data-bbox="25 429 449 447" data-label="Text">
+<p>and thus has dimension <math>2m + 1</math>. Now</p>
+</div>
+<div data-bbox="392 462 604 505" data-label="Equation-Block">
+<math display="block">\exp tE_+ = \begin{pmatrix} 1 &amp; t \\ 0 &amp; 1 \end{pmatrix}</math>
+</div>
+<div data-bbox="25 511 110 528" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="300 531 636 551" data-label="Equation-Block">
+<math display="block">\rho(\exp tE_+)p(x, y) = p(x - ty, y)</math>
+</div>
+<div data-bbox="25 553 180 570" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="404 573 640 592" data-label="Equation-Block">
+<math display="block">\dot{\rho}(E_+)p = -y(\partial p/\partial x).</math>
+</div>
+<div data-bbox="25 595 82 611" data-label="Text">
+<p>Also</p>
+</div>
+<div data-bbox="407 612 666 656" data-label="Equation-Block">
+<math display="block">\exp tH = \begin{pmatrix} e^{t/2} &amp; 0 \\ 0 &amp; e^{-t/2} \end{pmatrix}</math>
+</div>
+<div data-bbox="25 658 110 675" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="314 678 788 697" data-label="Equation-Block">
+<math display="block">\rho(\exp tH)p(x, y) = p((\exp -t/2)x, (\exp t/2)y)</math>
+</div>
+<div data-bbox="25 700 73 717" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="420 719 761 740" data-label="Equation-Block">
+<math display="block">\dot{\rho}(H)p = \frac{1}{2}(y(\partial p/\partial y) - x(\partial p/\partial x)).</math>
+</div>
+<div data-bbox="25 751 312 770" data-label="Text">
+<p>In particular, we see that</p>
+</div>
+<div data-bbox="410 781 579 802" data-label="Equation-Block">
+<math display="block">\dot{\rho}(E_+)(y^{2m}) = 0</math>
+</div>
+<div data-bbox="25 804 73 820" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="392 822 597 843" data-label="Equation-Block">
+<math display="block">\dot{\rho}(H)(y^{2m}) = my^{2m},</math>
+</div>
+<div data-bbox="25 854 968 894" data-label="Text">
+<p>where <math>m</math> is the maximum eigenvalue of <math>H</math>. These were the properties we used to characterize the irreducible representations on <math>V_m</math> in Proposition 11.1.</p>
+</div>
+<div data-bbox="25 895 968 956" data-label="Text">
+<p>Now let us consider the group <math>SO(3)</math>. The homomorphism <math>\tau: SU(2) \rightarrow SO(3)</math> is two-to-one, but is <i>locally</i> one-to-one near the identity. That is, given any smooth curve <math>B(t)</math> in <math>SO(3)</math>, with</p>
+</div>

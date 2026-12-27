@@ -1,0 +1,45 @@
+<div data-bbox="254 8 734 28" data-label="Page-Header">
+<p><i>Integral geometry and symmetric group</i></p>
+</div>
+<div data-bbox="915 8 964 25" data-label="Page-Header">
+<p>343</p>
+</div>
+<div data-bbox="21 46 243 63" data-label="Text">
+<p>We next claim that</p>
+</div>
+<div data-bbox="286 76 963 97" data-label="Equation-Block">
+<math display="block">O_\mu(0) = \mu \text{ for any proper partition } \mu. \quad (\text{C.13})</math>
+</div>
+<div data-bbox="21 118 967 325" data-label="Text">
+<p>Indeed, let <math>v</math> be any diagram that appears in the expression for <math>O_\mu(0)</math>. This means that we can fill out all the partitions of <math>v</math> with <math>\mu_1</math> 1's, <math>\mu_2</math> 2's etc., so that rules (1) and (2) hold. We must show that all the 1's occur in the first row of <math>v</math>, all the 2's in the second, etc. Indeed, since the numbers must be strictly increasing down columns, no <math>i</math> can appear in the <math>k</math>th row, where <math>k &gt; i</math>. Suppose an <math>i</math> appeared in some <math>j</math>th row with <math>j &lt; i</math>. Choose <math>i</math> to be the smallest integer for which this happens. No <math>i - 1</math> can occur in a higher row than this <math>j</math>, by the minimality of <math>i</math>. Also no <math>i - 1</math> can occur to the right of this <math>i</math> since the rows are not decreasing from left to right. But this means that reading from right to left and down rows, this <math>i</math> is not preceded by any <math>i - 1</math> so it must be bad, contradicting rule (2) which requires, for <math>O_\mu = O_{\mu, \mu}</math>, that all the entries be good.</p>
+</div>
+<div data-bbox="21 324 967 448" data-label="Text">
+<p>Notice that (C.13) is the special case of (C.9) when <math>\lambda' = \lambda</math>. We can now use the exact sequence (C.1) and induction to prove (C.9) in general. Indeed we may assume it is true for all <math>(\mu', \mu)</math> with <math>\mu &gt; \lambda</math>, and hence in particular for <math>r(\lambda', \lambda)</math> and we may assume that it is true for <math>a(\lambda', \lambda)</math>. But in the ring <math>E_n</math> the exact sequence (C.1) says that <math>F_{\lambda', \lambda} = F_{a(\lambda', \lambda)} + F_{r(\lambda', \lambda)}</math> and, by (C.10), <math>O_{\lambda', \lambda}(0) = O_{a(\lambda', \lambda)}(0) + O_{r(\lambda', \lambda)}(0)</math>. So (C.9), and, in particular, Young's rule, (C.8) are true.</p>
+</div>
+<div data-bbox="51 450 627 470" data-label="Text">
+<p>Now to the Littlewood–Richardson rule. By (C.13)</p>
+</div>
+<div data-bbox="242 486 751 561" data-label="Equation-Block">
+<math display="block">\begin{aligned} O_\mu(v) &amp;= O_\mu O_v(0) \\ &amp;= \sum b_\beta^\mu O_{(0, \beta)} b_\gamma^\nu O_{(0, \gamma)}(0) \text{ by (C.12)} \\ &amp;= \sum b_\beta^\mu b_\gamma^\nu O_{\beta k} O_{\beta k - 1} \cdots O_{\beta 1} O_{\gamma 1} \dot{O}_{\gamma 1 - 1} \cdots O_{\gamma 1}(0) \end{aligned}</math>
+</div>
+<div data-bbox="25 574 471 594" data-label="Text">
+<p>By Young's rule, (C.8), applied to <math>S_{m+n}</math>,</p>
+</div>
+<div data-bbox="306 606 684 629" data-label="Equation-Block">
+<math display="block">O_{\beta k} \cdots O_{\beta 1} O_{\gamma 1} \cdots O_{\gamma 1}(0) = \mathcal{F}(M_{\beta \times \gamma})</math>
+</div>
+<div data-bbox="21 642 964 703" data-label="Text">
+<p>(where <math>\beta \times \gamma</math> is the corresponding partition of <math>m + n</math>) which is the representation of <math>S_{m+n}</math> induced from the trivial representation of the subgroup <math>S_\beta \times S_\gamma \subset S_m \times S_n</math> of <math>S_{m+n}</math>. By the transitivity of induction, this then implies that</p>
+</div>
+<div data-bbox="279 718 710 740" data-label="Equation-Block">
+<math display="block">O_{(0, \beta)} O_{(0, \gamma)}(0) = \mathcal{F}(M_\beta) \times \mathcal{F}(M_\gamma) \uparrow S_{m+n}</math>
+</div>
+<div data-bbox="21 750 879 771" data-label="Text">
+<p>where we have used the symbol <math>\uparrow</math> for induction from <math>S_m \times S_n</math> to <math>S_{m+n}</math>. Then</p>
+</div>
+<div data-bbox="223 782 746 926" data-label="Equation-Block">
+<math display="block">\begin{aligned} O_\mu(v) &amp;= \sum b_\beta^\mu b_\gamma^\nu F_{(0, \beta)} \times F_{(0, \gamma)} \uparrow S_{m+n} \\ &amp;= [(\sum b_\beta^\mu F_{(0, \beta)}) \times (\sum b_\gamma^\nu F_{(0, \gamma)})] \uparrow S_{m+n} \\ &amp;= [(\sum b_\beta^\mu O_{(0, \beta)}(0)) \times (\sum b_\gamma^\nu O_{(0, \gamma)}(0))] \uparrow S_{m+n} \\ &amp;= [O_\mu(0) \times O_\gamma(0)] \uparrow S_{m+n} \\ &amp;= [F_\mu \times F_\gamma] \uparrow S_{m+n} \end{aligned}</math>
+</div>
+<div data-bbox="21 937 493 955" data-label="Text">
+<p>which is the Littlewood–Richardson rule.</p>
+</div>

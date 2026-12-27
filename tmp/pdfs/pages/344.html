@@ -1,0 +1,30 @@
+<div data-bbox="31 12 80 31" data-label="Page-Header">330</div>
+<div data-bbox="422 12 572 33" data-label="Page-Header">Appendix C</div>
+<div data-bbox="368 68 629 90" data-label="Section-Header">
+<h2 style="text-align: center;">C.1 Partition pairs</h2>
+</div>
+<div data-bbox="31 112 973 255" data-label="Text">
+<p>In analyzing the various Radon transforms we will be considering various intermediate spaces between <math>F_\lambda</math> and <math>\mathcal{F}(M_\lambda)</math>. For this purpose it will be convenient to make a change in notation. By a partition, <math>\lambda</math>, of <math>n</math> we mean a sequence of non-negative integers, <math>\lambda_1, \dots, \lambda_n</math> which add up to <math>n</math>: <math>\lambda_1 + \dots + \lambda_n = n</math>. We drop the requirement that <math>\lambda_1 \geq \lambda_2 \geq \dots \geq \lambda_n</math>. We shall sometimes write a partition <math>\lambda</math> as before as a Young diagram consisting of rows of boxes. Thus the Young diagram corresponding to the partition <math>(2,5,3)</math> of 10 would be written as</p>
+</div>
+<div data-bbox="416 264 596 329" data-label="Diagram"><img/></div>
+<div data-bbox="31 338 973 379" data-label="Text">
+<p>A Young tableau corresponding to a given diagram consists of placing the numbers from 1 to <math>n</math> in the corresponding positions. Thus</p>
+</div>
+<div data-bbox="433 391 567 448" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccc} 5 &amp; 2 &amp; &amp; &amp; \\ 3 &amp; 9 &amp; 1 &amp; 6 &amp; 4 \\ &amp; 10 &amp; 7 &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="31 462 973 602" data-label="Text">
+<p>is a Young tableau corresponding to the above diagram. If <math>t</math> is a Young tableau, the corresponding tabloid <math>\{t\}</math> is the partition of <math>1, \dots, n</math> into subsets given by the entries of the rows of <math>t</math>. The space of all tabloids for a given diagram <math>\lambda</math> will be denoted by <math>M_\lambda</math>. All of this is as in Chapter 2 except that we have dropped the non-increasing requirement on <math>\lambda</math>. In order to avoid having to draw large parentheses we shall also denote the tabloid corresponding to a given tableau by underlining the rows in the tableau. Thus</p>
+</div>
+<div data-bbox="433 616 567 675" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccc} 5 &amp; 2 &amp; &amp; &amp; \\ 3 &amp; 9 &amp; 1 &amp; 6 &amp; 4 \\ &amp; 10 &amp; 7 &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="31 692 973 837" data-label="Text">
+<p>denotes the partition of <math>1, \dots, 10</math> into three subsets <math>\{5, 2\}</math>, <math>\{3, 9, 1, 6, 4\}</math> and <math>\{10, 7\}</math>. We shall use this same symbol to denote the associated delta function in <math>\mathcal{F}(M_\lambda)</math>. Let <math>\mu</math> and <math>v</math> be partitions which agree at all positions except the <math>i</math>th and <math>(i+1)</math>st and suppose that <math>v_i &gt; \mu_i</math> so that <math>v_{i+1} &lt; \mu_{i+1}</math>. Let <math>x \in M_\mu</math> so that <math>x</math> is a partition of <math>\{1, \dots, n\}</math> into subsets <math>x_1 \cup \dots \cup x_p</math> of sizes <math>\mu_1, \dots, \mu_p</math>, and let <math>y \in M_v</math>. In particular, <math>x_{i+1}</math> is a subset of size <math>\mu_{i+1}</math> and <math>y_{i+1}</math> is a subset of size <math>v_{i+1}</math>. We will now define the ‘incidence relation’ i.e. the subset <math>Z_{\mu, v} \subset M_\mu \times M_v</math> by</p>
+</div>
+<div data-bbox="58 846 907 867" data-label="Equation-Block">
+<math display="block">(x, y) \in Z_{\mu, v} \quad \text{if and only if} \quad x_j = y_j \quad \text{for } j \neq i \quad \text{or} \quad i+1 \quad \text{and} \quad y_{i+1} \subset x_{i+1}.</math>
+</div>
+<div data-bbox="31 875 973 958" data-label="Text">
+<p>We let <math>R_{\mu, v}: \mathcal{F}(M_\mu) \rightarrow \mathcal{F}(M_v)</math> denote the corresponding Radon transform. These will be the Radon transforms which we shall be using. In order to analyze the structure of these Radon transforms it is convenient to introduce the notion of a partition pair. By this we mean a pair <math>(\lambda', \lambda)</math>, where <math>\lambda</math> is a partition of <math>n</math> (with <math>\lambda_1 \neq 0</math>) and <math>\lambda'</math> is</p>
+</div>

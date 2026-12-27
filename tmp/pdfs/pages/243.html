@@ -1,0 +1,48 @@
+<div data-bbox="31 8 72 27" data-label="Page-Header">4.9</div>
+<div data-bbox="334 9 664 30" data-label="Page-Header">Relativistic wave equations</div>
+<div data-bbox="922 11 972 29" data-label="Page-Header">229</div>
+<div data-bbox="25 44 970 109" data-label="Text">
+<p>where <math>y = 2Re[(\exp i\theta)(x_1 + ix_2)\bar{b}]</math>. So the vector <math>x_1e_1 + x_2e_2</math> gets sent into <math>y(e_0 + e_3) + R_{2\theta}(x_1e_1 + x_2e_2)</math>, where <math>R_{2\theta}</math> denotes rotation through angle <math>2\theta</math> about the <math>e_3</math> axis. But adding the term <math>y(e_0 + e_3)</math> has no effect when we multiply by <math>e_0 + e_3</math>; i.e.</p>
+</div>
+<div data-bbox="25 116 970 161" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; b \\ 0 &amp; e^{-i\theta} \end{pmatrix} \text{ sends } (e_0 + e_3) \wedge (x_1e_1 + x_2e_2) \text{ into } (e_0 + e_3) \wedge R_{2\theta}(x_1e_1 + x_2e_2). \quad (9.18)</math>
+</div>
+<div data-bbox="25 172 968 212" data-label="Text">
+<p>Thus the vector bundle <math>E</math> is a two plane bundle corresponding to the two-dimensional representation</p>
+</div>
+<div data-bbox="377 223 610 267" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} e^{i\theta} &amp; b \\ 0 &amp; e^{-i\theta} \end{pmatrix} \rightsquigarrow R_{2\theta}.</math>
+</div>
+<div data-bbox="25 278 968 299" data-label="Text">
+<p>(In physics language this says that the electromagnetic field is a transverse vector field.)</p>
+</div>
+<div data-bbox="25 299 968 422" data-label="Text">
+<p>This representation is not irreducible (over the complex numbers). The matrix <math>R_{2\theta}</math> has the eigenvalues <math>\exp 2i\theta</math> and <math>\exp -2i\theta</math> (The corresponding sub-bundles are called right-handed and left-handed circularly polarized light.) The vector bundles corresponding to the two eigenspaces are exactly the ones associated to the representations <math>s = 1</math> and <math>s = -1</math> of <math>E(2)_+</math>. Thus Maxwell's equations, photons correspond to <math>m = 0</math>, <math>s = \pm 1</math>.</p>
+</div>
+<div data-bbox="25 422 970 693" data-label="Text">
+<p>Let us now turn to the case <math>m^2 &gt; 0</math>, <math>s = \frac{1}{2}</math>. Here, for variety, we will start with the momentum space description. We will construct a representation of the group <math>Sl(2, \mathbb{C})</math> on <math>\mathbb{C}^4</math>. This will give us a trivial bundle <math>V^* \times \mathbb{C}^4 \rightarrow V^*</math>. We shall use the results of the end of Section 3 of Chapter 3 to show that this vector bundle, when restricted to any 'mass shell' <math>M_m^+</math>, <math>m^2 &gt; 0</math>, is equivalent to a direct sum of two copies of the vector bundle <math>E_{\frac{1}{2}}^m</math> corresponding to <math>s = \frac{1}{2}</math>. We will then write down an algebraic equation (involving <math>m</math>) for (generalized) reactions of this trivial bundle which has two effects: (1) it forces the section to be of the form <math>f\delta(\|p\|^2 - m^2)</math> with <math>f</math> a section of the bundle restricted to <math>M_m</math>, and (2) the section of <math>E_{\frac{1}{2}}^m \oplus E_{\frac{1}{2}}^m</math> corresponding to <math>f</math> must lie in the diagonal sub-bundle. Thus the set of all (generalized) sections of <math>V^* \times \mathbb{C}^4</math> satisfying our equations will, in fact, be the same as the space of all (ordinary) sections of <math>E_{\frac{1}{2}}^m</math>. Taking the Fourier transform will convert our algebraic equation into a partial differential equation – the Dirac equation.</p>
+</div>
+<div data-bbox="52 694 415 714" data-label="Text">
+<p>Recall that for any <math>2 \times 2</math> matrix</p>
+</div>
+<div data-bbox="422 723 555 766" data-label="Equation-Block">
+<math display="block">X = \begin{pmatrix} x &amp; y \\ z &amp; w \end{pmatrix}</math>
+</div>
+<div data-bbox="19 772 337 791" data-label="Text">
+<p>we let <math>X^a</math> denote the matrix</p>
+</div>
+<div data-bbox="371 800 589 843" data-label="Equation-Block">
+<math display="block">X^a = \begin{pmatrix} w &amp; -y \\ -z &amp; x \end{pmatrix}</math>
+</div>
+<div data-bbox="21 845 52 859" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="348 860 594 902" data-label="Equation-Block">
+<math display="block">XX^a = \det X \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}.</math>
+</div>
+<div data-bbox="21 896 46 914" data-label="Text">
+<p>If</p>
+</div>
+<div data-bbox="322 936 619 980" data-label="Equation-Block">
+<math display="block">X = \begin{pmatrix} x_0 + x_3 &amp; x_1 + ix_2 \\ x_1 - ix_2 &amp; x_0 - x_3 \end{pmatrix}</math>
+</div>

@@ -1,0 +1,57 @@
+<div data-bbox="404 11 585 31" data-label="Page-Header">
+<p>Tensor product</p>
+</div>
+<div data-bbox="922 13 970 31" data-label="Page-Header">
+<p>323</p>
+</div>
+<div data-bbox="28 49 558 69" data-label="Text">
+<p>where <math>\varepsilon_{ij}</math> is the bilinear function determined by</p>
+</div>
+<div data-bbox="280 80 736 125" data-label="Equation-Block">
+<math display="block">\begin{aligned}\varepsilon_{ij}(v, w) &amp;= v_i w_j &amp; \text{if } v &amp;= v_i e_i + \dots + v_m e_m \\ w &amp;= w_1 f_1 + \dots + w_n f_n.\end{aligned}</math>
+</div>
+<div data-bbox="28 136 967 178" data-label="Text">
+<p>The <math>\varepsilon_{ij}</math> are clearly linearly independent and span <math>Y</math>; they form a basis of <math>Y</math>. The dual basis of <math>Z = Y^*</math> is just <math>b(e_i, f_j) = e_i \otimes f_j</math>. Thus,</p>
+</div>
+<div data-bbox="120 188 820 208" data-label="Text">
+<p>if <math>e_1, \dots, e_m</math> is a basis of <math>V</math> and <math>f_1, \dots, f_n</math> is a basis of <math>W</math>, then</p>
+</div>
+<div data-bbox="410 219 582 245" data-label="Equation-Block">
+<math display="block">\{e_i \otimes f_j\}_{\substack{i=1, \dots, m \\ j=1, \dots, n}}</math>
+</div>
+<div data-bbox="120 255 533 274" data-label="Text">
+<p>gives a basis in <math>V \otimes W</math>. In particular</p>
+</div>
+<div data-bbox="323 286 667 305" data-label="Equation-Block">
+<math display="block">\dim(V \otimes W) = (\dim V)(\dim W).</math>
+</div>
+<div data-bbox="28 316 967 398" data-label="Text">
+<p>Here is another construction of <math>V \otimes W</math>. It is more direct – and abstract – but has the disadvantage of invoking some infinite-dimensional spaces. For any set <math>M</math>, let <math>F(M)</math> denote the vector space of all formal linear combinations of elements of <math>M</math>. Thus an element of <math>F(M)</math> is a finite expression of the form</p>
+</div>
+<div data-bbox="387 412 603 430" data-label="Equation-Block">
+<math display="block">a_{m_1} m_1 + \dots + a_{m_k} m_k</math>
+</div>
+<div data-bbox="28 440 967 502" data-label="Text">
+<p>where the <math>m_i</math> are elements of <math>M</math> and the <math>a_{m_i}</math> are scalars. We add two such expressions by adding the coefficients. If <math>M</math> were a finite set, <math>F(M)</math> would simply be the space of all functions on <math>M</math>, the function <math>f</math> corresponds to the formal expression</p>
+</div>
+<div data-bbox="434 513 556 543" data-label="Equation-Block">
+<math display="block">\sum_{m \in M} f(m)m.</math>
+</div>
+<div data-bbox="28 558 967 659" data-label="Text">
+<p>If <math>M</math> is not finite, then <math>F(M)</math> can be thought of as the space of all functions on <math>M</math> which vanish except on a finite number of points. (Here we are identifying <math>m \in M</math> with the function <math>\delta_m</math>, where <math>\delta_m(n) = 0</math> if <math>n \neq m</math> and <math>\delta_m(m) = 1</math>. Thus the most general element of <math>F(M)</math> is a finite linear combination of the <math>\delta_m</math>. The map <math>M \rightarrow F(M)</math> sending <math>m \rightarrow \delta_m</math> gives <math>M</math> as a subspace of <math>F(M)</math>.)</p>
+</div>
+<div data-bbox="28 661 967 721" data-label="Text">
+<p>The space <math>F(M)</math> is ‘universal’ with respect to maps of <math>M</math> into vector spaces: given any map <math>\phi: M \rightarrow U</math>, where <math>U</math> is a vector space, there is a unique linear map, <math>L_\phi: F(M) \rightarrow U</math> such that</p>
+</div>
+<div data-bbox="416 733 574 753" data-label="Equation-Block">
+<math display="block">L_\phi \circ \delta_m = \phi(m).</math>
+</div>
+<div data-bbox="28 764 967 804" data-label="Text">
+<p>Indeed, this last equation defines <math>L_\phi</math> on the elements <math>\delta_m</math> and hence <math>L_\phi</math> extends by linearity to all of <math>F(M)</math>.</p>
+</div>
+<div data-bbox="28 806 967 867" data-label="Text">
+<p>Now let us get back to our problem. Take <math>M = V \times W</math>. If <math>\phi</math> is any map of the set <math>V \times W \rightarrow U</math>, there is an <math>L_\phi: F(V \times W) \rightarrow U</math> which is linear and satisfies <math>L_\phi \circ \delta_m = \phi(m)</math> for all <math>m \in V \times W</math>. If <math>f: V \times W \rightarrow U</math> is bilinear, then <math>L_f</math> must vanish on all the elements</p>
+</div>
+<div data-bbox="358 882 642 980" data-label="Equation-Block">
+<math display="block">\begin{aligned}\delta_{(v_1 + v_2, w)} - \delta_{(v_1, w)} - \delta_{(v_2, w)} \\ \delta_{(v, w_1 + w_2)} - \delta_{(v, w_1)} - \delta_{(v, w_2)} \\ \delta_{(rv, w)} - r\delta_{(v, w)} \\ \delta_{(v, rw)} - r\delta_{(v, w)}.\end{aligned}</math>
+</div>

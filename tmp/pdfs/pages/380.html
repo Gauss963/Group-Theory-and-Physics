@@ -1,0 +1,43 @@
+<div data-bbox="27 13 77 32" data-label="Page-Header">366</div>
+<div data-bbox="422 11 570 32" data-label="Page-Header">Appendix E</div>
+<div data-bbox="31 69 185 87" data-label="Section-Header"><b>Theorem E.2</b></div>
+<div data-bbox="31 90 976 255" data-label="List-Group">
+<ol style="list-style-type: none;">
+<li>(1) The representation functions are dense in <math>L^2(G)</math></li>
+<li>(2) The space <math>L^2(G)</math> decomposes into a Hilbert space direct sum of irreducible representations of <math>G</math>, each of which is finite dimensional.</li>
+<li>(3) Every irreducible representation of <math>G</math> is finite dimensional.</li>
+<li>(4) Each irreducible representation of <math>G</math> occurs in <math>L^2(G)</math> with a multiplicity equal to its dimension.</li>
+<li>(5) Any unitary representation of <math>G</math> on any Hilbert space decomposes into a Hilbert space direct sum of (finite-dimensional) irreducible representations.</li>
+</ol>
+</div>
+<div data-bbox="31 267 503 286" data-label="Text">
+<p>We begin by proving a special case of (3):</p>
+</div>
+<div data-bbox="31 308 210 326" data-label="Section-Header"><b>Proposition E.1</b></div>
+<div data-bbox="31 327 976 368" data-label="Text">
+<p>Let <math>W</math> be a closed subspace of <math>L^2(G)</math> which is irreducible in the sense that it possesses no proper closed subspaces which are invariant under <math>G</math>. Then <math>W</math> is finite dimensional.</p>
+</div>
+<div data-bbox="31 369 976 408" data-label="Text">
+<p>Let <math>f</math> be a unit vector in <math>L^2(G)</math> and consider the function <math>k_f</math> defined on <math>G \times G</math> by the formula</p>
+</div>
+<div data-bbox="345 408 650 451" data-label="Equation-Block">
+<math display="block">k_f(a, b) = \int_G \overline{f(ga)} f(gb) dg.</math>
+</div>
+<div data-bbox="28 462 976 525" data-label="Text">
+<p>Since <math>f \in L^2(G)</math>, it is easy to see that <math>k_f</math> is a continuous function on <math>G \times G</math>. On the other hand, let <math>P_f</math> denote projection onto the line spanned by <math>f</math>, so that <math>P_f v = (v, f)</math> and define the operator <math>K_f</math> by</p>
+</div>
+<div data-bbox="382 524 611 567" data-label="Equation-Block">
+<math display="block">K_f = \int_G g^{-1} P_f g dg,</math>
+</div>
+<div data-bbox="28 578 587 599" data-label="Text">
+<p>so that for any <math>v, w \in L^2(G)</math>, we have, by unitarity,</p>
+</div>
+<div data-bbox="319 608 655 704" data-label="Equation-Block">
+<math display="block">\begin{aligned} (K_f v, w) &amp;= \int_G (P_f g v, gw) dg \\ &amp;= \int_G (gv, f)(f, gw) dg. \end{aligned}</math>
+</div>
+<div data-bbox="28 714 976 753" data-label="Text">
+<p>Assume, for the moment, that <math>v</math> and <math>w</math> are continuous functions. Then this last expression can be written as</p>
+</div>
+<div data-bbox="147 755 852 958" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_G (gv, f)(f, gw) dg &amp;= \int_G \int_G v(g^{-1}a) \overline{f(a)} da \int_G f(b) w(g^{-1}b) db dg \\ &amp;= \int_G \int_G v(a) \overline{f(ga)} da \int_G f(gb) w(b) db dg \\ &amp;= \int_G \int_G k_f(a, b) v(a) w(b) da db \\ &amp;= \left( \int_G k_f(a, \cdot) v(a) da, w \right) \end{aligned}</math>
+</div>

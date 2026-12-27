@@ -1,0 +1,66 @@
+<div data-bbox="27 9 67 27" data-label="Page-Header">4.9</div>
+<div data-bbox="331 9 661 29" data-label="Page-Header">Relativistic wave equations</div>
+<div data-bbox="918 9 968 27" data-label="Page-Header">227</div>
+<div data-bbox="24 45 971 313" data-label="Text">
+<p>The situation for the representations with <math>s &gt; 0</math> is more subtle. In this case the <math>f</math>'s are not functions, but sections of a vector bundle, <math>E \rightarrow M</math>. Since <math>f(m) \in E_m</math>, and the vector space <math>E_m</math> varies with <math>m</math>, one cannot directly take the Fourier transform. What we shall do is embed <math>E</math> as a sub-bundle of a trivial bundle <math>E \rightarrow F</math>, where <math>F = M \times W</math> and <math>W</math> is a fixed vector space. We can then consider the trivial bundle <math>V^* \times W</math> (where <math>V^*</math> is the full energy momentum space, so <math>M \subset V^*</math>). We can then take the Fourier transform. The conditions that a (generalized) section <math>u</math> of <math>V^* \times W</math> have its support in <math>M</math> and take its values in the sub-bundle <math>E</math> will be expressed as certain algebraic conditions on <math>u</math> which translate into a system of partial differential equations for its Fourier transform. We shall illustrate this method for two examples: we shall show that <math>m^2 &gt; 0</math>, <math>s = \frac{1}{2}</math> representation can be realized as the space of solutions of the Dirac equation and that the <math>m^2 = 0</math>, <math>s = \pm 1</math> representations come from Maxwell's equations.</p>
+</div>
+<div data-bbox="52 314 877 336" data-label="Text">
+<p>Let us begin with Maxwell's equations. In free space, these equations are</p>
+</div>
+<div data-bbox="392 345 967 364" data-label="Equation-Block">
+<math display="block">d\omega = 0, \quad d*\omega = 0 \quad (9.12)</math>
+</div>
+<div data-bbox="27 376 967 419" data-label="Text">
+<p>where <math>\omega</math> is a two-form (the electromagnetic field). We can think of <math>\omega</math> as a function from <math>V</math> (Minkowski space) to <math>W = \Lambda^2(V^*)^c</math>. Then the Fourier transform</p>
+</div>
+<div data-bbox="325 432 666 476" data-label="Equation-Block">
+<math display="block">u = \frac{1}{(2\pi)^2} \int (\exp -ip \cdot x) \omega(x) dx</math>
+</div>
+<div data-bbox="29 482 119 500" data-label="Text">
+<p>satisfies</p>
+</div>
+<div data-bbox="427 501 967 520" data-label="Equation-Block">
+<math display="block">p \wedge u(p) = 0 \quad (9.13)</math>
+</div>
+<div data-bbox="27 524 73 541" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="416 543 967 562" data-label="Equation-Block">
+<math display="block">p \wedge *u(p) = 0. \quad (9.14)</math>
+</div>
+<div data-bbox="52 575 410 595" data-label="Text">
+<p>If <math>p \neq 0</math>, then (9.13) implies that</p>
+</div>
+<div data-bbox="428 605 562 624" data-label="Equation-Block">
+<math display="block">u(p) = p \wedge a</math>
+</div>
+<div data-bbox="27 635 970 678" data-label="Text">
+<p>where <math>a = a(p)</math> is determined up to adding some multiple of <math>p</math>. We first claim that if <math>u(p) \neq 0</math>, then (9.14) implies that <math>\|p\|^2 = 0</math>. Indeed, if <math>\|p\|^2 \neq 0</math>, then by replacing <math>a</math> by</p>
+</div>
+<div data-bbox="433 688 560 729" data-label="Equation-Block">
+<math display="block">a - \frac{(a, p)}{(p, p)} p,</math>
+</div>
+<div data-bbox="29 739 970 780" data-label="Text">
+<p>we can arrange that <math>a \perp p</math>. Then, by <math>\|p\|^2 \neq 0</math>, we can choose an 'orthonormal' basis of <math>V^*</math> such that</p>
+</div>
+<div data-bbox="376 794 618 813" data-label="Equation-Block">
+<math display="block">p = re_i \quad \text{and} \quad a = se_j</math>
+</div>
+<div data-bbox="27 824 367 844" data-label="Text">
+<p>for some <math>i \neq j = 0, 1, 2, 3</math>. Then</p>
+</div>
+<div data-bbox="422 857 601 875" data-label="Equation-Block">
+<math display="block">p \wedge a = rse_i \wedge e_j</math>
+</div>
+<div data-bbox="29 879 59 894" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="277 895 715 915" data-label="Equation-Block">
+<math display="block">*(p \wedge a) = \pm rse_k \wedge e_l \quad k \neq i, j, \quad l \neq i, j.</math>
+</div>
+<div data-bbox="29 918 76 935" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="301 937 691 957" data-label="Equation-Block">
+<math display="block">p \wedge *(p \wedge a) = \pm r^2 se_i \wedge e_k \wedge e_l \neq 0.</math>
+</div>

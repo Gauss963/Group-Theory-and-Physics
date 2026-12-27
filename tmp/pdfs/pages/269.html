@@ -1,0 +1,63 @@
+<div data-bbox="25 12 67 31" data-label="Page-Header">5.5</div>
+<div data-bbox="260 12 730 33" data-label="Page-Header">Description of tensors belonging to <math>W_\lambda</math></div>
+<div data-bbox="916 12 966 30" data-label="Page-Header">255</div>
+<div data-bbox="25 54 56 68" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="392 77 596 120" data-label="Equation-Block">
+<math display="block">E_t = \sum_{\substack{\sigma \in C_t \\ \pi \in R_t}} (\text{sgn } \sigma) \sigma \pi.</math>
+</div>
+<div data-bbox="27 142 970 204" data-label="Text">
+<p>(The elements <math>A_t</math>, <math>B_t</math> and <math>E_t</math> are in the 'group algebra' of <math>S_r</math> – the space of linear combinations of group elements. We can think of this space as <math>\mathcal{F}(S_r)</math> – the space of functions on <math>S_r</math> if we identify the group element <math>\tau</math> with the delta function <math>\delta_\tau</math>.)</p>
+</div>
+<div data-bbox="54 205 578 224" data-label="Text">
+<p>The element <math>E_t</math> acts on <math>T_r V</math> and we claim that</p>
+</div>
+<div data-bbox="238 235 755 256" data-label="Equation-Block">
+<math display="block">U_\lambda \otimes \mathbf{e}_t = \{\phi(\mathbf{e}_t), \phi \in \text{Hom}_{S_r}(F_\lambda, T_r V)\} = E_t(T_r V).</math>
+</div>
+<div data-bbox="27 267 968 328" data-label="Text">
+<p>In other words, we claim that the desired set of tensors is precisely the image of <math>T_r V</math> under <math>E_t</math>. For example, if <math>t = \frac{1}{3}</math>, then we claim that the corresponding space <math>\{\phi(\mathbf{e}_t)\}</math> is spanned by all tensors of the form</p>
+</div>
+<div data-bbox="253 340 744 358" data-label="Equation-Block">
+<math display="block">\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z} + \mathbf{y} \otimes \mathbf{x} \otimes \mathbf{z} - \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x} - \mathbf{z} \otimes \mathbf{x} \otimes \mathbf{y}</math>
+</div>
+<div data-bbox="30 369 848 391" data-label="Text">
+<p>while if <math>t = \frac{1}{2}</math> we would get the space spanned by all tensors of the form</p>
+</div>
+<div data-bbox="250 402 747 420" data-label="Equation-Block">
+<math display="block">\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z} + \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x} - \mathbf{y} \otimes \mathbf{x} \otimes \mathbf{z} - \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x}.</math>
+</div>
+<div data-bbox="30 433 661 452" data-label="Text">
+<p>To prove the claim, we first point out that for any <math>\pi \in S_r</math></p>
+</div>
+<div data-bbox="184 465 817 485" data-label="Equation-Block">
+<math display="block">\pi B_t = B_t \text{ if and only if } \pi \in R_t, \text{ i.e. if and only if } \pi\{t\} = \{t\}.</math>
+</div>
+<div data-bbox="27 500 970 625" data-label="Text">
+<p>Thus the map of <math>S_r \cdot B_t \rightarrow M_\lambda</math> sending <math>\pi B_t</math> into <math>\{\pi t\} = \pi\{t\}</math> is well defined. This extends to an identification of the space <math>\{(S_r \cdot B_t)\}</math> of all expressions <math>(\sum_{\pi \in S_r} a_\pi \pi) \cdot B_t \rightarrow \mathcal{F}(M_\lambda)</math> sending <math>(\sum a_\pi \pi) \cdot B_t</math> into <math>\sum a_\pi \delta_{\pi\{t\}}</math>. Under this map, <math>E_t = A_t \cdot B_t</math> goes into <math>\mathbf{e}_t</math>. Now <math>F_\lambda</math> is spanned by all linear combinations of <math>\tau \mathbf{e}_t</math> as <math>\tau</math> ranges over all of <math>S_r</math>. Since <math>F_\lambda</math> is irreducible, this means that we can identify <math>F_\lambda</math> with the space of all left multiples of <math>E_t</math> in the 'group ring' <math>F(S_r)</math> of <math>S_r</math>, i.e. with the set of all expressions <math>f \cdot E_t</math>, where <math>f = \sum a_\tau \tau</math>.</p>
+</div>
+<div data-bbox="30 625 970 687" data-label="Text">
+<p>We let <math>L_t</math> denote this space. In Chapter 2 we proved that multiplication by <math>E_t</math> on <math>F_\lambda</math> carries every element into some multiple of <math>\mathbf{e}_t</math>, hence left multiplication by <math>E_t</math> on <math>L_t</math> carries every element into some multiple of <math>E_t</math>. In particular,</p>
+</div>
+<div data-bbox="443 702 553 723" data-label="Equation-Block">
+<math display="block">E_t^2 = c_\lambda E_t</math>
+</div>
+<div data-bbox="30 737 968 776" data-label="Text">
+<p>where <math>c_\lambda</math> is some constant. We claim that <math>c_\lambda \neq 0</math>. In fact, let <math>f_\lambda = \dim L_t = \dim F_\lambda</math>. We claim that</p>
+</div>
+<div data-bbox="453 790 541 830" data-label="Equation-Block">
+<math display="block">c_\lambda = \frac{r!}{f_\lambda}.</math>
+</div>
+<div data-bbox="30 847 970 867" data-label="Text">
+<p>Indeed, consider the operation <math>\alpha</math> of right multiplication by <math>E_t</math> on the group ring, i.e.</p>
+</div>
+<div data-bbox="439 878 559 897" data-label="Equation-Block">
+<math display="block">\alpha(f) = f E_t.</math>
+</div>
+<div data-bbox="30 908 494 929" data-label="Text">
+<p>Then <math>\alpha(\mathcal{F}(S_r)) \subset L_t</math> and, for each <math>g E_t \in L_t</math>,</p>
+</div>
+<div data-bbox="374 940 626 960" data-label="Equation-Block">
+<math display="block">\alpha(g E_t) = g E_t E_t = c_\lambda g E_t.</math>
+</div>

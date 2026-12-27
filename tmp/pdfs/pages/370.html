@@ -1,0 +1,76 @@
+<div data-bbox="28 13 78 32" data-label="Page-Header">356</div>
+<div data-bbox="422 13 572 33" data-label="Page-Header">Appendix D</div>
+<div data-bbox="28 51 292 70" data-label="Text">
+<p>follows from (D.1) that</p>
+</div>
+<div data-bbox="282 80 716 224" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \|\xi' - \sum \beta'_p \varphi'_p\|^2 &amp;= \|\xi'\|^2 - \sum |\langle \xi', \varphi'_p \rangle|^2 \\
+ &amp;= \|\xi\|^2 - \sum |\langle \xi, \varphi_p \rangle|^2 \\
+ &amp;= \|\xi - \sum \langle \xi, \varphi_p \rangle \varphi_p\|^2 \\
+ &amp;= \|\xi - \sum \beta_p \varphi_p\|^2 \\
+ &amp;= 0.
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="28 236 970 299" data-label="Text">
+<p>We now proceed to the construction of <math>U</math>. Let <math>C = \varphi^\perp</math> be the subspace of <math>\mathcal{H}</math> consisting of all vectors orthogonal to <math>\varphi</math>. Let <math>\eta</math> be any vector in <math>C</math>, and let <math>\zeta = \varphi + \eta</math>. It follows that from (D.8) that every <math>\zeta'</math> is of the form <math>\zeta' = \alpha' \varphi' + \eta'</math> with <math>|\alpha| = 1</math>, and with</p>
+</div>
+<div data-bbox="321 310 671 329" data-label="Equation-Block">
+<math display="block">\langle \varphi', \eta' \rangle = 0 \quad \text{and} \quad \|\eta'\| = \|\eta\|.</math>
+</div>
+<div data-bbox="28 341 750 361" data-label="Text">
+<p>There is thus a unique <math>\zeta'</math> with <math>\alpha' = 1</math>, i.e. a unique <math>\zeta'</math> of the form</p>
+</div>
+<div data-bbox="433 373 563 392" data-label="Equation-Block">
+<math display="block">\zeta' = \varphi' + \eta'.</math>
+</div>
+<div data-bbox="28 403 598 423" data-label="Text">
+<p>This defines a <i>unique</i> <math>\eta'</math> for each <math>\eta \in C</math>. We thus set</p>
+</div>
+<div data-bbox="337 435 661 454" data-label="Equation-Block">
+<math display="block">U\eta = \text{the above } \eta' \quad \text{for } \eta \in C,</math>
+</div>
+<div data-bbox="28 466 967 526" data-label="Text">
+<p>and so we have some map <math>U</math> defined on <math>C</math>. Our strategy is to first show that <math>U</math> satisfies all the requirements of the theorem for vectors in <math>C</math>, and then to extend <math>U</math> to all of <math>\mathcal{H}</math> and show that it fulfils the requirements of the theorem.</p>
+</div>
+<div data-bbox="56 528 669 547" data-label="Text">
+<p>Let <math>\xi</math> and <math>\eta</math> be vectors in <math>C</math>. We know from (D.1) that</p>
+</div>
+<div data-bbox="369 560 627 579" data-label="Equation-Block">
+<math display="block">|\langle U\xi, U\eta \rangle| = |\langle \xi, \eta \rangle|.</math>
+</div>
+<div data-bbox="28 591 250 608" data-label="Text">
+<p>We also know that</p>
+</div>
+<div data-bbox="72 621 930 642" data-label="Equation-Block">
+<math display="block">|1 + \langle U\xi, U\eta \rangle|^2 = |\langle \varphi' + U\xi, \varphi' + U\eta \rangle|^2 = |\langle \varphi + \xi, \varphi + \eta \rangle|^2 = |1 + \langle \xi, \eta \rangle|^2.</math>
+</div>
+<div data-bbox="28 652 967 693" data-label="Text">
+<p>Now for any complex number, <math>\beta</math>, we have <math>|1 + \beta|^2 = 1 + |\beta|^2 + 2 \operatorname{Re} \beta</math>. It thus follows from the two preceding equations that</p>
+</div>
+<div data-bbox="257 705 741 725" data-label="Equation-Block">
+<math display="block">\operatorname{Re} \langle U\xi, U\eta \rangle = \operatorname{Re} \langle \xi, \eta \rangle \quad \text{for all } \xi, \eta \text{ in } C.</math>
+</div>
+<div data-bbox="28 736 967 796" data-label="Text">
+<p>For any vector <math>\xi \in C</math> we know that both <math>\lambda U\xi</math> and <math>U(\lambda\xi)</math> lie in the same line and have the same length. They thus differ by some complex number of absolute value 1, and we can write</p>
+</div>
+<div data-bbox="357 807 537 826" data-label="Equation-Block">
+<math display="block">U(\lambda\xi) = \theta_\xi(\lambda) U\xi</math>
+</div>
+<div data-bbox="28 828 102 845" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="353 848 661 869" data-label="Equation-Block">
+<math display="block">|\theta_\xi(\lambda)| = |\lambda|, \quad \operatorname{Re} \theta_\xi(\lambda) = \operatorname{Re} \lambda</math>
+</div>
+<div data-bbox="28 880 134 897" data-label="Text">
+<p>and thus</p>
+</div>
+<div data-bbox="368 909 626 931" data-label="Equation-Block">
+<math display="block">\theta_\xi(\lambda) = \lambda \quad \text{if } \lambda \text{ is real.}</math>
+</div>
+<div data-bbox="28 942 967 964" data-label="Text">
+<p>We now propose to show that for any two vectors, <math>\xi</math> and <math>\eta</math> in <math>C</math>, that <math>\theta_\xi = \theta_\eta</math>, that</p>
+</div>

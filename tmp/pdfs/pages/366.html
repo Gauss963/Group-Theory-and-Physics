@@ -1,0 +1,65 @@
+<div data-bbox="25 8 75 26" data-label="Page-Header">352</div>
+<div data-bbox="421 6 569 27" data-label="Page-Header">Appendix C</div>
+<div data-bbox="25 45 970 169" data-label="Text">
+<p>infinite unitary group, where no diagram would get sent to zero. In any event we can now use the determinantal form to evaluate the characters of <math>U_\lambda</math> in terms of the characters of the representations on spaces corresponding to single row diagrams, which after all are just the representations of <math>Gl(V)</math> on symmetric powers. Indeed, let us introduce the following notation: for each integer <math>k</math>, let <math>\langle k \rangle</math> be the function defined on <math>Gl(V)</math> by</p>
+</div>
+<div data-bbox="160 181 416 199" data-label="Equation-Block">
+<math display="block">\langle k \rangle(A) = 0 \quad \text{if} \quad k &lt; 0,</math>
+</div>
+<div data-bbox="160 206 287 224" data-label="Equation-Block">
+<math display="block">\langle 0 \rangle(A) = 1</math>
+</div>
+<div data-bbox="160 231 843 252" data-label="Equation-Block">
+<math display="block">\langle 1 \rangle(A) = \alpha_1 + \cdots + \alpha_d, \text{ where the } \alpha_i \text{ are the eigenvalues of } A</math>
+</div>
+<div data-bbox="160 257 731 278" data-label="Equation-Block">
+<math display="block">\langle 2 \rangle(A) = \alpha_1^2 + \cdots + \alpha_d^2 + \alpha_1 \alpha_2 + \alpha_1 \alpha_3 + \cdots + \alpha_{d-1} \alpha_d</math>
+</div>
+<div data-bbox="22 297 352 315" data-label="Text">
+<p>and, in general for <math>k</math> positive</p>
+</div>
+<div data-bbox="317 325 667 360" data-label="Equation-Block">
+<math display="block">\langle k \rangle(A) = \sum_{ki_1 \leq i_2 \leq \cdots \leq i_k \leq d} \alpha_{i_1} \cdots \alpha_{i_k}.</math>
+</div>
+<div data-bbox="22 376 964 417" data-label="Text">
+<p>By introducing a basis on <math>V</math> relative to which <math>A</math> is in lower triangular form, and the corresponding bases on <math>S^k(V)</math> it is easy to see that</p>
+</div>
+<div data-bbox="423 429 566 448" data-label="Equation-Block">
+<math display="block">\langle k \rangle = \chi_{S^k(V)}.</math>
+</div>
+<div data-bbox="22 460 964 500" data-label="Text">
+<p>It now follows from our homomorphism of <math>E</math> into <math>R(Gl(V))</math> and the determinantal form, (C.14), that</p>
+</div>
+<div data-bbox="364 512 964 533" data-label="Equation-Block">
+<math display="block">\chi_{U_\lambda} = \det(\langle \lambda_i - i + j \rangle). \quad (\text{C.25})</math>
+</div>
+<div data-bbox="22 533 173 552" data-label="Text">
+<p>In particular</p>
+</div>
+<div data-bbox="324 553 716 596" data-label="Equation-Block">
+<math display="block">\chi_{S^k(V)}(I) = \dim S^k(V) = \binom{d+k-1}{d-1}</math>
+</div>
+<div data-bbox="22 603 55 619" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="329 622 964 666" data-label="Equation-Block">
+<math display="block">\dim U_\lambda = \det \left( \binom{d+\lambda_i - i + j - 1}{d-1} \right). \quad (\text{C.26})</math>
+</div>
+<div data-bbox="22 681 810 700" data-label="Text">
+<p>We claim that a study of the determinant on the right will prove that</p>
+</div>
+<div data-bbox="337 713 964 756" data-label="Equation-Block">
+<math display="block">\dim U_\lambda = \frac{\prod(d+j-i)}{\prod(\text{hook lengths})}. \quad (\text{C.27})</math>
+</div>
+<div data-bbox="22 771 818 791" data-label="Text">
+<p>Indeed, writing out the binomial coefficients, the determinant becomes</p>
+</div>
+<div data-bbox="294 804 964 848" data-label="Equation-Block">
+<math display="block">\det \left( \frac{d(d+1) \cdots (d+\lambda_i - 1 + j - i)}{(\lambda_i + j - i)!} \right). \quad (\text{C.28})</math>
+</div>
+<div data-bbox="22 861 962 901" data-label="Text">
+<p>This is some polynomial in <math>d</math>, call it <math>P(d)</math>. The degree of this polynomial is <math>\lambda_1 + \cdots + \lambda_k</math> and the leading coefficient is</p>
+</div>
+<div data-bbox="394 912 591 956" data-label="Equation-Block">
+<math display="block">\det \left( \frac{1}{(\lambda_i + j - i)!} \right)</math>
+</div>

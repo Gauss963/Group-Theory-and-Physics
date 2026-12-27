@@ -1,0 +1,80 @@
+<div data-bbox="28 6 79 25" data-label="Page-Header">260</div>
+<div data-bbox="249 6 750 26" data-label="Page-Header">The irreducible representations of <math>SU(n)</math></div>
+<div data-bbox="260 40 734 86" data-label="Equation-Block">
+<math display="block">\Delta_2(A) = a_{11}a_{22} - a_{12}a_{21} = \det \begin{pmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{pmatrix}</math>
+</div>
+<div data-bbox="260 95 589 157" data-label="Equation-Block">
+<math display="block">\Delta_3(A) = \det \begin{pmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{pmatrix}</math>
+</div>
+<div data-bbox="28 167 972 208" data-label="Text">
+<p>etc. The main fact we will need is the so-called 'Gauss decomposition': if <math>A</math> is a matrix with <math>\Delta_i(A) \neq 0</math>, <math>i = 1, \dots, d</math>, then there exist unique matrices</p>
+</div>
+<div data-bbox="313 217 687 237" data-label="Equation-Block">
+<math display="block">C_+ \in N_+, \quad C_- \in N_- \quad \text{and} \quad \delta \in \hat{H},</math>
+</div>
+<div data-bbox="28 241 140 258" data-label="Text">
+<p>such that</p>
+</div>
+<div data-bbox="427 261 573 279" data-label="Equation-Block">
+<math display="block">A = C_- \delta C_+.</math>
+</div>
+<div data-bbox="28 302 413 321" data-label="Text">
+<p><i>Proof</i> The uniqueness is easy: if</p>
+</div>
+<div data-bbox="368 332 629 352" data-label="Equation-Block">
+<math display="block">C'_- \delta' C'_+ = A = C_- \delta C_+</math>
+</div>
+<div data-bbox="28 355 86 372" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="372 373 647 393" data-label="Equation-Block">
+<math display="block">C'_-^{-1} C_- = \delta' C'_+ C_+^{-1} \delta^{-1}.</math>
+</div>
+<div data-bbox="28 404 972 466" data-label="Text">
+<p>But the left-hand side of this equation is a lower triangular matrix with ones on the diagonal, while the right-hand side is upper triangular. The only way this can happen is for both sides to equal the identity. Thus</p>
+</div>
+<div data-bbox="308 477 691 496" data-label="Equation-Block">
+<math display="block">C_- = C'_- \quad \text{and} \quad \delta' C'_+ C'_+ \delta^{-1} = I.</math>
+</div>
+<div data-bbox="28 508 972 571" data-label="Text">
+<p>This second equation implies that <math>\delta'^{-1} \delta = C'_+ C_+^{-1}</math>. Again, the left-hand side is diagonal and the right-hand side is upper triangular with 1's on the diagonal. This can only happen if <math>\delta = \delta'</math> and <math>C_+ = C'_+</math>. This proves the uniqueness.</p>
+</div>
+<div data-bbox="58 572 674 591" data-label="Text">
+<p>To prove the existence, let us write a matrix <math>C \in N_+</math> as</p>
+</div>
+<div data-bbox="350 606 634 669" data-label="Equation-Block">
+<math display="block">C = \begin{pmatrix} 1 &amp; x_{12} &amp; x_{13} &amp; \cdots \\ 0 &amp; 1 &amp; x_{23} &amp; \cdots \\ \vdots &amp; \vdots &amp; \vdots &amp; \end{pmatrix}</math>
+</div>
+<div data-bbox="18 687 508 706" data-label="Text">
+<p>and write out the equations which say that</p>
+</div>
+<div data-bbox="357 719 620 737" data-label="Equation-Block">
+<math display="block">AC \text{ is lower triangular,}</math>
+</div>
+<div data-bbox="18 738 109 755" data-label="Text">
+<p>i.e. that</p>
+</div>
+<div data-bbox="381 760 593 780" data-label="Equation-Block">
+<math display="block">(AC)_{ij} = 0 \text{ for } i &lt; j.</math>
+</div>
+<div data-bbox="18 779 167 799" data-label="Text">
+<p>For example</p>
+</div>
+<div data-bbox="371 802 621 821" data-label="Equation-Block">
+<math display="block">(AC)_{12} = a_{11}x_{12} + a_{12}</math>
+</div>
+<div data-bbox="18 821 215 840" data-label="Text">
+<p>and the equation</p>
+</div>
+<div data-bbox="395 844 583 862" data-label="Equation-Block">
+<math display="block">a_{11}x_{12} + a_{12} = 0</math>
+</div>
+<div data-bbox="18 873 524 894" data-label="Text">
+<p>can be solved for <math>x_{12}</math> since <math>a_{11} \neq 0</math>. Similarly</p>
+</div>
+<div data-bbox="310 904 661 926" data-label="Equation-Block">
+<math display="block">(AC)_{13} = a_{11}x_{13} + a_{12}x_{23} + a_{13}</math>
+</div>
+<div data-bbox="310 931 661 952" data-label="Equation-Block">
+<math display="block">(AC)_{23} = a_{21}x_{13} + a_{22}x_{23} + a_{23}</math>
+</div>

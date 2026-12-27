@@ -1,0 +1,57 @@
+<div data-bbox="31 9 72 28" data-label="Page-Header">5.3</div>
+<div data-bbox="263 9 733 31" data-label="Page-Header">Decomposition of <math>T_r V</math> into irreducibles</div>
+<div data-bbox="920 12 968 30" data-label="Page-Header">251</div>
+<div data-bbox="30 49 971 109" data-label="Text">
+<p>projection operator of <math>F</math> onto the subspace spanned by <math>f_1</math> given by <math>\pi_1(f_j) = 0, j \neq 1</math>, <math>\pi_1(f_1) = f_1</math>. Then <math>(I \otimes \pi_1)(u \otimes f_1) = u \otimes f_1</math>, so the condition <math>(I \otimes \pi_1)L = L(I \otimes \pi_1)</math> implies that</p>
+</div>
+<div data-bbox="375 111 616 131" data-label="Equation-Block">
+<math display="block">L(u \otimes f_1) = L_{11}u \otimes f_1</math>
+</div>
+<div data-bbox="28 142 971 183" data-label="Text">
+<p>and similarly <math>L(u \otimes f_i) = L_{ii}u \otimes f_i</math> for each <math>i</math>. Let <math>\pi_{ij}f_i = f_j</math>, <math>\pi_{ij}f_j = f_i</math>. Then we see that <math>L_{ii} = L_{jj}</math> is the same operator, say <math>P</math>. Thus <math>L = P \otimes I</math>.</p>
+</div>
+<div data-bbox="56 184 738 204" data-label="Text">
+<p>We thus see that <math>\text{Hom}_{S_r}(W, W) \sim \text{Hom}(U, U)</math>. We thus write</p>
+</div>
+<div data-bbox="298 210 694 229" data-label="Equation-Block">
+<math display="block">\text{Hom}_{S_r}(T_r V, T_r V) = \oplus \text{Hom}(U_i, U_i).</math>
+</div>
+<div data-bbox="26 234 967 274" data-label="Text">
+<p>Now suppose that <math>R \in \text{Hom}(T_r V, T_r V)</math> commutes with all elements of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>. In terms of the decomposition</p>
+</div>
+<div data-bbox="347 286 641 306" data-label="Equation-Block">
+<math display="block">T_r(V) = \oplus W_i = \oplus U_i \otimes F_i</math>
+</div>
+<div data-bbox="23 311 384 330" data-label="Text">
+<p>let us write <math>R</math> in 'block form' as</p>
+</div>
+<div data-bbox="442 334 544 354" data-label="Equation-Block">
+<math display="block">R = (R_{ij})</math>
+</div>
+<div data-bbox="25 363 968 405" data-label="Text">
+<p>where <math>R_{ij} \in \text{Hom}(W_j, W_i)</math>. The assumption that <math>R</math> commutes with all of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math> says that</p>
+</div>
+<div data-bbox="344 408 642 428" data-label="Equation-Block">
+<math display="block">R_{ij} = (P_j \otimes I) = (P_i \otimes I)R_{ij},</math>
+</div>
+<div data-bbox="25 437 968 562" data-label="Text">
+<p>where the <math>P_i</math> and <math>P_j</math> can be chosen independently for <math>i \neq j</math>. Taking <math>P_i = I</math> and <math>P_j = 0</math> shows that <math>R_{ij} = 0</math> if <math>i \neq j</math> and <math>R_{ii}</math> commutes with all the <math>P_i \otimes I</math> on <math>W_i</math>. But then the argument that we gave above, this time with the roles of <math>U</math> and <math>F</math> interchanged, shows that <math>R</math> must be of the form <math>R = R_1 + \dots + R_r</math> with <math>R_i = I \otimes Q_i</math> on <math>W_i</math>. But all such operators are linear combinations of elements coming from <math>S_r</math>. We thus have proved that</p>
+</div>
+<div data-bbox="120 567 876 629" data-label="Text">
+<p>if <math>R</math> is a linear transformation which commutes with all of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>, then <math>R</math> is a linear combination of elements coming from <math>S_r</math>.</p>
+</div>
+<div data-bbox="28 635 970 718" data-label="Text">
+<p>Each <math>A \in Gl(V)</math> determines <math>T_r A</math> which then gives a linear operator on each <math>U_i</math>. Since <math>T_r AB = T_r A T_r B</math>, we see that we get a linear representation, <math>\rho_i</math>, of <math>Gl(V)</math> on <math>U_i</math>. Since the linear combinations of the <math>T_r A</math> span all of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>, we see that the <math>\rho_i(A)</math> span all of <math>\text{Hom}(U_i, U_i)</math>. In particular, the representation <math>\rho_i</math> of <math>Gl(V)</math> on <math>U_i</math> is irreducible.</p>
+</div>
+<div data-bbox="28 718 970 820" data-label="Text">
+<p>We claim that all the different <math>(\rho_i, U_i)</math> are inequivalent. Indeed, if <math>L: U_i \xrightarrow{\sim} U_j</math> commutes with all of <math>Gl(V)</math>, then for any <math>B \in \text{Hom}(F_i, F_j)</math>, <math>L \otimes B: W_i \rightarrow W_j</math> commutes with <math>\text{Hom}_{S_r}(T_r V, \overline{T_r V})</math>. But, by the preceding, this implies that <math>L \otimes B</math> is a linear combination of the elements of <math>S_r</math>. But each such element leaves the spaces <math>W_i</math> invariant. Hence <math>L = 0</math>. To summarize:</p>
+</div>
+<div data-bbox="26 821 968 863" data-label="Text">
+<p>There exist distinct irreducible representations <math>(\rho_i, U_i)</math> of <math>Gl(V)</math>, each associated with a different representation of <math>(\sigma_i, F_i)</math> of <math>S_r</math>. We have the decomposition</p>
+</div>
+<div data-bbox="316 869 666 890" data-label="Equation-Block">
+<math display="block">T_r V = U_1 \otimes F_1 \oplus \dots \oplus U_p \otimes F_p.</math>
+</div>
+<div data-bbox="26 895 970 979" data-label="Text">
+<p>If <math>f_i = \dim F_i</math> and <math>s_i = \dim U_i</math>, we see that each <math>T_r V</math> decomposes, under <math>Gl(V)</math> into a direct sum of <math>f_i</math> copies of each <math>U_i</math> and that <math>T_r V</math> decomposes under <math>S_r</math> into a direct sum of <math>s_i</math> copies of each <math>F_i</math>. Some of the <math>s_i</math> may equal zero, meaning that the corresponding <math>U_i</math> do not occur.</p>
+</div>

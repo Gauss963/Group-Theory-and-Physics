@@ -1,0 +1,76 @@
+<div data-bbox="20 12 61 31" data-label="Page-Header">4.9</div>
+<div data-bbox="323 12 654 32" data-label="Page-Header">Relativistic wave equations</div>
+<div data-bbox="912 12 963 30" data-label="Page-Header">233</div>
+<div data-bbox="20 47 964 110" data-label="Text">
+<p>Notice that in the <math>\frac{1}{2}</math> and <math>-\frac{1}{2}</math> entirely decouple. We can in fact get separate wave equations for each: indeed, consider the space of generalized functions from <math>V^*</math> to <math>\mathbb{C}^2</math> satisfying the equation</p>
+</div>
+<div data-bbox="430 120 962 140" data-label="Equation-Block">
+<math display="block">P^a u(p) = 0 \quad (9.29)_+</math>
+</div>
+<div data-bbox="20 144 55 161" data-label="Text">
+<p>i.e.</p>
+</div>
+<div data-bbox="212 162 714 207" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} p_0 - p_3 &amp; -(p_1 + ip_2) \\ -(p_1 - ip_2) &amp; p_0 + p_3 \end{pmatrix} \begin{pmatrix} u_1(p) \\ u_2(p) \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="20 216 677 237" data-label="Text">
+<p>This equation can have non-trivial solutions if and only if</p>
+</div>
+<div data-bbox="391 247 631 267" data-label="Equation-Block">
+<math display="block">\det P = \|p\|^2 = 0.</math>
+</div>
+<div data-bbox="20 270 132 287" data-label="Text">
+<p>As before</p>
+</div>
+<div data-bbox="434 289 587 308" data-label="Equation-Block">
+<math display="block">u = f\delta(\|p\|^2)</math>
+</div>
+<div data-bbox="20 319 319 340" data-label="Text">
+<p>with <math>f: M_0 \rightarrow \mathbb{C}^2</math> satisfying</p>
+</div>
+<div data-bbox="441 351 537 370" data-label="Equation-Block">
+<math display="block">P^a f = 0.</math>
+</div>
+<div data-bbox="48 382 658 402" data-label="Text">
+<p>Consider the representation of <math>Sl(2, \mathbb{C})</math> on <math>\mathbb{C}^2</math> given by</p>
+</div>
+<div data-bbox="428 414 551 432" data-label="Equation-Block">
+<math display="block">\tau_+(A) = A.</math>
+</div>
+<div data-bbox="20 444 764 465" data-label="Text">
+<p>Then the corresponding action on functions to <math>\mathbb{C}^2</math> sends <math>u(P)</math> into</p>
+</div>
+<div data-bbox="357 476 622 495" data-label="Equation-Block">
+<math display="block">u_A(p) = Au(A^{-1}pA^{*-1}).</math>
+</div>
+<div data-bbox="20 508 518 528" data-label="Text">
+<p>If <math>u</math> satisfies (9.29)<sub>+</sub> then so does <math>u_A(p)</math> since</p>
+</div>
+<div data-bbox="303 537 730 607" data-label="Equation-Block">
+<math display="block">\begin{aligned} P^a u_A(p) &amp;= P^a u(A^{-1}PA^{*-1}) \\ &amp;= A^{*-1}(A^*P^a A)u(A^{-1}PA^{*-1}) \\ &amp;= 0 \end{aligned}</math>
+</div>
+<div data-bbox="20 612 83 630" data-label="Text">
+<p>since</p>
+</div>
+<div data-bbox="363 631 672 650" data-label="Equation-Block">
+<math display="block">A^a = A^{-1} \quad \text{for } A \in Sl(2, \mathbb{C})</math>
+</div>
+<div data-bbox="20 654 70 671" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="298 672 568 692" data-label="Equation-Block">
+<math display="block">(APA^*)^a = A^{*-1}P^a A^{-1}.</math>
+</div>
+<div data-bbox="20 699 881 783" data-label="Text">
+<p>Taking <math>P = P_0 = \begin{pmatrix} 2 &amp; 0 \\ 0 &amp; 0 \end{pmatrix}</math> in (9.29)<sub>+</sub> shows that at <math>P_0</math>, <math>f</math> must be of the form</p>
+<math display="block">\begin{pmatrix} a_1 \\ 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="20 794 741 816" data-label="Text">
+<p>Let <math>Y_+</math> denote the one-dimensional space of such vectors. Then</p>
+</div>
+<div data-bbox="330 821 660 865" data-label="Equation-Block">
+<math display="block">\tau_+ \begin{pmatrix} e^{i\theta} &amp; b \\ 0 &amp; e^{-i\theta} \end{pmatrix} \begin{pmatrix} a \\ 0 \end{pmatrix} = \begin{pmatrix} e^{i\theta}a \\ 0 \end{pmatrix}.</math>
+</div>
+<div data-bbox="20 875 969 959" data-label="Text">
+<p>So the restriction of <math>\tau_\tau</math> to <math>E(2)_{c=0}</math> acts as the <math>\frac{1}{2}</math> representation of <math>Y</math>. Thus the set of functions from <math>M_0^+</math> to <math>\mathbb{C}^2</math> satisfying (9.29)<sub>+</sub> is the same as the set of all sections of <math>E_+</math>. Taking the Fourier transform of (9.29)<sub>+</sub> gives a partial differential equation known as the Weyl equation.</p>
+</div>

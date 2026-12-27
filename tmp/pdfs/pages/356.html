@@ -1,0 +1,33 @@
+<div data-bbox="25 13 74 32" data-label="Page-Header">
+<p>342</p>
+</div>
+<div data-bbox="418 13 567 33" data-label="Page-Header">
+<p>Appendix C</p>
+</div>
+<div data-bbox="25 49 973 275" data-label="Text">
+<p>We now set out to prove (C.10). We have <math>\lambda'_j = \lambda_j</math> for <math>j &lt; c</math>, where <math>c</math> is the integer entering into the definition of <math>a</math> and <math>r</math>. Thus any sequence in <math>S(\lambda', \lambda)</math> has all the <math>\lambda_{c-1}</math>'s good. Now let us see what happens when we try to change a bad <math>c</math> to a <math>c-1</math>. There are two problems which might occur with rule (1). We might worry that in adding the <math>c</math>'s a bad <math>c</math> might be to the right of a good <math>c</math> in the same row. This cannot happen because a <math>c</math> immediately following a bad <math>c</math> must itself be bad. Thus we may change all the bad <math>c</math>'s to <math>(c-1)</math>'s in any term of <math>O_{\lambda', \lambda}</math> provided that we do not worry about the second part of rule (1) which says that no two <math>(c-1)</math>'s can lie in the same column. We must show that this causes no trouble either. That is, we must show that no bad <math>c</math> can lie directly below a <math>c-1</math>. Suppose that a <math>c</math> lies below a <math>c-1</math>. So we have a situation like</p>
+</div>
+<div data-bbox="390 278 593 317" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccccc} c-1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ c &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{array}</math>
+</div>
+<div data-bbox="25 331 973 432" data-label="Text">
+<p>at some position. We wish to prove that the <math>c</math> is good. Moving to the right along the row with the <math>c</math>, we will encounter a certain number of <math>c</math>'s, followed by either an empty space or some number larger than <math>c</math>. On the row immediately above, the numbers must be non-decreasing, so <math>\geq c-1</math> and <math>&lt; c</math> as long as they lie above a <math>c</math>. So the picture looks like</p>
+</div>
+<div data-bbox="338 436 655 489" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccccc} c-1 &amp; c-1 \cdots c-1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ c &amp; c &amp; c &amp; 0 &amp; 0 &amp; 0 \\ &amp; &amp; \uparrow &amp; &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="25 500 973 725" data-label="Text">
+<p>Now from the definition of good and bad it follows that at any position in any sequence, the number of preceding good <math>(c-1)</math>'s is always <math>\geq</math> the number of preceding good <math>c</math>'s. Let us apply this to the position of the rightmost <math>c-1</math> sitting above the <math>c</math>, marked by an arrow. Since all the <math>c-1</math>'s are good, and we are reading from right to left and down rows, all the <math>(c-1)</math>'s are excess good <math>(c-1)</math>'s over good <math>c</math>'s, hence all the <math>c</math>'s occurring immediately below in the next row must be good. Hence any <math>c</math> which lies below a <math>c-1</math> must be good. Thus, in the diagrams which occur in <math>O_{\lambda', \lambda}\mu</math>, we may change all bad <math>c</math>'s to <math>(c-1)</math>'s and rules (1) and (2) will still be satisfied. But changing bad <math>c</math>'s to <math>(c-1)</math>'s is precisely the bijection we described between <math>S(\lambda', \lambda) - S(a(\lambda', \lambda))</math> and <math>S(r(\lambda', \lambda))</math>. Grouping together all the diagrams whose sequence belongs to <math>S(a(\lambda', \lambda))</math> and changing the bad <math>c</math>'s in the remaining diagrams to <math>(c-1)</math>'s proves (C.10).</p>
+</div>
+<div data-bbox="25 726 973 808" data-label="Text">
+<p>If <math>\lambda' \neq \lambda</math> then <math>a(\lambda', \lambda)</math> (is either empty or) has more good entries, and repeated application of <math>r</math> also increases the number of good entries since all the 1's are good. Hence repeated application of <math>r</math> and <math>a</math> always ends up with some <math>(\mu, \mu)</math> as was illustrated on p. 331. Hence, repeated application of (C.10) shows that</p>
+</div>
+<div data-bbox="118 818 973 878" data-label="Equation-Block">
+<math display="block">O_{\lambda', \lambda} = \sum a_\mu O_\mu, \text{ where each } \mu \text{ is a proper partition of } m \text{ and the } a_\mu \text{ are integers. The } a_\mu = 0 \text{ unless } \mu \geq \lambda. \text{ If } \lambda \text{ is proper then } a_\lambda = 1. \text{ Otherwise } a_\lambda = 0.</math>
+</div>
+<div data-bbox="25 890 973 930" data-label="Text">
+<p>We may solve for <math>O_{(0, \lambda)}</math> (with <math>\lambda</math> proper) in terms of <math>O_\mu</math> with resulting coefficient <math>\alpha_\lambda = 1</math>. Thus solving (C.11)</p>
+</div>
+<div data-bbox="188 940 973 965" data-label="Equation-Block">
+<math display="block">\text{we can write } O_\mu = \sum b_\mu^\alpha O_{(0, \beta)} \text{ with integer coefficients } b_\mu^\alpha \quad (C.12)</math>
+</div>

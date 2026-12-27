@@ -1,0 +1,54 @@
+<div data-bbox="172 9 824 31" data-label="Page-Header">
+<p>Compact groups, Haar measure, Peter–Weyl theorem</p>
+</div>
+<div data-bbox="920 9 970 27" data-label="Page-Header">
+<p>375</p>
+</div>
+<div data-bbox="28 46 970 89" data-label="Text">
+<p>Let us choose <math>h</math> to be a non-negative continuous function with support in <math>U</math>, and with <math>\int_G h(g) dg = 1</math>. Then it is easy to see that</p>
+</div>
+<div data-bbox="277 97 719 131" data-label="Equation-Block">
+<math display="block">|(R_h f)(a) - f(a)| = |(h * f)(a) - f(a)| &lt; \frac{\varepsilon}{2}.</math>
+</div>
+<div data-bbox="28 140 327 157" data-label="Text">
+<p>If <math>v</math> is continuous we have</p>
+</div>
+<div data-bbox="386 164 609 184" data-label="Equation-Block">
+<math display="block">|h * v(a)| \leq \|h\| \|v\|.</math>
+</div>
+<div data-bbox="28 195 602 215" data-label="Text">
+<p>Now choose a representative function, <math>p</math>, such that</p>
+</div>
+<div data-bbox="402 226 597 262" data-label="Equation-Block">
+<math display="block">\|f - p\| \leq \frac{\varepsilon}{2\|h\|}.</math>
+</div>
+<div data-bbox="28 262 92 279" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="159 285 838 320" data-label="Equation-Block">
+<math display="block">|f(a) - h * p(a)| \leq |f(a) - h * f(a)| + |h * f(a) - h * p(a)| \leq \frac{\varepsilon}{2} + \frac{\varepsilon}{2},</math>
+</div>
+<div data-bbox="28 335 459 355" data-label="Text">
+<p>proving the proposition with <math>q = h * p</math>.</p>
+</div>
+<div data-bbox="56 356 477 375" data-label="Text">
+<p>As an immediate corollary we obtain</p>
+</div>
+<div data-bbox="28 398 204 417" data-label="Section-Header">
+<p><b>Proposition E.5</b></p>
+</div>
+<div data-bbox="28 418 970 457" data-label="Text">
+<p>A compact group is commutative if and only if all its irreducible representations are one dimensional.</p>
+</div>
+<div data-bbox="28 480 970 584" data-label="Text">
+<p><i>Proof</i> If <math>G</math> is compact, then every irreducible representation must be finite dimensional. If <math>G</math> is not commutative, we can find <math>a</math> and <math>b</math> in <math>G</math> with <math>ab \neq ba</math>, and hence a continuous function <math>f</math>, with <math>f(ab) \neq f(ba)</math>. If all irreducible representations were one dimensional, all representative functions would be central, so that <math>f</math> could not be approximated by representative functions.</p>
+</div>
+<div data-bbox="28 584 970 751" data-label="Text">
+<p>Let us give some examples of non-finite compact groups. The most familiar example is the group <math>C_\infty = O^+(2)</math> of rotations in the plane. Its elements consist of rotations through angle <math>\theta</math>, where <math>\theta</math> is determined mod <math>2\pi</math>. In other words, the group is <math>\mathbb{R}/2\pi\mathbb{Z}</math>. If we use <math>\theta \pmod{2\pi}</math> to parametrize the group then it is clear that the Haar measure is <math>(1/2\pi) d\theta</math>. The group is commutative so that all its irreducible representations are one dimensional. Any one-dimensional representation is given by a <math>\mathbb{C}</math>-valued continuous function, <math>\varphi</math>, satisfying <math>\varphi(\theta_1 + \theta_2) = \varphi(\theta_1)\varphi(\theta_2)</math> and <math>\varphi(\theta + 2\pi) = \varphi(\theta)</math>. The only such functions are the exponential functions, <math>\chi^n</math>:</p>
+</div>
+<div data-bbox="416 761 582 781" data-label="Equation-Block">
+<math display="block">\chi^n(\theta) = \exp in\theta.</math>
+</div>
+<div data-bbox="28 792 970 957" data-label="Text">
+<p>The orthogonality relations between the characters reduce to the usual orthogonality relations between exponentials. The coefficients in (E.14) are the usual Fourier coefficients. The right-hand side of the first equation in (E.15) is the standard Fourier series expansion of <math>f</math>, and (E.15) asserts that the Fourier series converges in <math>L^2</math>, with the second assertion in (E.15) being the Plancharel formula for Fourier series. Proposition E.4 is then (a version of) the Weirstrass approximation theorem. The equation <math>\chi^m \cdot \chi^n = \chi^{m+n}</math> tells us all there is to know about the tensor product of two representations.</p>
+</div>

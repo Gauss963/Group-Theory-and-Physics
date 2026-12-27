@@ -1,0 +1,62 @@
+<div data-bbox="31 14 81 32" data-label="Page-Header">420</div>
+<div data-bbox="426 14 575 33" data-label="Page-Header">Appendix G</div>
+<div data-bbox="28 51 80 67" data-label="Text">
+<p>that</p>
+</div>
+<div data-bbox="391 81 600 102" data-label="Equation-Block">
+<math display="block">f_{a^{-1}} = f_g f_{g^{-1}a^{-1}g} f_g</math>
+</div>
+<div data-bbox="28 103 113 119" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="206 121 790 143" data-label="Equation-Block">
+<math display="block">\det(\text{id} - df_{g^{-1}}) = \det(\text{id} - f_h), \quad \text{where } h = g^{-1}a^{-1}g,</math>
+</div>
+<div data-bbox="28 153 970 194" data-label="Text">
+<p>and we are computing <math>df_h</math> acting on <math>TM_H = TG_e/TH_e</math>. Let <math>\xi</math> be an element of <math>TG_e</math> and let <math>(\exp t \xi) \cdot H</math> be the curve on <math>M</math> that it generates. Then</p>
+</div>
+<div data-bbox="216 204 780 224" data-label="Equation-Block">
+<math display="block">h(\exp t \xi) \cdot H = [h(\exp t \xi) h^{-1}] \cdot H = (\exp t [\text{Ad} h \xi]) \cdot H</math>
+</div>
+<div data-bbox="28 236 231 254" data-label="Text">
+<p>so, differentiating,</p>
+</div>
+<div data-bbox="340 267 653 286" data-label="Equation-Block">
+<math display="block">df_h = \text{Ad} h \quad \text{on} \quad TG_e/TH_e.</math>
+</div>
+<div data-bbox="28 299 359 317" data-label="Text">
+<p>Substituting into (G.19) gives</p>
+</div>
+<div data-bbox="258 329 968 380" data-label="Equation-Block">
+<math display="block">\chi(g) = \sum_{\substack{x=x \\ x=gH}} \frac{\sigma(g^{-1}ag)}{|\det(\text{id} - \text{Ad}(g^{-1}a^{-1}g)_{TG_e/TH_e})|} \quad (\text{G.21})</math>
+</div>
+<div data-bbox="28 392 646 409" data-label="Text">
+<p>which is the Frobenius formula for induced characters.</p>
+</div>
+<div data-bbox="28 412 970 514" data-label="Text">
+<p>Let us now look at the case where <math>G</math> is compact, to see if we can get the Frobenius reciprocity formula for induced characters. Let <math>\chi</math> be the character induced from the representation of <math>H</math> with character, <math>\sigma</math>, and let <math>\psi</math> be the character of some irreducible (hence finite-dimensional) representation of <math>G</math>, so that <math>\psi</math> is a smooth function on <math>G</math>. We can evaluate</p>
+</div>
+<div data-bbox="206 525 791 545" data-label="Equation-Block">
+<math display="block">\langle \chi, \bar{\psi} dg \rangle = \langle \hat{\pi}_{G*} \text{tr} \Delta^* \kappa, \bar{\psi} dg \rangle = \langle \text{tr} \Delta^* \kappa, (\hat{\pi}_{G*} \bar{\psi}) dg \rangle,</math>
+</div>
+<div data-bbox="28 557 970 617" data-label="Text">
+<p>the last expression being an evaluation in <math>G \times M</math> of a <math>\delta</math> section of <math>\square M</math> along <math>W</math> with a smooth section of <math>\square G</math> to get a number. This last expression has a more transparent meaning if we write it as</p>
+</div>
+<div data-bbox="271 628 723 672" data-label="Equation-Block">
+<math display="block">\iint \bar{\psi}(g) [\text{tr} g : E_x \rightarrow E_x] \delta(x - g^{-1} \cdot x) dg dx.</math>
+</div>
+<div data-bbox="28 683 970 744" data-label="Text">
+<p>According to (G.7) we can evaluate the expression as an honest integral over <math>W</math>. Now <math>W</math> is fibered over <math>M</math>, and so we can evaluate the integral by first integrating over the fibers and then over <math>M</math>. The fiber over <math>x = gH</math> is <math>G_x = gHg^{-1}</math>, and the integral over the fiber is'</p>
+</div>
+<div data-bbox="187 759 807 803" data-label="Equation-Block">
+<math display="block">\int \bar{\psi}(a) \sigma(g^{-1}ag) da = \int \bar{\psi}(gag^{-1}) \sigma(a) da = \int_H \bar{\psi}(a) \sigma(a) da,</math>
+</div>
+<div data-bbox="28 813 967 854" data-label="Text">
+<p>which is a constant, independent of <math>x</math>. Since the total volume of <math>G</math> and of <math>H</math> are both one, we conclude that the volume of <math>M</math> is also one, and conclude that</p>
+</div>
+<div data-bbox="322 865 966 908" data-label="Equation-Block">
+<math display="block">\langle \chi_\sigma, \bar{\psi} dg \rangle_G = \int_H \bar{\psi}|_H(a) \sigma(a) da. \quad (\text{G.22})</math>
+</div>
+<div data-bbox="28 919 967 960" data-label="Text">
+<p>The right-hand side is the integer giving the intertwining of the two finite-dimensional representations of <math>H</math>; if <math>\sigma</math> is irreducible, it is just the number of times that <math>\sigma</math> occurs in the</p>
+</div>

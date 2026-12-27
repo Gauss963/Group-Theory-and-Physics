@@ -1,0 +1,41 @@
+<div data-bbox="25 8 76 26" data-label="Page-Header">250</div>
+<div data-bbox="246 8 746 28" data-label="Page-Header"><i>The irreducible representations of <math>SU(n)</math></i></div>
+<div data-bbox="24 44 967 230" data-label="Text">
+<p>Now <math>S^r \text{Hom}(V, V)</math> is spanned by elements of the form <math>\mathbf{A} \otimes \mathbf{A} \otimes \cdots \otimes \mathbf{A}</math> and the image under <math>\varphi</math> of such an element is just <math>T_r A</math>. Thus the set of elements of the form <math>T_r A</math>, as <math>A</math> ranges over <math>\text{Hom}(V, V)</math> spans <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>. The group <math>Gl(V)</math> consists of those <math>A</math> in <math>\text{Hom}(V, V)</math> which are invertible. The set of linear combinations of <math>T_r A</math>, as <math>A</math> ranges over <math>Gl(V)</math>, will span a subspace of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>. On the other hand, any linear transformation can be approximated as closely as we like by an invertible transformation. Hence every element of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math> can be approximated by a linear combination of <math>T_r A</math> as the <math>A</math> range over <math>Gl(V)</math> and hence the subspace spanned by these linear combinations must already be the whole space. We have thus proved</p>
+</div>
+<div data-bbox="120 240 876 282" data-label="Text">
+<p>the space of linear combinations of <math>T_r A</math>, <math>A \in Gl(V)</math> is all of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math>.</p>
+</div>
+<div data-bbox="196 312 798 335" data-label="Section-Header">
+<h3>5.3 Decomposition of <math>T_r V</math> into irreducibles</h3>
+</div>
+<div data-bbox="24 356 964 418" data-label="Text">
+<p>Let <math>F_1, \dots, F_p</math> be the various inequivalent irreducible representations of <math>S_r</math>. We can decompose <math>T_r V</math> into a direct sum of irreducibles under <math>S_r</math> and collect together all the irreducibles equivalent to a given irreducible representation. That is, we can write</p>
+</div>
+<div data-bbox="349 427 647 446" data-label="Equation-Block">
+<math display="block">T_r V = W_1 \oplus W_2 \oplus \cdots \oplus W_p</math>
+</div>
+<div data-bbox="22 455 964 621" data-label="Text">
+<p>where <math>W_1</math> is a direct sum of <math>m_1</math> irreducible subspaces all equivalent to <math>F_1</math>, <math>W_2</math> is a direct sum of <math>m_2</math> irreducible subspaces all equivalent to <math>F_2</math>, etc., with possibly some of the <math>m_i = 0</math>, in which case the corresponding <math>W_i</math> do not occur. No element of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math> can carry any vector in <math>W_i</math> out of <math>W_i</math> so that every element of <math>\text{Hom}_{S_r}(T_r V, T_r V)</math> is a direct sum of operators on each <math>W_i</math>, and commuting with <math>S_r</math> there. Conversely, given an element of <math>\text{Hom}_{S_r}(W_i, W_i)</math> for each <math>i</math>, we can take the direct sum of these operators to get an operator of <math>T_r V</math> which commutes with <math>S_r</math>. Thus <math>\text{Hom}_{S_r}(T_r V, T_r V) = \oplus \text{Hom}_{S_r}(W_i, W_i)</math>.</p>
+</div>
+<div data-bbox="22 622 162 640" data-label="Text">
+<p>Let us write</p>
+</div>
+<div data-bbox="396 642 541 661" data-label="Equation-Block">
+<math display="block">W_i = U_i \otimes F_i</math>
+</div>
+<div data-bbox="24 681 964 804" data-label="Text">
+<p>where <math>U_i = \mathbb{C}^{m_i}</math>. By equation (6.6) of Chapter 2 we know that the linear combinations of the linear transformations coming from elements of <math>S_r</math> on <math>F_i</math> span all of <math>\text{Hom}(F_i, F_i)</math>. Thus, if <math>L \in \text{Hom}_{S_r}(W_i, W_i)</math>, then <math>L</math> must commute with all transformations of the form <math>I \otimes Q</math>, where <math>Q</math> is any transformation of <math>F_i</math>. (Let us drop the subscript <math>i</math> temporarily in the discussion, since the argument holds for every <math>i</math>.) Now any transformation of the form <math>P \otimes I</math> commutes with all <math>I \otimes Q</math>, since</p>
+</div>
+<div data-bbox="210 814 778 886" data-label="Equation-Block">
+<math display="block">\begin{aligned} (P \otimes I)(I \otimes Q)(u \otimes f) &amp;= (P \otimes I)(u \otimes Q f) = Pu \otimes Q f \\ &amp;= (I \otimes Q)(Pu \otimes f) \\ &amp;= (I \otimes Q)(P \otimes I)(u \otimes f). \end{aligned}</math>
+</div>
+<div data-bbox="24 896 673 917" data-label="Text">
+<p>Conversely, if <math>f_1, \dots, f_N</math> is a basis of <math>F</math>, then we may write</p>
+</div>
+<div data-bbox="360 920 628 953" data-label="Equation-Block">
+<math display="block">L(u \otimes f_i) = \sum_j L_{ij} u_i \otimes f_j</math>
+</div>
+<div data-bbox="24 956 960 978" data-label="Text">
+<p>as the most general operator on <math>U \otimes F</math>, where <math>L_{ij} \in \text{Hom}(U, U)</math>. Let <math>\pi_1</math> be the</p>
+</div>

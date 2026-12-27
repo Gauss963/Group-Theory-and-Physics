@@ -1,0 +1,44 @@
+<div data-bbox="31 9 83 28" data-label="Page-Header">410</div>
+<div data-bbox="426 9 575 30" data-label="Page-Header">Appendix G</div>
+<div data-bbox="123 47 829 66" data-label="Text">
+<p>if <math>W</math> is a subspace of <math>V</math> then we have the natural identification</p>
+</div>
+<div data-bbox="373 79 973 98" data-label="Equation-Block">
+<math display="block">\square V = \square W \otimes \square (V/W). \quad (\text{G.5})</math>
+</div>
+<div data-bbox="30 109 973 254" data-label="Text">
+<p>Let <math>M</math> be a differentiable manifold and let <math>TM</math> denote its tangent bundle. That is, <math>TM_x</math> is the tangent space to <math>M</math> at <math>x</math> for any <math>x \in M</math>. Then <math>\square (TM)_x</math> is a one-dimensional vector space attached to each <math>x</math>, and it is easy to see that these vector spaces fit together to form a smooth line bundle over <math>M</math>, which we denote by <math>\square TM</math>. Let <math>\rho</math> be a smooth section of this line bundle. If <math>x^1, \dots, x^n</math> are local coordinates on a coordinate chart, <math>U</math>, of <math>M</math>, then we get <math>n</math> vector fields, <math>(\partial/\partial x^1), \dots, (\partial/\partial x^n)</math> on <math>U</math>, and we define the function <math>\rho_U</math> by</p>
+</div>
+<div data-bbox="349 266 645 285" data-label="Equation-Block">
+<math display="block">\rho_U = \rho((\partial/\partial x^1), \dots, (\partial/\partial x^n)).</math>
+</div>
+<div data-bbox="30 296 973 377" data-label="Text">
+<p>It is easy to see that the transition law for a density is satisfied, and thus <math>\rho</math> can be regarded as a density on <math>M</math>. Conversely, starting with a smooth density, we get a section of <math>\square TM</math>. Thus the space of smooth densities can be identified with the space of smooth sections of the line bundle, <math>\square TM</math>.</p>
+</div>
+<div data-bbox="30 379 973 461" data-label="Text">
+<p>Let <math>M</math> and <math>N</math> be smooth manifolds. A smooth map, <math>f: M \rightarrow N</math> is called a <i>submersion</i> if its differential, <math>df_x: TM_x \rightarrow TN_{f(x)}</math> is surjective for all <math>x \in M</math>. Then the implicit function theorem guarantees that <math>f^{-1}(y)</math> is a submanifold of <math>M</math> for each <math>y \in N</math>. We denote this manifold by <math>M^y</math>. Then, for each <math>x \in M^y</math> the map <math>df_x</math> induces an isomorphism</p>
+</div>
+<div data-bbox="412 477 590 519" data-label="Equation-Block">
+<math display="block">\frac{TM_x}{(TM^y)_x} \sim TN_y,</math>
+</div>
+<div data-bbox="30 534 973 575" data-label="Text">
+<p>since the kernel of the map <math>df_x: TM_x \rightarrow TN_y</math> is precisely <math>(TM^y)_x</math>. We can now use (G.5) to write</p>
+</div>
+<div data-bbox="333 587 670 606" data-label="Equation-Block">
+<math display="block">\square TM_x \sim \square TN_{f(x)} \otimes \square TM_x^y.</math>
+</div>
+<div data-bbox="30 616 973 761" data-label="Text">
+<p>In this way, a density <math>\rho</math> on <math>M</math> can be written as <math>\rho = \rho_N \otimes \rho^f</math>, where <math>\rho_N</math> is a density on <math>N</math> and, for each <math>y \in M</math>, we get a density <math>\rho_y^f</math> on <math>f^{-1}(y)</math>. If <math>\rho</math> has compact support, then each <math>\rho_y^f</math> has compact support and we can integrate it over <math>f^{-1}(y)</math>. In this way, by the process of ‘integration over the fiber’ we pass from a smooth density on <math>M</math> to a smooth density on <math>N</math>. Suppose that <math>(z, y)</math> are local coordinates on <math>M</math> with <math>y</math> local coordinates on <math>N</math>, so that <math>f(z, y) = y</math>, and thus <math>z</math> can be used as local coordinates on each fiber. If <math>\rho</math> is supported in such a neighborhood then we can write</p>
+</div>
+<div data-bbox="411 777 583 796" data-label="Equation-Block">
+<math display="block">\rho = \rho(z, y) dz dy</math>
+</div>
+<div data-bbox="30 811 973 852" data-label="Text">
+<p>(where, of course, <math>z = (z_1, \dots, z_k)</math>, <math>dz = dz_1 \cdots dz_k</math>, <math>dy = dy_1 \cdots dy_l</math>). Then integration over the fiber assigns to <math>\rho</math> the density</p>
+</div>
+<div data-bbox="409 861 591 905" data-label="Equation-Block">
+<math display="block">\left( \int \rho(z, y) dz \right) dy</math>
+</div>
+<div data-bbox="30 916 973 957" data-label="Text">
+<p>on <math>N</math>. If <math>u</math> is any smooth function on <math>N</math> with support in such a neighborhood, then we can write <math>f^*u</math> as <math>u(y)</math>. Then, by (G.1),</p>
+</div>

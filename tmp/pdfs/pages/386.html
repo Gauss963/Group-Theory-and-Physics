@@ -1,0 +1,74 @@
+<div data-bbox="31 9 81 28" data-label="Page-Header">372</div>
+<div data-bbox="426 11 574 31" data-label="Page-Header">Appendix E</div>
+<div data-bbox="28 48 84 65" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="149 66 848 112" data-label="Equation-Block">
+<math display="block">R_{f_1} R_{f_2} = \int_G \int_G f_1(a) f_2(b) r_{ab} da db = \int_G \int_G f_1(ab^{-1}) f_2(b) db r_a da</math>
+</div>
+<div data-bbox="28 121 108 138" data-label="Text">
+<p>and so</p>
+</div>
+<div data-bbox="151 149 970 170" data-label="Equation-Block">
+<math display="block">R_{f_1} R_{f_2} = R_{f_1 * f_2}. \quad (\text{E.10})</math>
+</div>
+<div data-bbox="28 179 970 200" data-label="Text">
+<p>If <math>r^1</math> and <math>r^2</math> are inequivalent irreducible representations we have for the matrix elements</p>
+</div>
+<div data-bbox="273 210 720 253" data-label="Equation-Block">
+<math display="block">r_{ij}^1 * r_{kl}^2(g) = \sum r_{ij}^1(g) \int_G r_{ij}^1(b^{-1}) r_{kl}^2(b) db = 0</math>
+</div>
+<div data-bbox="28 255 113 272" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="118 273 970 315" data-label="Equation-Block">
+<math display="block">r_{ij}^1 * r_{kl}^2 = 0 \text{ if } r^1 \text{ and } r^2 \text{ are inequivalent irreducible finite-dimensional representations,} \quad (\text{E.11})</math>
+</div>
+<div data-bbox="28 326 426 346" data-label="Text">
+<p>and a similar argument shows that</p>
+</div>
+<div data-bbox="134 356 970 378" data-label="Equation-Block">
+<math display="block">r_{ij} * r_{kl} = (1/n) \delta_{jk} r_{il} \text{ if } r \text{ is an irreducible representation of degree } n. \quad (\text{E.12})</math>
+</div>
+<div data-bbox="28 387 800 407" data-label="Text">
+<p>Taking the trace of (E.11) and (E.13) gives, for irreducible characters</p>
+</div>
+<div data-bbox="341 417 970 460" data-label="Equation-Block">
+<math display="block">\chi^i * \chi^j = \begin{cases} 0 &amp; \text{if } \chi^i \neq \chi^j \\ (1/\chi^i(e)) \chi^i &amp; \text{if } \chi^i = \chi^j \end{cases} \quad (\text{E.13})</math>
+</div>
+<div data-bbox="28 471 507 492" data-label="Text">
+<p>where <math>\chi^j</math> and <math>\chi^i</math> are irreducible characters.</p>
+</div>
+<div data-bbox="61 493 649 513" data-label="Text">
+<p>Combining (E.10) with (E.13) shows once again that</p>
+</div>
+<div data-bbox="431 524 568 546" data-label="Equation-Block">
+<math display="block">P_i = \chi^i(e) R_{\chi^i}</math>
+</div>
+<div data-bbox="28 558 970 661" data-label="Text">
+<p>is a projection operator for any unitary representation, <math>r</math>. We first propose to show that the sum of all these projections, as <math>\chi^i</math> ranges over all the finite-dimensional irreducible characters, is the identity operator. The following amounts to the same thing: we want to show that if <math>v</math> is a vector in the representation space such that <math>P_i v = 0</math> for all <math>i</math>, then <math>v = 0</math>. Indeed, let us define the function <math>f</math> by</p>
+</div>
+<div data-bbox="409 672 580 692" data-label="Equation-Block">
+<math display="block">f(g) = \langle v, r_g v \rangle.</math>
+</div>
+<div data-bbox="28 693 92 711" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="198 713 823 757" data-label="Equation-Block">
+<math display="block">\overline{f * \chi^i}(a) = \int_G \langle v, \chi^i(b) r_{ab^{-1}} v \rangle db = (1/\chi^i(e)) \langle v, r_a P_i v \rangle = 0.</math>
+</div>
+<div data-bbox="28 767 970 828" data-label="Text">
+<p>Now the function <math>f</math> is continuous, and hence has an expansion in terms of the (orthogonal system of functions given by) the matrix coefficients, <math>r_{ij}^k</math>, as <math>r^k</math> ranges over the irreducible representations of <math>G</math>: if we set</p>
+</div>
+<div data-bbox="416 838 970 860" data-label="Equation-Block">
+<math display="block">c_{ij}^k(f) = (f, r_{ij}^k) \quad (\text{E.14})</math>
+</div>
+<div data-bbox="28 860 84 878" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="237 885 970 929" data-label="Equation-Block">
+<math display="block">f = \sum n_k^\dagger c_{ij}^k(f) r_{ij}^k, \quad \|f\|^2 = \sum n_k \left( \sum_{i,j} |c_{ij}^k(f)|^2 \right). \quad (\text{E.15})</math>
+</div>
+<div data-bbox="28 939 967 961" data-label="Text">
+<p>This is true for any <math>f \in L^2(G)</math> by virtue of that portion of the Peter–Weyl theorem that</p>
+</div>

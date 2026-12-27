@@ -1,0 +1,69 @@
+<div data-bbox="176 9 827 31" data-label="Page-Header">
+<p>Compact groups, Haar measure, Peter–Weyl theorem</p>
+</div>
+<div data-bbox="924 9 973 28" data-label="Page-Header">
+<p>373</p>
+</div>
+<div data-bbox="31 48 371 67" data-label="Text">
+<p>we have already proved. Now</p>
+</div>
+<div data-bbox="269 69 731 145" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{tr } R_f^k R_{f^*}^k &amp;= \sum_{i,j} \int_G f(a) r_{ij}^k(a) da \int \bar{f}(b) \bar{r}_{ij}(b) db \\ &amp;= \sum |c_{ij}^k(\bar{f})|^2 \end{aligned}</math>
+</div>
+<div data-bbox="31 154 900 176" data-label="Text">
+<p>and thus, since <math>\|f\|^2 = \|\bar{f}\|^2</math> we can rewrite the second equation in (E.15) as</p>
+</div>
+<div data-bbox="383 183 973 205" data-label="Equation-Block">
+<math display="block">\|f\|^2 = \sum n_k \text{tr } R_f^k R_{f^*}^k. \quad (\text{E.16})</math>
+</div>
+<div data-bbox="31 213 814 233" data-label="Text">
+<p>Now for any representation and any continuous function, <math>f</math>, we have</p>
+</div>
+<div data-bbox="337 237 973 261" data-label="Equation-Block">
+<math display="block">R_{f^*} = R_{\bar{f}_j} \text{ where } \bar{f}(g) = \overline{f(g^{-1})} \quad (\text{E.17})</math>
+</div>
+<div data-bbox="31 270 644 289" data-label="Text">
+<p>as can be easily verified. We can thus rewrite (E.16) as</p>
+</div>
+<div data-bbox="392 294 973 318" data-label="Equation-Block">
+<math display="block">\|f\|^2 = \sum n_k \text{tr } R_{\bar{f}_* f^*}^k. \quad (\text{E.18})</math>
+</div>
+<div data-bbox="31 325 973 367" data-label="Text">
+<p>Equations (E.14)–(E.18) are valid for all functions <math>f</math>. Let us now apply (E.18) to the function <math>f</math> given by <math>f(g) = \langle v, r_g v \rangle</math>. We know that</p>
+</div>
+<div data-bbox="437 375 558 395" data-label="Equation-Block">
+<math display="block">f * \chi^{-k} = 0</math>
+</div>
+<div data-bbox="31 395 186 412" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="423 409 572 430" data-label="Equation-Block">
+<math display="block">\bar{f} * f * \chi^k = 0.</math>
+</div>
+<div data-bbox="31 431 78 448" data-label="Text">
+<p>But</p>
+</div>
+<div data-bbox="378 445 629 469" data-label="Equation-Block">
+<math display="block">(\bar{f} * f * \chi^k)(e) = \text{tr } R_{\bar{f}_* f^*}^k,</math>
+</div>
+<div data-bbox="31 478 973 519" data-label="Text">
+<p>and we conclude from (E.18) that <math>f = 0</math>. Since the function <math>f</math> is continuous, we conclude that <math>f(e) = 0</math>, which is just the assertion <math>v = 0</math>.</p>
+</div>
+<div data-bbox="31 520 973 706" data-label="Text">
+<p>We have thus proved that no <math>v</math> is orthogonal to all the spaces <math>P_i H</math>, where <math>H</math> is the Hilbert space of the representation and <math>P_i</math> ranges over all the projections associated with the finite-dimensional irreducible representations. To complete the proof of the Peter–Weyl theorem, it suffices to show that if <math>P_i v = v</math>, then <math>v</math> lies in a finite-dimensional invariant subspace. Let <math>W</math> be the space spanned by all the vectors <math>r_a v</math>, <math>a \in G</math>. We will show that <math>W</math> is finite dimensional, and, in fact, has dimensional at most <math>n_i^2</math>. For this it suffices to show that any collection of more than <math>n_i^2</math> vectors of the form <math>r_a v</math> must be linearly dependent, or that the matrix whose entries are <math>\langle r_a v, r_a v \rangle</math> is singular. This will certainly be the case if we can show that functions <math>f_j</math> given by</p>
+</div>
+<div data-bbox="266 714 731 735" data-label="Equation-Block">
+<math display="block">f_j(g) = \langle v, r_{ga_j} v \rangle = f(ga_j), \quad f(b) = \langle v, r_b v \rangle</math>
+</div>
+<div data-bbox="31 739 345 758" data-label="Text">
+<p>are linearly dependent. But,</p>
+</div>
+<div data-bbox="332 767 667 787" data-label="Equation-Block">
+<math display="block">n_i(f * \bar{\chi}^i)(b) = \langle v, r_b P_i v \rangle = f(b)</math>
+</div>
+<div data-bbox="31 790 112 807" data-label="Text">
+<p>and so</p>
+</div>
+<div data-bbox="335 808 718 958" data-label="Equation-Block">
+<math display="block">\begin{aligned} f(ga) &amp;= n_i \int_G f(gab^{-1}) \chi_i(b) db \\ &amp;= n_i \int_G f(ba^{-1}g^{-1}) \chi_i(b^{-1}) db \\ &amp;= n_i \int_G f(b) \chi_i(b^{-1}ga) db \end{aligned}</math>
+</div>

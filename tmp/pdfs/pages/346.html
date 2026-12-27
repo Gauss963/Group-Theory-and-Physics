@@ -1,0 +1,72 @@
+<div data-bbox="31 11 80 30" data-label="Page-Header">
+<p>332</p>
+</div>
+<div data-bbox="425 11 573 31" data-label="Page-Header">
+<p>Appendix C</p>
+</div>
+<div data-bbox="31 49 970 90" data-label="Text">
+<p>It is clear that the end results of the sequence of <math>r</math> and <math>a</math> operations when applied to any <math>(\lambda', \lambda)</math> gives a set of <math>(\mu', \mu)</math> with <math>\mu \geq \lambda</math>.</p>
+</div>
+<div data-bbox="31 90 970 171" data-label="Text">
+<p>Let <math>(\lambda', \lambda)</math> be a partition pair and let <math>t</math> be a <math>\lambda</math> tableau. The group <math>C_t^{\lambda', \lambda}</math> is the subgroup of <math>S_n</math> consisting of those permutations which do not move the numbers of <math>t</math> which lie outside of the positions corresponding to <math>\lambda'</math> and permute the numbers lying in the same column of <math>\lambda'</math>. Thus if</p>
+</div>
+<div data-bbox="308 185 637 222" data-label="Equation-Block">
+<math display="block">t = \frac{1}{4} \quad \frac{2}{5} \quad \frac{3}{6} \quad \text{and} \quad \lambda' = (3, 1)</math>
+</div>
+<div data-bbox="31 224 83 240" data-label="Text">
+<p>then</p>
+</div>
+<div data-bbox="268 242 513 265" data-label="Equation-Block">
+<math display="block">C_t^{\lambda', \lambda} = S_{\{1,4\}} = \{e, (14)\}</math>
+</div>
+<div data-bbox="31 274 279 294" data-label="Text">
+<p>while if <math>\lambda' = (3, 2)</math> then</p>
+</div>
+<div data-bbox="271 304 741 327" data-label="Equation-Block">
+<math display="block">C_t^{\lambda', \lambda} = S_{\{1,4\}} \times S_{\{2,5\}} = \{e, (14), (25), (14)(25)\}.</math>
+</div>
+<div data-bbox="31 340 412 362" data-label="Text">
+<p>We let <math>e_t^{\lambda', \lambda} \in \mathcal{F}(M_\lambda)</math> be defined by</p>
+</div>
+<div data-bbox="380 370 616 407" data-label="Equation-Block">
+<math display="block">e_t^{\lambda', \lambda} = \sum_{\sigma \in C_t^{\lambda', \lambda}} (\text{sgn } \sigma) \sigma_{\underline{t}}.</math>
+</div>
+<div data-bbox="31 416 970 521" data-label="Text">
+<p>It is easy to check that <math>\pi e_t^{\lambda', \lambda} = e_{\pi t}^{\lambda', \lambda}</math> for any <math>\pi = S_n</math>. We let <math>F_{\lambda', \lambda} \subset \mathcal{F}(M_\lambda)</math> denote the space spanned by the <math>e_t^{\lambda', \lambda}</math> as <math>t</math> ranges over all tableaux. When <math>\lambda' = 0</math> then <math>F_{0, \lambda} = \mathcal{F}(M_\lambda)</math>. When <math>\lambda' = \lambda</math> (so that the <math>\lambda_i</math> are non-increasing: we say that <math>\lambda</math> is a <i>proper</i> partition or diagram) then the space <math>F_{\lambda, \lambda}</math> is just the space <math>F_\lambda</math> that gives the irreducible representations of <math>S_n</math>. So the spaces <math>F_{\lambda', \lambda}</math> are intermediate between <math>\mathcal{F}(M_\lambda)</math> and <math>F_\lambda</math>.</p>
+</div>
+<div data-bbox="31 520 970 564" data-label="Text">
+<p>If <math>\mu'_i \leq \mu''_i</math> (for all <math>i</math>) then it is easy to see that <math>C_t^{\mu', \mu} \subset C_t^{\mu'', \mu}</math> and hence that <math>e_t^{\mu'', \mu}</math> is a linear combination of some <math>e_s^{\mu', \mu}</math>. Thus <math>F_{\mu', \mu} \subset F_{\mu', \mu}</math>.</p>
+</div>
+<div data-bbox="31 563 970 646" data-label="Text">
+<p>Let <math>(\mu', \mu)</math> be a partition pair and <math>(\mu', v) = r(\mu', \mu)</math> so that <math>v</math> differs from <math>\mu</math> only in the <math>(c-1)</math>st and <math>c</math>th rows. We can therefore form the Radon transform <math>R = R_{\mu, v}: \mathcal{F}(M_\mu) \rightarrow \mathcal{F}(M_v)</math>. Recall that <math>F_{\mu', \mu}</math> is a subspace of <math>\mathcal{F}(M_\mu)</math>, that <math>F_{a(\mu', \mu)} \subset F_{\mu', \mu}</math> and that <math>F_{r(\mu', \mu)}</math> is a subspace of <math>\mathcal{F}(M_v)</math>. We claim that</p>
+</div>
+<div data-bbox="412 656 597 678" data-label="Equation-Block">
+<math display="block">R(F_{\mu', \mu}) = F_{r(\mu', \mu)}</math>
+</div>
+<div data-bbox="31 677 77 693" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="391 697 547 719" data-label="Equation-Block">
+<math display="block">R(F_{a(\mu', \mu)}) = 0.</math>
+</div>
+<div data-bbox="31 738 970 758" data-label="Text">
+<p><i>Proof</i> Let <math>t</math> be any <math>\mu</math> tableau and let <math>E_t</math> be the element of the group algebra defined by</p>
+</div>
+<div data-bbox="397 767 600 805" data-label="Equation-Block">
+<math display="block">E_t = \sum_{\sigma \in C_t^{\mu', \mu}} (\text{sgn } \sigma) \sigma</math>
+</div>
+<div data-bbox="31 808 112 830" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="388 844 505 864" data-label="Equation-Block">
+<math display="block">E_t \underline{t} = e_t^{\mu', \mu}.</math>
+</div>
+<div data-bbox="31 868 88 885" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="393 887 493 908" data-label="Equation-Block">
+<math display="block">R \underline{t} = \sum \underline{s}</math>
+</div>
+<div data-bbox="31 918 970 960" data-label="Text">
+<p>where the sum extends over various tabloids obtained by leaving a subset of the <math>c</math>th row of size <math>\mu'_c</math> on the <math>c</math>th row and moving the rest up to the <math>(c-1)</math>st row. One of</p>
+</div>

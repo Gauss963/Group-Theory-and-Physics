@@ -1,0 +1,56 @@
+<div data-bbox="31 9 80 27" data-label="Page-Header">376</div>
+<div data-bbox="428 12 575 31" data-label="Page-Header">Appendix E</div>
+<div data-bbox="27 45 970 149" data-label="Text">
+<p>As our second group, consider the orthogonal group in two dimensions, <math>O(2) = D_\infty</math>. It contains <math>C_\infty</math> as a normal commutative subgroup of index 2, and <math>O(2)</math> is the semidirect product of <math>C_\infty</math> with <math>\mathbb{Z}_2</math>: let <math>\tau</math> denote any reflection in <math>O(2)</math>, and let us denote rotation through angle <math>\theta</math> by <math>\rho_\theta</math>. Then every element of the group is either of the form <math>\rho_\theta</math> (if it is a rotation) or of the form <math>\tau\rho_\theta</math> (if it is a reflection), and we have the relations</p>
+</div>
+<div data-bbox="386 159 611 180" data-label="Equation-Block">
+<math display="block">\tau^2 = 1, \quad \tau\rho_\theta\tau = \rho_{-\theta}.</math>
+</div>
+<div data-bbox="27 190 735 211" data-label="Text">
+<p>If <math>f</math> is any continuous function on <math>O(2)</math> it is easy to check that</p>
+</div>
+<div data-bbox="239 220 754 265" data-label="Equation-Block">
+<math display="block">\int_G f(g) dg = \frac{1}{4\pi} \int_0^{2\pi} f(\rho_\theta) d\theta + \frac{1}{4\pi} \int_0^{2\pi} f(\tau\rho_\theta) d\theta</math>
+</div>
+<div data-bbox="22 278 964 383" data-label="Text">
+<p>is invariant under left (and right) translations and hence gives the formula for the invariant integral. Let us construct irreducible representations of <math>O(2)</math> by analogy with our construction of the irreducible representations of the finite dihedral groups. We get two one-dimensional representations coming from the representations of <math>\mathbb{Z}_2</math>, regarded as the quotient group <math>O(2)/O^+(2)</math>. These have characters</p>
+</div>
+<div data-bbox="371 392 511 411" data-label="Equation-Block">
+<math display="block">\varphi^1: \varphi^1(g) = 1</math>
+</div>
+<div data-bbox="22 414 70 431" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="371 433 689 453" data-label="Equation-Block">
+<math display="block">\varphi^2: \varphi(\rho_\theta) = 1, \quad \varphi(\tau\rho_\theta) = -1.</math>
+</div>
+<div data-bbox="22 464 964 484" data-label="Text">
+<p>We also have the two-dimensional irreducible representations, <math>r^k</math>, <math>k = 1, 2, \dots</math>, given by</p>
+</div>
+<div data-bbox="383 494 613 592" data-label="Equation-Block">
+<math display="block">\begin{aligned} r_{\rho_\theta}^k &amp;= \begin{pmatrix} e^{ik\theta} &amp; 0 \\ 0 &amp; e^{-ik\theta} \end{pmatrix} \\ r_{\tau\rho_\theta}^k &amp;= \begin{pmatrix} 0 &amp; e^{-ik\theta} \\ e^{ik\theta} &amp; 0 \end{pmatrix} \end{aligned}</math>
+</div>
+<div data-bbox="22 602 335 623" data-label="Text">
+<p>with character, <math>\chi^k</math>, given by</p>
+</div>
+<div data-bbox="330 633 657 654" data-label="Equation-Block">
+<math display="block">\chi^k(\rho_\theta) = 2 \cos k\theta \quad \chi^k(\tau\rho_\theta) = 0.</math>
+</div>
+<div data-bbox="22 665 964 810" data-label="Text">
+<p>We claim that these are all the irreducible representations. To prove this it suffices to show that the characters listed above form an orthonormal basis for the space of central function in <math>L^2(G)</math>. Now if a function, <math>f</math>, is central, then <math>f(\rho_{-\theta}\tau\rho_\theta) = f(\tau\rho_{2\theta}) = f(\tau)</math>, so that <math>f</math> is a constant on elements of the form <math>\tau\rho_\theta</math>, while <math>f(\tau\rho_\theta\tau) = f(\rho_{-\theta})</math> so that <math>f</math> is an even function of <math>\theta</math>. By a linear combination of <math>\varphi^1</math> and <math>\varphi^2</math> we can obtain all the constant functions of <math>\tau\rho_\theta</math> and the cosines form an orthonormal basis for the even functions, proving that we have indeed found all the irreducible representations of <math>D_\infty</math>. We have</p>
+</div>
+<div data-bbox="322 821 667 842" data-label="Equation-Block">
+<math display="block">\varphi_1 \cdot \chi = \chi \quad \text{for any character, } \chi</math>
+</div>
+<div data-bbox="356 846 633 866" data-label="Equation-Block">
+<math display="block">\varphi_2 \cdot \varphi_2 = \varphi_1, \quad \varphi_2 \cdot \chi^k = \chi^k</math>
+</div>
+<div data-bbox="22 867 70 885" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="220 886 768 908" data-label="Equation-Block">
+<math display="block">\chi^k \cdot \chi^l = \chi^{k+l} + \chi^{k-l} \quad (k \neq l), \quad \chi^k \cdot \chi^k = \chi^{2k} + \varphi_1 + \varphi_2,</math>
+</div>
+<div data-bbox="22 918 964 959" data-label="Text">
+<p>since <math>4 \cos k\theta \cos l\theta = 2 \cos(k+l)\theta + 2 \cos(k-l)\theta</math>. This gives us the decomposition of the tensor product of two representations.</p>
+</div>

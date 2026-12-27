@@ -1,0 +1,54 @@
+<div data-bbox="172 9 823 29" data-label="Page-Header">
+<p>Compact groups, Haar measure, Peter–Weyl theorem</p>
+</div>
+<div data-bbox="920 9 970 27" data-label="Page-Header">
+<p>367</p>
+</div>
+<div data-bbox="24 45 109 61" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="301 62 568 106" data-label="Equation-Block">
+<math display="block">K_f v = \int_G k_f(a, \cdot) v(a) da.</math>
+</div>
+<div data-bbox="24 116 970 178" data-label="Text">
+<p>Thus <math>K_f</math> is given as an integral operator with the continuous kernel <math>k_f</math>. In particular, <math>K_f</math> carries any bounded set in <math>L^2(G)</math> into an equicontinuous set, and hence is a compact operator:</p>
+</div>
+<div data-bbox="210 185 778 214" data-label="Equation-Block">
+<math display="block">|K_f v(b_1) - K_f v(b_2)| \leq \|v\| \sup_{a \in G} |k_f(a, b_1) - k_f(a, b_2)|.</math>
+</div>
+<div data-bbox="24 225 970 287" data-label="Text">
+<p>Finally, since <math>K_f</math> was obtained from <math>P_f</math> by averaging over the group, it follows in the usual fashion that <math>K_f</math> commutes with all elements of <math>G</math>. If <math>f</math> lies in some invariant subspace, <math>W</math>, then it is clear that <math>K_f(L^2(G)) \subset W</math>. The operator <math>K_f</math> is self-adjoint and</p>
+</div>
+<div data-bbox="317 296 670 339" data-label="Equation-Block">
+<math display="block">(K_f f, f) = \int_G (P_f g f, g f) dg &gt; 0</math>
+</div>
+<div data-bbox="24 350 970 494" data-label="Text">
+<p>since <math>(P_f g f, g f) \geq 0</math> for all <math>g</math> and <math>(P_f f, f) = 1</math>. Thus <math>K_f \neq 0</math>. Therefore <math>K_f</math>, being a compact operator, has an eigenspace corresponding to some non-zero eigenvalue, and this eigenspace must be finite dimensional (since <math>K_f</math> is compact) and invariant under <math>G</math> (since <math>K_f</math> commutes with the elements of <math>G</math>). Thus, if <math>W</math> is a non-trivial invariant subspace of <math>L^2(G)</math>, we have produced a non-trivial invariant subspace of <math>W</math> which is finite dimensional (and hence closed). If <math>W</math> is irreducible, this subspace must coincide with <math>W</math>, proving the proposition.</p>
+</div>
+<div data-bbox="24 495 970 557" data-label="Text">
+<p>Now let <math>U_i</math> be a fundamental sequence of neighborhoods of <math>e</math>, and let <math>f_i \geq 0</math> be a sequence of continuous functions with <math>\text{supp } f_i \subset U_i</math> and <math>f_i(e) &gt; 0</math>. By multiplying <math>f_i</math> by a suitable constant we may further assume that <math>\int |f_i(g)| dg = 1</math>. We set</p>
+</div>
+<div data-bbox="362 566 620 610" data-label="Equation-Block">
+<math display="block">R_i = R_{f_i} = \int_G f(a) a da</math>
+</div>
+<div data-bbox="21 621 533 642" data-label="Text">
+<p>in the regular representation, and notice that</p>
+</div>
+<div data-bbox="104 650 881 696" data-label="Equation-Block">
+<math display="block">R_i v(b) = \int_G f_i(a) v(a^{-1}b) da = \int_G f_i(ab^{-1}) v(a^{-1}) da = \int_G f_i(ba^{-1}) v(a) da</math>
+</div>
+<div data-bbox="21 706 967 747" data-label="Text">
+<p>so that <math>R_i</math> is an integral operator with continuous kernel <math>h_i(a, b) = f_i(ba^{-1})</math> and hence is compact. On the other hand, the sequence <math>R_i v</math> approaches <math>v</math> as <math>i \rightarrow \infty</math>. Indeed,</p>
+</div>
+<div data-bbox="307 756 690 853" data-label="Equation-Block">
+<math display="block">\begin{aligned} \|R_i v - v\| &amp;= \left\| \int_G f_i(a) (av - v) da \right\| \\ &amp;\leq \int_{U_i} |f_i(a)| \|av - v\| da \end{aligned}</math>
+</div>
+<div data-bbox="21 862 886 885" data-label="Text">
+<p>which approaches zero since <math>\int_G |f_i(a)| da = 1</math> and <math>av \rightarrow v</math> as <math>a \rightarrow e</math>. Let us write</p>
+</div>
+<div data-bbox="210 892 770 924" data-label="Equation-Block">
+<math display="block">L^2(G) = H_{0,i} + \sum_j H_{j,i} \quad (\text{Hilbert space direct sum}),</math>
+</div>
+<div data-bbox="21 933 965 956" data-label="Text">
+<p>where <math>H_{0,i}</math> is the zero eigenspace of <math>R_i</math> and the <math>H_{j,i}</math> are non-zero eigenspaces, and hence</p>
+</div>

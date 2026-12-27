@@ -1,0 +1,41 @@
+<div data-bbox="28 9 79 28" data-label="Page-Header">414</div>
+<div data-bbox="424 9 574 31" data-label="Page-Header">Appendix G</div>
+<div data-bbox="25 46 284 66" data-label="Text">
+<p>for any <math>u \in C_0^\infty(X)</math>, thus</p>
+</div>
+<div data-bbox="429 79 970 98" data-label="Equation-Block">
+<math display="block">w\rho = l_*\sigma_{w\rho}. \quad (\text{G.8})</math>
+</div>
+<div data-bbox="25 108 637 129" data-label="Text">
+<p>If <math>f: X \rightarrow Y</math> is a proper map, it follows from (G.3) that</p>
+</div>
+<div data-bbox="337 141 970 161" data-label="Equation-Block">
+<math display="block">f_*(w\rho) = f_*l_*\sigma_{w\rho} = (fi)_*\sigma_{w\rho}. \quad (\text{G.9})</math>
+</div>
+<div data-bbox="25 171 970 253" data-label="Text">
+<p>If the map <math>f_i</math> is a submersion, then we can conclude that the generalized density <math>f_*(w\rho)</math> is actually smooth. For example, suppose that <math>f: X \rightarrow Y</math> is a submersion and that <math>W</math> intersects each fiber transversally. Then <math>f_i</math> is a submersion, and we conclude that any <math>\delta</math> density along <math>W</math> pushes forward to a smooth density on <math>Y</math> given by (G.9).</p>
+</div>
+<div data-bbox="25 254 970 419" data-label="Text">
+<p>So far we have been considering (generalized) functions and densities. On a product manifold, <math>Z \times X</math>, it is convenient to consider objects which transform as functions in one of the variables and as densities in the other, for instance, an object whose local expression would be <math>k(w, x)dx</math>. If <math>k</math> is smooth, we shall call such an object a smooth section of <math>\square X</math> over <math>Z \times X</math>. Similarly, one can talk of generalized sections of <math>\square X</math> over <math>Z \times X</math>. (A little later on we shall define the notion of generalized section of any vector bundle over a manifold.) If <math>\kappa</math> is such a generalized section, it defines a linear transformation <math>K: C_0^\infty(X) \rightarrow C^{-\infty}(Z)</math> by the formula</p>
+</div>
+<div data-bbox="270 429 750 450" data-label="Equation-Block">
+<math display="block">\langle Ku, \rho \rangle = \langle \kappa, \rho u \rangle \quad \text{for any } \rho \in C_0^\infty(\square Z)</math>
+</div>
+<div data-bbox="25 460 970 564" data-label="Text">
+<p>where <math>\rho u</math> is the obvious smooth section of compact support of <math>\square Z</math> over <math>Z \times X</math>. We say that <math>\kappa</math> is the <i>kernel</i> of <math>K</math>. (The Schwartz kernel theorem, which we shall not need, asserts that any continuous linear map, <math>K: C_0^\infty(X) \rightarrow C^{-\infty}(Z)</math> has a kernel.) If <math>\kappa</math> is smooth, and is given by <math>\kappa = kdx</math>, where <math>k</math> is a smooth function on <math>Z \times X</math> and <math>dx</math> a smooth density on <math>X</math>, then it is easy to check that <math>Ku \in C^\infty(Z)</math> and is given by</p>
+</div>
+<div data-bbox="350 574 640 618" data-label="Equation-Block">
+<math display="block">(Ku)(w) = \int_X k(z, x)u(x)dx.</math>
+</div>
+<div data-bbox="25 628 970 670" data-label="Text">
+<p>We can write the same formula in the general case if we interpret integration over <math>X</math> as the push forward <math>\pi_{Z*}</math>, where <math>\pi_Z</math> denotes the projection of <math>Z \times X</math> onto <math>Z</math>:</p>
+</div>
+<div data-bbox="417 682 572 701" data-label="Equation-Block">
+<math display="block">Ku = \pi_{Z*}(\kappa u).</math>
+</div>
+<div data-bbox="25 716 970 921" data-label="Text">
+<p>Suppose we are given a smooth map <math>h: Z \rightarrow X</math>. This defines a continuous linear map <math>h^*: C_0^\infty(X) \rightarrow C^\infty(Z)</math>, and we can look for the kernel corresponding to this map. We claim that the kernel exists and is in fact a <math>\delta</math> section of <math>\square X</math> associated to the submanifold of <math>Z \times X</math> consisting of graph <math>h</math>. To prove this fact, it is clearly sufficient to verify that <math>h^*</math> is given by such a <math>\delta</math> section when operating on smooth functions <math>u</math> of small support. Let <math>x_1, \dots, x_l</math> be local coordinates on some neighborhood, <math>U</math>, of <math>X</math>, and let <math>z_1, \dots, z_k</math> be local coordinates on some open subset of <math>h^{-1}U \subset W</math>. Then <math>x_1 - h_1(z_1, \dots, z_k), \dots, x_l - h_l(z_1, \dots, z_k)</math> are local normal coordinates to graph <math>h</math>. We shall write these coordinates as <math>x - h(z)</math>. Then <math>h^*u(z) = u(h(z))</math>, which we can write symbolically as</p>
+</div>
+<div data-bbox="333 931 661 976" data-label="Equation-Block">
+<math display="block">h^*u(z) = \int_X \delta(x - h(z))u(x)dx,</math>
+</div>

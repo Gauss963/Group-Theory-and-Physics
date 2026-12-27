@@ -1,0 +1,65 @@
+<div data-bbox="31 12 81 31" data-label="Page-Header">310</div>
+<div data-bbox="424 12 571 33" data-label="Page-Header">Appendix A</div>
+<div data-bbox="31 51 560 70" data-label="Text">
+<p>open parallelepiped spanned by the <math>\mathbf{u}</math>'s, so that</p>
+</div>
+<div data-bbox="228 82 770 102" data-label="Equation-Block">
+<math display="block">P(\mathbf{u}_1, \dots, \mathbf{u}_k) = x_1 \mathbf{u}_1 + \dots + x_k \mathbf{u}_k \quad 0 \leq x_i &lt; 1, \text{ all } i.</math>
+</div>
+<div data-bbox="31 112 973 257" data-label="Text">
+<p>By the discreteness of <math>L</math>, any bounded set can contain only finitely many elements of <math>L</math>. Thus the above parallelepiped contains finitely many, say <math>N</math>, elements, <math>\mathbf{w}_1, \dots, \mathbf{w}_N</math> of <math>L</math>. The coefficients of each of the <math>\mathbf{w}</math>'s, when expressed in terms of the <math>\mathbf{u}</math>'s all lie between zero and one and are strictly less than one. Thus no two <math>\mathbf{w}</math>'s can differ from one another by a linear combination of the <math>\mathbf{u}</math>'s with integer coefficients. Let us introduce the following notation. For any real number, <math>x</math>, the symbol <math>[x]</math> denotes the largest integer less than or equal to <math>x</math>. For any vector</p>
+</div>
+<div data-bbox="371 270 571 288" data-label="Equation-Block">
+<math display="block">\mathbf{c} = x_1 \mathbf{u}_1 + \dots + x_k \mathbf{u}_k</math>
+</div>
+<div data-bbox="31 291 105 307" data-label="Text">
+<p>we set</p>
+</div>
+<div data-bbox="350 310 653 330" data-label="Equation-Block">
+<math display="block">[\mathbf{c}] = [x_1] \mathbf{u}_1 + \dots + [x_k] \mathbf{u}_k.</math>
+</div>
+<div data-bbox="31 341 244 360" data-label="Text">
+<p>Thus, for any <math>\mathbf{c} \in L</math>,</p>
+</div>
+<div data-bbox="381 373 614 392" data-label="Equation-Block">
+<math display="block">\mathbf{c} - [\mathbf{c}] \in P(\mathbf{u}_1, \dots, \mathbf{u}_k),</math>
+</div>
+<div data-bbox="31 394 130 411" data-label="Text">
+<p>and also</p>
+</div>
+<div data-bbox="252 414 743 434" data-label="Equation-Block">
+<math display="block">\mathbf{c} + \mathbf{w}_j - [\mathbf{c} + \mathbf{w}_j] \in P(\mathbf{u}_1, \dots, \mathbf{u}_k) \quad j = 1, \dots, N.</math>
+</div>
+<div data-bbox="31 445 240 463" data-label="Text">
+<p>We can thus write</p>
+</div>
+<div data-bbox="365 476 968 497" data-label="Equation-Block">
+<math display="block">\mathbf{c} + \mathbf{w}_j - [\mathbf{c} + \mathbf{w}_j] = \mathbf{w}_{\phi(j)} \quad (*)_j</math>
+</div>
+<div data-bbox="31 507 973 589" data-label="Text">
+<p>for some <math>\phi(j)</math>, where the assignment <math>j \rightarrow \phi(j)</math> depends on <math>\mathbf{c}</math>. We claim that <math>\phi</math> is one-to-one: if <math>\phi(i) = \phi(j)</math> then subtracting <math>(*)_i</math> from <math>(*)_j</math> will express <math>\mathbf{w}_j - \mathbf{w}_i</math> as a linear combination of the <math>\mathbf{u}</math>'s with integer coefficients, which is impossible. If we add all the equations <math>(*)_j</math>, the <math>\mathbf{w}</math>'s cancel since each <math>\mathbf{w}</math> occurs exactly once on both sides. We get</p>
+</div>
+<div data-bbox="323 600 673 619" data-label="Equation-Block">
+<math display="block">N\mathbf{c} = [\mathbf{c} + \mathbf{w}_1] + \dots + [\mathbf{c} + \mathbf{w}_N].</math>
+</div>
+<div data-bbox="31 631 413 650" data-label="Text">
+<p>Thus every <math>\mathbf{c} \in L</math> can be written as</p>
+</div>
+<div data-bbox="389 664 608 682" data-label="Equation-Block">
+<math display="block">\mathbf{c} = r_1 \mathbf{u}_1 + \dots + r_k \mathbf{u}_k</math>
+</div>
+<div data-bbox="31 692 973 774" data-label="Text">
+<p>where each <math>r</math> is a rational number with denominator <math>N</math>, where <math>N</math> is the number of elements of <math>L</math> in <math>P(\mathbf{u}_1, \dots, \mathbf{u}_k)</math>. We would like to choose the <math>\mathbf{u}</math>'s so that <math>N = 1</math>, i.e. that 0 is the only element of <math>L</math> lying in the parallelepiped. Any other choice of <math>k</math> linearly independent <math>\mathbf{v}</math>'s in <math>L</math> can be written as</p>
+</div>
+<div data-bbox="450 789 547 807" data-label="Equation-Block">
+<math display="block">\mathbf{v}_i = r_{ij} \mathbf{u}_j</math>
+</div>
+<div data-bbox="31 816 973 857" data-label="Text">
+<p>where the matrix <math>(r_{ij})</math> has rational entries. Let <math>\text{Vol } P</math> denote the <math>(k</math>-dimensional) volume of the parallelepiped, <math>P</math>. Then</p>
+</div>
+<div data-bbox="269 868 730 889" data-label="Equation-Block">
+<math display="block">\text{Vol } P(\mathbf{v}_1, \dots, \mathbf{v}_k) = \det(r_{ij}) \text{Vol } P(\mathbf{u}_1, \dots, \mathbf{u}_k).</math>
+</div>
+<div data-bbox="31 898 973 940" data-label="Text">
+<p>Now <math>\det(r_{ij})</math> is a positive rational number with denominator <math>N^k</math>. Thus we can choose the <math>\mathbf{v}</math>'s so that their parallelepiped has minimal volume. We claim that <math>P(\mathbf{v}_1, \dots, \mathbf{v}_k)</math></p>
+</div>

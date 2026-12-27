@@ -1,0 +1,72 @@
+<div data-bbox="172 16 823 36" data-label="Page-Header">
+<p>Compact groups, Haar measure, Peter–Weyl theorem</p>
+</div>
+<div data-bbox="920 16 967 33" data-label="Page-Header">
+<p>361</p>
+</div>
+<div data-bbox="31 55 94 71" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="305 75 694 96" data-label="Equation-Block">
+<math display="block">TS_{n,j}w - S_{n,j}w = (1/n)(T^{n,j}w - w) \rightarrow 0</math>
+</div>
+<div data-bbox="31 99 60 113" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="414 117 507 133" data-label="Equation-Block">
+<math display="block">T\bar{w} = \bar{w}.</math>
+</div>
+<div data-bbox="31 138 90 154" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="272 158 726 177" data-label="Equation-Block">
+<math display="block">T^nw = T^n\bar{w} + T^n(w - \bar{w}) = \bar{w} + T^n(w - \bar{w})</math>
+</div>
+<div data-bbox="31 182 60 196" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="276 200 504 219" data-label="Equation-Block">
+<math display="block">S_nw = \bar{w} + S_n(w - \bar{w})</math>
+</div>
+<div data-bbox="31 229 207 248" data-label="Text">
+<p>By assumption,</p>
+</div>
+<div data-bbox="399 254 595 273" data-label="Equation-Block">
+<math display="block">w - S_{n,j}w \rightarrow w - \bar{w}</math>
+</div>
+<div data-bbox="31 275 77 291" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="399 295 618 314" data-label="Equation-Block">
+<math display="block">w - S_{n,j}w \in (I - T)V.</math>
+</div>
+<div data-bbox="31 326 379 347" data-label="Text">
+<p>Hence <math>w - \bar{w} \in \overline{(I - T)V}</math> so that</p>
+</div>
+<div data-bbox="419 359 576 378" data-label="Equation-Block">
+<math display="block">S_n(w - \bar{w}) \rightarrow 0,</math>
+</div>
+<div data-bbox="26 390 972 602" data-label="Text">
+<p>which is what we want to prove. (If we only assume that <math>S_{n,j}w \rightarrow \bar{w}</math> weakly, the argument proceeds in much the same fashion but uses the Hahn–Banach theorem. We conclude, as before, that <math>f(Tw - \bar{w}) = 0</math> holds for any continuous linear function, and hence <math>Tw = \bar{w}</math>. It also follows that <math>w - \bar{w} \in \overline{(I - T)V}</math>. Indeed, if not, there would exist some linear function, <math>f</math>, vanishing on <math>\overline{(I - T)V}</math> with <math>f(w - \bar{w}) \neq 0</math>. But <math>w - S_{n,j}w \in (I - T)V</math> and <math>f(w - S_{n,j}w) \rightarrow f(w - \bar{w})</math>, yielding a contradiction.) Notice that if <math>T</math> is a unitary operator on a Hilbert space, then for any <math>w</math> we can find a weakly convergent subsequence of <math>S_{n,j}w</math> since the unit sphere of a Hilbert space is weakly compact. Thus for any unitary operator in a Hilbert space our theorem guarantees that <math>S_nw</math> converges to an invariant element for any <math>w</math>. This is the usual form of the mean ergodic theorem.</p>
+</div>
+<div data-bbox="31 603 972 663" data-label="Text">
+<p>We now apply the theorem to the construction of an invariant integral on a totally bounded group. Let <math>V</math> be the space of uniformly continuous functions on <math>G</math> with the norm taken to be the sup norm, i.e.</p>
+</div>
+<div data-bbox="403 676 594 706" data-label="Equation-Block">
+<math display="block">\|f\| = \sup_{g \in G} |f(g)|.</math>
+</div>
+<div data-bbox="31 716 972 798" data-label="Text">
+<p>(If <math>G</math> is compact every continuous function is uniformly continuous and <math>V</math> is simply the space of continuous functions.) If we take all the <math>g_k</math>'s that entered into the definition of uniform boundedness and arrange them into a sequence, we clearly get some sequence <math>\{g_k\}</math> which is dense in <math>V</math>. Define the operator <math>T</math> on <math>V</math> by the formula</p>
+</div>
+<div data-bbox="368 809 626 847" data-label="Equation-Block">
+<math display="block">(Tf)(g) = \sum_k \frac{1}{2^k} f(g_k^{-1}g)</math>
+</div>
+<div data-bbox="31 860 930 882" data-label="Text">
+<p>If <math>|f(a) - f(b)| &lt; \varepsilon</math> whenever <math>a^{-1}b \in U</math>, where <math>U</math> is some neighborhood of <math>e</math>, then</p>
+</div>
+<div data-bbox="238 893 758 930" data-label="Equation-Block">
+<math display="block">|Tf(a) - Tf(b)| = \sum_k \frac{1}{2^k} |f(g_k^{-1}a) - f(g_k^{-1}b)| &lt; \varepsilon</math>
+</div>
+<div data-bbox="31 945 972 966" data-label="Text">
+<p>so that <math>T</math> does map <math>V</math> into itself, and it is clear that <math>\|T^n f\| \leq \|f\|</math> for all <math>n</math> and <math>f</math>. Now</p>
+</div>

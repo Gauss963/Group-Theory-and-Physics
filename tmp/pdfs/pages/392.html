@@ -1,0 +1,50 @@
+<div data-bbox="28 11 78 30" data-label="Page-Header">378</div>
+<div data-bbox="423 11 571 32" data-label="Page-Header">Appendix E</div>
+<div data-bbox="26 47 970 68" data-label="Text">
+<p>means that for any <math>\varepsilon &gt; 0</math> we can find a finite set, <math>\{a_1, \dots, a_k\}</math> of elements if <math>G</math> such that</p>
+</div>
+<div data-bbox="365 78 623 108" data-label="Equation-Block">
+<math display="block">\min_i d_f(a, a_i) &lt; \varepsilon \quad a \in G.</math>
+</div>
+<div data-bbox="26 119 970 202" data-label="Text">
+<p>It follows that the same is true if we replace <math>d_f</math> by <math>d_F</math>, and thus the group <math>G_F</math> is uniformly bounded. (We could, if we like, complete it relative to the metric <math>d_F</math> and obtain a compact group, <math>\bar{G}_F</math>). We can now apply our theorem concerning the existence and uniqueness of Haar measure to conclude the following result due to von-Neumann.</p>
+</div>
+<div data-bbox="26 224 200 242" data-label="Section-Header">
+<h3>Proposition E.6</h3>
+</div>
+<div data-bbox="26 244 970 284" data-label="Text">
+<p>Let <math>A</math> denote the space of almost periodic functions on the group <math>G</math>. There is a unique linear functional, <math>\mu</math>, on <math>A</math> which satisfies</p>
+</div>
+<div data-bbox="391 296 596 341" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mu(1) &amp;= 1 \\ \mu(f) &amp;\geq 0 \quad \text{if } f \geq 0 \end{aligned}</math>
+</div>
+<div data-bbox="26 343 73 360" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="291 363 697 384" data-label="Equation-Block">
+<math display="block">\mu(f_g) = \mu(f), \quad \text{where } f_g(a) = f(g^{-1}a).</math>
+</div>
+<div data-bbox="26 397 970 562" data-label="Text">
+<p>We can use the functional <math>\mu</math> to introduce a scalar product, <math>(f_1, f_2) = \mu(f_1 \bar{f}_2)</math> on the space of almost periodic functions, <math>A</math>, and complete it to get a Hilbert space, talk about almost periodic representative functions, apply the Peter–Weyl theorem and so on. We refer the reader to any standard modern text on almost periodic functions for the details. As an illustration of the scope of the results proved so far, we examine the classical case of almost periodic functions on the (commutative) group <math>\mathbb{R}</math>. For any real number, <math>\lambda</math>, the exponential function <math>\chi_\lambda(x) = \exp i\lambda x</math> is clearly almost periodic, and satisfies</p>
+</div>
+<div data-bbox="353 575 637 595" data-label="Equation-Block">
+<math display="block">(\chi_\lambda)_y(x) = (\exp -i\lambda y)\chi_\lambda(x)</math>
+</div>
+<div data-bbox="26 605 480 626" data-label="Text">
+<p>Thus <math>\mu(\chi_\lambda) = (\exp i\lambda y)\mu(x_\lambda)</math> and therefore</p>
+</div>
+<div data-bbox="391 637 600 676" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mu(\chi_\lambda) &amp;= 0 \quad \text{if } \lambda \neq 0 \\ &amp;= 1 \quad \text{if } \lambda = 0 \end{aligned}</math>
+</div>
+<div data-bbox="26 690 561 709" data-label="Text">
+<p>Notice that this same set of equalities holds for</p>
+</div>
+<div data-bbox="365 720 629 763" data-label="Equation-Block">
+<math display="block">v(\phi) = \lim_{T \rightarrow \infty} \frac{1}{T} \int_0^T \phi(t) dt</math>
+</div>
+<div data-bbox="26 775 167 795" data-label="Text">
+<p>with <math>\phi = \chi_\lambda</math>.</p>
+</div>
+<div data-bbox="26 795 970 961" data-label="Text">
+<p>Now let <math>f</math> be any almost periodic function on <math>\mathbb{R}</math>, and let <math>F = \{f\}</math>. It is then clear that the <math>d_f(a, b) = 0</math> if and only if <math>f_a = f_b</math>, where <math>f_a(x) = f_b(x)</math> and so we can identify the group <math>G_F</math> with the set of all <math>f_a</math> and the map of <math>\mathbb{R} \rightarrow \mathbb{R}_F</math> sends <math>a</math> into <math>f_a</math>. The group <math>\mathbb{R}_F</math> is commutative, and each (uniformly) continuous character on <math>\mathbb{R}_F</math> induces a continuous character on <math>\mathbb{R}</math> which must then be of the form <math>\chi_\lambda</math>. Now suppose that the function <math>f</math>, in addition to being almost periodic, is also continuous as a function on <math>\mathbb{R}</math>. Then the function on <math>\mathbb{R}_F</math> sending <math>f_a</math> into <math>f_a(0) = f(a)</math> is a continuous function on <math>\mathbb{R}_F</math>. Hence, by Proposition E.4, we can find, for any <math>\varepsilon &gt; 0</math>, characters <math>\chi_{\lambda_1}, \dots, \chi_{\lambda_k}</math> and constants</p>
+</div>

@@ -1,0 +1,41 @@
+<div data-bbox="28 8 78 26" data-label="Page-Header">418</div>
+<div data-bbox="423 4 572 26" data-label="Page-Header">Appendix G</div>
+<div data-bbox="28 42 973 105" data-label="Text">
+<p><math>G</math>, i.e. if <math>g</math> is a regular value for this map, and we can evaluate by applying (G.4). So we must investigate which <math>g</math> are regular values. We claim that <math>g</math> is a regular value for <math>\tilde{\pi}_G : W \rightarrow G</math> if and only if the map</p>
+</div>
+<div data-bbox="266 113 723 135" data-label="Equation-Block">
+<math display="block">f_{g^{-1}} : X \rightarrow X, \quad f_g^{-1}(x) = f(g^{-1}, x) = g^{-1} \cdot x</math>
+</div>
+<div data-bbox="28 145 973 207" data-label="Text">
+<p>is a Lefschetz map. Indeed, <math>g</math> is a regular value means that at all points <math>(g^{-1}, x) \in W</math>, the tangent space to <math>W</math> maps onto the tangent space to <math>G</math>. The tangent space to <math>W</math> consists of all <math>(\eta, \xi)</math> such that</p>
+</div>
+<div data-bbox="406 218 586 239" data-label="Equation-Block">
+<math display="block">df_{(g^{-1}, x)}(\eta, \xi) = \xi</math>
+</div>
+<div data-bbox="28 250 368 268" data-label="Text">
+<p>We can write this equation as</p>
+</div>
+<div data-bbox="371 280 621 301" data-label="Equation-Block">
+<math display="block">df_{(g^{-1}, x)} \eta = \xi - df_{g^{-1}} \xi.</math>
+</div>
+<div data-bbox="28 310 973 436" data-label="Text">
+<p>By transitivity, the left-hand side is all of <math>TX_x</math>; hence we can solve this equation for all <math>\eta</math> if and only if the map <math>\text{id} - df_{g^{-1}}</math> is surjective, i.e. an isomorphism. Since this has to hold at all fixed points of <math>f_{g^{-1}}</math>, we conclude that <math>g</math> is a regular value if and only if <math>f_{g^{-1}}</math> is Lefschetz. Now (G.9) says that we can evaluate <math>\lambda</math> at such regular <math>g</math> by ordinary integration over the fibre, and this integration has already been carried out in (G.7) with <math>h</math> playing the role of <math>f_{g^{-1}}</math>. We conclude:</p>
+</div>
+<div data-bbox="123 445 878 487" data-label="Text">
+<p>if <math>g</math> is a point such that <math>f_{g^{-1}}</math> is a Lefschetz map then the generalized function, <math>\chi</math>, given by (G.8) is smooth near <math>g</math> and</p>
+</div>
+<div data-bbox="334 502 973 544" data-label="Equation-Block">
+<math display="block">\chi(g) = \sum_{g \cdot x = x} \frac{1}{|\det(\text{id} - df_{g^{-1}})|}. \quad (\text{G.16})</math>
+</div>
+<div data-bbox="32 559 977 682" data-label="Text">
+<p>Formula (G.16) is the analogue of formula (5.1), Chapter 2, when a discrete set is replaced by a compact smooth manifold. We now discuss the analogue of the Frobenius fixed point formula, (G.12). All that is involved in getting such an analogue is a slight extension of the formalism, where we must consider ‘generalized sections’ of vector bundles instead of just generalized functions or generalized densities. We now describe the set up.</p>
+</div>
+<div data-bbox="32 684 976 808" data-label="Text">
+<p>Let <math>s</math> be a smooth section of a vector bundle <math>E \rightarrow M</math>. Let <math>E^*</math> denote the dual vector bundle (whose fibers are just the dual spaces to the fibers of <math>E</math>) and let <math>E' = E^* \otimes \square TM</math> obtained by tensoring <math>E^*</math> with the line bundle of densities. Then <math>s</math> defines a linear functional on <math>C_0^\infty(E')</math>, the space of smooth sections of compact support of <math>E'</math>. Indeed, if <math>t \otimes \rho</math> is such a section, then <math>s</math> pairs with <math>t</math> to give a function, which we may denote by <math>\langle s, t \rangle</math>, and</p>
+</div>
+<div data-bbox="366 817 634 861" data-label="Equation-Block">
+<math display="block">\langle s, t \otimes \rho \rangle = \int_M \langle s, t \rangle \rho.</math>
+</div>
+<div data-bbox="32 872 976 955" data-label="Text">
+<p>A <i>generalized section</i> of <math>E</math> is then any continuous linear functional on <math>C_0^\infty(E')</math>. If <math>E \rightarrow M</math> is a smooth vector bundle, we get a smooth vector bundle <math>\text{Hom}(E, E)</math> over <math>M \times M</math> whose fiber over <math>(x, y)</math> is <math>\text{Hom}(E_x, E_y)</math>. A <i>kernel</i> is a generalized section of <math>\text{Hom}(E, E) \otimes \square TM</math>, and it is clear that any kernel determines a continuous linear map</p>
+</div>

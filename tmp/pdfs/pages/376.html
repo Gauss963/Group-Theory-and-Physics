@@ -1,0 +1,56 @@
+<div data-bbox="27 9 77 28" data-label="Page-Header">362</div>
+<div data-bbox="422 9 569 31" data-label="Page-Header">Appendix E</div>
+<div data-bbox="27 45 972 128" data-label="Text">
+<p><math>S_n f(g) = \sum a_j f(h_j g)</math> for some sequence of elements, <math>h_j</math> in <math>G</math> and some sequence of real numbers, <math>a_j</math>, with <math>\sum a_j = 1</math>, <math>a_j \geq 0</math>. Thus, by the same sort of estimate we conclude that sequence of functions, <math>S_n f</math> is equicontinuous, i.e. that for any <math>\varepsilon &gt; 0</math> we can find some fixed neighborhood, <math>U</math>, of <math>e</math> such that</p>
+</div>
+<div data-bbox="256 139 734 159" data-label="Equation-Block">
+<math display="block">|S_n f(a) - S_n f(b)| &lt; \varepsilon \text{ for all } n \text{ if } a^{-1}b \in U.</math>
+</div>
+<div data-bbox="27 171 970 253" data-label="Text">
+<p>Since <math>G</math> possesses a dense sequence of elements, this implies (by the usual selection type argument) that we can choose a convergent subsequence of <math>S_n f</math>. By Theorem E.1, we conclude that for any <math>f \in V</math>, the sequence <math>S_n f</math> converges to some element <math>\bar{f}</math> satisfying <math>T\bar{f} = \bar{f}</math>.</p>
+</div>
+<div data-bbox="27 253 970 398" data-label="Text">
+<p>We claim that <math>\bar{f}</math> is a constant, and intend to show that the map, <math>f \rightsquigarrow \bar{f}</math> has all the properties of an integral. To prove that <math>\bar{f}</math> is a constant, we may assume, by taking real and imaginary parts, that <math>f</math> is real valued. Let <math>M = \sup \bar{f}</math>. If <math>\bar{f}</math> is not constant, then there will be some <math>h \in G</math> with <math>\bar{f}(h) &lt; M - 2\varepsilon</math> for some <math>\varepsilon &gt; 0</math>. Since <math>\bar{f}</math> is uniformly continuous, we will then have <math>\bar{f}(g) &lt; M - \varepsilon</math> for all <math>g</math> such that <math>gh^{-1} \in U</math>, where <math>U</math> is some suitable neighborhood of the origin. By construction, a finite number of the <math>g_i U</math> will cover all of <math>G</math>. Thus for any <math>g \in G</math> we will have</p>
+</div>
+<div data-bbox="332 409 658 429" data-label="Equation-Block">
+<math display="block">gh^{-1} \in g_i U \quad \text{for some } i &lt; N</math>
+</div>
+<div data-bbox="27 440 629 460" data-label="Text">
+<p>where <math>N</math> is some sufficiently large number, and hence</p>
+</div>
+<div data-bbox="267 469 725 492" data-label="Equation-Block">
+<math display="block">g_i^{-1} gh^{-1} \in U \quad \text{so that } \bar{f}(g_i^{-1} g) &lt; M - \varepsilon.</math>
+</div>
+<div data-bbox="27 497 131 514" data-label="Text">
+<p>But then</p>
+</div>
+<div data-bbox="172 520 817 561" data-label="Equation-Block">
+<math display="block">\bar{f}(g) = T\bar{f}(g) = \sum \frac{1}{2^j} \bar{f}(g_j^{-1} g) \leq \sum_{j \neq i} \frac{1}{2^j} M + \frac{M - \varepsilon}{2^N} \leq M - \frac{\varepsilon}{2^N}</math>
+</div>
+<div data-bbox="27 573 408 592" data-label="Text">
+<p>contradicting the definition of <math>M</math>.</p>
+</div>
+<div data-bbox="54 592 903 615" data-label="Text">
+<p>Thus <math>\bar{f}</math> is a constant. We denote the number <math>\bar{f}</math> by <math>\int_G f(g) dg</math> and note that</p>
+</div>
+<div data-bbox="314 622 970 667" data-label="Equation-Block">
+<math display="block">\text{the map } f \rightsquigarrow \int_G f(g) dg \text{ is linear,} \quad (E.4)</math>
+</div>
+<div data-bbox="346 676 970 720" data-label="Equation-Block">
+<math display="block">\int_G 1 dg = 1 \quad (E.2)</math>
+</div>
+<div data-bbox="27 726 75 743" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="242 747 970 791" data-label="Equation-Block">
+<math display="block">\text{if } f(g) \geq 0 \text{ for all } g \in G \text{ then } \int_G f(g) dg \geq 0. \quad (E.5)</math>
+</div>
+<div data-bbox="27 802 970 844" data-label="Text">
+<p>Thus we do indeed get all the properties of an integral. Notice that if we set <math>f_h(g) = f(gh)</math> for some <math>h \in G</math>, then <math>(Tf)_h = T(f_h)</math> from which it follows that</p>
+</div>
+<div data-bbox="360 858 970 902" data-label="Equation-Block">
+<math display="block">\int_G f(gh) dg = \int_G f(g) dg. \quad (E.3)</math>
+</div>
+<div data-bbox="27 914 970 957" data-label="Text">
+<p>It follows from the construction of <math>\int_G f(g) dg</math> that for any fixed function, <math>f</math>, and any <math>\varepsilon &gt; 0</math>, we can find a sequence of real numbers, <math>a_k \geq 0</math>, and a sequence of group elements,</p>
+</div>

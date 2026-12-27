@@ -1,0 +1,72 @@
+<div data-bbox="25 9 66 27" data-label="Page-Header">5.8</div>
+<div data-bbox="258 9 727 29" data-label="Page-Header">Irreducible representations of <math>Sl(d, \mathbb{C})</math></div>
+<div data-bbox="920 9 970 27" data-label="Page-Header">269</div>
+<div data-bbox="326 43 680 89" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp;= R([X, E_{ij}]v)v + R(E_{ij})R(X)v \\ &amp;= (x_i - x_j)R(E_{ij})v + \alpha(X)R(E_{ij})v. \end{aligned}</math>
+</div>
+<div data-bbox="27 101 900 121" data-label="Text">
+<p>In other words, <math>R(E_{ij})v</math> is again a weight vector, this time with weight <math>\alpha + \alpha_{ij}</math>.</p>
+</div>
+<div data-bbox="27 120 970 182" data-label="Text">
+<p>Since the <math>E_{ij}</math> together with <math>h</math> span all of <math>g</math>, this shows that the cyclic subspace of <math>h</math> is spanned by weight vectors. In particular, if an irreducible representation space contains a weight vector, then it is spanned by weight vectors.</p>
+</div>
+<div data-bbox="27 182 970 264" data-label="Text">
+<p>We now restrict attention to the representations <math>(\rho, V)</math> of <math>G = Sl(V)</math> and the corresponding representations <math>\dot{\rho}</math> of <math>g</math>. Let <math>v</math> be a weight vector with weight <math>\alpha</math> and let <math>S</math> be a permutation matrix, i.e. <math>S</math> is the matrix obtained by applying a permutation <math>\sigma \in S_d</math> to the columns of the identity matrix. Then <math>S \in U(d)</math> and, for any diagonal matrix <math>X</math>,</p>
+</div>
+<div data-bbox="420 274 566 293" data-label="Equation-Block">
+<math display="block">S^{-1}XS = X_\sigma</math>
+</div>
+<div data-bbox="27 305 968 346" data-label="Text">
+<p>where <math>X_\sigma</math> is the diagonal matrix with its entries permuted by <math>\sigma</math>. (The group <math>S_d</math> acting on <math>h</math> is called the Weyl group.)</p>
+</div>
+<div data-bbox="52 348 112 365" data-label="Text">
+<p>Now</p>
+</div>
+<div data-bbox="317 371 676 467" data-label="Equation-Block">
+<math display="block">\begin{aligned} \dot{\rho}(X)\rho(S)v &amp;= \rho(S)\rho(S^{-1})\dot{\rho}(X)\rho(S)v \\ &amp;= \rho(S)\dot{\rho}(S^{-1}XS)v \\ &amp;= \rho(S)\dot{\rho}(X_\sigma)v \\ &amp;= \alpha(X_\sigma)\rho(S)v. \end{aligned}</math>
+</div>
+<div data-bbox="27 478 970 518" data-label="Text">
+<p>So <math>\rho(S)v</math> is again a weight vector whose weight is obtained by applying the permutation <math>\sigma</math> to <math>\alpha</math>. In other words,</p>
+</div>
+<div data-bbox="119 529 875 570" data-label="Text">
+<p>if <math>(m_1, \dots, m_d)</math> gives a weight, so does <math>(m_{\sigma(1)}, \dots, m_{\sigma(d)})</math> for any permutation <math>\sigma \in S_d</math>.</p>
+</div>
+<div data-bbox="27 582 972 623" data-label="Text">
+<p>Now all the weights of a representation of <math>G</math> are given by <math>\mathbf{m} = (m_1, \dots, m_d)</math>, where the <math>m_i</math> can be taken to be integers, in particular real numbers.</p>
+</div>
+<div data-bbox="27 625 970 665" data-label="Text">
+<p>Let us (temporarily) agree to choose our representatives <math>m</math> of weights <math>\sigma</math> such that <math>m_d = 0</math>. We then order the weights lexicographically:</p>
+</div>
+<div data-bbox="258 678 727 697" data-label="Equation-Block">
+<math display="block">\mathbf{m} = (m_1, \dots, m_{d-1}, 0) &gt; \mathbf{n} = (n_1, \dots, n_{d-1}, 0)</math>
+</div>
+<div data-bbox="27 698 50 716" data-label="Text">
+<p>if</p>
+</div>
+<div data-bbox="245 720 494 738" data-label="Equation-Block">
+<math display="block">m_1 &gt; n_1, \text{ or, if } m_1 = n_1</math>
+</div>
+<div data-bbox="27 739 50 756" data-label="Text">
+<p>if</p>
+</div>
+<div data-bbox="245 760 639 779" data-label="Equation-Block">
+<math display="block">m_2 &gt; n_2, \text{ or, if } m_1 = n_1 \text{ and } m_2 = n_2</math>
+</div>
+<div data-bbox="27 780 50 797" data-label="Text">
+<p>if</p>
+</div>
+<div data-bbox="245 802 387 820" data-label="Equation-Block">
+<math display="block">m_3 &gt; n_3, \text{ etc.}</math>
+</div>
+<div data-bbox="27 830 886 850" data-label="Text">
+<p>This puts a total order on the space of all weights of a given representation.</p>
+</div>
+<div data-bbox="52 851 970 872" data-label="Text">
+<p>Suppose that <math>v</math> is a weight vector with weight <math>\alpha</math> given by <math>\mathbf{m}</math> and <math>E_{ij} \in n_+</math>, so <math>i &lt; j</math>. Then</p>
+</div>
+<div data-bbox="455 883 533 902" data-label="Equation-Block">
+<math display="block">\dot{\rho}(E_{ij})v</math>
+</div>
+<div data-bbox="27 911 970 934" data-label="Text">
+<p>is a weight vector with weight <math>\alpha + \alpha_{ij}</math>, where the <math>\mathbf{m}'</math> representing this weight is obtained</p>
+</div>

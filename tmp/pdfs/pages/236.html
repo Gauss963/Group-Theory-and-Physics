@@ -1,0 +1,56 @@
+<div data-bbox="25 11 76 29" data-label="Page-Header">222</div>
+<div data-bbox="300 11 691 31" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="25 49 189 66" data-label="Text">
+<p>it is clear that</p>
+</div>
+<div data-bbox="80 78 917 123" data-label="Equation-Block">
+<math display="block">\rho_{s_1} \otimes \rho_{s_2}(A)F(y_1, y_2) = (-cy_1 + a)^{2s_1}(-cy_2 + a)^{2s_2}F\left(\frac{dy_1 - b}{-cy_1 + a}, \frac{dy_2 - b}{-cy_2 + a}\right).</math>
+</div>
+<div data-bbox="25 134 180 152" data-label="Text">
+<p>In particular,</p>
+</div>
+<div data-bbox="273 165 717 185" data-label="Equation-Block">
+<math display="block">\rho_{s_1} \otimes \rho_{s_2}(T_b)F(y_1, y_2) = F(y_1 - b, y_2 - b).</math>
+</div>
+<div data-bbox="25 195 973 319" data-label="Text">
+<p>Thus the vectors invariant under <math>T_b</math> are of the form <math>F(y_1, y_2) = G(y_1 - y_2)</math>, where <math>G</math> is a polynomial in one variable necessarily of degree at most <math>2 \min(s_1, s_2)</math>. The polynomial <math>(y_2 - y_1)^j</math> is an eigenvector of <math>\rho_{s_1} \otimes \rho_{s_2}(U_\theta)</math> with eigenvalue <math>\exp 2[(s_1 + s_2) - j]i\theta</math>. Thus <math>v_s</math> is a multiple of <math>(y_2 - y_1)^{s_1 + s_2 - s}</math>, and we shall fix the arbitrary phase by requiring that <math>v_s</math> be a real positive multiple of <math>(y_2 - y_1)^{s_1 + s_2 - s}</math>. To compute the actual <math>v_s</math>, we must simply find the length of <math>(y_2 - y_1)^{s_1 + s_2 - s}</math>. For example, if <math>s_1 = \frac{1}{2}</math> and <math>s_2 = 1</math>, then</p>
+</div>
+<div data-bbox="178 328 817 350" data-label="Equation-Block">
+<math display="block">\|y_1 - y_2\|^2 = \|y_1 \otimes 1 - 1 \otimes y_2\|^2 = \|y_1 \otimes 1\|^2 + \|1 \otimes y_2\|^2</math>
+</div>
+<div data-bbox="25 359 970 403" data-label="Text">
+<p>since <math>y_1 \otimes 1</math> and <math>1 \otimes y_2</math> are orthogonal in <math>V_{s_1} \otimes V_{s_2}</math>. Now <math>\|y_1 \otimes 1\|^2 = \|y_1\|_{s_1}^2 \|1\|_{s_2}^2</math> and <math>s_1 = \frac{1}{2}</math> so <math>\|y_1\|_{s_1}^2 = 2</math>. Thus <math>\|y_1 \otimes 1\|^2 = 2</math> and similarly <math>\|1 \otimes y_2\|^2 = 1</math> so</p>
+</div>
+<div data-bbox="413 412 580 432" data-label="Equation-Block">
+<math display="block">\|y_2 - y_1\|^2 = 3</math>
+</div>
+<div data-bbox="25 434 147 451" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="358 454 632 474" data-label="Equation-Block">
+<math display="block">v = 3^{-\frac{1}{2}}(y_1 \otimes 1 - 1 \otimes y_2).</math>
+</div>
+<div data-bbox="25 483 967 526" data-label="Text">
+<p>Now, in <math>V_{\frac{1}{2}}</math> we have <math>y = |\frac{1}{2}, -\frac{1}{2}\rangle = n</math> and <math>1 = |\frac{1}{2}, \frac{1}{2}\rangle = p</math>, while in <math>V_1</math> we have <math>1 = 2^{\frac{1}{2}}|1, 1\rangle = 2^{\frac{1}{2}}\pi^+</math> while <math>y_2 = |1, 0\rangle = \pi^0</math>. So the preceding equation can be written as</p>
+</div>
+<div data-bbox="337 535 653 558" data-label="Equation-Block">
+<math display="block">v_{\frac{1}{2}} = (\frac{2}{3})^{\frac{1}{2}}n \otimes \pi^+ - (\frac{1}{3})^{\frac{1}{2}}p \otimes \pi^0.</math>
+</div>
+<div data-bbox="25 566 292 585" data-label="Text">
+<p>In general we will have</p>
+</div>
+<div data-bbox="332 597 657 617" data-label="Equation-Block">
+<math display="block">v_s = c(s_1, s_2, s)(y_2 - y_1)^{s_1 + s_2 - s}</math>
+</div>
+<div data-bbox="25 627 969 711" data-label="Text">
+<p>where <math>c(s_1, s_2, s) = \|(y_2 - y_1)^{s_1 + s_2 + s}\|^{-1}</math> as computed above. Having chosen this basis, it is now straightforward (but tedious) to compute all the Clebsch–Gordan coefficients. We first indicate how to find the matrix coefficients relative to the unnormalized bases <math>1, y, y^2, \dots</math>. Indeed, a direct computation shows that</p>
+</div>
+<div data-bbox="134 727 854 833" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho_{s_1} \otimes \rho_{s_2}(A)(y_2 - y_1)^j &amp;= (-cy_1 + a)^{2s_1-j}(-cy_2 + a)^{2s_2-j}(y_2 - y_1)^j \\ &amp;= (y_2 - y_1)^j \sum_{r_1} \binom{2s_1 - j}{r_1} \binom{2s_2 - j}{r_2} (-c)^{r_1 + r_2} \\ &amp;\quad \times a^{2(s_1 + s_2 - j) - r_1 - r_2} y_1^{r_1} y_2^{r_2}, \end{aligned}</math>
+</div>
+<div data-bbox="25 850 427 871" data-label="Text">
+<p>while in the space <math>V_{s_1 + s_2 - j}</math> we have</p>
+</div>
+<div data-bbox="199 881 803 956" data-label="Equation-Block">
+<math display="block">\begin{aligned} \rho_{s_1 + s_2 - j}(A)(1) &amp;= (-cy + a)^{2(s_1 + s_2 - j)} \\ &amp;= \sum_r \binom{2(s_1 + s_2 - j)}{r} (-cy)^r a^{2(s_1 - s_2 - j) - r}. \end{aligned}</math>
+</div>

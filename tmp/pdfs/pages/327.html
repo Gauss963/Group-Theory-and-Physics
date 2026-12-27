@@ -1,0 +1,46 @@
+<div data-bbox="284 9 707 30" data-label="Page-Header">
+<p><i>Bravais lattices and crystal classes</i></p>
+</div>
+<div data-bbox="916 9 967 28" data-label="Page-Header">
+<p>313</p>
+</div>
+<div data-bbox="25 46 83 63" data-label="Text">
+<p>have</p>
+</div>
+<div data-bbox="352 75 631 95" data-label="Equation-Block">
+<math display="block">L' = BL \text{ and } F' = BFB^{-1}</math>
+</div>
+<div data-bbox="25 107 967 169" data-label="Text">
+<p>where <math>B</math> is the linear part of <math>b</math>. This introduces the appropriate notion of equivalence of the pairs <math>(F, L)</math>. We can analyse the procedure for classifying the crystallographic groups in three steps:</p>
+</div>
+<div data-bbox="25 170 964 273" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>(1) find all finite subgroups of the orthogonal group that can preserve a lattice;</li>
+<li>(2) for each such finite group, <math>F</math>, find the possible actions of <math>F</math> on the lattices, i.e. find the possible <math>(F, L)</math> (up to equivalence);</li>
+<li>(3) for a given pair <math>(F, L)</math>, find the various crystallographic groups with <math>L</math> as lattice subgroup and <math>F = G/L</math>.</li>
+</ul>
+</div>
+<div data-bbox="25 293 964 334" data-label="Text">
+<p>Step (1) has already been accomplished with our classification of the 32 point groups in Chapter 1. We shall discuss step (2) in the present section.</p>
+</div>
+<div data-bbox="25 334 964 500" data-label="Text">
+<p>Suppose that the group <math>F</math> acts on the lattice, <math>L</math>. If we choose a basis for the lattice, then each element of <math>F</math> is represented by a matrix with integral entries. If we change the basis, then each matrix, <math>B</math>, is replaced by <math>ABA^{-1}</math>, where <math>A</math> is again a matrix with integer coefficients, since <math>A</math> is the matrix expressing one basis of the lattice in terms of another. Thus the pair <math>(F, L)</math> determines a representation of the elements of <math>F</math> by integer matrices, this representation being determined up to conjugacy by integer matrices. Now conjugacy by integer matrices is a more stringent condition than conjugacy by real matrices. Consider, for example, the two matrices</p>
+</div>
+<div data-bbox="343 517 645 561" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix} \text{ and } \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}</math>
+</div>
+<div data-bbox="25 579 964 682" data-label="Text">
+<p>in the plane. They both represent reflections, the first through the <math>x</math> axis, and the second through the line <math>x = y</math>. Since all reflections are conjugate to one another by an appropriate rotation, we conclude that these two matrices are indeed conjugate if we allow conjugation by real matrices. On the other hand, these two matrices are not conjugate over the integers, i.e. that there is no invertible matrix</p>
+</div>
+<div data-bbox="448 697 539 741" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} p &amp; r \\ q &amp; s \end{pmatrix}</math>
+</div>
+<div data-bbox="25 752 333 771" data-label="Text">
+<p>with integer entries so that</p>
+</div>
+<div data-bbox="286 789 700 834" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} p &amp; r \\ q &amp; s \end{pmatrix} \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix} = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix} \begin{pmatrix} p &amp; r \\ q &amp; s \end{pmatrix}.</math>
+</div>
+<div data-bbox="25 852 964 958" data-label="Text">
+<p>The slickest way to see this is to observe that if such an equation were to hold, then it would hold if we reduced all the integers mod 2. But <math>1 \equiv -1 \pmod{2}</math>, and the matrix <math>\begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}</math> becomes the identity matrix which is conjugate to no other matrix. In more pedestrian fashion, we can multiply out and see that the above equation implies <math>p = q</math></p>
+</div>

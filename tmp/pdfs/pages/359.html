@@ -1,0 +1,39 @@
+<div data-bbox="261 10 740 30" data-label="Page-Header">
+<p><i>Integral geometry and symmetric group</i></p>
+</div>
+<div data-bbox="922 10 970 28" data-label="Page-Header">
+<p>345</p>
+</div>
+<div data-bbox="28 46 970 129" data-label="Text">
+<p>is the element of <math>E_m</math> corresponding to the representation induced from the trivial representation of <math>S_{\lambda_1} \times \cdots \times S_{\lambda_m}</math>, which is just the representation of <math>S_m</math> on <math>\mathcal{F}(M_\lambda)</math>. Thus Young's rule tells us how to write this element in terms of our generators. In other words, it tells us how to compute the (integer) entries of the matrix <math>(m_{\lambda\mu})</math>, where</p>
+</div>
+<div data-bbox="334 138 657 169" data-label="Equation-Block">
+<math display="block">[\lambda_1][\lambda_2]\cdots[\lambda_m] = \sum_\mu m_{\lambda\mu}[\mu].</math>
+</div>
+<div data-bbox="28 177 470 196" data-label="Text">
+<p>For example, for the group <math>S_3</math> we have</p>
+</div>
+<div data-bbox="328 205 659 275" data-label="Equation-Block">
+<math display="block">\begin{aligned} [3] &amp;= [3] \\ [2][1] &amp;= [3] + [(2, 1)] \\ [1]^3 &amp;= [3] + 2[(2, 1)] + [1] \end{aligned}</math>
+</div>
+<div data-bbox="28 285 943 308" data-label="Text">
+<p>where, as usual, we have written <math>[1]^3</math> for <math>[1][1][1]</math>. So the matrix <math>(m_{\lambda\mu})</math> for <math>S_3</math> is</p>
+</div>
+<div data-bbox="459 317 536 376" data-label="Equation-Block">
+<math display="block">\begin{array}{ccc} 1 &amp; 0 &amp; 0 \\ 1 &amp; 1 &amp; 0 \\ 1 &amp; 2 &amp; 1 \end{array}</math>
+</div>
+<div data-bbox="28 390 970 656" data-label="Text">
+<p>For general <math>m</math>, let us order the proper Young diagrams lexicographically: let us say that <math>\mu</math> is lexically earlier than <math>\lambda</math> if <math>\mu_1 &gt; \lambda_1</math>, or, if they are equal, then <math>\mu_2 &gt; \lambda_2</math>, or, if they are equal as well, then <math>\mu_3 &gt; \lambda_3</math>, etc. This is a total ordering on the set of diagrams, and it is consistent with the partial order introduced in Chapter 2 in the sense that if <math>\mu &lt; \lambda</math> in the Chapter 2 partial order it is certainly earlier than <math>\lambda</math> in the lexical order. Now recall from Chapter 2 that in the decomposition of <math>\mathcal{F}(M_\lambda)</math> into irreducibles, the representation <math>F_\lambda</math> occurs once, and the only <math>F_\mu</math> that can occur are those for which <math>\mu &lt; \lambda</math> in the sense of Chapter 2. This means that if we use the lexical order to arrange the <math>\lambda</math>, the matrix <math>(m_{\lambda\mu})</math> is lower triangular with 1's along the diagonal. (As we said, the individual entries below the diagonal are to be computed by Young's rule.) But this means that the matrix <math>(m_{\lambda\mu})</math> is invertible over the integers. This inverse matrix can, of course, be readily computed recursively from <math>(m_{\lambda\mu})</math>, but this involves actually computing the <math>m_{\lambda\mu}</math>. In fact, there is a remarkable formula which computes this inverse directly which we will now explain.</p>
+</div>
+<div data-bbox="28 658 970 740" data-label="Text">
+<p>First let us introduce a bit of notation. For any negative integer, <math>j</math>, we will let the symbol <math>[j]</math> denote the value 0. We will also let the symbol <math>[0]</math> denote the integer 1. We have now assigned a meaning to <math>[k]</math> for all integers, <math>k</math>. For any proper partition <math>\lambda</math> consider the following matrix, whose entries are in the ring <math>E</math>:</p>
+</div>
+<div data-bbox="424 751 570 771" data-label="Equation-Block">
+<math display="block">([\lambda_i - i + j]).</math>
+</div>
+<div data-bbox="28 782 970 864" data-label="Text">
+<p>In other words, the diagonal entries of this matrix are the elements <math>[\lambda_i]</math> at the <math>i</math>th diagonal position. Then along each row the integer inside the <math>[ \ ]</math> increases by 1 as we move one step to the right (or decreases by 1 as we move one step to the left). Thus, for the partition <math>(2, 1)</math> we would get the matrix</p>
+</div>
+<div data-bbox="385 874 613 936" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} [2] &amp; [3] &amp; [4] \\ [0] &amp; [1] &amp; [2] \\ [-2] &amp; [-1] &amp; [0] \end{pmatrix}</math>
+</div>

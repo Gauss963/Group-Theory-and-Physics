@@ -1,0 +1,74 @@
+<div data-bbox="25 11 81 30" data-label="Page-Header">4.10</div>
+<div data-bbox="417 11 572 32" data-label="Page-Header">Lie algebras</div>
+<div data-bbox="916 11 967 30" data-label="Page-Header">235</div>
+<div data-bbox="331 46 812 117" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ &amp;= (\exp tX)X(\exp tX)^\dagger + (\exp tX)X^\dagger(\exp tX)^\dagger \\
+ &amp;= (\exp tX)(X + X^\dagger)(\exp tX)^\dagger \\
+ &amp;= 0.
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="25 131 433 148" data-label="Text">
+<p>Combined with the initial condition</p>
+</div>
+<div data-bbox="412 161 560 181" data-label="Equation-Block">
+<math display="block">A(0)A^\dagger(0) = I</math>
+</div>
+<div data-bbox="25 193 333 212" data-label="Text">
+<p>we get (10.1) for all <math>t</math>. Thus</p>
+</div>
+<div data-bbox="305 224 967 243" data-label="Equation-Block">
+<math display="block">\text{if } X \in g \text{ then } \exp tX \in G \text{ for all } t. \quad (10.4)</math>
+</div>
+<div data-bbox="25 255 967 295" data-label="Text">
+<p>Similarly, consider the group <math>U(n)</math> of all <math>n \times n</math> unitary matrices. Thus a complex matrix <math>A</math> belongs to <math>U(n)</math> if and only if</p>
+</div>
+<div data-bbox="443 307 546 324" data-label="Equation-Block">
+<math display="block">AA^* = I.</math>
+</div>
+<div data-bbox="25 337 888 357" data-label="Text">
+<p>If <math>A(t)</math> is a curve of such matrices then differentiating at <math>t = 0</math> as before gives</p>
+</div>
+<div data-bbox="331 369 658 388" data-label="Equation-Block">
+<math display="block">X + X^* = 0 \quad \text{for } X = A'(0).</math>
+</div>
+<div data-bbox="25 400 967 440" data-label="Text">
+<p>So if <math>g</math> now denotes the (real) vector space of all complex skew Hermitian matrices then (10.3) holds. An argument similar to the one given above shows that (10.4) holds as well.</p>
+</div>
+<div data-bbox="25 441 967 482" data-label="Text">
+<p>Consider the group <math>Sl(n)</math> of all <math>n \times n</math> matrices of determinant unity. If <math>A(t)</math> is the curve of matrices with <math>A(0) = I</math> and <math>A'(0) = X</math>, we have</p>
+</div>
+<div data-bbox="226 500 756 581" data-label="Equation-Block">
+<math display="block">A(t) = \begin{pmatrix} 1 + tx_{11} &amp; tx_{12} &amp; \cdots &amp; tx_{ln} \\ tx_{21} &amp; 1 + tx_{22} &amp; &amp; \\ &amp; &amp; \ddots &amp; \\ &amp; &amp; &amp; 1 + tx_{nn} \end{pmatrix} + \cdots</math>
+</div>
+<div data-bbox="25 598 969 679" data-label="Text">
+<p>where the <math>\cdots</math> involve terms of higher order in <math>t</math>. Upon expanding the determinant of the matrix on the right-hand side, any non-diagonal term will contribute a term of order at least <math>t^2</math> so only the diagonal terms matter. In expanding the product of the diagonal terms, we get</p>
+</div>
+<div data-bbox="407 696 687 718" data-label="Equation-Block">
+<math display="block">\det A(t) = 1 + t \sum x_{ii} + \cdots</math>
+</div>
+<div data-bbox="25 724 58 739" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="368 741 623 779" data-label="Equation-Block">
+<math display="block">\frac{d}{dt}(\det A(t))|_{t=0} = \text{tr } X.</math>
+</div>
+<div data-bbox="25 795 250 813" data-label="Text">
+<p>On the other hand,</p>
+</div>
+<div data-bbox="151 829 847 875" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \det \exp(t + s)X - \det \exp tX &amp;= \det(\exp sX \cdot \exp tX) - \det \exp tX \\
+ &amp;= (\det \exp tX)[\det(\exp sX) - 1]
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="25 886 467 905" data-label="Text">
+<p>so dividing by <math>s</math> and letting <math>s \rightarrow 0</math> gives</p>
+</div>
+<div data-bbox="321 918 677 956" data-label="Equation-Block">
+<math display="block">\frac{d}{dt}[\det \exp tX] = \text{tr } X[\det A(t)].</math>
+</div>

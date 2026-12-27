@@ -1,0 +1,57 @@
+<div data-bbox="27 9 67 28" data-label="Page-Header">5.7</div>
+<div data-bbox="402 9 587 30" data-label="Page-Header">Weight vectors</div>
+<div data-bbox="918 9 970 28" data-label="Page-Header">265</div>
+<div data-bbox="25 46 970 108" data-label="Text">
+<p>If <math>(\rho, W)</math> is a finite-dimensional representation of <math>Sl(d, \mathbb{C})</math>, choose a subspace <math>W_0</math> which is irreducible under <math>B_+</math>. Since <math>B_+</math> is solvable, by Lie's theorem, this is one dimensional. Thus we have proved</p>
+</div>
+<div data-bbox="117 120 872 160" data-label="Text">
+<p>every finite-dimensional representation of <math>Sl(d, \mathbb{C})</math> has a maximal weight vector.</p>
+</div>
+<div data-bbox="25 172 970 233" data-label="Text">
+<p>We will now show that an irreducible representation <math>(\sigma, W)</math> of <math>Sl(d, \mathbb{C})</math> possesses a unique maximal weight vector (up to multiples); in other words, that there is a unique one-dimensional subspace of vectors <math>w</math> in <math>W</math> satisfying</p>
+</div>
+<div data-bbox="402 244 581 264" data-label="Equation-Block">
+<math display="block">\sigma(\delta C_+)v = \mu(\delta)v</math>
+</div>
+<div data-bbox="25 274 970 316" data-label="Text">
+<p>for all <math>\delta \in H</math>, <math>C_+ \in N_+</math>. Furthermore, we will prove that the function <math>\mu</math> completely determines the representation <math>(\sigma, W)</math> up to equivalence.</p>
+</div>
+<div data-bbox="25 315 970 359" data-label="Text">
+<p>For this we recall from Chapter 2 that we have an <math>Sl(d, \mathbb{C})</math> morphism from <math>W \otimes W^* \rightarrow \mathcal{F}(Sl(d, \mathbb{C}))</math> sending <math>w \otimes l</math> into <math>f_w^l</math>, where</p>
+</div>
+<div data-bbox="375 366 607 387" data-label="Equation-Block">
+<math display="block">f_w^l(a) = \langle \rho(a^{-1})w, l \rangle</math>
+</div>
+<div data-bbox="25 396 970 501" data-label="Text">
+<p>for <math>w \in W</math>, <math>l \in W</math> and <math>a \in Sl(d, \mathbb{C})</math>. Fix some <math>l \in W^*</math>. Let <math>\mathcal{F}_w^l</math> denote the space of functions <math>f_w^l</math> as <math>w</math> ranges over <math>W</math>. We know that <math>\mathcal{F}_w^l</math> is a subspace of <math>\mathcal{F}(Sl(d, \mathbb{C}))</math> which is invariant, and the representation of <math>Sl(d, \mathbb{C})</math> on <math>\mathcal{F}_w^l</math> is equivalent to its representation on <math>W</math>. Furthermore, each of the functions <math>f_w^l</math> is continuous, and hence determined by its values on elements <math>a</math> of the form <math>a = C_- \delta C_+</math>.</p>
+</div>
+<div data-bbox="25 501 970 542" data-label="Text">
+<p>Now choose <math>l \in W^*</math> to be a 'minimal weight vector' for the representation on <math>W^*</math>, i.e.</p>
+</div>
+<div data-bbox="376 552 661 572" data-label="Equation-Block">
+<math display="block">\rho^{*-1}(C_- \delta)l = v(\delta)l = v(\delta)l</math>
+</div>
+<div data-bbox="51 583 970 604" data-label="Text">
+<p>for <math>C_- \in N_-</math> and <math>\delta \in H</math>. By Lie's theorem, we know that such an <math>l \neq 0</math> exists. Then</p>
+</div>
+<div data-bbox="179 612 852 660" data-label="Equation-Block">
+<math display="block">\begin{aligned} f_w^l(C_+ \delta C_-) &amp;= \langle \rho(C_+ \delta C_-)^{-1}w, l \rangle = \langle \rho(C_+^{-1})w, \rho^{*-1}(C_- \delta)l \rangle \\ &amp;= v(\delta) f_w^l(C_+). \end{aligned}</math>
+</div>
+<div data-bbox="25 680 691 699" data-label="Text">
+<p>If we choose <math>w = v</math> to be a maximal weight vector, we have</p>
+</div>
+<div data-bbox="184 709 797 730" data-label="Equation-Block">
+<math display="block">f_v^l(C_+ \delta C_-) = \langle \rho(C_+ \delta)^{-1}v, f(C_-)^{*-1}l \rangle = \mu(\delta^{-1}) \langle v, l \rangle.</math>
+</div>
+<div data-bbox="25 740 970 803" data-label="Text">
+<p>The function <math>f_v^l</math> cannot vanish on all <math>C_+ \delta C_-</math> for then it would vanish on all of <math>Sl(d, \mathbb{C})</math> by continuity, contradicting the fact that <math>f_v^l \neq 0</math>. So <math>\langle v, l \rangle \neq 0</math>. We may choose <math>v</math> so that <math>\langle v, l \rangle = 1</math>. Then</p>
+</div>
+<div data-bbox="373 811 606 833" data-label="Equation-Block">
+<math display="block">f_v^l(\delta) = \mu(\delta^{-1}) = v(\delta).</math>
+</div>
+<div data-bbox="25 844 970 926" data-label="Text">
+<p>This shows that the function <math>\mu</math> is completely determined – having chosen a minimal weight vector <math>l</math>, with corresponding function <math>v</math>, we must have <math>\mu(\delta) = v(\delta^{-1})</math> which also shows that <math>v</math> is unique. Now consider the function <math>f_v^l \in \mathcal{F}_w^l</math>. It is completely determined by the formula</p>
+</div>
+<div data-bbox="371 936 607 957" data-label="Equation-Block">
+<math display="block">f_v^l(C_+ \delta C_-) = \mu(\delta^{-1}).</math>
+</div>

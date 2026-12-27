@@ -1,0 +1,38 @@
+<div data-bbox="171 12 823 33" data-label="Page-Header">Compact groups, Haar measure, Peter–Weyl theorem</div>
+<div data-bbox="918 12 968 29" data-label="Page-Header">379</div>
+<div data-bbox="25 50 213 68" data-label="Text">
+<p><math>c_1, \dots, c_k</math> so that</p>
+</div>
+<div data-bbox="335 78 654 110" data-label="Equation-Block">
+<math display="block">\sup_{a \in \mathbb{R}} |f(a) - \sum c_j \exp i\lambda_j a| &lt; \varepsilon.</math>
+</div>
+<div data-bbox="25 120 968 223" data-label="Text">
+<p>This is the content of the celebrated ‘Bohr approximation theorem’ which asserts that any continuous almost periodic function on <math>\mathbb{R}</math> can be uniformly approximated by a linear combination of exponentials. Notice, among other things, that this implies that <math>v(f)</math> converges for any continuous almost periodic function and that, since <math>v = \mu</math> for exponentials,</p>
+</div>
+<div data-bbox="368 232 622 276" data-label="Equation-Block">
+<math display="block">\mu(f) = \lim \frac{1}{T} \int_0^T f(t) dt</math>
+</div>
+<div data-bbox="25 287 967 308" data-label="Text">
+<p>for any continuous almost periodic function. For any <math>\lambda</math> we can form the scalar product</p>
+</div>
+<div data-bbox="260 317 732 361" data-label="Equation-Block">
+<math display="block">a_f(\lambda) = (f, \chi_\lambda) = \lim \frac{1}{T} \int_0^T f(t)(\exp - i\lambda t) dt</math>
+</div>
+<div data-bbox="25 373 617 393" data-label="Text">
+<p>and, by the second equation in (E.15), we know that</p>
+</div>
+<div data-bbox="312 401 675 445" data-label="Equation-Block">
+<math display="block">\lim 1/T \int_0^T |f(t)|^2 dt = \sum_\lambda |a_f(\lambda)|^2.</math>
+</div>
+<div data-bbox="25 454 968 577" data-label="Text">
+<p>In particular, there are only countably many values of <math>\lambda</math> for which the ‘Fourier coefficients’ <math>a_f(\lambda)</math> do not vanish, and these <math>\lambda</math>’s are called the ‘frequencies’ of the almost periodic function, <math>f</math>. The series <math>\sum a_f(\lambda) \chi_\lambda</math>, converges to <math>f</math> in the <math>L^2</math> sense (relative to the mean value, <math>\mu</math>) by (E.15). It is not difficult to show that in the Bohr approximation theorem we need only use those <math>\lambda</math> which are frequencies of <math>f</math>, but, of course, the actual ‘Fourier series’ need not converge. We leave the details to the reader.</p>
+</div>
+<div data-bbox="25 579 967 619" data-label="Text">
+<p>We now return to the general theory of compact groups and close this section with a brief discussion of homogeneous vector bundles and induced representations.</p>
+</div>
+<div data-bbox="25 620 969 847" data-label="Text">
+<p>Let <math>G</math> be a topological group and <math>M</math> a topological space. When we speak of an action of <math>G</math> on <math>M</math>, we now demand the additional requirement that the map <math>G \times M \rightarrow M</math> be continuous. In the definition of a vector bundle, <math>E</math> over a topological space, <math>M</math>, we require, in addition to the previous requirements, that <math>E</math> be a topological space and that the projection <math>\pi: E \rightarrow M</math> be continuous. We can let <math>C(E)</math> denote the space of continuous sections of <math>E</math> and let <math>C_0(E)</math> denote the space of continuous sections of compact support. It is clear that any <math>g \in G</math> acts as a linear transformation on <math>C(E)</math> and <math>C_0(E)</math>, sending the section <math>s</math>, into the section <math>gs</math>, where, as usual, <math>(gs)(x) = g(s(x))</math>. It is also clear that <math>(g_1 g_2)s = g_1(g_2 s)</math>. In the main we will be interested in the situation where the fibers, <math>E_x</math>, are finite-dimensional spaces, although much of what we shall say is valid in greater generality.</p>
+</div>
+<div data-bbox="25 848 969 961" data-label="Text">
+<p>Let <math>H</math> be a closed subgroup of <math>G</math>. Then <math>G/H</math> is a topological space on which <math>G</math> acts transitively. If <math>r</math> is a representation of <math>H</math> on some finite-dimensional vector space, <math>V</math>, then we can form the topological space <math>E = G \times V</math>. As before, <math>E</math> consists of equivalence classes of pairs <math>(g, v)</math>, where <math>(gh, v) = (g, r_h v)</math>. The topology on <math>E</math> is the quotient topology inherited from the product topology on <math>G \times V</math>. A section <math>s: G/H \rightarrow E</math> gives a function,</p>
+</div>

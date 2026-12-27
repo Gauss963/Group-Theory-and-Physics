@@ -1,0 +1,29 @@
+<div data-bbox="189 12 807 33" data-label="Page-Header">Characters and fixed point formulas for Lie groups</div>
+<div data-bbox="920 14 970 32" data-label="Page-Header">413</div>
+<div data-bbox="25 48 970 400" data-label="Text">
+<p>of ways, the most general being a characterization of <math>f^*w</math> in terms of a limit process. We shall confine attention to <math>\delta</math> functions associated to submanifolds, and in this case we can give an explicit definition of <math>f^*w</math> which does not depend on the local representation. Indeed, let <math>w</math> be a <math>\delta</math> function associated to the submanifold <math>W = g^{-1}(0)</math>, where <math>g: Y \rightarrow \mathbb{R}^l</math> is a submersion. Let <math>f: X \rightarrow Y</math> be a smooth map. Then the composite map, <math>g \circ f</math> will have 0 as a regular value (i.e. be a submersion on some neighborhood of <math>f^{-1}W</math>) if and only if for each <math>x \in f^{-1}W</math>, the image of <math>df_x: TX_x \rightarrow TY_{f(x)}</math> projects surjectively onto <math>NW_{f(x)} = TY_{f(x)}/TW_{f(x)}</math>. Under these circumstances we say that the map <math>f</math> is <i>transversal</i> to the submanifold <math>W</math>, and it is clear that <math>f^{-1}W</math> is a submanifold of codimension <math>l</math> in <math>X</math>, and that we have an isomorphism, given by <math>df_x</math>, of <math>N(f^{-1}W)_x</math> with <math>N(W)_{f(x)}</math>. In particular, we get an isomorphism of <math>\square N(f^{-1}W)_x</math> with <math>\square W_{f(x)}</math>. If <math>w</math> is a section of <math>\square NW</math> over <math>W</math>, then this isomorphism allows us to define the section <math>f^*w</math> of <math>\square N(f^{-1})</math> by setting <math>(f^*w)(x) = w(f(x))</math>, where we have identified <math>\square N(f^{-1}W)_x</math> with <math>\square NW_{f(x)}</math> via the above isomorphism. If <math>y_1, \dots, y_l</math> are local, normal coordinates to <math>W</math>, and if <math>s_1, \dots, s_p, x_1, \dots, x_l</math>, are local coordinates on <math>X</math> with the <math>x</math>s normal coordinates on <math>f^{-1}w</math>, then we can write <math>w</math> locally as <math>w = a \otimes dy^{-1}</math> in which case the local expression for <math>f^*w</math> is clearly</p>
+</div>
+<div data-bbox="282 405 967 427" data-label="Equation-Block">
+<math display="block">f^*w = |y'(s, 0)|^{-1} a(f(s, 0)) \delta(x) \otimes dx^{-1} \quad (\text{G.7})</math>
+</div>
+<div data-bbox="25 437 970 580" data-label="Text">
+<p>where, as usual, <math>y'</math> denotes the Jacobian determinant of the <math>y</math>'s with respect to the <math>x</math>'s. Notice that our definition of <math>f^*w</math> is consistent with the previous definition of <math>f^*\delta</math>. Notice also the definition makes sense for a <math>\delta</math> function associated to any properly immersed submanifold. Finally, observe that if <math>f: X \rightarrow Y</math> and <math>g: Y \rightarrow Z</math> are smooth maps, and if <math>v</math> is any <math>\delta</math> function associated to a submanifold, <math>S</math>, of <math>Z</math>, and if <math>g</math> is transversal to <math>S</math> and <math>f</math> transversal to <math>g^{-1}(S)</math>, then the map <math>g \circ f</math> is transversal to <math>S</math> and the formula</p>
+</div>
+<div data-bbox="400 588 590 607" data-label="Equation-Block">
+<math display="block">(g \circ f)^*v = f^*g^*v</math>
+</div>
+<div data-bbox="25 615 96 633" data-label="Text">
+<p>holds.</p>
+</div>
+<div data-bbox="25 635 967 737" data-label="Text">
+<p>Let us now examine the push forward of a <math>\delta</math> function. Of course, we push forward generalized densities and not generalized functions, so we must define the notion of a <math>\delta</math> density. Let <math>w</math> be a <math>\delta</math> function associated with the submanifold, <math>W</math>, of <math>X</math>, and let <math>\rho</math> be a smooth density on <math>X</math>. Then <math>w\rho</math> defines a generalized density on <math>X</math> by the formula</p>
+</div>
+<div data-bbox="393 745 595 764" data-label="Equation-Block">
+<math display="block">\langle w\rho, u \rangle = \langle u\rho, w \rangle</math>
+</div>
+<div data-bbox="25 769 967 913" data-label="Text">
+<p>for any <math>u \in C_o^\infty(X)</math>. Such a <math>w\rho</math> is called a <math>\delta</math> density associated with <math>W</math>. Notice that at each point, <math>x</math>, of <math>W</math>, the density <math>\rho</math> defines an element of <math>\square TX_x = \square TW_x \otimes \square NW_x</math>, while <math>w</math> defines an element of <math>\square^{-1}NW_x</math>. Their product defines an element of <math>\square TW_x</math>, and thus <math>w\rho</math> defines a smooth density on <math>W</math> which we shall denote by <math>\sigma_{w\rho}</math>. Let <math>\iota: W \rightarrow X</math> denote the immersion of <math>W</math> into <math>X</math>, so that <math>\iota^*u</math> denotes the restriction of <math>u</math> to <math>W</math>, if <math>u</math> is any smooth function on <math>X</math>. Then it is clear from the above definition of the <math>\delta</math> density, <math>w\rho</math>, that</p>
+</div>
+<div data-bbox="299 913 689 959" data-label="Equation-Block">
+<math display="block">\langle w\rho, u \rangle = \langle \sigma_{w\rho}, \iota^*u \rangle = \int_W (\iota^*u) \sigma_{w\rho},</math>
+</div>

@@ -1,0 +1,68 @@
+<div data-bbox="28 8 79 26" data-label="Page-Header">256</div>
+<div data-bbox="249 8 750 28" data-label="Page-Header"><i>The irreducible representations of <math>SU(n)</math></i></div>
+<div data-bbox="25 43 970 63" data-label="Text">
+<p>Thus, if we choose a basis of <math>\mathcal{F}(S_r)</math> whose first <math>f_\lambda</math> elements form a basis of <math>L_t</math>, we see that</p>
+</div>
+<div data-bbox="435 75 555 94" data-label="Equation-Block">
+<math display="block">\text{tr } \alpha = f_\lambda c_\lambda,</math>
+</div>
+<div data-bbox="25 105 968 145" data-label="Text">
+<p>since the matrix of <math>\alpha</math> with respect to this basis has <math>c_\lambda</math> on the first <math>f_\lambda</math> diagonal elements and zero elsewhere. On the other hand, if we write</p>
+</div>
+<div data-bbox="400 157 589 179" data-label="Equation-Block">
+<math display="block">E_t = \sum (\text{sgn } \sigma) \sigma \pi,</math>
+</div>
+<div data-bbox="25 189 968 311" data-label="Text">
+<p>the only term in this sum which is a multiple of the identity <math>e</math> is the term corresponding to <math>\sigma = e</math> and <math>\pi = e</math>. Indeed, if <math>\sigma \pi = \mathbf{e}</math>, then <math>\sigma^{-1} = \pi</math> is a permutation of <math>t</math> which preserves both the rows and the columns of <math>t</math> and hence must be the identity. Let us now choose the basis of <math>\mathcal{F}(S_r)</math> consisting of the elements <math>\tau</math>, as <math>\tau</math> ranges over <math>S_r</math>. Then the <math>\tau</math> component of <math>\tau E_t</math> is exactly <math>\tau</math>. Thus <math>\alpha</math> has 1 at all the diagonal elements relative to this basis. Thus</p>
+</div>
+<div data-bbox="423 324 517 342" data-label="Equation-Block">
+<math display="block">\text{tr } \alpha = r!,</math>
+</div>
+<div data-bbox="25 356 173 375" data-label="Text">
+<p>proving that</p>
+</div>
+<div data-bbox="437 386 558 405" data-label="Equation-Block">
+<math display="block">c_\lambda = r! / f_\lambda.</math>
+</div>
+<div data-bbox="25 418 90 435" data-label="Text">
+<p>Thus</p>
+</div>
+<div data-bbox="308 438 674 458" data-label="Equation-Block">
+<math display="block">E_t \mathbf{e}_t = c_\lambda \mathbf{e}_t, \quad \text{with } c_\lambda = r! / f_\lambda \neq 0.</math>
+</div>
+<div data-bbox="22 469 787 490" data-label="Text">
+<p>Now let <math>\phi \in \text{Hom}_{S_r}(F_\lambda, Z)</math> for any representation space, <math>Z</math>, of <math>S_r</math>. Let</p>
+</div>
+<div data-bbox="439 501 544 519" data-label="Equation-Block">
+<math display="block">x = \phi(\mathbf{e}_t).</math>
+</div>
+<div data-bbox="22 531 86 549" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="286 562 698 581" data-label="Equation-Block">
+<math display="block">E_t x = E_t \phi(\mathbf{e}_t) = \phi(E_t \mathbf{e}_t) = c_\lambda \phi(\mathbf{e}_t) = c_\lambda x</math>
+</div>
+<div data-bbox="22 596 53 611" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="352 625 631 665" data-label="Equation-Block">
+<math display="block">x = E_t z, \quad \text{where } z = \frac{1}{c_\lambda} x.</math>
+</div>
+<div data-bbox="22 677 964 739" data-label="Text">
+<p>Conversely, for any <math>z</math>, the map <math>L_t \rightarrow Z</math> sending <math>f E_t \rightarrow f E_t z</math> is clearly an <math>S_r</math> morphism from <math>L_t</math> (and hence from <math>F_\lambda</math>) to <math>T_r V</math>. This proves our claim that the elements of <math>U_\lambda \otimes \mathbf{e}_t</math> in <math>T_r E</math> is spanned by all tensors of the form <math>E_t z</math>.</p>
+</div>
+<div data-bbox="22 739 963 800" data-label="Text">
+<p>Let <math>p</math> be the number of rows in the Young diagram <math>\lambda</math>. The operation <math>A_t</math> will involve complete anti-symmetrization with respect to certain tensor positions, namely those which correspond to <math>p</math> entries of <math>t</math> all lying in the same column. In particular,</p>
+</div>
+<div data-bbox="429 812 557 831" data-label="Equation-Block">
+<math display="block">E_t z = A_t B_t z</math>
+</div>
+<div data-bbox="22 842 842 863" data-label="Text">
+<p>will be completely anti-symmetric in this position. For example, if <math>t = \frac{1}{3}^2</math>.</p>
+</div>
+<div data-bbox="216 874 770 945" data-label="Equation-Block">
+<math display="block">\begin{aligned} E_t(\mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3) &amp;= A_t(\mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3 + \mathbf{x}_2 \otimes \mathbf{x}_1 \otimes \mathbf{x}_3) \\ &amp;= \mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3 - \mathbf{x}_3 \otimes \mathbf{x}_2 \otimes \mathbf{x}_1 \\ &amp;\quad + \mathbf{x}_2 \otimes \mathbf{x}_1 \otimes \mathbf{x}_3 - \mathbf{x}_3 \otimes \mathbf{x}_1 \otimes \mathbf{x}_2 \end{aligned}</math>
+</div>
+<div data-bbox="22 956 717 976" data-label="Text">
+<p>is completely anti-symmetric in the first and third positions.</p>
+</div>

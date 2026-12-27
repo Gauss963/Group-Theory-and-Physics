@@ -1,0 +1,69 @@
+<div data-bbox="174 12 824 32" data-label="Page-Header">
+<p>Compact groups, Haar measure, Peter–Weyl theorem</p>
+</div>
+<div data-bbox="922 12 970 29" data-label="Page-Header">
+<p>377</p>
+</div>
+<div data-bbox="31 48 970 131" data-label="Text">
+<p>An entirely different kind of compact, or rather totally bounded, group is provided by the theory of almost periodic functions, which plays an important role in celestial mechanics. Let <math>G</math> be any group (not necessarily carrying a topology). A function, <math>f</math>, on <math>G</math> is called <i>almost periodic</i> if the family of functions, <math>f_g</math>, on <math>G \times G</math>, where</p>
+</div>
+<div data-bbox="407 147 586 167" data-label="Equation-Block">
+<math display="block">f_g(a, b) = f(agb)</math>
+</div>
+<div data-bbox="31 183 970 243" data-label="Text">
+<p>is totally bounded relative to the uniform norm on <math>G \times G</math>. The set of all almost periodic functions forms a vector space, and each almost periodic function induces a notion of distance on <math>G</math> by setting</p>
+</div>
+<div data-bbox="323 261 678 292" data-label="Equation-Block">
+<math display="block">d_f(a, b) = \sup_{g, h \in G} |f(gah) - f(gbh)|.</math>
+</div>
+<div data-bbox="31 303 197 320" data-label="Text">
+<p>It is clear that</p>
+</div>
+<div data-bbox="229 332 773 353" data-label="Equation-Block">
+<math display="block">d_f(a, b) = d_f(aa', ba') = d_f(a'a, a'b) \quad \text{for any } a' \in G,</math>
+</div>
+<div data-bbox="31 364 513 385" data-label="Text">
+<p>i.e. <math>d_f</math> is both right and left invariant. Also</p>
+</div>
+<div data-bbox="107 399 894 446" data-label="Equation-Block">
+<math display="block">\begin{aligned} d_f(a_1 a_2, b_1 b_2) &amp;\leq d_f(a_1 a_2, a_1 b_2) + d_f(a_1 b_2, b_1 b_2) = d_f(a_2, b_2) + d_f(a_1, b_1), \\ d_f(a^{-1}, b^{-1}) &amp;= d_f(aa^{-1}b, ab^{-1}b) = d_f(b, a) = d_f(a, b) \end{aligned}</math>
+</div>
+<div data-bbox="31 447 78 463" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="124 468 375 487" data-label="Equation-Block">
+<math display="block">|f(a) - f(b)| \leq d_f(a, b).</math>
+</div>
+<div data-bbox="31 500 940 521" data-label="Text">
+<p>If <math>F = \{f_1, \dots, f_n\}</math> is any finite collection of almost periodic functions, and we set</p>
+</div>
+<div data-bbox="377 535 625 564" data-label="Equation-Block">
+<math display="block">d_F(a, b) = \max_i d_f(a, b),</math>
+</div>
+<div data-bbox="31 576 693 596" data-label="Text">
+<p>then it is clear that <math>d_F</math> also satisfies the above relations, i.e.</p>
+</div>
+<div data-bbox="289 612 970 633" data-label="Equation-Block">
+<math display="block">d_F(a, b) = d_F(a'a, a'b) = d_F(aa', ba') \quad (\text{E.20})</math>
+</div>
+<div data-bbox="229 644 970 664" data-label="Equation-Block">
+<math display="block">d_F(a_1 a_2, b_1 b_2) \leq d_F(a_1, b_1) + d_F(a_2, b_2) \quad (\text{E.21})</math>
+</div>
+<div data-bbox="379 675 970 694" data-label="Equation-Block">
+<math display="block">d_F(a^{-1}, b^{-1}) = d_F(a, b) \quad (\text{E.22})</math>
+</div>
+<div data-bbox="31 697 78 714" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="318 717 970 736" data-label="Equation-Block">
+<math display="block">|f(a) - f(b)| \leq d_F(a, b) \quad \text{if } f \in F. \quad (\text{E.23})</math>
+</div>
+<div data-bbox="31 754 970 877" data-label="Text">
+<p>If we let <math>H_F = \{a | d_F(a, e) = 0\}</math> then it follows from (E.20) and (E.21) that <math>H_F</math> is a normal subgroup of <math>G</math>. Let <math>G_F</math> denote the quotient group, <math>G_F = G/H_F</math>. It follows from (E.20)–(E.22) that <math>d_F</math> induces a right and left invariant metric on <math>G_F</math>, which we shall continue to denote by <math>d_F</math>. It follows from (E.23) that any <math>f \in F</math> induces a continuous function on <math>G_F</math> which we shall continue to denote by <math>f</math>. It is clear that if <math>F</math> and <math>F'</math> are two finite sets of almost periodic functions with <math>F \subset F'</math> then</p>
+</div>
+<div data-bbox="403 889 598 907" data-label="Equation-Block">
+<math display="block">d_F(a, b) \leq d_{F'}(a, b)</math>
+</div>
+<div data-bbox="31 919 970 960" data-label="Text">
+<p>and therefore <math>H_{F'} \subset H_F</math> so that we get an induced map of <math>G_F \rightarrow G_{F'}</math>, which is continuous. If <math>f</math> is any almost periodic function, then the assertion that <math>f_a</math> is uniformly bounded</p>
+</div>

@@ -1,0 +1,38 @@
+<div data-bbox="175 7 827 28" data-label="Page-Header">Compact groups, Haar measure, Peter–Weyl theorem</div>
+<div data-bbox="922 9 973 27" data-label="Page-Header">365</div>
+<div data-bbox="25 42 972 187" data-label="Text">
+<p>instance, the value of the character at <math>e</math> would have to be infinite.) In Appendix G we will see that is possible to generalise the definition of trace, and hence of character, so that it makes sense for many of the interesting infinite-dimensional representations that arise in practice, but the character will then be a distribution rather than a function. For the moment, however, we have no analogs of the results of Sections 2.5 and 2.6 for general compact groups, but we will return to these formulas in Appendix G.</p>
+</div>
+<div data-bbox="25 188 972 290" data-label="Text">
+<p>The assertions concerning induced representations need a certain amount of reformulation for the case of compact groups. The key tool is an analysis of the regular representation, i.e. the representation of <math>G</math> on <math>L^2(G)</math>. The essential facts are summarized in the celebrated Peter–Weyl theorem, to be stated below. Before stating the theorem, it is convenient to make a definition.</p>
+</div>
+<div data-bbox="25 312 190 331" data-label="Section-Header">
+<h3>Definition E.1</h3>
+</div>
+<div data-bbox="25 333 970 396" data-label="Text">
+<p>A (uniformly) continuous function, <math>f</math>, is called a <i>representative function</i> if the space spanned by all its translates, <math>gf</math> is finite dimensional, where, as usual, <math>gf(a) = f(g^{-1}a)</math>, <math>g \in G</math>.</p>
+</div>
+<div data-bbox="25 416 970 457" data-label="Text">
+<p>Suppose that <math>f</math> is a representative function, and let <math>g_1 f, \dots, g_n f</math> be a maximal set of linearly independent translates of <math>f</math>. Then for any <math>g \in G</math></p>
+</div>
+<div data-bbox="234 467 750 489" data-label="Equation-Block">
+<math display="block">f(g^{-1}u) = gf(u) = \sum h_i(g)(g_i f)(u) = \sum h_i(g) f_i(u)</math>
+</div>
+<div data-bbox="22 500 970 624" data-label="Text">
+<p>where the <math>h_i</math> are suitable continuous functions on <math>G</math> and where we have set <math>f_i = g_i f</math>. Conversely, if <math>f</math> is a function satisfying such an equation, it is clear that <math>f</math> is a representative function. Replacing <math>g</math> by <math>g^{-1}</math> in the above equation shows that the set of right translates, <math>f(\cdot u)</math> also span a finite-dimensional space. In particular, if we set <math>\tilde{f}(a) = f(a^{-1})</math> then <math>\tilde{f}</math> is a representative function, and conversely. Let <math>W</math> be the space spanned by the translates of <math>f</math>, so that the <math>f_i</math> form a basis for <math>W</math>. By the above equation</p>
+</div>
+<div data-bbox="353 633 634 655" data-label="Equation-Block">
+<math display="block">gf_j = (gg_j)f = \sum h_i(gg_j)f_i</math>
+</div>
+<div data-bbox="25 665 968 706" data-label="Text">
+<p>so that the values <math>h_i(gg_j)</math> are precisely the matrix entries of the representation of <math>G</math> on <math>W</math>, relative to the basis <math>f_i</math>. But</p>
+</div>
+<div data-bbox="326 714 656 738" data-label="Equation-Block">
+<math display="block">\tilde{f}(g) = f(g^{-1}) = \sum h_i(gg_j)f_i(e).</math>
+</div>
+<div data-bbox="25 746 968 913" data-label="Text">
+<p>Since the <math>f_i(e)</math> are just constants in the above equation, we see that <math>\tilde{f}</math> is a linear combination of the matrix elements of some finite-dimensional representation of <math>G</math>, and hence so is <math>f</math>. Conversely, if we start with some finite-dimensional representation of <math>G</math>, and let <math>r_{ij}</math> be its matrix elements relative to some basis, then it is clear that each of the <math>r_{ij}</math> is a representative function. Since every finite-dimensional representation can be written as a direct sum of irreducibles, we conclude that the space of representative functions consists precisely of linear combinations of matrix coefficients of finite-dimensional representations.</p>
+</div>
+<div data-bbox="52 914 723 934" data-label="Text">
+<p>We are now in a position to state the Peter–Weyl theorem:</p>
+</div>

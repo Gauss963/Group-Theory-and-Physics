@@ -1,0 +1,53 @@
+<div data-bbox="25 6 76 25" data-label="Page-Header">264</div>
+<div data-bbox="245 6 747 27" data-label="Page-Header"><i>The irreducible representations of <math>SU(n)</math></i></div>
+<div data-bbox="25 41 970 83" data-label="Text">
+<p>For example, take <math>V = \mathbb{C}^d</math> and let <math>\mathbf{e}_1, \dots, \mathbf{e}_d</math> be the standard basis, and take the standard representation of <math>Sl(\mathbb{C}^d)</math> on <math>\mathbb{C}^d</math>. Then</p>
+</div>
+<div data-bbox="432 94 563 113" data-label="Equation-Block">
+<math display="block">\rho(\delta)\mathbf{e}_i = \delta_i\mathbf{e}_i</math>
+</div>
+<div data-bbox="25 125 970 187" data-label="Text">
+<p>so <math>\mathbf{e}_i</math> is a weight vector with <math>\mathbf{m} = (0, \dots, 1, \dots, 0)</math> with 1 in the <math>i</math>th position and zeros elsewhere. The <math>\mathbf{e}_i</math> are clearly the only weight vectors in <math>\mathbb{C}^d</math>. If we take <math>V = T_3(\mathbb{C}^d)</math> with the representation of <math>Sl(d, \mathbb{C})</math> we have been considering above, then</p>
+</div>
+<div data-bbox="453 198 530 247" data-label="Equation-Block">
+<math display="block">\begin{array}{c|c} \mathbf{e}_1 &amp; \mathbf{e}_2 \\ \hline \mathbf{e}_3 &amp; \end{array}</math>
+</div>
+<div data-bbox="25 259 544 278" data-label="Text">
+<p>is a weight vector with <math>\mathbf{m} = (1, 1, 1, 0, \dots, 0)</math>, and</p>
+</div>
+<div data-bbox="453 291 530 339" data-label="Equation-Block">
+<math display="block">\begin{array}{c|c} \mathbf{e}_1 &amp; \mathbf{e}_1 \\ \hline \mathbf{e}_2 &amp; \end{array}</math>
+</div>
+<div data-bbox="25 345 970 387" data-label="Text">
+<p>is a weight vector with <math>\mathbf{m} = (2, 1, 0, \dots, 0)</math>. If <math>\lambda = (\lambda_1, \dots, \lambda_p)</math> is an <math>r</math>th order diagram, then in the representation of <math>Sl(d, \mathbb{C})</math> on <math>T_r(\mathbb{C}^d)</math></p>
+</div>
+<div data-bbox="432 396 567 459" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccc} \mathbf{e}_1 &amp; \mathbf{e}_1 &amp; \cdots &amp; \mathbf{e}_1 &amp; \\ \hline \mathbf{e}_2 &amp; \cdots &amp; \mathbf{e}_2 &amp; &amp; \\ \vdots &amp; &amp; &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="25 468 554 489" data-label="Text">
+<p>is a weight vector with <math>\mathbf{m} = (\lambda_1, \lambda_2, \dots, \lambda_p, 0, \dots, 0)</math>.</p>
+</div>
+<div data-bbox="25 488 970 529" data-label="Text">
+<p>A vector <math>v</math> is called a <i>maximal weight vector</i> if it is a weight vector and if it is left fixed by all the elements of <math>N_+</math>.</p>
+</div>
+<div data-bbox="25 528 970 571" data-label="Text">
+<p>Thus, in <math>\mathbb{C}^d</math>, the vector <math>\mathbf{e}_1</math> is the only maximal weight vector since <math>\mathbf{e}_1</math> is left fixed by all elements of <math>N_+</math>, while elements of <math>N_+</math> move the remaining <math>\mathbf{e}_i</math>. For example</p>
+</div>
+<div data-bbox="385 580 617 623" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{pmatrix} \mathbf{e}_2 = \mathbf{e}_2 + \mathbf{e}_1.</math>
+</div>
+<div data-bbox="58 635 202 652" data-label="Text">
+<p>The element</p>
+</div>
+<div data-bbox="448 662 619 750" data-label="Equation-Block">
+<math display="block">\begin{array}{ccccc} \mathbf{e}_1 &amp; \cdots &amp; &amp; \mathbf{e}_1 &amp; \\ \hline \mathbf{e}_2 &amp; \cdots &amp; &amp; \mathbf{e}_2 &amp; \\ \vdots &amp; &amp; &amp; &amp; \\ \mathbf{e}_k &amp; \cdots &amp; \mathbf{e}_k &amp; &amp; \end{array}</math>
+</div>
+<div data-bbox="31 759 972 820" data-label="Text">
+<p>is a maximal weight vector. Indeed, any element of <math>N_+</math> sends each <math>\mathbf{e}_i</math> into <math>\mathbf{e}_i + (a</math> combination of <math>\mathbf{e}_j</math> with <math>j &lt; i</math>). Now replacing any <math>\mathbf{e}_i</math> by an <math>\mathbf{e}_j</math> with <math>j &lt; i</math> in the above expression will give zero, since we will get a column with a repeated vector.</p>
+</div>
+<div data-bbox="31 820 972 902" data-label="Text">
+<p>If <math>v</math> is a maximal weight vector, it is a simultaneous eigenvector for all of <math>B_+ = H \cdot N_+</math>. Conversely, let <math>v</math> be a simultaneous eigenvector for <math>B_+</math>. Thus <math>\rho(n)v = \lambda(n)v</math> for all <math>n \in N_+</math>. But every element of <math>N_+</math> can be written as a commutator of elements of <math>B_+</math>. This implies that <math>\lambda(n) = 1</math>. Thus</p>
+</div>
+<div data-bbox="125 913 879 954" data-label="Text">
+<p><math>v</math> is a maximal weight vector if and only if it is a simultaneous eigenvector of <math>B_+</math>.</p>
+</div>

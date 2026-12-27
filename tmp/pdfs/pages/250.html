@@ -1,0 +1,65 @@
+<div data-bbox="28 8 79 26" data-label="Page-Header">236</div>
+<div data-bbox="304 8 696 28" data-label="Page-Header">Compact groups and Lie groups</div>
+<div data-bbox="27 44 800 64" data-label="Text">
+<p>Thus, if <math>A(t)</math> is a curve in <math>Sl(n, \mathbb{R})</math> and <math>A(0) = I</math> then <math>A'(0) = X</math>, where</p>
+</div>
+<div data-bbox="448 76 547 93" data-label="Equation-Block">
+<math display="block">\text{tr } X = 0.</math>
+</div>
+<div data-bbox="28 106 973 146" data-label="Text">
+<p>Conversely, if <math>\text{tr } X = 0</math> then <math>\det \exp tX \equiv 1</math>. So again (10.3) and (10.4) hold with <math>G = Sl(n, \mathbb{R})</math> and <math>g = \text{set of matrices with trace zero}</math>.</p>
+</div>
+<div data-bbox="26 148 972 332" data-label="Text">
+<p>The general pattern is clear. To each linear Lie group <math>G</math> we associate a vector space <math>g</math> given by all <math>A'(0)</math>, where <math>A(t) \in G</math> and <math>A(0) = I</math>. This space is called <i>the Lie algebra of <math>G</math></i>. (The reason for the word 'algebra' will soon become clear, and we will give an abstract definition of the term Lie algebra.) Then (10.4) holds. We will not give the proof in general. The reader can check it for all the examples that he will encounter. (In fact, there is a more general definition that applies to all (not only linear) Lie groups; one can define <math>g</math> to be <math>TG_e</math>, the tangent space of <math>G</math> at the identity. A more sophisticated definition of the exponential map is required, but then (10.4) still holds. We refer the reader to any standard text on Lie groups or differential geometry.)</p>
+</div>
+<div data-bbox="55 332 970 352" data-label="Text">
+<p>Suppose that <math>G</math> is a linear Lie group and <math>g</math> its Lie algebra. Let <math>X \in g</math> and <math>A \in G</math>. Then</p>
+</div>
+<div data-bbox="400 363 596 383" data-label="Equation-Block">
+<math display="block">A(\exp tX)A^{-1} \in G</math>
+</div>
+<div data-bbox="27 395 692 414" data-label="Text">
+<p>for all <math>t</math> and, hence, differentiating at the origin shows that</p>
+</div>
+<div data-bbox="435 426 562 444" data-label="Equation-Block">
+<math display="block">AXA^{-1} \in g.</math>
+</div>
+<div data-bbox="27 456 970 497" data-label="Text">
+<p>In other words, <math>g</math> is stable under conjugation by <math>A \in G</math>, i.e. <math>AgA^{-1} = g</math>. We thus get a representation of <math>G</math> on <math>g</math> known as the <i>adjoint representation</i>.</p>
+</div>
+<div data-bbox="55 500 941 519" data-label="Text">
+<p>Let <math>X</math> and <math>Y</math> be two elements of <math>g</math>. Then <math>\exp tX \in G</math> for each fixed <math>t</math>, and hence</p>
+</div>
+<div data-bbox="370 529 627 548" data-label="Equation-Block">
+<math display="block">(\exp tX)Y(\exp tX) \in g</math>
+</div>
+<div data-bbox="27 557 174 575" data-label="Text">
+<p>for all <math>t</math>. But</p>
+</div>
+<div data-bbox="91 587 905 633" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\exp tX)Y(\exp tX) &amp;= (I + tX + (t^2/2!)X^2 + \dots)Y(I - tX + (t^2/2)X^2 - \dots) \\ &amp;= Y + t(XY - YX) + O(t^2). \end{aligned}</math>
+</div>
+<div data-bbox="27 645 619 664" data-label="Text">
+<p>This clearly implies that the coefficient of <math>t</math>, which is</p>
+</div>
+<div data-bbox="385 677 611 695" data-label="Equation-Block">
+<math display="block">[X, Y] = XY - YX,</math>
+</div>
+<div data-bbox="27 708 970 748" data-label="Text">
+<p>must lie in <math>g</math>. Thus <math>g</math> is closed under the bracket operation sending <math>X, Y</math> into <math>[X, Y]</math>. The commutator bracket, as defined above, is a bilinear product which satisfies</p>
+</div>
+<div data-bbox="156 760 970 779" data-label="Equation-Block">
+<math display="block">[X, Y] = -[Y, X] \quad (\text{anti-symmetry}) \quad (10.5)</math>
+</div>
+<div data-bbox="33 781 82 798" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="102 799 970 820" data-label="Equation-Block">
+<math display="block">[X, [Y, Z]] = [[X, Y], Z] + [Y, [X, Z]] \quad (\text{Jacobi's identity}). \quad (10.6)</math>
+</div>
+<div data-bbox="27 832 970 934" data-label="Text">
+<p>Any vector space with a bilinear product satisfying the above two identities is known as a <i>Lie algebra</i>. It is true that the tangent space of any Lie group at the identity has the structure of a Lie algebra. We have demonstrated this for the case of linear Lie groups, assuming the property (10.4), a property that we have verified for the case of <math>U(n)</math>, <math>O(n)</math> and <math>Sl(n)</math> (and hence also <math>SU(n)</math>).</p>
+</div>
+<div data-bbox="53 936 968 956" data-label="Text">
+<p>Let <math>\rho</math> be any continuous linear representation of the linear Lie group <math>G</math> on some</p>
+</div>

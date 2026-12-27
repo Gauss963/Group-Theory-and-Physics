@@ -1,0 +1,66 @@
+<div data-bbox="31 9 80 28" data-label="Page-Header">360</div>
+<div data-bbox="427 9 574 29" data-label="Page-Header">Appendix E</div>
+<div data-bbox="30 49 972 109" data-label="Text">
+<p>group <math>U(n)</math> of all <math>n \times n</math> unitary matrices is a compact group as is the special unitary group, of all unitary matrices of determinant 1. These will be among the most important of our examples.</p>
+</div>
+<div data-bbox="30 110 972 296" data-label="Text">
+<p>In what follows, we will not use the full fact that our groups are compact, but only that they are <i>totally bounded</i>: a group <math>G</math> is totally bounded if there exists a fundamental family of neighborhoods of the origin, <math>U_i</math>, and, for each <math>i</math>, a finite number of elements <math>g_1, \dots, g_{j(i)}</math> such that the sets <math>g_1 U_i, \dots, g_{j(i)} U_i</math> cover <math>G</math> for each fixed <math>i</math>. Thus, if <math>G</math> is compact it is certainly totally bounded. Also, suppose that <math>G</math> possesses a metric, <math>d</math>, which is invariant under right and left translation, and that the diameter of <math>G</math> is finite with respect to this metric. Then we can take <math>U_i</math> to be the ball of radius <math>1/i</math> about <math>e</math>. This gives another example of a totally bounded group. For the rest of this section, we will assume without mentioning it any further that <math>G</math> is a totally bounded group.</p>
+</div>
+<div data-bbox="57 297 890 316" data-label="Text">
+<p>The existence of the Haar integral will follow from the following theorem.</p>
+</div>
+<div data-bbox="30 338 518 358" data-label="Section-Header">
+<h3>Theorem E.1 (The mean ergodic theorem)</h3>
+</div>
+<div data-bbox="30 359 844 379" data-label="Text">
+<p>Let <math>T</math> be a linear transformation of a normed vector space, <math>V</math>, such that</p>
+</div>
+<div data-bbox="56 381 493 400" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>(i) There is some constant, <math>c</math>, such that</li>
+</ul>
+</div>
+<div data-bbox="420 411 578 430" data-label="Equation-Block">
+<math display="block">\|T^n v\| \leq c \|v\|</math>
+</div>
+<div data-bbox="30 442 515 462" data-label="Text">
+<p>for all <math>v \in V</math> and all positive integers, <math>n</math>, and</p>
+</div>
+<div data-bbox="56 464 479 483" data-label="List-Group">
+<ul style="list-style-type: none;">
+<li>(ii) For some fixed <math>w \in V</math> the sequence</li>
+</ul>
+</div>
+<div data-bbox="306 493 694 513" data-label="Equation-Block">
+<math display="block">S_n w = (1/n)(w + Tw + \dots + T^{n-1}w)</math>
+</div>
+<div data-bbox="30 526 970 567" data-label="Text">
+<p>possesses a subsequence which converges to some element <math>\bar{w}</math> (or, in fact, only converges weakly to <math>\bar{w}</math>, i.e. <math>f(S_{n,j} w - \bar{w}) \rightarrow 0</math> for any continuous linear function, <math>f</math>).</p>
+</div>
+<div data-bbox="30 567 614 587" data-label="Text">
+<p>Then <math>T\bar{w} = w</math> and the sequence <math>S_n w</math> converges to <math>\bar{w}</math>.</p>
+</div>
+<div data-bbox="30 610 970 652" data-label="Text">
+<p><i>Proof</i> We first observe that the subspace <math>\overline{(I - T)V}</math> consists of all <math>z \in V</math> such that <math>S_n z \rightarrow 0</math>. Indeed, if <math>z = (I - T)v</math>, then</p>
+</div>
+<div data-bbox="213 663 786 683" data-label="Equation-Block">
+<math display="block">\|S_n z\| = \|(1/n)(T^n v - v)\| \leq (c/n) \|v\| + (1/n) \|v\| \rightarrow 0,</math>
+</div>
+<div data-bbox="30 694 970 759" data-label="Text">
+<p>so that every vector in <math>(I - T)V</math> satisfies <math>S_n z \rightarrow 0</math>. On the other hand, (i) implies that the space of <math>z</math> satisfying <math>S_n z \rightarrow 0</math> is closed, so that every element of <math>\overline{(I - T)V}</math> satisfies <math>S_n z \rightarrow 0</math>. Conversely, suppose that <math>S_n z \rightarrow 0</math>. Then for any positive <math>\varepsilon</math> we can find some <math>n</math> such that</p>
+</div>
+<div data-bbox="393 770 604 790" data-label="Equation-Block">
+<math display="block">\|z - (z - S_n z)\| &lt; \varepsilon.</math>
+</div>
+<div data-bbox="30 805 600 825" data-label="Text">
+<p>We claim that for any <math>n</math>, <math>z - S_n z \in (I - T)V</math>. Indeed,</p>
+</div>
+<div data-bbox="185 835 807 906" data-label="Equation-Block">
+<math display="block">\begin{aligned} z - S_n z &amp;= (1/n)\{(I - T)z + (I - T^2)x + \dots + (I - T^{n-1})z\} \\ &amp;= (1/n)\{(I - T)z + (I - T)(I + T)z + \dots + (I - T) \\ &amp;\quad \cdot (I + T + \dots + T^{n-2})z \in (I - T)V\}. \end{aligned}</math>
+</div>
+<div data-bbox="30 921 240 940" data-label="Text">
+<p>Now suppose that</p>
+</div>
+<div data-bbox="444 941 551 962" data-label="Equation-Block">
+<math display="block">S_{n,j} w \rightarrow \bar{w}.</math>
+</div>

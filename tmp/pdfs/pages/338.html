@@ -1,0 +1,71 @@
+<div data-bbox="25 10 74 28" data-label="Page-Header">324</div>
+<div data-bbox="421 10 568 30" data-label="Page-Header">Appendix B</div>
+<div data-bbox="25 47 964 87" data-label="Text">
+<p>Thus, <math>L_f</math> must vanish on the subspace <math>B</math> spanned by these elements. We can thus define <math>V \otimes W</math> to be the quotient space</p>
+</div>
+<div data-bbox="373 99 618 116" data-label="Equation-Block">
+<math display="block">V \otimes W = F(V \times W)/B</math>
+</div>
+<div data-bbox="25 130 419 148" data-label="Text">
+<p>and the map <math>b: V \times W \rightarrow V \otimes W</math> by</p>
+</div>
+<div data-bbox="411 160 576 179" data-label="Equation-Block">
+<math display="block">b(v, w) = [\delta_{v,w}]</math>
+</div>
+<div data-bbox="25 192 964 232" data-label="Text">
+<p>where <math>[\cdot]</math> denotes the equivalence class mod <math>B</math>. It is now clear that this definition of <math>b</math> and <math>V \otimes W</math> fulfils the universal properties.</p>
+</div>
+<div data-bbox="25 233 964 295" data-label="Text">
+<p>Let us now draw some consequences of the universal property. Let <math>V'</math> and <math>W'</math> be another pair of vector spaces. Let <math>A: V \rightarrow V'</math> and <math>B: W \rightarrow W'</math> be linear transformations. Consider the map sending</p>
+</div>
+<div data-bbox="384 307 604 325" data-label="Equation-Block">
+<math display="block">(v, w) \text{ into } Av \otimes Bw.</math>
+</div>
+<div data-bbox="25 337 963 377" data-label="Text">
+<p>This is clearly bilinear. Hence there exists a unique <i>linear</i> map from <math>V \otimes W \rightarrow V' \otimes W'</math>, which we shall denote by <math>A \otimes B</math> such that</p>
+</div>
+<div data-bbox="350 390 639 407" data-label="Equation-Block">
+<math display="block">(A \otimes B)(v \otimes w) = Av \otimes Bw.</math>
+</div>
+<div data-bbox="25 420 963 460" data-label="Text">
+<p>Suppose that <math>A': V' \rightarrow V''</math> and <math>B': W' \rightarrow W''</math> be a second pair of vector spaces and linear transformations. Then the map sending <math>(v, w)</math> into <math>A'AV \otimes B'Bw</math> gives</p>
+</div>
+<div data-bbox="327 472 663 489" data-label="Equation-Block">
+<math display="block">A'A \otimes B'B: V \otimes W \rightarrow V'' \otimes W''.</math>
+</div>
+<div data-bbox="25 504 333 522" data-label="Text">
+<p>But we also have the maps</p>
+</div>
+<div data-bbox="358 534 632 551" data-label="Equation-Block">
+<math display="block">A \otimes B: V \otimes W \rightarrow V' \otimes W'</math>
+</div>
+<div data-bbox="25 559 72 575" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="339 581 644 598" data-label="Equation-Block">
+<math display="block">A' \otimes B': V' \otimes W' \rightarrow V'' \otimes W''</math>
+</div>
+<div data-bbox="25 605 135 623" data-label="Text">
+<p>so we get</p>
+</div>
+<div data-bbox="289 627 696 645" data-label="Equation-Block">
+<math display="block">(A' \otimes B') \cdot (A \otimes B): V \otimes W \rightarrow V'' \otimes W''.</math>
+</div>
+<div data-bbox="25 657 960 698" data-label="Text">
+<p>By construction <math>(A' \otimes B')(Av \otimes Bw) = AA'v \otimes BB'w</math>. Hence we conclude (from the uniqueness part of the universal property) that</p>
+</div>
+<div data-bbox="324 710 662 728" data-label="Equation-Block">
+<math display="block">(A' \otimes B') \cdot (A \otimes B) = A'A \otimes B'B.</math>
+</div>
+<div data-bbox="25 741 963 822" data-label="Text">
+<p>In particular, suppose that <math>G</math> and <math>H</math> are groups, that <math>V = V' = V''</math> and we are given a representation, <math>r</math>, of <math>G</math> on <math>V</math>. Similarly, suppose that <math>W = W' = W''</math> and that we are given a representation, <math>s</math>, of <math>H</math> on <math>W</math>. Then we get a representation <math>r \boxtimes s</math> of <math>G \times H</math> on <math>V \otimes W</math> by</p>
+</div>
+<div data-bbox="365 833 621 852" data-label="Equation-Block">
+<math display="block">(r \boxtimes s)(a, b) = r(a) \otimes s(b).</math>
+</div>
+<div data-bbox="25 866 960 927" data-label="Text">
+<p>Here is another consequence of the defining property of tensor products. Suppose that <math>V</math> and <math>W</math> are equipped with scalar products, <math>(\cdot)_V</math> and <math>(\cdot)_W</math>. Consider the scalar-valued function <math>f</math> defined on <math>(V \times W) \times (V \times W)</math> by</p>
+</div>
+<div data-bbox="314 938 669 957" data-label="Equation-Block">
+<math display="block">f((v, w), (v', w')) = (v, v')_V(w, w')_W.</math>
+</div>
