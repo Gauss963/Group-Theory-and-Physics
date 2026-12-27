@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.65,0);
+\coordinate (C) at (2.65,2.65);
+\coordinate (D) at (0,2.65);
+\foreach \a/\b in {A/E,B/F,C/G,D/H}\coordinate (\b) at ($(\a)+(1.1,.71)$);
+\draw[profile] (A)--(B)--(C)--(D)--cycle (B)--(F)--(G)--(H)--(D) (C)--(G);
+\draw[construction] (A)--(E)--(H) (E)--(F);
+\foreach \v/\t/\pos/\col in {A/R/below left/FieldTeal,B/L/below right/ForceRed,C/R/above left/FieldTeal,D/L/above left/ForceRed,E/L/above left/ForceRed,F/R/right/FieldTeal,G/L/above right/ForceRed,H/R/above/FieldTeal}
+  \node[\pos,text=\col,inner sep=2pt] at (\v) {\textbf{\t}};
+\node at (4.96,2) {$T_{\mathrm h}$};
+\end{tikzpicture}

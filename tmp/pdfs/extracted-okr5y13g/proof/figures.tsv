@@ -1,0 +1,318 @@
+label	scan	folio	pdf	file	parent	line	method
+press-shield	3		5	figures/press-shield.tex	publication.tex	29	TikZ
+preface-signature	13		15	figures/preface-signature.tex	preface.tex	241	TikZ
+Fig. 1.1	19	5	20	figures/fig1-1.tex	chapter1.tex	113	TikZ
+Fig. 1.2	20	6	21	figures/fig1-2.tex	chapter1.tex	135	TikZ
+Fig. 1.3	27	13	28	figures/fig1-3.tex	chapter1.tex	302	TikZ
+Fig. 1.4	30	16	31	figures/fig1-4.tex	chapter1.tex	376	TikZ
+Fig. 1.5	32	18	33	figures/fig1-5.tex	chapter1.tex	405	TikZ
+Fig. 1.6	32	18	33	figures/fig1-6.tex	chapter1.tex	408	TikZ
+Fig. 1.7	33	19	34	figures/fig1-7.tex	chapter1.tex	419	TikZ
+Fig. 1.8	35	21	37	figures/fig1-8.tex	chapter1.tex	436	TikZ
+Fig. 1.9	36	22	37	figures/fig1-9.tex	chapter1.tex	442	TikZ
+Fig. 1.10	37	23	39	figures/fig1-10.tex	chapter1.tex	468	TikZ
+projections	39	25	40	figures/projections.tex	chapter1.tex	489	TikZ
+restrictions	39	25	40	figures/restrictions.tex	chapter1.tex	505	TikZ
+fibres	39	25	40	figures/fibres.tex	chapter1.tex	507	TikZ
+Fig. 1.11	44	30	44	figures/fig1-11.tex	chapter1.tex	612	TikZ
+Fig. 1.12	48	34	48	figures/fig1-12.tex	chapter1.tex	692	TikZ
+Fig. 1.13	48	34	48	figures/fig1-13.tex	chapter1.tex	701	TikZ
+Fig. 1.14	51	37	51	figures/fig1-14.tex	chapter1.tex	761	TikZ
+Fig. 1.15	52	38	52	figures/fig1-15.tex	chapter1.tex	777	TikZ
+Fig. 1.16	53	39	53	figures/fig1-16.tex	chapter1.tex	784	TikZ
+Fig. 1.17	53	39	53	figures/fig1-17.tex	chapter1.tex	796	TikZ
+Fig. 1.18	53	39	53	figures/fig1-18.tex	chapter1.tex	799	TikZ
+Fig. 1.19	56	42	56	figures/fig1-19.tex	chapter1.tex	847	TikZ
+vertex-f	75	61	73	figures/vertex-f.tex	chapter2.tex	287	TikZ
+vertex-af	75	61	74	figures/vertex-af.tex	chapter2.tex	289	TikZ
+vertex-constant	75	61	74	figures/vertex-constant.tex	chapter2.tex	293	TikZ
+vertex-alternating	75	61	74	figures/vertex-alternating.tex	chapter2.tex	295	TikZ
+vertex-f1	75	61	74	figures/vertex-f1.tex	chapter2.tex	297	TikZ
+vertex-f2	75	61	74	figures/vertex-f2.tex	chapter2.tex	297	TikZ
+orbit-splitting	78	64	76	figures/orbit-splitting.tex	chapter2.tex	364	TikZ
+Fig. 2.1	88	74	86	figures/fig2-1.tex	chapter2.tex	669	TikZ
+hexagon-function	90	76	87	figures/hexagon-function.tex	chapter2.tex	716	TikZ
+young-78-1	92	78	89	figures/young-78-1.tex	chapter2.tex	769	TikZ
+young-79-1	93	79	90	figures/young-79-1.tex	chapter2.tex	773	TikZ
+partitions-six	93	79	90	figures/partitions-six.tex	chapter2.tex	782	TikZ
+young-80-1	94	80	90	figures/young-80-1.tex	chapter2.tex	788	TikZ
+young-80-2	94	80	91	figures/young-80-2.tex	chapter2.tex	790	TikZ
+young-80-3	94	80	91	figures/young-80-3.tex	chapter2.tex	792	TikZ
+young-80-4	94	80	91	figures/young-80-4.tex	chapter2.tex	798	TikZ
+young-81-1	95	81	92	figures/young-81-1.tex	chapter2.tex	814	TikZ
+young-82-1	96	82	92	figures/young-82-1.tex	chapter2.tex	821	TikZ
+young-82-2	96	82	93	figures/young-82-2.tex	chapter2.tex	829	TikZ
+young-82-3	96	82	93	figures/young-82-3.tex	chapter2.tex	838	TikZ
+young-82-4	96	82	93	figures/young-82-4.tex	chapter2.tex	840	TikZ
+young-82-5	96	82	93	figures/young-82-5.tex	chapter2.tex	844	TikZ
+young-83-1	97	83	94	figures/young-83-1.tex	chapter2.tex	860	TikZ
+young-83-2	97	83	94	figures/young-83-2.tex	chapter2.tex	862	TikZ
+young-83-3	97	83	94	figures/young-83-3.tex	chapter2.tex	863	TikZ
+young-83-4	97	83	94	figures/young-83-4.tex	chapter2.tex	865	TikZ
+young-84-1	98	84	94	figures/young-84-1.tex	chapter2.tex	877	TikZ
+young-86-1	100	86	96	figures/young-86-1.tex	chapter2.tex	944	TikZ
+young-86-2	100	86	96	figures/young-86-2.tex	chapter2.tex	946	TikZ
+young-87-1	101	87	97	figures/young-87-1.tex	chapter2.tex	954	TikZ
+young-87-2	101	87	97	figures/young-87-2.tex	chapter2.tex	957	TikZ
+young-87-3	101	87	97	figures/young-87-3.tex	chapter2.tex	958	TikZ
+young-87-4	101	87	97	figures/young-87-4.tex	chapter2.tex	959	TikZ
+young-87-5	101	87	97	figures/young-87-5.tex	chapter2.tex	963	TikZ
+young-87-6	101	87	97	figures/young-87-6.tex	chapter2.tex	966	TikZ
+young-87-7	101	87	97	figures/young-87-7.tex	chapter2.tex	967	TikZ
+young-87-8	101	87	97	figures/young-87-8.tex	chapter2.tex	969	TikZ
+young-88-1	102	88	98	figures/young-88-1.tex	chapter2.tex	975	TikZ
+young-88-2	102	88	98	figures/young-88-2.tex	chapter2.tex	980	TikZ
+young-88-3	102	88	98	figures/young-88-3.tex	chapter2.tex	981	TikZ
+young-88-4	102	88	98	figures/young-88-4.tex	chapter2.tex	982	TikZ
+young-88-5	102	88	98	figures/young-88-5.tex	chapter2.tex	984	TikZ
+young-88-6	102	88	98	figures/young-88-6.tex	chapter2.tex	991	TikZ
+young-89-1	103	89	99	figures/young-89-1.tex	chapter2.tex	1004	TikZ
+young-89-2	103	89	99	figures/young-89-2.tex	chapter2.tex	1012	TikZ
+young-89-3	103	89	99	figures/young-89-3.tex	chapter2.tex	1016	TikZ
+young-89-4	103	89	99	figures/young-89-4.tex	chapter2.tex	1017	TikZ
+young-89-5	103	89	99	figures/young-89-5.tex	chapter2.tex	1018	TikZ
+young-90-1	104	90	99	figures/young-90-1.tex	chapter2.tex	1021	TikZ
+young-90-2	104	90	99	figures/young-90-2.tex	chapter2.tex	1022	TikZ
+young-90-3	104	90	100	figures/young-90-3.tex	chapter2.tex	1024	TikZ
+young-90-4	104	90	100	figures/young-90-4.tex	chapter2.tex	1030	TikZ
+young-90-5	104	90	100	figures/young-90-5.tex	chapter2.tex	1030	TikZ
+young-90-6	104	90	100	figures/young-90-6.tex	chapter2.tex	1039	TikZ
+young-90-7	104	90	100	figures/young-90-7.tex	chapter2.tex	1039	TikZ
+young-91-1	105	91	100	figures/young-91-1.tex	chapter2.tex	1045	TikZ
+young-91-2	105	91	100	figures/young-91-2.tex	chapter2.tex	1045	TikZ
+young-91-3	105	91	100	figures/young-91-3.tex	chapter2.tex	1050	TikZ
+young-91-4	105	91	101	figures/young-91-4.tex	chapter2.tex	1055	TikZ
+young-91-5	105	91	101	figures/young-91-5.tex	chapter2.tex	1060	TikZ
+Fig. 3.1	109	95	104	figures/fig3-1.tex	chapter3.tex	18	TikZ
+Fig. 3.2	111	97	107	figures/fig3-2.tex	chapter3.tex	76	TikZ
+Fig. 3.3	112	98	107	figures/fig3-3.tex	chapter3.tex	82	TikZ
+Fig. 3.4	113	99	108	figures/fig3-4.tex	chapter3.tex	97	TikZ
+three-displacements	113	99	109	figures/three-displacements.tex	chapter3.tex	105	TikZ
+Fig. 3.5	114	100	110	figures/fig3-5.tex	chapter3.tex	139	TikZ
+Fig. 3.6	115	101	111	figures/fig3-6.tex	chapter3.tex	160	TikZ
+Fig. 3.7	117	103	113	figures/fig3-7.tex	chapter3.tex	209	TikZ
+Fig. 3.8	118	104	113	figures/fig3-8.tex	chapter3.tex	215	TikZ
+Fig. 3.9	121	107	116	figures/fig3-9.tex	chapter3.tex	279	TikZ
+reciprocity	125	111	120	figures/reciprocity.tex	chapter3.tex	371	TikZ
+Fig. 3.10	139	125	133	figures/fig3-10.tex	chapter3.tex	665	TikZ
+Fig. 3.11	152	138	145	figures/fig3-11.tex	chapter3.tex	939	TikZ
+Fig. 3.12	153	139	146	figures/fig3-12.tex	chapter3.tex	995	TikZ
+Fig. 3.13	158	144	150	figures/fig3-13.tex	chapter3.tex	1163	TikZ
+Fig. 3.14	169	155	160	figures/fig3-14.tex	chapter3.tex	1402	TikZ
+young-166-1	180	166	170	figures/young-166-1.tex	chapter3.tex	1614	TikZ
+young-166-2	180	166	170	figures/young-166-2.tex	chapter3.tex	1616	TikZ
+young-168-1	182	168	172	figures/young-168-1.tex	chapter3.tex	1658	TikZ
+young-168-2	182	168	172	figures/young-168-2.tex	chapter3.tex	1658	TikZ
+Fig. 4.1	205	191	193	figures/fig4-1.tex	chapter4.tex	471	TikZ
+Fig. 4.2	210	196	197	figures/fig4-2.tex	chapter4.tex	586	TikZ
+Fig. 4.3	210	196	198	figures/fig4-3.tex	chapter4.tex	597	TikZ
+Fig. 4.4	211	197	199	figures/fig4-4.tex	chapter4.tex	604	TikZ
+Fig. 4.5	213	199	201	figures/fig4-5.tex	chapter4.tex	637	TikZ
+Fig. 4.6	214	200	202	figures/fig4-6.tex	chapter4.tex	643	TikZ
+Fig. 4.7	214	200	202	figures/fig4-7.tex	chapter4.tex	647	TikZ
+Fig. 4.8	216	202	204	figures/fig4-8.tex	chapter4.tex	682	TikZ
+Fig. 4.9	217	203	205	figures/fig4-9.tex	chapter4.tex	693	TikZ
+Fig. 4.10	217	203	205	figures/fig4-10.tex	chapter4.tex	697	TikZ
+nitrogen	221	207	208	figures/nitrogen.tex	chapter4.tex	785	TikZ
+Fig. 4.11	221	207	209	figures/fig4-11.tex	chapter4.tex	799	TikZ
+Fig. 4.12	223	209	211	figures/fig4-12.tex	chapter4.tex	828	TikZ
+Fig. 4.13	224	210	211	figures/fig4-13.tex	chapter4.tex	841	TikZ
+Fig. 4.14	224	210	212	figures/fig4-14.tex	chapter4.tex	845	TikZ
+Fig. 4.15	225	211	212	figures/fig4-15.tex	chapter4.tex	854	TikZ
+Fig. 4.16	226	212	214	figures/fig4-16.tex	chapter4.tex	902	TikZ
+oscillator-splitting	227	213	215	figures/oscillator-splitting.tex	chapter4.tex	908	TikZ
+Fig. 4.17	234	220	221	figures/fig4-17.tex	chapter4.tex	1041	TikZ
+young-252-1	266	252	252	figures/young-252-1.tex	chapter5.tex	156	TikZ
+young-253-1	267	253	252	figures/young-253-1.tex	chapter5.tex	168	TikZ
+young-253-2	267	253	252	figures/young-253-2.tex	chapter5.tex	173	TikZ
+young-253-3	267	253	252	figures/young-253-3.tex	chapter5.tex	173	TikZ
+young-253-4	267	253	253	figures/young-253-4.tex	chapter5.tex	176	TikZ
+young-253-5	267	253	253	figures/young-253-5.tex	chapter5.tex	176	TikZ
+young-253-6	267	253	253	figures/young-253-6.tex	chapter5.tex	176	TikZ
+young-253-7	267	253	253	figures/young-253-7.tex	chapter5.tex	176	TikZ
+young-253-8	267	253	253	figures/young-253-8.tex	chapter5.tex	176	TikZ
+young-253-9	267	253	253	figures/young-253-9.tex	chapter5.tex	179	TikZ
+young-253-10	267	253	253	figures/young-253-10.tex	chapter5.tex	179	TikZ
+young-253-11	267	253	253	figures/young-253-11.tex	chapter5.tex	179	TikZ
+young-254-1	268	254	253	figures/young-254-1.tex	chapter5.tex	185	TikZ
+young-254-2	268	254	253	figures/young-254-2.tex	chapter5.tex	185	TikZ
+young-254-3	268	254	253	figures/young-254-3.tex	chapter5.tex	185	TikZ
+young-254-4	268	254	253	figures/young-254-4.tex	chapter5.tex	185	TikZ
+young-254-5	268	254	253	figures/young-254-5.tex	chapter5.tex	187	TikZ
+young-254-6	268	254	253	figures/young-254-6.tex	chapter5.tex	187	TikZ
+young-254-7	268	254	253	figures/young-254-7.tex	chapter5.tex	187	TikZ
+young-254-8	268	254	253	figures/young-254-8.tex	chapter5.tex	187	TikZ
+young-255-1	269	255	254	figures/young-255-1.tex	chapter5.tex	207	TikZ
+young-255-2	269	255	254	figures/young-255-2.tex	chapter5.tex	209	TikZ
+young-256-1	270	256	255	figures/young-256-1.tex	chapter5.tex	245	TikZ
+young-257-1	271	257	256	figures/young-257-1.tex	chapter5.tex	254	TikZ
+young-257-2	271	257	256	figures/young-257-2.tex	chapter5.tex	266	TikZ
+young-257-3	271	257	256	figures/young-257-3.tex	chapter5.tex	269	TikZ
+young-258-1	272	258	256	figures/young-258-1.tex	chapter5.tex	278	TikZ
+young-258-2	272	258	257	figures/young-258-2.tex	chapter5.tex	283	TikZ
+young-258-3	272	258	257	figures/young-258-3.tex	chapter5.tex	286	TikZ
+young-258-4	272	258	257	figures/young-258-4.tex	chapter5.tex	288	TikZ
+young-258-5	272	258	257	figures/young-258-5.tex	chapter5.tex	288	TikZ
+young-258-6	272	258	257	figures/young-258-6.tex	chapter5.tex	288	TikZ
+young-258-7	272	258	257	figures/young-258-7.tex	chapter5.tex	288	TikZ
+young-258-8	272	258	257	figures/young-258-8.tex	chapter5.tex	288	TikZ
+young-258-9	272	258	257	figures/young-258-9.tex	chapter5.tex	288	TikZ
+young-258-10	272	258	257	figures/young-258-10.tex	chapter5.tex	288	TikZ
+young-258-11	272	258	257	figures/young-258-11.tex	chapter5.tex	288	TikZ
+young-258-12	272	258	257	figures/young-258-12.tex	chapter5.tex	291	TikZ
+young-258-13	272	258	257	figures/young-258-13.tex	chapter5.tex	293	TikZ
+young-264-1	278	264	262	figures/young-264-1.tex	chapter5.tex	409	TikZ
+young-264-2	278	264	262	figures/young-264-2.tex	chapter5.tex	411	TikZ
+young-264-3	278	264	262	figures/young-264-3.tex	chapter5.tex	413	TikZ
+young-264-4	278	264	262	figures/young-264-4.tex	chapter5.tex	421	TikZ
+young-270-1	284	270	268	figures/young-270-1.tex	chapter5.tex	582	TikZ
+young-270-2	284	270	268	figures/young-270-2.tex	chapter5.tex	582	TikZ
+young-270-3	284	270	268	figures/young-270-3.tex	chapter5.tex	582	TikZ
+young-271-1	285	271	268	figures/young-271-1.tex	chapter5.tex	595	TikZ
+young-271-2	285	271	268	figures/young-271-2.tex	chapter5.tex	596	TikZ
+young-271-3	285	271	268	figures/young-271-3.tex	chapter5.tex	597	TikZ
+young-271-4	285	271	269	figures/young-271-4.tex	chapter5.tex	610	TikZ
+young-271-5	285	271	269	figures/young-271-5.tex	chapter5.tex	612	TikZ
+young-271-6	285	271	269	figures/young-271-6.tex	chapter5.tex	612	TikZ
+Fig. 5.1	286	272	269	figures/fig5-1.tex	chapter5.tex	616	TikZ
+young-272-1	286	272	270	figures/young-272-1.tex	chapter5.tex	626	TikZ
+young-272-2	286	272	270	figures/young-272-2.tex	chapter5.tex	627	TikZ
+young-272-3	286	272	270	figures/young-272-3.tex	chapter5.tex	628	TikZ
+Fig. 5.2	286	272	270	figures/fig5-2.tex	chapter5.tex	633	TikZ
+young-273-1	287	273	270	figures/young-273-1.tex	chapter5.tex	645	TikZ
+young-273-2	287	273	270	figures/young-273-2.tex	chapter5.tex	646	TikZ
+young-273-3	287	273	270	figures/young-273-3.tex	chapter5.tex	647	TikZ
+young-273-4	287	273	270	figures/young-273-4.tex	chapter5.tex	648	TikZ
+young-273-5	287	273	270	figures/young-273-5.tex	chapter5.tex	649	TikZ
+young-273-6	287	273	270	figures/young-273-6.tex	chapter5.tex	650	TikZ
+Fig. 5.3	287	273	271	figures/fig5-3.tex	chapter5.tex	655	TikZ
+young-274-1	288	274	271	figures/young-274-1.tex	chapter5.tex	667	TikZ
+young-274-2	288	274	271	figures/young-274-2.tex	chapter5.tex	668	TikZ
+young-274-3	288	274	271	figures/young-274-3.tex	chapter5.tex	669	TikZ
+young-274-4	288	274	271	figures/young-274-4.tex	chapter5.tex	670	TikZ
+young-274-5	288	274	271	figures/young-274-5.tex	chapter5.tex	671	TikZ
+young-274-6	288	274	271	figures/young-274-6.tex	chapter5.tex	672	TikZ
+young-274-7	288	274	271	figures/young-274-7.tex	chapter5.tex	673	TikZ
+young-274-8	288	274	271	figures/young-274-8.tex	chapter5.tex	674	TikZ
+Fig. 5.4	288	274	272	figures/fig5-4.tex	chapter5.tex	679	TikZ
+Fig. 5.5	289	275	272	figures/fig5-5.tex	chapter5.tex	685	TikZ
+Fig. 5.6	289	275	273	figures/fig5-6.tex	chapter5.tex	689	TikZ
+associated-production	292	278	276	figures/associated-production.tex	chapter5.tex	787	TikZ
+Fig. 5.7	293	279	276	figures/fig5-7.tex	chapter5.tex	794	TikZ
+Fig. 5.8	296	282	279	figures/fig5-8.tex	chapter5.tex	876	TikZ
+Fig. 5.9	296	282	279	figures/fig5-9.tex	chapter5.tex	880	TikZ
+Fig. 5.10	298	284	281	figures/fig5-10.tex	chapter5.tex	927	TikZ
+Fig. 5.11	298	284	282	figures/fig5-11.tex	chapter5.tex	931	TikZ
+Fig. 5.12	299	285	282	figures/fig5-12.tex	chapter5.tex	953	TikZ
+Fig. 5.13	300	286	283	figures/fig5-13.tex	chapter5.tex	959	TikZ
+Fig. 5.14	300	286	283	figures/fig5-14.tex	chapter5.tex	963	TikZ
+Fig. 5.15	301	287	284	figures/fig5-15.tex	chapter5.tex	976	TikZ
+Fig. 5.16	301	287	284	figures/fig5-16.tex	chapter5.tex	980	TikZ
+Fig. 5.17	302	288	285	figures/fig5-17.tex	chapter5.tex	991	TikZ
+omega-decay	302	288	285	figures/omega-decay.tex	chapter5.tex	995	TikZ
+young-289-1	303	289	285	figures/young-289-1.tex	chapter5.tex	1021	TikZ
+young-289-2	303	289	286	figures/young-289-2.tex	chapter5.tex	1024	TikZ
+young-289-3	303	289	286	figures/young-289-3.tex	chapter5.tex	1028	TikZ
+young-289-4	303	289	286	figures/young-289-4.tex	chapter5.tex	1028	TikZ
+Fig. 5.18	304	290	286	figures/fig5-18.tex	chapter5.tex	1033	TikZ
+Fig. 5.19	304	290	287	figures/fig5-19.tex	chapter5.tex	1037	TikZ
+Fig. 5.20	304	290	287	figures/fig5-20.tex	chapter5.tex	1041	TikZ
+young-291-6	305	291	288	figures/young-291-6.tex	chapter5.tex	1053	TikZ
+young-291-7	305	291	288	figures/young-291-7.tex	chapter5.tex	1053	TikZ
+young-291-8	305	291	288	figures/young-291-8.tex	chapter5.tex	1056	TikZ
+young-291-9	305	291	288	figures/young-291-9.tex	chapter5.tex	1056	TikZ
+young-291-10	305	291	288	figures/young-291-10.tex	chapter5.tex	1058	TikZ
+young-291-11	305	291	288	figures/young-291-11.tex	chapter5.tex	1059	TikZ
+young-291-12	305	291	288	figures/young-291-12.tex	chapter5.tex	1059	TikZ
+young-291-13	305	291	288	figures/young-291-13.tex	chapter5.tex	1059	TikZ
+young-291-14	305	291	288	figures/young-291-14.tex	chapter5.tex	1059	TikZ
+young-291-15	305	291	288	figures/young-291-15.tex	chapter5.tex	1059	TikZ
+young-291-16	305	291	288	figures/young-291-16.tex	chapter5.tex	1059	TikZ
+young-291-17	305	291	288	figures/young-291-17.tex	chapter5.tex	1059	TikZ
+young-291-18	305	291	288	figures/young-291-18.tex	chapter5.tex	1059	TikZ
+young-291-19	305	291	288	figures/young-291-19.tex	chapter5.tex	1059	TikZ
+young-291-20	305	291	288	figures/young-291-20.tex	chapter5.tex	1059	TikZ
+young-291-21	305	291	288	figures/young-291-21.tex	chapter5.tex	1059	TikZ
+young-291-22	305	291	288	figures/young-291-22.tex	chapter5.tex	1059	TikZ
+young-291-23	305	291	288	figures/young-291-23.tex	chapter5.tex	1059	TikZ
+young-291-24	305	291	288	figures/young-291-24.tex	chapter5.tex	1059	TikZ
+young-291-25	305	291	288	figures/young-291-25.tex	chapter5.tex	1060	TikZ
+young-291-26	305	291	288	figures/young-291-26.tex	chapter5.tex	1060	TikZ
+young-291-27	305	291	288	figures/young-291-27.tex	chapter5.tex	1061	TikZ
+young-291-28	305	291	288	figures/young-291-28.tex	chapter5.tex	1061	TikZ
+young-291-1	305	291	288	figures/young-291-1.tex	chapter5.tex	1062	TikZ
+young-291-2	305	291	288	figures/young-291-2.tex	chapter5.tex	1062	TikZ
+young-291-3	305	291	288	figures/young-291-3.tex	chapter5.tex	1062	TikZ
+young-291-4	305	291	288	figures/young-291-4.tex	chapter5.tex	1062	TikZ
+young-291-5	305	291	288	figures/young-291-5.tex	chapter5.tex	1062	TikZ
+young-292-2	306	292	289	figures/young-292-2.tex	chapter5.tex	1066	TikZ
+young-292-3	306	292	289	figures/young-292-3.tex	chapter5.tex	1066	TikZ
+young-292-1	306	292	289	figures/young-292-1.tex	chapter5.tex	1068	TikZ
+young-292-4	306	292	289	figures/young-292-4.tex	chapter5.tex	1071	TikZ
+young-292-5	306	292	289	figures/young-292-5.tex	chapter5.tex	1071	TikZ
+young-292-6	306	292	289	figures/young-292-6.tex	chapter5.tex	1073	TikZ
+young-293-1	307	293	290	figures/young-293-1.tex	chapter5.tex	1094	TikZ
+young-293-2	307	293	290	figures/young-293-2.tex	chapter5.tex	1094	TikZ
+young-294-6	308	294	290	figures/young-294-6.tex	chapter5.tex	1116	TikZ
+young-294-7	308	294	290	figures/young-294-7.tex	chapter5.tex	1116	TikZ
+young-294-8	308	294	290	figures/young-294-8.tex	chapter5.tex	1118	TikZ
+young-294-9	308	294	290	figures/young-294-9.tex	chapter5.tex	1118	TikZ
+young-294-10	308	294	291	figures/young-294-10.tex	chapter5.tex	1120	TikZ
+young-294-11	308	294	291	figures/young-294-11.tex	chapter5.tex	1120	TikZ
+young-294-12	308	294	291	figures/young-294-12.tex	chapter5.tex	1122	TikZ
+young-294-13	308	294	291	figures/young-294-13.tex	chapter5.tex	1124	TikZ
+young-294-14	308	294	291	figures/young-294-14.tex	chapter5.tex	1124	TikZ
+young-294-1	308	294	291	figures/young-294-1.tex	chapter5.tex	1126	TikZ
+young-294-2	308	294	291	figures/young-294-2.tex	chapter5.tex	1126	TikZ
+young-294-3	308	294	291	figures/young-294-3.tex	chapter5.tex	1126	TikZ
+young-294-4	308	294	291	figures/young-294-4.tex	chapter5.tex	1126	TikZ
+young-294-5	308	294	291	figures/young-294-5.tex	chapter5.tex	1126	TikZ
+young-294-15	308	294	291	figures/young-294-15.tex	chapter5.tex	1130	TikZ
+young-294-16	308	294	291	figures/young-294-16.tex	chapter5.tex	1130	TikZ
+young-294-17	308	294	291	figures/young-294-17.tex	chapter5.tex	1130	TikZ
+young-294-18	308	294	291	figures/young-294-18.tex	chapter5.tex	1134	TikZ
+young-294-19	308	294	291	figures/young-294-19.tex	chapter5.tex	1134	TikZ
+young-295-10	309	295	291	figures/young-295-10.tex	chapter5.tex	1139	TikZ
+young-295-1	309	295	292	figures/young-295-1.tex	chapter5.tex	1150	TikZ
+young-295-2	309	295	292	figures/young-295-2.tex	chapter5.tex	1150	TikZ
+young-295-3	309	295	292	figures/young-295-3.tex	chapter5.tex	1150	TikZ
+young-295-4	309	295	292	figures/young-295-4.tex	chapter5.tex	1153	TikZ
+young-295-5	309	295	292	figures/young-295-5.tex	chapter5.tex	1153	TikZ
+young-295-6	309	295	292	figures/young-295-6.tex	chapter5.tex	1153	TikZ
+young-295-7	309	295	292	figures/young-295-7.tex	chapter5.tex	1153	TikZ
+young-295-8	309	295	292	figures/young-295-8.tex	chapter5.tex	1153	TikZ
+young-295-9	309	295	292	figures/young-295-9.tex	chapter5.tex	1153	TikZ
+young-296-1	310	296	292	figures/young-296-1.tex	chapter5.tex	1162	TikZ
+young-296-2	310	296	292	figures/young-296-2.tex	chapter5.tex	1162	TikZ
+young-297-1	311	297	294	figures/young-297-1.tex	chapter5.tex	1188	TikZ
+young-298-1	312	298	294	figures/young-298-1.tex	chapter5.tex	1209	TikZ
+young-298-2	312	298	295	figures/young-298-2.tex	chapter5.tex	1212	TikZ
+Fig. A.1	328	314	309	figures/figA-1.tex	appendixA.tex	101	TikZ
+Fig. A.2	330	316	311	figures/figA-2.tex	appendixA.tex	135	TikZ
+Fig. A.3	330	316	311	figures/figA-3.tex	appendixA.tex	140	TikZ
+Fig. A.4	331	317	313	figures/figA-4.tex	appendixA.tex	167	TikZ
+Fig. A.5	332	318	314	figures/figA-5.tex	appendixA.tex	200	TikZ
+Fig. A.6	333	319	314	figures/figA-6.tex	appendixA.tex	206	TikZ
+tensor-universal	334	320	315	figures/tensor-universal.tex	appendixB.tex	19	TikZ
+tensor-second	335	321	315	figures/tensor-second.tex	appendixB.tex	27	TikZ
+tensor-identity	335	321	316	figures/tensor-identity.tex	appendixB.tex	36	TikZ
+incidence	341	327	321	figures/incidence.tex	appendixC.tex	5	TikZ
+young-328-1	342	328	322	figures/young-328-1.tex	appendixC.tex	15	TikZ
+young-328-2	342	328	322	figures/young-328-2.tex	appendixC.tex	17	TikZ
+young-330-1	344	330	324	figures/young-330-1.tex	appendixC.tex	60	TikZ
+partition-pair	345	331	324	figures/partition-pair.tex	appendixC.tex	76	TikZ
+partition-operations	345	331	325	figures/partition-operations.tex	appendixC.tex	78	TikZ
+partition-order	345	331	325	figures/partition-order.tex	appendixC.tex	82	TikZ
+sequence-short	348	334	328	figures/sequence-short.tex	appendixC.tex	142	TikZ
+sequence-long	349	335	328	figures/sequence-long.tex	appendixC.tex	150	TikZ
+enclosed	349	335	328	figures/enclosed.tex	appendixC.tex	151	TikZ
+lr-first	354	340	333	figures/lr-first.tex	appendixC.tex	269	TikZ
+lr-second	355	341	334	figures/lr-second.tex	appendixC.tex	272	TikZ
+lr-result	355	341	334	figures/lr-result.tex	appendixC.tex	274	TikZ
+rim-three	360	346	339	figures/rim-three.tex	appendixC.tex	363	TikZ
+rim-two	361	347	339	figures/rim-two.tex	appendixC.tex	367	TikZ
+rim-minors	361	347	339	figures/rim-minors.tex	appendixC.tex	369	TikZ
+rim-return	362	348	340	figures/rim-return.tex	appendixC.tex	376	TikZ
+skew-four	364	350	342	figures/skew-four.tex	appendixC.tex	423	TikZ
+skew-six	364	350	342	figures/skew-six.tex	appendixC.tex	425	TikZ
+skew-nine	365	351	343	figures/skew-nine.tex	appendixC.tex	430	TikZ

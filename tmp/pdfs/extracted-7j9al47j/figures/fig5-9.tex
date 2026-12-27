@@ -1,0 +1,7 @@
+\begin{tikzpicture}[font=\small]
+\filldraw[draw=AngleInk,fill=AngleInk!8,thick] (5.5,.32) rectangle (7.2,-6.2);
+\foreach \y/\n in {0/2.3,1/9.6,2/2.3,3/8.5,4/2.3,5/7.9,6/9.6,7/7.6,8/2.2,9/7.8}
+ \draw[FieldTeal,thick,dash pattern=on 9pt off 3pt,{Stealth[reversed]}-] (\n,.8-.75*\y)--(0,.8-.75*\y);
+\node[below,AngleInk] at (6.35,-6.25) {Target};
+\node[below right] at (7.45,-6.25) {Regenerated $K_{\mathrm S}^0$ beam};
+\end{tikzpicture}

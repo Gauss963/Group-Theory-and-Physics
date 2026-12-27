@@ -1,0 +1,16 @@
+\begin{tikzpicture}[y=-8.7mm,inner sep=2.7pt]
+\node (a) at (0,0) {$(6)$};
+\node (b) at (0,1) {$(5,1)$};
+\node (c) at (0,2) {$(4,2)$};
+\node (d) at (-1.85,3) {$(3,3)$};
+\node (e) at (1.85,3) {$(4,1,1)$};
+\node (f) at (0,4) {$(3,2,1)$};
+\node (g) at (-1.85,5) {$(3,1,1,1)$};
+\node (h) at (1.85,5) {$(2,2,2)$};
+\node (i) at (0,6) {$(2,2,1,1)$};
+\node (j) at (0,7) {$(2,1,1,1,1)$};
+\node (k) at (0,8) {$(1,1,1,1,1,1)$};
+\draw[profile] (a)--(b)--(c)--(d)--(f)--(g)--(i)--(j)--(k)
+                (c)--(e)--(f)--(h)--(i);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.partitions-six}{}};
+\end{tikzpicture}

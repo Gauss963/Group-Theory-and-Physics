@@ -1,0 +1,163 @@
+% Source PDF 334
+\chapter{Tensor product}
+\origpage{320}%
+The notion of the tensor product of two (or more) vector spaces is essential to much of what we do in this book. It is a basic notion in the theory of vector spaces, but as it does not appear in many of the elementary linear algebra texts, we give a brief introduction to the subject here. For a full development, we refer to the book \emph{Multilinear algebra} by Graeb.
+
+Let $V$ and $W$ be vector spaces, and let $U$ be a third vector space. A map
+\[f: V \times W \rightarrow U\]
+is called \emph{bilinear} if
+\[\begin{aligned} f(v_1 + v_2, w) &= f(v_1, w) + f(v_2, w) \\ f(v, w_1 + w_2) &= f(v, w_1) + f(v, w_2) \end{aligned}\]
+and
+\[f(av, w) = af(v, w) = f(v, aw).\]
+In other words, $f$ is called bilinear if it is linear in $v$ when $w$ is held fixed, and is linear in $w$ when $v$ is held fixed.
+
+A familiar example, where $V = W = U$ is the ‘vector product’ in ordinary three-dimensional space.
+
+Starting with $V$ and $W$ we wish to construct a vector space $Z$ and a bilinear map $b: V \times W \rightarrow Z$ which is ‘universal’ in the following sense. Suppose that $f: V \times W \rightarrow U$ is any bilinear map. Then there exists a \emph{unique} linear map $l: Z \rightarrow U$ such that
+\[f = l \circ b.\]
+Diagrammatically,
+\[\input{figures/tensor-universal}\]
+
+for any $f$ there is a unique linear $l$ making the diagram commute.
+
+Notice that if $b$ and $Z$ exist, they are unique up to isomorphism. Indeed, suppose $b'$ and $Z'$ were a second ‘universal’ bilinear map. Then taking $U = Z'$ and $f = b'$ in the
+% Source PDF 335
+\origpage{321}%
+above diagram, we get
+\[\input{figures/tensor-second}\]
+
+so $l_{b'}: Z \rightarrow Z'$ with
+\[b' = l_{b'} \circ b.\]
+Similarly we get a linear map $l_b: Z' \rightarrow Z$ with
+\[b = l_b \circ b'.\]
+But then
+\[b = (l_b \circ l_{b'}) \circ b.\]
+But
+\[\input{figures/tensor-identity}\]
+
+then $\text{id}$ and $l_b \circ l_{b'}$ both satisfy the equation
+\[b = l \circ b.\]
+By the uniqueness, we conclude that
+\[l_b \circ l_{b'} = \text{id};\]
+similarly
+\[l_{b'} \circ l_b = \text{id}.\]
+Thus $l_{b'}$ gives an isomorphism of $Z$ with $Z'$ and $b' = l_{b'} \circ b$. So, up to isomorphism, $(b, Z)$ are unique.
+
+Our problem is thus to show that such a $(b, Z)$ actually exists. We shall give two, rather different looking, constructions. Of course, we know by uniqueness that they must give the same final answer.
+
+Let $Y$ denote the space of all scalar valued bilinear functions on $V \times W$. Thus $\alpha \in Y$ is a bilinear map of $V \times W \rightarrow \mathbb{C}$. It is clear that the set of all bilinear functions, $\alpha$, forms a vector space and this is $Y$. Now take
+\[Z = Y^*.\]
+So a vector in $Z$ is a linear function on $Y$. Define the map $b: V \times W \rightarrow Z$ by
+\[[b(v, w)](\alpha) = \alpha(v, w).\]
+That is, $b(v, w)$ is that linear function which assigns to each bilinear function $\alpha$ its value of $\alpha$ at $(v, w)$. It is clear that $b(v, w)$ is a linear function of $\alpha$ and that it depends bilinearly on $v$ and $w$. We claim that $b$ and $Z$ give a solution to our universal problem.
+
+% Source PDF 336
+\origpage{322}%
+Indeed, suppose that $f: V \times W \rightarrow U$ is a bilinear map, where $U$ is some vector space. For each $\nu \in U^*$ we get a bilinear function
+\[\nu \circ f \in Y,\]
+We have thus defined a linear map, $l^*: U^* \rightarrow Y$:
+\[l^*(\nu) = \nu \circ f.\]
+Therefore, we get its adjoint, $l^{**}: Z = Y^* \rightarrow U^{**}$. By definition if we evaluate $l^{**}$ on the particular element $b(v, w) \in Y^*$ we get
+\[\begin{aligned} l^{**}(b(v, w))(\nu) &= b(v, w)(l^*(\nu)) \\ &= (l^*(\nu))(v, w) \\ &= (\nu \circ f)(v, w) \\ &= \nu(f(v, w)). \end{aligned}\]
+In other words, $l^{**}(b(v, w))$ is that linear function on $U^*$ which assigns to each $\nu$ the number $\nu(f(v, w))$. Now recall that there is a canonical injection
+\[U \xrightarrow{i} U^{**}\]
+where each $u \in U$ is identified with the linear function $i(u)$ on $U^*$ given by
+\[\begin{aligned} i(u)(\nu) &= \nu(u) & u \in U \\ & & \nu \in U^*. \end{aligned}\]
+We can thus write
+\[l^{**}(b(v, w)) = i(f(v, w)).\]
+Using $i$, we can write $l^{**} = i \circ l$, where $l$ is well defined as a map of $Z \rightarrow U$. Thus we have found a map $l: Z \rightarrow U$ satisfying
+\[l \circ b = f.\]
+Suppose there were two such maps. Then the difference, $m$, would satisfy
+\[(m \circ b)(v, w) = 0, \quad \text{for all } v, w \in V.\]
+So
+\[m^*(\nu)(b(v, w)) = 0 \quad \text{all } \nu \in U^*.\]
+Thus $m^*(\nu) \in Y$ is that bilinear function on $V \times W$ which assigns 0 to all pairs $(v, w)$. Thus $m^*(\nu)$ is the zero bilinear function. Thus $m^*$ sends all of $U^*$ into 0 so is the zero linear map; thus $m = 0$. This proves the uniqueness of $l$.
+
+The space $Z$ is called the \emph{tensor product} of the spaces $V$ and $W$ and is denoted by $V \otimes W$. We shall also use the notation
+\[b(v, w) = v \otimes w.\]
+Suppose that $V$ and $W$ are finite dimensional. Let $e_1, \dots, e_m$ be a basis of $V$ and $f_1, \dots, f_n$ be a basis of $W$. Then a bilinear function $\beta$ on $V \times W$ is completely determined by its values $\beta(e_i, f_j)$: we can write
+\[\beta = \sum \beta(e_i, f_j) \varepsilon_{ij}\]
+% Source PDF 337
+\origpage{323}%
+where $\varepsilon_{ij}$ is the bilinear function determined by
+\[\begin{aligned}\varepsilon_{ij}(v, w) &= v_i w_j & \text{if } v &= v_i e_i + \dots + v_m e_m \\ && w &= w_1 f_1 + \dots + w_n f_n.\end{aligned}\]
+The $\varepsilon_{ij}$ are clearly linearly independent and span $Y$; they form a basis of $Y$. The dual basis of $Z = Y^*$ is just $b(e_i, f_j) = e_i \otimes f_j$. Thus,
+
+if $e_1, \dots, e_m$ is a basis of $V$ and $f_1, \dots, f_n$ is a basis of $W$, then
+\[\begin{gathered} \{e_i \otimes f_j\}_{\substack{i=1, \dots, m \\ j=1, \dots, n}} \end{gathered}\]
+gives a basis in $V \otimes W$. In particular
+\[\dim(V \otimes W) = (\dim V)(\dim W).\]
+Here is another construction of $V \otimes W$. It is more direct -- and abstract -- but has the disadvantage of invoking some infinite-dimensional spaces. For any set $M$, let $F(M)$ denote the vector space of all formal linear combinations of elements of $M$. Thus an element of $F(M)$ is a finite expression of the form
+\[a_{m_1} m_1 + \dots + a_{m_k} m_k\]
+where the $m_i$ are elements of $M$ and the $a_{m_i}$ are scalars. We add two such expressions by adding the coefficients. If $M$ were a finite set, $F(M)$ would simply be the space of all functions on $M$, the function $f$ corresponds to the formal expression
+\[\sum_{m \in M} f(m)m.\]
+If $M$ is not finite, then $F(M)$ can be thought of as the space of all functions on $M$ which vanish except on a finite number of points. (Here we are identifying $m \in M$ with the function $\delta_m$, where $\delta_m(n) = 0$ if $n \neq m$ and $\delta_m(m) = 1$. Thus the most general element of $F(M)$ is a finite linear combination of the $\delta_m$. The map $M \rightarrow F(M)$ sending $m \rightarrow \delta_m$ gives $M$ as a subspace of $F(M)$.)
+
+The space $F(M)$ is ‘universal’ with respect to maps of $M$ into vector spaces: given any map $\phi: M \rightarrow U$, where $U$ is a vector space, there is a unique linear map, $L_\phi: F(M) \rightarrow U$ such that
+\[L_\phi \circ \delta_m = \phi(m).\]
+Indeed, this last equation defines $L_\phi$ on the elements $\delta_m$ and hence $L_\phi$ extends by linearity to all of $F(M)$.
+
+Now let us get back to our problem. Take $M = V \times W$. If $\phi$ is any map of the set $V \times W \rightarrow U$, there is an $L_\phi: F(V \times W) \rightarrow U$ which is linear and satisfies $L_\phi \circ \delta_m = \phi(m)$ for all $m \in V \times W$. If $f: V \times W \rightarrow U$ is bilinear, then $L_f$ must vanish on all the elements
+\[\begin{aligned}\delta_{(v_1 + v_2, w)} - \delta_{(v_1, w)} - \delta_{(v_2, w)} \\ \delta_{(v, w_1 + w_2)} - \delta_{(v, w_1)} - \delta_{(v, w_2)} \\ \delta_{(rv, w)} - r\delta_{(v, w)} \\ \delta_{(v, rw)} - r\delta_{(v, w)}.\end{aligned}\]
+% Source PDF 338
+\origpage{324}%
+Thus, $L_f$ must vanish on the subspace $B$ spanned by these elements. We can thus define $V \otimes W$ to be the quotient space
+\[V \otimes W = F(V \times W)/B\]
+and the map $b: V \times W \rightarrow V \otimes W$ by
+\[b(v, w) = [\delta_{v,w}]\]
+where $[\cdot]$ denotes the equivalence class mod $B$. It is now clear that this definition of $b$ and $V \otimes W$ fulfils the universal properties.
+
+Let us now draw some consequences of the universal property. Let $V'$ and $W'$ be another pair of vector spaces. Let $A: V \rightarrow V'$ and $B: W \rightarrow W'$ be linear transformations. Consider the map sending
+\[(v, w) \text{ into } Av \otimes Bw.\]
+This is clearly bilinear. Hence there exists a unique \emph{linear} map from $V \otimes W \rightarrow V' \otimes W'$, which we shall denote by $A \otimes B$ such that
+\[(A \otimes B)(v \otimes w) = Av \otimes Bw.\]
+Suppose that $A': V' \rightarrow V''$ and $B': W' \rightarrow W''$ be a second pair of vector spaces and linear transformations. Then the map sending $(v, w)$ into $A'AV \otimes B'Bw$ gives
+\[A'A \otimes B'B: V \otimes W \rightarrow V'' \otimes W''.\]
+But we also have the maps
+\[A \otimes B: V \otimes W \rightarrow V' \otimes W'\]
+and
+\[A' \otimes B': V' \otimes W' \rightarrow V'' \otimes W''\]
+so we get
+\[(A' \otimes B') \cdot (A \otimes B): V \otimes W \rightarrow V'' \otimes W''.\]
+By construction $(A' \otimes B')(Av \otimes Bw) = AA'v \otimes BB'w$. Hence we conclude (from the uniqueness part of the universal property) that
+\[(A' \otimes B') \cdot (A \otimes B) = A'A \otimes B'B.\]
+In particular, suppose that $G$ and $H$ are groups, that $V = V' = V''$ and we are given a representation, $r$, of $G$ on $V$. Similarly, suppose that $W = W' = W''$ and that we are given a representation, $s$, of $H$ on $W$. Then we get a representation $r \boxtimes s$ of $G \times H$ on $V \otimes W$ by
+\[(r \boxtimes s)(a, b) = r(a) \otimes s(b).\]
+Here is another consequence of the defining property of tensor products. Suppose that $V$ and $W$ are equipped with scalar products, $(\cdot)_V$ and $(\cdot)_W$. Consider the scalar-valued function $f$ defined on $(V \times W) \times (V \times W)$ by
+\[f((v, w), (v', w')) = (v, v')_V(w, w')_W.\]
+% Source PDF 339
+\origpage{325}%
+For fixed $v'$ and $w', f$ is bilinear in $v$ and $w$, hence defines a linear function $l_{(v', w')}$ on $V \otimes W$ satisfying
+\[l_{(v', w')}(v \otimes w) = (v, v')_V(w, w')_W.\]
+For fixed $v$ and $w$, this expression is (anti) bilinear in $v'$ and $w'$. Since every $\alpha \in V \otimes W$ is a finite sum of elements of the form $v \otimes w$, we conclude that
+\[l_{v', w'}(\alpha)\]
+is (anti) bilinear in $v'$ and $w'$, for any fixed $\alpha$ in $V \otimes W$. Thus there is an (anti) linear function $l^\alpha$ on $V \otimes W$ such that
+\[l^\alpha(v' \otimes w') = l_{v', w'}(\alpha).\]
+Then
+\[l^\alpha(\beta)\]
+is linear in $\alpha$ and (anti) linear in $\beta$. It is easy to check that
+\[(\alpha, \beta)_{V \otimes W} = l^\alpha(\beta)\]
+defines a scalar product on $V \otimes W$. To summarize:
+
+there is a unique scalar product $(\cdot)_{V \otimes W}$ defined on $V \otimes W$ which has the property that
+\[(v \otimes w, v' \otimes w')_{V \otimes W} = (v, v')_V(w, w')_W.\]
+Here is one further identification involving tensor products which is very useful. Let $V$ and $W$ be vector spaces. For each $v \in V$ and $\mu \in W^*$, consider the rank 1 linear transformation $T_v^u: W \rightarrow V$ defined by
+\[T_v^u(w) = \langle \mu, w \rangle v.\]
+Here $\langle \mu, w \rangle$ denotes the value of the linear function $\mu \in W^*$ on the vector $w \in W$. The map $T_v^u$ clearly depends linearly on $v$ for fixed $\mu$ and linearly on $\mu$ for fixed $v$. Thus we have a unique linear map
+\[i: V \otimes W^* \rightarrow \Hom (W, V)\]
+determined by
+\[i(v \otimes \mu)w = \langle \mu, w \rangle v.\]
+It is easy to check that the map $i$ is an injection. It maps $V \otimes W^*$ onto the subspace of $\Hom (W, V)$ consisting of those linear transformations of finite rank. If $W$ of $V$ is finite dimensional, this is all of $\Hom (W, V)$. If $V$ and $W$ are both infinite dimensional, this is a proper subspace.
+
+There are a number of extensions and modifications of the notion of tensor product which we now briefly describe. Suppose that instead of just two vector spaces $V$ and $W$ we had $k$ vector spaces $V_1, \dots, V_k$. We can then define a $k$-linear (or multilinear) map $f: V_1 \times \dots \times V_k \rightarrow U$ to be a map which is linear in any one of the variables when all the others are held fixed. Then there is a ‘universal’ space $V_1 \otimes \dots \otimes V_k$ and multilinear map
+% Source PDF 340
+\origpage{326}%
+$m: V_1 \times \cdots \times V_k \rightarrow V_1 \otimes V_2 \cdots \otimes V_k$ just as in the case. It follows from the universal properties that there is an isomorphism of
+\[(V_1 \otimes \cdots \otimes V_k) \otimes (V_{k+1} \otimes \cdots \otimes V_{k+l})\]
+with
+\[V_1 \otimes \cdots \otimes V_{k+l}\]
+since they both satisfy the universal property for $(k+l)$-linear maps.
+
+As in the case $k=2$, if we are given linear maps $A_1: V_1 \rightarrow W_1, A_2: V_2 \rightarrow W_2$, etc., we get a linear map
+\[A_1 \otimes \cdots \otimes A_k: V_1 \otimes \cdots \otimes V_k \rightarrow W_1 \otimes \cdots \otimes W_k.\]
+The generalization of the rule for composition holds as well. Also, under the identification of $(V_1 \otimes \cdots \otimes V_k) \otimes (V_{k+1} \otimes \cdots \otimes V_{k+l})$ with $V^1 \otimes \cdots \otimes V_{k+l}$, we get an identification of $(A_1 \otimes \cdots \otimes A_k) \otimes (A_{k+1} \otimes \cdots \otimes A_{k+l})$ with $A_1 \otimes \cdots \otimes A_{k+l}$.

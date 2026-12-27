@@ -1,0 +1,13 @@
+% Reflection axes are the diagonal and the perpendicular bisector.
+\begin{tikzpicture}[>=Stealth,font=\small]
+\foreach \x/\a/\b/\c/\d in {0/1/2/3/4,3.4/1/4/3/2,7.1/1/2/3/4,10.5/2/1/4/3}{
+  \begin{scope}[shift={(\x,0)}]
+    \draw[profile] (0,0) rectangle (1.72,1.72);
+    \foreach \v/\lab/\pos in {{(0,0)}/\a/below,{(1.72,0)}/\b/below,{(1.72,1.72)}/\c/above,{(0,1.72)}/\d/above}
+      \fill[BodyBlue] \v circle(2.1pt) node[\pos,black] {\lab};
+  \end{scope}
+}
+\draw[construction] (-.25,-.25)--(1.97,1.97) (7.96,-.36)--(7.96,2.08);
+\draw[ForceRed,semithick,->] (1.95,.86)--node[above] {$(24)$}(3.17,.86);
+\draw[ForceRed,semithick,->] (9.05,.86)--node[above] {$(12)(34)$}(10.27,.86);
+\end{tikzpicture}

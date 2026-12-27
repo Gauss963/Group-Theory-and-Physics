@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+  \foreach \x in {0,3}{
+    \draw[BodyBlue,thick] (\x,0)--++(.8,0) decorate[decoration={zigzag,segment length=8pt,amplitude=3.5pt}] {--++(1.4,0)}--++(.8,0);
+  }
+  \foreach \x in {0,3,6}\fill[ForceRed] (\x,0) circle(3pt) node[below=3pt,black] {$m$};
+\end{tikzpicture}

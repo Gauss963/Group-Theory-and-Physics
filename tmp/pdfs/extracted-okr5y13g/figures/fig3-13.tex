@@ -1,0 +1,13 @@
+\begin{tikzpicture}[thick]
+\foreach \s in {1,-1}{
+ \draw[BodyBlue,domain=-1.7:1.7,samples=65] plot (\x,{\s*sqrt(6+\x*\x)});
+ \draw[FieldTeal,domain=-1.72:1.72,samples=65] plot ({\s*sqrt(5+\x*\x)},\x);
+ \draw[ForceRed] (-2.75,{-2.75*\s})--(2.75,{2.75*\s});
+}
+\draw[FieldTeal,dashed,domain=-2.3094:2.3094,samples=42] plot (\x,{.10825*\x*\x});
+\draw[ForceRed,dashed] (-.64,.64) .. controls (-.24,.57) and (.24,.57) .. (.64,.64);
+\node[above,BodyBlue] at (1.7,2.99) {$m^2>0$};
+\node[above right,ForceRed] at (2.71,2.67) {$m^2=0$};
+\node[right,FieldTeal] at (2.78,1.73) {$m^2<0$};
+\node[below,BodyBlue] at (1.7,-2.99) {$m^2<0$};
+\end{tikzpicture}

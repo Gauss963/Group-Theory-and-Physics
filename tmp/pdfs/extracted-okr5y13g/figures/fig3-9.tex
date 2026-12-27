@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\foreach \x/\l/\v/\pos in {0/x/u/left,1.85/y/w/right}{
+ \draw[profile] (\x,.85)--(\x,2.5) node[\pos,midway,black] {$E_\l$};
+ \draw[-Stealth,ForceRed,thick] (\x,2.5)--(\x,4.45) node[\pos,midway,black] {$\mathbf \v$};
+ \fill[BodyBlue] (\x,2.5) circle(2.4pt) node[\pos=2pt,black] {$\l$};
+ \fill[BodyBlue] (\x,0) circle(2.4pt) node[below=2pt,black] {$\l$};
+}
+\end{tikzpicture}

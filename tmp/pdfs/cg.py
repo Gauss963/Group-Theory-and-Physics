@@ -1,64 +1,20 @@
 from base import *
-from fractions import Fraction as F
-from math import sqrt
-def cg(a,b,k,j,m,rows,pad):
- cap=raw.splitlines()[a-1].split('. ',1)[1]
- J=j.split()
- M=m.split()
- N=len(J)
- vs=[]
- lines=[]
- header=' & & $J$ & '+' & '.join('$'+x+'$' for x in J)+r' \\ $m_1$ & $m_2$ & $M$ & '+' & '.join('$'+x+'$' for x in M)
- for r in rows.splitlines():
-  u,v,d,*w=r.split()
-  terms=['']*int(d)+w
-  assert len(terms)<=N
-  terms+=['']*(N-len(terms))
-  row=[]
-  val=[]
-  for idx,x in enumerate(terms):
-   if not x:
-    row.append('');val.append(0);continue
-   assert F(u)+F(v)==F(M[idx])
-   neg=x.startswith('-')
-   s=x.lstrip('-')
-   f=s
-   if s.startswith('r'):y=sqrt(F(s[1:]));f='('+s[1:]+r')^{\frac12}'
-   elif s=='t':y=sqrt(3)/2;f=r'\sqrt{3}/2'
-   else:y=F(s)
-   val.append(float(y)*(-1 if neg else 1))
-   row.append('$'+('-' if neg else '')+f+'$')
-  vs.append(val)
-  lines.append('$'+u+'$ & $'+v+'$ & & '+' & '.join(row))
- for i,r in enumerate(zip(*vs)):
-  for l,s in enumerate(zip(*vs)):
-   assert abs(sum(x*y for x,y in zip(r,s))-(i==l))<1e-9
- block(a,b,table(k,cap,'ccc'+'c'*N,header,'\n'.join(lines),r'\small\setlength{\tabcolsep}{'+pad+'pt}'))
-cg(1075,1089,34,'1 1 0 1','1 0 0 -1','''1/2 1/2 0 1
-1/2 -1/2 1 r1/2 r1/2
--1/2 1/2 1 r1/2 -r1/2
--1/2 -1/2 3 1''','12')
-cg(1091,1109,35,'3/2 3/2 1/2 3/2 1/2 3/2','3/2 1/2 1/2 -1/2 -1/2 -3/2','''1 1/2 0 1
-1 -1/2 1 r1/3 r2/3
-0 1/2 1 r2/3 -r1/3
-0 -1/2 3 r2/3 r1/3
--1 1/2 3 r1/3 -r2/3
--1 -1/2 5 1''','8')
-# The printed Table 36 ends with M = -1, leaving the last row empty.
-cg(1123,1147,36,'2 2 1 2 1 0 2 1','2 1 1 0 0 0 -1 -1','''1 1 0 1
-1 0 1 r1/2 r1/2
-0 1 1 r1/2 -r1/2
-1 -1 3 r1/6 r1/2 r1/3
-0 0 3 r2/3 0 -r1/3
--1 1 3 r1/6 -r1/2 r1/3
-0 -1 6 r1/2 r1/2
--1 0 6 r1/2 -r1/2
--1 -1 0''','4')
-cg(1149,1171,37,'2 2 1 2 1 2 1 2','2 1 1 0 0 -1 -1 -2','''3/2 1/2 0 1
-3/2 -1/2 1 1/2 t
-1/2 1/2 1 t -1/2
-1/2 -1/2 3 r1/2 r1/2
--1/2 1/2 3 r1/2 -r1/2
--1/2 -1/2 5 t 1/2
--3/2 1/2 5 1/2 -t
--3/2 -1/2 7 1''','5')
+line(22,r'\[(f_2\circ f_1)^*=f_1^*\circ f_2^*\quad\text{and}\quad(f_2\circ f_1)_*=f_{2*}\circ f_{1*}.\tag{G.2}\]')
+line(23,lambda t:t.replace(r"\rho_{U'}",r'\rho_U'))
+edit(422,('dy/dx',r'\dd\underset{\sim}{y}/\dd\underset{\sim}{x}'),('$y$ denotes',r'$\underset{\sim}{y}$ denotes'),('and $x$ the coordinates',r'and $\underset{\sim}{x}$ the coordinates'))
+edit(427,('C_o','C_0'))
+edit(428,('l_*',r'\iota_*'),('(fi)',r'(f\iota)'),('$f_i$',r'$f\iota$'))
+edit(429,('Z_*','Z*'))
+edit(431,(r'\pi_{X \times X} *',r'\pi_{X \times X*}'),(r'\tilde{\pi}_G v:',r'\tilde{\pi}_G\iota:'))
+edit(432,(r'\tilde{\pi}_G :',r'\tilde{\pi}_G\iota:'),('f_g^{-1}(x)','f_{g^{-1}}(x)'))
+edit(433,('G^*','G*'),('Leschetz','Lefschetz'))
+line(217,r'\[\chi(g)=\sum_{\substack{ax=x\\x=gH}}\frac{\sigma(g^{-1}ag)}{|\det(\text{id}-\operatorname{Ad}(g^{-1}a^{-1}g)_{TG_e/TH_e})|}\tag{G.21}\]')
+edit(434,(r'\hat{\pi}_{G*}',r'\tilde{\pi}_{G*}'))
+edit(436,(r'sa \dd \eta',r's\operatorname{ad}\eta'),(r'ad\eta',r'\operatorname{ad}\eta'))
+edit(437,('Ad D',r'\operatorname{Ad}D'),(r'\lambda_m',r'\lambda_n'))
+for n in pages:
+ t=pages[n].replace(r'\text{Ad}',r'\operatorname{Ad}').replace(r'\text{Ad }',r'\operatorname{Ad}').replace('SL(n',r'\mathrm{SL}(n').replace('SO(n',r'\mathrm{SO}(n')
+ t=t.replace(r'd\Delta',r'\dd\Delta').replace('udg',r'u\,\dd g').replace('kdx',r'k\,\dd x')
+ t=re.sub(r'(?<![a-zA-Z\\])d([axyzghf])(?![a-zA-Z])',lambda m:r'\dd '+m[1],t)
+ t=t.replace(r')\dd ',r')\,\dd ').replace(r']\dd ',r']\,\dd ')
+ pages[n]=t

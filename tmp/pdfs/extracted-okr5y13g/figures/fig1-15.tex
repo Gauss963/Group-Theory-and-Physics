@@ -1,0 +1,38 @@
+\begin{tikzpicture}[font=\small,
+  inward/.style={text=AngleInk,fill=white,inner sep=0pt}]
+\foreach \x/\k/\panel in {0/2\mathrm h/a,6.95/2\mathrm v/b}{
+\begin{scope}[xshift=\x cm]
+\draw[profile] (-1.44,-.78) rectangle (1.44,.78);
+\draw[construction] (0,-1.54)--(0,1.54);
+\ifdim\x pt=0pt
+ \foreach \n/\a/\b/\pos in {1/-1/1/left,2/-1/-1/left,3/1/1/right,4/1/-1/right}
+   \fill[BodyBlue] (1.44*\a,.78*\b) circle(2.25pt) node[\pos,black] {\n};
+ \node at (2.55,0) {$D_{2\mathrm h}$};
+\else
+ \draw[construction] (-2.2,0)--(2.2,0);
+ \foreach \a in {-1,1}\foreach \b in {-1,1}
+    \node[inward] at (1.44*\a,.78*\b) {$\otimes$};
+ \node[font=\footnotesize,fill=white,inner sep=1pt] at (0,.36) {Reflection plane};
+ \node[below,font=\footnotesize] at (0,-1.54) {Reflection plane};
+ \node[right] at (2.2,0) {$C_{2\mathrm v}$};
+\fi
+\node at (0,-2.32) {$(\panel)$};
+\end{scope}}
+\begin{scope}[yshift=-5.65cm]
+\foreach \a in {0,60,120}{
+  \draw[construction] (\a:2.42)--(\a+180:2.42);
+  \draw[profile] (\a+30:2.42)--(\a+210:2.42);}
+\foreach \a in {0,120,240}{
+ \draw[FieldTeal,semithick,fill=white] (\a:1.62) circle(5pt);
+ \fill[FieldTeal] (\a:1.62) circle(2.7pt);
+ \node[inward] at (\a+60:1.62) {$\otimes$};}
+\node[right] at (2.44,0) {$D_{3\mathrm d}$};
+\node at (0,-2.89) {$(c)$};
+\end{scope}
+\begin{scope}[shift={(6.95,-5.65)}]
+\draw[profile] (90:1.42)--(210:1.42)--(330:1.42)--cycle;
+\foreach \a in {90,210,330}\node[inward] at (\a:1.42) {$\otimes$};
+\node at (2,0) {$C_{3\mathrm v}$};
+\node at (0,-2.89) {$(d)$};
+\end{scope}
+\end{tikzpicture}

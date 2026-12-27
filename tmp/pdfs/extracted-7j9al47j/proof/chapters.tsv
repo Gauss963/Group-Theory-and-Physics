@@ -1,0 +1,15 @@
+chapter	title	file	first_scan	last_scan	first_pdf	last_pdf	tags	figures	standalone_pages
+1	Basic definitions and examples	chapter1.tex	15	61	17	61	2	22	45
+2	Representation theory of finite groups	chapter2.tex	62	107	62	103	29	60	42
+3	Molecular vibrations and homogeneous vector bundles	chapter3.tex	108	185	104	175	79	20	72
+4	Compact groups and Lie groups	chapter4.tex	186	259	176	245	84	19	70
+5	The irreducible representations of SU(n)	chapter5.tex	260	322	246	304	32	165	59
+A	The Bravais lattices and the arithmetical crystal classes	appendixA.tex	323	333	305	314	1	6	10
+B	Tensor product	appendixB.tex	334	340	315	320	0	3	6
+C	Integral geometry and the representations of the symmetric group	appendixC.tex	341	367	321	345	30	20	25
+D	Wigner's theorem on quantum mechanical symmetries	appendixD.tex	368	372	346	349	8	0	4
+E	Compact groups, Haar measure, and the Peter–Weyl theorem	appendixE.tex	373	395	350	369	26	0	20
+F	A history of 19th century spectroscopy	appendixF.tex	396	420	370	391	0	0	22
+G	Characters and fixed point formulas for Lie groups	appendixG.tex	421	437	392	406	22	0	15
+reading	Further reading	reading.tex	438	441	407	409	0	0	3
+index	Index	index.tex	442	443	410	411	0	0	2

@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\foreach \x/\w in {0/-.44,8.5/.44}{
+\path[pattern=north east lines,pattern color=Guide] (\x,-1.25) rectangle ++(\w,3.9);
+\draw[Guide,very thick] (\x,-1.25)--++(0,3.9);}
+\draw[ForceRed,thick] (0,0)--(2.1,0) (5.58,0)--(8.5,0) (5.58,1.29)--(8.5,1.29);
+\draw[profile,fill=BodyBlue!10] (2.1,-.19)--(5.58,-.19)--(5.58,.19)--(4.6,.19)--(4.6,1.1)--(5.58,1.1)--(5.58,1.48)--(4.04,1.48)--(4.04,.19)--(2.1,.19)--cycle;
+\end{tikzpicture}

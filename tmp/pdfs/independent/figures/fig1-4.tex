@@ -1,0 +1,40 @@
+\begin{tikzpicture}
+% Cubes intersected with |x|+|y|+|z| <= h. As h decreases the octahedral faces grow.
+\begin{scope}[xshift=0.00cm]
+\draw[draw=BodyBlue,line join=round,semithick,fill=AngleInk!26] (-1.3830,1.1570)--(-1.0505,1.0138)--(0.2193,0.9211)--(0.9258,0.9885)--(1.3830,1.2459)--(1.0505,1.3891)--(-0.2193,1.4818)--(-0.9258,1.4144)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=FieldTeal!23] (0.7388,-0.9790)--(0.9258,-1.4144)--(1.3830,-1.1570)--(1.5700,-0.5111)--(1.5700,0.8106)--(1.3830,1.2459)--(0.9258,0.9885)--(0.7388,0.3426)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=BodyBlue!9] (-1.5700,-0.8106)--(-1.0505,-1.3891)--(0.2193,-1.4818)--(0.7388,-0.9790)--(0.7388,0.3426)--(0.2193,0.9211)--(-1.0505,1.0138)--(-1.5700,0.5111)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!26] (-1.3830,-1.2459)--(-1.0505,-1.3891)--(-1.5700,-0.8106)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!20] (-1.5700,0.5111)--(-1.0505,1.0138)--(-1.3830,1.1570)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!16] (0.2193,-1.4818)--(0.9258,-1.4144)--(0.7388,-0.9790)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!11] (0.7388,0.3426)--(0.9258,0.9885)--(0.2193,0.9211)--cycle;
+\node at (0,-1.96) {$(a)$};
+\end{scope}
+\begin{scope}[xshift=3.78cm]
+\draw[draw=BodyBlue,line join=round,semithick,fill=AngleInk!26] (-0.4156,0.9675)--(1.1544,1.1172)--(0.4156,1.4355)--(-1.1544,1.2857)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=FieldTeal!23] (0.7388,-0.3182)--(1.1544,-1.2857)--(1.5700,0.1498)--(1.1544,1.1172)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=BodyBlue!9] (-0.4156,-1.4355)--(0.7388,-0.3182)--(-0.4156,0.9675)--(-1.5700,-0.1498)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!26] (-1.1544,-1.1172)--(-0.4156,-1.4355)--(-1.5700,-0.1498)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!20] (-1.5700,-0.1498)--(-0.4156,0.9675)--(-1.1544,1.2857)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!16] (-0.4156,-1.4355)--(1.1544,-1.2857)--(0.7388,-0.3182)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!11] (0.7388,-0.3182)--(1.1544,1.1172)--(-0.4156,0.9675)--cycle;
+\node at (0,-1.96) {$(b)$};
+\end{scope}
+\begin{scope}[xshift=7.56cm]
+\draw[draw=BodyBlue,line join=round,semithick,fill=AngleInk!26] (-0.2395,1.2499)--(0.6653,1.3362)--(0.2395,1.5196)--(-0.6653,1.4333)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=FieldTeal!23] (1.0910,-0.2319)--(1.3305,-0.7895)--(1.5700,0.0378)--(1.3305,0.5953)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=BodyBlue!9] (-0.4790,-0.9621)--(0.1863,-0.3182)--(-0.4790,0.4227)--(-1.1442,-0.2211)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!26] (-0.6653,-1.3362)--(-0.2395,-1.5196)--(-0.4790,-0.9621)--(-1.1442,-0.2211)--(-1.5700,-0.0378)--(-1.3305,-0.5953)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!20] (-1.5700,-0.0378)--(-1.1442,-0.2211)--(-0.4790,0.4227)--(-0.2395,1.2499)--(-0.6653,1.4333)--(-1.3305,0.7895)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!16] (-0.4790,-0.9621)--(-0.2395,-1.5196)--(0.6653,-1.4333)--(1.3305,-0.7895)--(1.0910,-0.2319)--(0.1863,-0.3182)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!11] (-0.4790,0.4227)--(0.1863,-0.3182)--(1.0910,-0.2319)--(1.3305,0.5953)--(0.6653,1.3362)--(-0.2395,1.2499)--cycle;
+\node at (0,-1.96) {$(c)$};
+\end{scope}
+\begin{scope}[xshift=11.34cm]
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!26] (0.0000,-1.5700)--(-0.5431,-0.3058)--(-1.5085,0.1101)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!20] (-1.5085,0.1101)--(-0.5431,-0.3058)--(0.0000,1.5700)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!16] (0.0000,-1.5700)--(1.5085,-0.1101)--(-0.5431,-0.3058)--cycle;
+\draw[draw=BodyBlue,line join=round,semithick,fill=ForceRed!11] (-0.5431,-0.3058)--(1.5085,-0.1101)--(0.0000,1.5700)--cycle;
+\node at (0,-1.96) {$(d)$};
+\end{scope}
+\end{tikzpicture}

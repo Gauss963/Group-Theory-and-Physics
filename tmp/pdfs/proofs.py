@@ -50,7 +50,7 @@ for c in parts:
     sec+=1;key=c+'.'+str(sec)
     assert sections[key][0]==n,(key,sections[key],n)
    body[n][3]=key
-   show.append([n,(key+' ' if key not in ('reading','index') else '')+title])
+   show.append([n,(key+' ' if key not in ('reading','index') else '')+title,p])
    secs.append([key,title,c,n,n-14,p,f,j])
   body[n][2]=title0
   for v in re.findall(r'\\tag\*?\{([^}]+)\}',s):
@@ -62,7 +62,7 @@ for c in parts:
  assert n==min(ends[c],last)
  a=fitz.open(f'build/part-{c}.pdf')
  assert {k for k in a.resolve_names() if k.startswith('original.')}=={'original.'+str(i-14) for i in range(starts[c],n+1)}
- chap.append([c,title0,f,starts[c],n,first,len(d),len(eq)-prior,len(fig)-prior,len(a)])
+ chap.append([c,title0,f,starts[c],n,first,len(d),len(eq)-prior,len(fig)-priorg,len(a)])
  if len(chap)>1:chap[-2][6]=first-1
 assert next(am,None)==None
 assert next(titles,None)==None
@@ -78,7 +78,7 @@ for n in range(1,last+1):
  if n==2:k=a=b=4
  elif 5<=n<=7:
   end=target('original.ix')-2
-  a=k=min(7+n-5,end);b=min(a+1,end)
+  a=k=min(7+n-5,end);b=a
  elif n==8:a=k=b=target('original.ix')-1
  elif n==14:a=k=b=target('chapter.1')-1
  else:
@@ -91,7 +91,7 @@ for n in range(1,last+1):
    v='original.'+str(n-13);b=target(v)
    if b>k and (ns[v]['to'][1]>748 or (n+1) in starts.values()):b-=1
   if n in starts.values():k=a=next(row[5] for row in chap if row[3]==n)
- q=[a,b]+[v for _,v in gfx[n]+tags[n]]
+ q=[a,b]+[row[5] for row in secs if row[3]==n]+[v for _,v in gfx[n]+tags[n]]
  pages.append([n,folio,t,key,k,min(q),max(q),f,j,','.join(v for v,_ in tags[n]),','.join(v for v,_ in gfx[n]),y])
 write('pages','scan folio title section anchor_pdf first_pdf last_pdf file line tags drawings anchor_y_pt',pages)
 write('sections','section title chapter scan folio pdf file line',secs)

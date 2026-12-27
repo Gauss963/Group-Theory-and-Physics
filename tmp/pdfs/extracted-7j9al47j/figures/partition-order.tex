@@ -1,0 +1,72 @@
+\begin{tikzpicture}[x=6mm,y=-6mm,font=\small,inner sep=1pt,arr/.style={-{Stealth[length=2mm]},ForceRed,semithick}]
+\begin{scope}[shift={(0,0)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[black] at (0,1) {X};
+\node[black] at (1,1) {X};
+\node[black] at (2,1) {X};
+\draw[FieldTeal,thick] (2.5,-.47)--(2.5,0.5)--(-.5,0.5);
+\end{scope}
+\begin{scope}[shift={(7,0)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (0,1) {X};
+\node[black] at (1,1) {X};
+\node[black] at (2,1) {X};
+\draw[FieldTeal,thick] (2.5,-.47)--(2.5,0.5)--(0.5,0.5)--(0.5,1.5);
+\end{scope}
+\begin{scope}[shift={(13,0)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (0,1) {X};
+\node[BodyBlue] at (1,1) {X};
+\node[black] at (2,1) {X};
+\draw[FieldTeal,thick] (2.5,-.47)--(2.5,0.5)--(1.5,0.5)--(1.5,1.5);
+\end{scope}
+\begin{scope}[shift={(18,0)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (0,1) {X};
+\node[BodyBlue] at (1,1) {X};
+\node[BodyBlue] at (2,1) {X};
+\draw[FieldTeal,thick] (2.5,-.47)--(2.5,0.5)--(2.5,0.5)--(2.5,1.5);
+\end{scope}
+\begin{scope}[shift={(0,4)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (3,0) {X};
+\node[BodyBlue] at (4,0) {X};
+\node[BodyBlue] at (5,0) {X};
+\draw[FieldTeal,thick] (5.5,-.47)--(5.5,0.5);
+\end{scope}
+\begin{scope}[shift={(7,4)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (3,0) {X};
+\node[BodyBlue] at (4,0) {X};
+\node[BodyBlue] at (0,1) {X};
+\draw[FieldTeal,thick] (4.5,-.47)--(4.5,0.5)--(0.5,0.5)--(0.5,1.5);
+\end{scope}
+\begin{scope}[shift={(13,4)}]
+\node[BodyBlue] at (0,0) {X};
+\node[BodyBlue] at (1,0) {X};
+\node[BodyBlue] at (2,0) {X};
+\node[BodyBlue] at (3,0) {X};
+\node[BodyBlue] at (0,1) {X};
+\node[BodyBlue] at (1,1) {X};
+\draw[FieldTeal,thick] (3.5,-.47)--(3.5,0.5)--(1.5,0.5)--(1.5,1.5);
+\end{scope}
+\draw[arr] (0,1.8)--node[left] {$r$} (0,3.2);
+\draw[arr] (7,1.8)--node[left] {$r$} (7,3.2);
+\draw[arr] (13,1.8)--node[left] {$r$} (13,3.2);
+\draw[arr] (3.3,0.2)--node[above] {$a$} (5.9,0.2);
+\draw[arr] (10.3,0.2)--node[above] {$a$} (12.1,0.2);
+\draw[arr] (15.85,0.2)--node[above] {$a$} (17.25,0.2);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.partition-order}{}};
+\end{tikzpicture}

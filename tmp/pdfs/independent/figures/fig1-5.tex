@@ -1,0 +1,24 @@
+% The projected point is the intersection of the ray from S with z=0.
+\begin{tikzpicture}[>=Stealth]
+\def\r{2.08}
+\def\k{.205}
+\pgfmathsetmacro{\px}{\r*.52}
+\pgfmathsetmacro{\py}{\r*(sqrt(1-\k*\k)*sqrt(1-.52*.52-.58*.58)-\k*.58)}
+\pgfmathsetmacro{\sz}{-\r*sqrt(1-\k*\k)}
+\pgfmathsetmacro{\t}{1/(1+sqrt(1-.52*.52-.58*.58))}
+\coordinate (S) at (0,\sz);
+\coordinate (P) at (\px,\py);
+\coordinate (Q) at ($(S)!\t!(P)$);
+\path[fill=FieldTeal!7,draw=FieldTeal] (-3.56,-.49)--(1.68,-.49)--(3.56,.49)--(-1.68,.49)--cycle;
+\draw[profile] (0,0) circle (\r);
+\draw[FieldTeal,thick] (-\r,0) arc (180:360:\r cm and .4264cm);
+\draw[FieldTeal,dashed] (-\r,0) arc (180:0:\r cm and .4264cm);
+\draw[Guide] (0,2.036)--(0,0);
+\draw[Guide,dashed] (0,0)--(S);
+\draw[Guide] plot[domain=0:180,samples=61] ({-1.1*sin(\x)},{2.036*cos(\x)-.362*sin(\x)});
+\draw[Guide,dashed] plot[domain=0:180,samples=61] ({1.1*sin(\x)},{2.036*cos(\x)+.362*sin(\x)});
+\draw[ForceRed,thick] (S)--(P);
+\fill[ForceRed] (P) circle(2.3pt) node[left=2pt,fill=white,inner sep=1pt] {$P$};
+\fill[FieldTeal] (Q) circle(2.3pt) node[left=1.6pt,fill=white,inner sep=1pt] {$P'$};
+\fill[BodyBlue] (S) circle(1.6pt) node[below=2pt] {$S$};
+\end{tikzpicture}

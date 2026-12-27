@@ -1,0 +1,8 @@
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+export SOURCE_DATE_EPOCH=1767225600
+tectonic --keep-logs --keep-intermediates main.tex >$Q/logmain 2>&1 || { tail -30 $Q/logmain;exit 1; }
+grep -iE 'warning|error' $Q/logmain|head
+grep -iE 'warning|overfull|missing character' main.log|sort -u|head -24
+$P -u $Q/proofs.py "$@"

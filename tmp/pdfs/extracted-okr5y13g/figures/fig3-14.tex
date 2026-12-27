@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth]
+\draw[profile,very thick,postaction={decorate},decoration={markings,
+ mark=at position .115 with {\arrow{Stealth}},
+ mark=at position .32 with {\arrow{Stealth}},
+ mark=at position .69 with {\arrow{Stealth}},
+ mark=at position .89 with {\arrow{Stealth}}}]
+ (-3.5,-.37)--(200:1.082) arc[start angle=200,end angle=520,radius=1.082]--(-3.5,.37);
+\foreach \a in {98,70,46,-58}
+  \draw[->,thick,ForceRed] (0,0)--(\a:2.23);
+\fill[Guide!45!black] (0,0) circle(.21);
+\end{tikzpicture}

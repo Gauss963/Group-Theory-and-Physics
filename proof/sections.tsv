@@ -1,60 +1,78 @@
 section	title	chapter	scan	folio	pdf	file	line
-1	Basic definitions and examples	1	15	1	16	chapter1.tex	2
-1.1	Groups: definition and examples	1	15	1	16	chapter1.tex	4
-1.2	Homomorphisms: the relation between SL(2,C) and the Lorentz group	1	20	6	20	chapter1.tex	139
-1.3	The action of a group on a set	1	26	12	26	chapter1.tex	288
-1.4	Conjugation and conjugacy classes	1	28	14	28	chapter1.tex	327
-1.5	Applications to crystallography	1	30	16	29	chapter1.tex	369
-1.6	The topology of SU(2) and SO(3)	1	35	21	35	chapter1.tex	424
-1.7	Morphisms	1	38	24	38	chapter1.tex	472
-1.8	The classification of the finite subgroups of SO(3)	1	41	27	41	chapter1.tex	551
-1.9	The classification of the finite subgroups of O(3)	1	47	33	46	chapter1.tex	682
-1.10	The icosahedral group and the fullerenes	1	57	43	58	chapter1.tex	850
-2	Representation theory of finite groups	2	62	48	61	chapter2.tex	2
-2.1	Definitions, examples, irreducibility	2	62	48	61	chapter2.tex	8
-2.2	Complete reducibility	2	66	52	64	chapter2.tex	77
-2.3	Schur's lemma	2	69	55	67	chapter2.tex	125
-2.4	Characters and their orthogonality relations	2	72	58	70	chapter2.tex	202
-2.5	Action on function spaces	2	74	60	72	chapter2.tex	271
-2.6	The regular representation	2	78	64	76	chapter2.tex	365
-2.7	Character tables	2	83	69	80	chapter2.tex	495
-2.8	The representations of the symmetric group	2	90	76	86	chapter2.tex	719
-3	Molecular vibrations and homogeneous vector bundles	3	108	94	103	chapter3.tex	2
-3.1	Small oscillations and group theory	3	108	94	103	chapter3.tex	6
-3.2	Molecular displacements and vector bundles	3	111	97	106	chapter3.tex	72
-3.3	Induced representations	3	118	104	113	chapter3.tex	226
-3.4	Principal bundles	3	126	112	120	chapter3.tex	418
-3.5	Tensor products	3	129	115	122	chapter3.tex	462
-3.6	Representative operators and quantum mechanical selection rules	3	130	116	123	chapter3.tex	491
-3.7	The semiclassical theory of radiation	3	143	129	136	chapter3.tex	753
-3.8	Semidirect products and their representations	3	149	135	141	chapter3.tex	860
-3.9	Wigner's classification of the irreducible representation of the Poincaré group	3	157	143	148	chapter3.tex	1120
-3.10	Parity	3	164	150	155	chapter3.tex	1290
-3.11	The Mackey theorems on induced representations, with applications to the symmetric group	3	175	161	164	chapter3.tex	1500
-3.12	Exchange forces and induced representations	3	182	168	171	chapter3.tex	1644
-4	Compact groups and Lie groups	4	186	172	175	chapter4.tex	2
-4.1	Haar measure	4	187	173	176	chapter4.tex	29
-4.2	The Peter–Weyl theorem	4	191	177	180	chapter4.tex	140
-4.3	The irreducible representations of SU(2)	4	195	181	183	chapter4.tex	243
-4.4	The irreducible representations of SO(3) and spherical harmonics	4	199	185	186	chapter4.tex	325
-4.5	The hydrogen atom	4	204	190	191	chapter4.tex	451
-4.6	The periodic table	4	212	198	199	chapter4.tex	611
-4.7	The shell model of the nucleus	4	222	208	209	chapter4.tex	814
-4.8	The Clebsch–Gordan coefficients and isospin	4	227	213	212	chapter4.tex	913
-4.9	Relativistic wave equations	4	239	225	225	chapter4.tex	1182
-4.10	Lie algebras	4	248	234	234	chapter4.tex	1405
-4.11	Representations of su(2)	4	252	238	238	chapter4.tex	1520
-5	The irreducible representations of SU(n)	5	260	246	245	chapter5.tex	2
-5.1	The representation of Gl(V) on the r-fold tensor product	5	260	246	245	chapter5.tex	8
-5.2	Gl(V) spans HomSr(Tr V,Tr V)	5	262	248	246	chapter5.tex	38
-5.3	Decomposition of Tr V into irreducibles	5	264	250	248	chapter5.tex	90
-5.4	Computational rules	5	266	252	251	chapter5.tex	145
-5.5	Description of tensors belonging to Wλ	5	268	254	252	chapter5.tex	190
-5.6	Representations of Gl(V) and Sl(V) on Uλ	5	272	258	256	chapter5.tex	294
-5.7	Weight vectors	5	277	263	260	chapter5.tex	390
-5.8	Determination of the irreducible finite-dimensional representations of Sl(d,C)	5	280	266	263	chapter5.tex	464
-5.9	Strangeness	5	289	275	272	chapter5.tex	694
-5.10	The eight-fold way	5	298	284	280	chapter5.tex	917
-5.11	Quarks	5	302	288	284	chapter5.tex	998
-5.12	Color and beyond	5	311	297	293	chapter5.tex	1201
-5.13	Where do we stand?	5	314	300	295	chapter5.tex	1243
+1	Basic definitions and examples	1	15	1	17	chapter1.tex	2
+1.1	Groups: definition and examples	1	15	1	17	chapter1.tex	4
+1.2	Homomorphisms: the relation between SL(2,C) and the Lorentz group	1	20	6	21	chapter1.tex	139
+1.3	The action of a group on a set	1	26	12	27	chapter1.tex	288
+1.4	Conjugation and conjugacy classes	1	28	14	29	chapter1.tex	327
+1.5	Applications to crystallography	1	30	16	30	chapter1.tex	369
+1.6	The topology of SU(2) and SO(3)	1	35	21	36	chapter1.tex	424
+1.7	Morphisms	1	38	24	39	chapter1.tex	472
+1.8	The classification of the finite subgroups of SO(3)	1	41	27	42	chapter1.tex	551
+1.9	The classification of the finite subgroups of O(3)	1	47	33	47	chapter1.tex	682
+1.10	The icosahedral group and the fullerenes	1	57	43	59	chapter1.tex	850
+2	Representation theory of finite groups	2	62	48	62	chapter2.tex	2
+2.1	Definitions, examples, irreducibility	2	62	48	62	chapter2.tex	8
+2.2	Complete reducibility	2	66	52	65	chapter2.tex	77
+2.3	Schur's lemma	2	69	55	68	chapter2.tex	125
+2.4	Characters and their orthogonality relations	2	72	58	71	chapter2.tex	202
+2.5	Action on function spaces	2	74	60	73	chapter2.tex	271
+2.6	The regular representation	2	78	64	77	chapter2.tex	365
+2.7	Character tables	2	83	69	81	chapter2.tex	495
+2.8	The representations of the symmetric group	2	90	76	87	chapter2.tex	719
+3	Molecular vibrations and homogeneous vector bundles	3	108	94	104	chapter3.tex	2
+3.1	Small oscillations and group theory	3	108	94	104	chapter3.tex	6
+3.2	Molecular displacements and vector bundles	3	111	97	107	chapter3.tex	72
+3.3	Induced representations	3	118	104	114	chapter3.tex	226
+3.4	Principal bundles	3	126	112	121	chapter3.tex	418
+3.5	Tensor products	3	129	115	123	chapter3.tex	463
+3.6	Representative operators and quantum mechanical selection rules	3	130	116	124	chapter3.tex	492
+3.7	The semiclassical theory of radiation	3	143	129	137	chapter3.tex	754
+3.8	Semidirect products and their representations	3	149	135	142	chapter3.tex	861
+3.9	Wigner's classification of the irreducible representation of the Poincaré group	3	157	143	149	chapter3.tex	1121
+3.10	Parity	3	164	150	156	chapter3.tex	1291
+3.11	The Mackey theorems on induced representations, with applications to the symmetric group	3	175	161	165	chapter3.tex	1501
+3.12	Exchange forces and induced representations	3	182	168	172	chapter3.tex	1645
+4	Compact groups and Lie groups	4	186	172	176	chapter4.tex	2
+4.1	Haar measure	4	187	173	177	chapter4.tex	29
+4.2	The Peter–Weyl theorem	4	191	177	181	chapter4.tex	140
+4.3	The irreducible representations of SU(2)	4	195	181	184	chapter4.tex	243
+4.4	The irreducible representations of SO(3) and spherical harmonics	4	199	185	187	chapter4.tex	325
+4.5	The hydrogen atom	4	204	190	192	chapter4.tex	451
+4.6	The periodic table	4	212	198	200	chapter4.tex	611
+4.7	The shell model of the nucleus	4	222	208	210	chapter4.tex	814
+4.8	The Clebsch–Gordan coefficients and isospin	4	227	213	213	chapter4.tex	913
+4.9	Relativistic wave equations	4	239	225	226	chapter4.tex	1182
+4.10	Lie algebras	4	248	234	235	chapter4.tex	1405
+4.11	Representations of su(2)	4	252	238	239	chapter4.tex	1520
+5	The irreducible representations of SU(n)	5	260	246	246	chapter5.tex	2
+5.1	The representation of Gl(V) on the r-fold tensor product	5	260	246	246	chapter5.tex	8
+5.2	Gl(V) spans HomSr(Tr V,Tr V)	5	262	248	247	chapter5.tex	38
+5.3	Decomposition of Tr V into irreducibles	5	264	250	249	chapter5.tex	90
+5.4	Computational rules	5	266	252	252	chapter5.tex	145
+5.5	Description of tensors belonging to Wλ	5	268	254	253	chapter5.tex	190
+5.6	Representations of Gl(V) and Sl(V) on Uλ	5	272	258	257	chapter5.tex	294
+5.7	Weight vectors	5	277	263	261	chapter5.tex	390
+5.8	Determination of the irreducible finite-dimensional representations of Sl(d,C)	5	280	266	264	chapter5.tex	464
+5.9	Strangeness	5	289	275	273	chapter5.tex	694
+5.10	The eight-fold way	5	298	284	281	chapter5.tex	917
+5.11	Quarks	5	302	288	285	chapter5.tex	998
+5.12	Color and beyond	5	311	297	294	chapter5.tex	1201
+5.13	Where do we stand?	5	314	300	296	chapter5.tex	1243
+A	The Bravais lattices and the arithmetical crystal classes	A	323	309	305	appendixA.tex	2
+A.1	The lattice basis and the primitive cell	A	323	309	305	appendixA.tex	10
+A.2	The 14 Bravais lattices	A	325	311	307	appendixA.tex	48
+B	Tensor product	B	334	320	315	appendixB.tex	2
+C	Integral geometry and the representations of the symmetric group	C	341	327	321	appendixC.tex	2
+C.1	Partition pairs	C	344	330	323	appendixC.tex	57
+C.2	Proof of the main combinatorial lemma	C	352	338	331	appendixC.tex	215
+C.3	The Littlewood–Richardson rule and Young's rule	C	354	340	333	appendixC.tex	256
+C.4	The ring of virtual representation of all the Sn	C	358	344	336	appendixC.tex	322
+C.5	Dimension formulas	C	362	348	340	appendixC.tex	379
+C.6	The Murnaghan–Nakayama rule	C	364	350	342	appendixC.tex	418
+C.7	Characters of Gl(V)	C	365	351	343	appendixC.tex	433
+D	Wigner's theorem on quantum mechanical symmetries	D	368	354	346	appendixD.tex	2
+E	Compact groups, Haar measure, and the Peter–Weyl theorem	E	373	359	350	appendixE.tex	2
+F	A history of 19th century spectroscopy	F	396	382	370	appendixF.tex	2
+G	Characters and fixed point formulas for Lie groups	G	421	407	392	appendixG.tex	2
+reading	Further reading	reading	438	424	407	reading.tex	2
+index	Index	index	442	428	410	index.tex	2

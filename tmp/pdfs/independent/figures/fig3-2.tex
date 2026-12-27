@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth]
+\coordinate (C) at (0,0);
+\coordinate (A) at (-1.72,-1.68);
+\coordinate (B) at (1.72,-1.68);
+\coordinate (D) at (1.07,-.32);
+\coordinate (E) at (0,2.45);
+\foreach \v/\i/\pos in {A/1/below,B/2/below,D/3/right,E/4/above}{
+ \draw[profile] (C)--(\v);
+ \fill[FieldTeal] (\v) circle(3pt) node[\pos=3pt,black] {\i};
+}
+\draw[->,ForceRed,thick] (A)--++(-.32,1);
+\draw[->,ForceRed,thick] (C)--++(.82,.82);
+\draw[->,ForceRed,thick] (D)--++(-.45,-1);
+\draw[->,ForceRed,thick] (E)--++(.83,-.66);
+\fill[BodyBlue] (C) circle(5pt) node[below=5pt,black] {C};
+\end{tikzpicture}

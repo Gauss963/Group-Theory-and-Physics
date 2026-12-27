@@ -1,0 +1,19 @@
+% Six interior edge points, two special orbits of three, and the fixed centre.
+\begin{tikzpicture}[>=Stealth,font=\small]
+\coordinate (A) at (-2,0);
+\coordinate (B) at (2,0);
+\coordinate (C) at (0,{2*sqrt(3)});
+\draw[profile] (A)--(B)--(C)--cycle;
+\foreach \a/\b/\ang in {A/B/0,B/C/120,C/A/240}{
+  \fill[FieldTeal] (\a) circle(2.9pt);
+  \fill[FieldTeal] ($(\a)!.5!(\b)$) circle(2.9pt);
+  \foreach \p in {.34,.66}{
+    \begin{scope}[shift={($(\a)!\p!(\b)$)},rotate=\ang]
+      \draw[ForceRed,line width=1.25pt] (-.10,-.10)--(.10,.10) (-.10,.10)--(.10,-.10);
+    \end{scope}
+  }
+}
+\draw[AngleInk,thick] (0,{2/sqrt(3)}) circle(2.7pt);
+\draw[<-] (.87,2.286)--(1.9,2.286) node[right,align=left] {typical point\\(six-element orbit)};
+\draw[<-] (2.19,0)--(3.1,0) node[right,align=left] {exceptional point\\(three-element orbit)};
+\end{tikzpicture}

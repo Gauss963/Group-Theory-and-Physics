@@ -9,7 +9,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools,bm,mathrsfs}
 \usepackage{microtype,graphicx}
 \usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes,positioning,angles,quotes,3d,intersections}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes,positioning,angles,decorations.pathreplacing,quotes,3d,intersections}
 \usepackage{caption,float,array,booktabs,tabularx,multirow,longtable}
 \usepackage{enumitem,needspace,multicol,titlesec}
 \usepackage[hidelinks]{hyperref}
@@ -37,10 +37,17 @@
 \renewcommand{\sectionmark}[1]{\ifcsname head\thesection\endcsname
   \markright{\thesection\enspace\csname head\thesection\endcsname}%
   \else\markright{\thesection\enspace #1}\fi}
+\runningtitle{5.8}{Irreducible finite-dimensional representations of $Sl(d,\mathbb{C})$}
+\runningtitle{5.1}{Tensor representations of $Gl(V)$}
+\runningtitle{3.6}{Representative operators and selection rules}
+\runningtitle{3.9}{Wigner's classification}
+\runningtitle{3.11}{The Mackey theorems}
 \runningtitle{1.2}{Homomorphisms}
+\newif\ifappendix
+\AddToHook{cmd/appendix/after}{\appendixtrue}
 \titleformat{\chapter}[display]
   {\normalfont\centering\bfseries}
-  {\huge\thechapter}{.7em}
+  {\huge\ifnum\value{chapter}>0\ifappendix Appendix~\fi\fi\thechapter}{.7em}
   {\titlerule\vspace{.95em}\Large\MakeUppercase}
   [\vspace{.95em}\titlerule]
 \titlespacing*{\chapter}{0pt}{5pt}{35pt}
@@ -55,6 +62,7 @@
 \makeatletter
 \renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.1em}}
 \makeatother
+\newcommand{\sprod}{\mathbin{\ooalign{$\bigcirc$\cr\hfil\raise.14ex\hbox{$\scriptscriptstyle\mathrm{s}$}\hfil\cr}}}
 \newcommand{\dd}{\text{\normalfont d}}
 \newcommand{\ii}{\mathrm{i}}
 \newcommand{\e}{\mathrm{e}}

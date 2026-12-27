@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\foreach \x in {0,1.55,3.9,6.6,8.15,9.7}{
+ \draw[profile,fill=BodyBlue!6] (\x,0)--++(.8,.78)--++(0,3.12)--++(-.8,-.78)--cycle;
+ \fill[BodyBlue] (\x+.4,-.63) circle(2.3pt);
+}
+\node[below] at (1.95,-.72) {$x$};
+\node at (3.15,1.96) {$E_x$};
+\foreach \x/\y in {7/1.9,8.55/1.12,10.1/2.79}
+ \fill[ForceRed] (\x,\y) circle(2.5pt);
+\node at (2.35,-1.48) {$(a)$};
+\node at (8.55,-1.48) {$(b)$};
+\end{tikzpicture}

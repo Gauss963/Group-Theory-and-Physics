@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth,baseline=(T.base)]
+\node (T) {$G\times M$};
+\node[right=1.5cm of T] (M) {$M$};
+\node[left=1.5cm of T] (Z) {$Z$};
+\node[below=1.2cm of T] (G) {$G$};
+\draw[BodyBlue,->] (T)--node[below] {$\theta$}(M);
+\draw[BodyBlue,->] (T)--node[right] {$\tau$}(G);
+\draw[Guide,->] (Z)--(T);
+\draw[FieldTeal,->] (Z) to[bend left=27] node[above] {$\rho$}(M);
+\draw[FieldTeal,->] (Z)--node[below left] {$\sigma$}(G);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.restrictions}{}};
+\end{tikzpicture}

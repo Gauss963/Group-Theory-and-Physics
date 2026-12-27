@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth]
+\coordinate (A) at (-2.05,1.47);
+\coordinate (B) at (2.3,1.84);
+\coordinate (C) at (-.85,-.72);
+\coordinate (D) at (1.1,-2.31);
+\draw[Guide] (A)--(B)--(C)--(D)--(A)--(C) (B)--(D);
+\foreach \i in {A,B,C,D}{
+ \draw[profile] (0,0)--(\i);
+ \draw[ForceRed,thick,->] (\i)--($(\i)!.82cm!180:(0,0)$);
+ \fill[FieldTeal] (\i) circle(3pt);
+}
+\fill[BodyBlue] (0,0) circle(5pt);
+\end{tikzpicture}

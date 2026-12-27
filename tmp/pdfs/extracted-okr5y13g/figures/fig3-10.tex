@@ -1,0 +1,29 @@
+\begin{tikzpicture}[atom/.style={draw=FieldTeal,fill=FieldTeal!6,semithick,circle,minimum size=5.6mm,inner sep=1pt,font=\small},core/.style={atom,draw=ForceRed,fill=ForceRed!6},bond/.style={profile,dashed}]
+\foreach \offset/\letter in {0/a,-7/b}{
+ \begin{scope}[yshift=\offset cm]
+ \coordinate (L) at (-4,-.6);
+ \coordinate (R) at (4,.65);
+ \coordinate (T) at (0,2.35);
+ \coordinate (D) at (-.2,-2.2);
+ \coordinate (M) at (.65,.127);
+ \draw[bond] (L)--(T)--(R)--(D)--cycle (L)--(R) (T)--(M)--(D);
+ \draw[profile] (T)--(D);
+ \node[atom,above=1pt] at (T) {B};
+ \node[atom,below=1pt] at (D) {B};
+ \node[atom,right=1pt] at (R) {B};
+ \ifdim\offset pt=0pt
+   \node[atom,left=1pt] at (L) {B};
+ \else
+   \node[atom] at (M) {B};
+ \fi
+ \node[core] at (.29,.83) {A};
+ \node at (0,-3.36) {(\textit{\letter})};
+ \end{scope}
+}
+\begin{scope}[yshift=-14cm]
+ \draw[bond] (0,2.18) node[above,FieldTeal] {B} --(-2,-1.48) node[left,FieldTeal]{B} --(.39,-2.1) node[below,FieldTeal]{B} --(2.55,-1.48) node[right,FieldTeal]{B} --cycle (0,2.18)--(.39,-2.1) (-2,-1.48)--(2.55,-1.48);
+ \fill[ForceRed] (0,0) circle (2.4pt) node[below left=0pt] {A};
+ \node[right] at (.27,0) {(b)};
+ \node at (0,-3.03) {(\textit{c})};
+\end{scope}
+\end{tikzpicture}

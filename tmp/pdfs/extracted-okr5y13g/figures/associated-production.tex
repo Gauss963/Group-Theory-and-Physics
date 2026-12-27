@@ -1,0 +1,11 @@
+\begin{tikzpicture}[baseline=(k.base)]
+\node (k) at (0,0) {$K^0$};
+\node (l) at (2.1,0) {$\Lambda^0$};
+\node at (1,0) {$+$};
+\node[left] at (k.west) {$\pi^-+p\to$};
+\node[right] (a) at (.37,-.85) {$\pi^++\pi^-$};
+\node[right] (b) at (2.48,-1.58) {$\pi^-+p.$};
+\draw[direction] (k.south) |- (a.west);
+\draw[ForceRed,semithick,-Stealth] (l.south) |- (b.west);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.associated-production}{}};
+\end{tikzpicture}

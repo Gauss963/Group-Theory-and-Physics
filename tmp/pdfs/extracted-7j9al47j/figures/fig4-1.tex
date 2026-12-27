@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=2.27cm,y=1cm,>=Stealth,font=\small]
+\node[left] at (-.37,13.62) {Level designation};
+\node at (-.42,12.99) {$n$};
+\foreach \j/\l/\c in {0/s/BodyBlue,1/p/FieldTeal,2/d/AngleInk,3/f/ForceRed}{
+ \node[\c] at (\j,13.62) {$\l$};
+ \node at (\j,12.99) {$l=\j$};
+ \fill[pattern=dots,pattern color=\c] (\j-.26,12.22) rectangle (\j+.26,12.63);
+ \foreach \n/\y in {1/0,2/9,3/10.68,4/11.32,5/11.6,6/11.79,7/11.92,8/12.03,9/12.14}{
+  \ifnum\n>\j \draw[line cap=round,line width=1.45pt,\c] (\j-.24,\y)--(\j+.24,\y);\fi
+  \ifnum\j=0 \ifnum\n<5 \node at (-.42,\y) {\n};\fi\fi
+ }
+}
+\node at (-.42,12.14) {$\infty$};
+\foreach \xx/\yy in {.92/9,.98/10.68,.89/11.32,.8/11.6}
+ \draw[->,Guide,semithick] (\xx,\yy)--(.04,.03);
+\foreach \xx/\yy in {-.08/10.68,-.08/11.32,.13/11.6,1.98/10.68,1.92/11.32,1.81/11.6}
+ \draw[->,Guide,semithick] (\xx,\yy)--(1.08,9.03);
+\foreach \xx/\yy in {2.91/11.6,3/11.32}
+ \draw[->,Guide,semithick] (\xx,\yy)--(2.03,10.71);
+\end{tikzpicture}

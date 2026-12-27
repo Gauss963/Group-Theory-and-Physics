@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\foreach \x/\a/\c in {0/a/BodyBlue,4/b/white}{
+  \draw[profile] (\x,0) circle(1.25);
+  \draw[BodyBlue,thick,fill=\c] (\x,0) circle(2.3pt);
+  \node[below] at (\x,-1.34) {$(\a)$};
+}
+\end{tikzpicture}

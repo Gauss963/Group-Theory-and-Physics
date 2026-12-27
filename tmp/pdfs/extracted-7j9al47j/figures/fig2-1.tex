@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=1.85]
+  \draw[profile] (0:1) \foreach \t in {60,120,...,300} {--(\t:1)} -- cycle;
+  \foreach \a in {0,60,120}{
+    \draw[FieldTeal,semithick] (\a:1)--(\a+180:1);
+    \draw[ForceRed,semithick,densely dashed] (\a+30:.8660254)--(\a+210:.8660254);
+  }
+\end{tikzpicture}

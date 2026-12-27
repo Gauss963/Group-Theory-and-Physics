@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1.48cm,y=1.48cm,semithick]
+\foreach \offset/\glide/\lab/\num in {0/0/a/1,4.75/.5/b/2}{
+ \begin{scope}[shift={(\offset,0)}]
+ \foreach \i in {0,...,3}\foreach \j in {0,1.55}{
+  \draw[BodyBlue,fill=BodyBlue!10] (\i,\j+.1)--++(.5,0)--++(-.5,.3)--cycle;
+  \draw[FieldTeal,fill=FieldTeal!10] (\i+\glide,\j-.1)--++(.5,0)--++(-.5,-.3)--cycle;}
+ \node[font=\small] at (1.75+.5*\glide,-.85) {\num};
+ \node at (1.75+.5*\glide,-1.3) {(\textit{\lab})};
+ \end{scope}}
+\end{tikzpicture}

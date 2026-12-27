@@ -43,9 +43,11 @@
 \runningtitle{3.9}{Wigner's classification}
 \runningtitle{3.11}{The Mackey theorems}
 \runningtitle{1.2}{Homomorphisms}
+\newif\ifappendix
+\AddToHook{cmd/appendix/after}{\appendixtrue}
 \titleformat{\chapter}[display]
   {\normalfont\centering\bfseries}
-  {\huge\thechapter}{.7em}
+  {\huge\ifnum\value{chapter}>0\ifappendix Appendix~\fi\fi\thechapter}{.7em}
   {\titlerule\vspace{.95em}\Large\MakeUppercase}
   [\vspace{.95em}\titlerule]
 \titlespacing*{\chapter}{0pt}{5pt}{35pt}

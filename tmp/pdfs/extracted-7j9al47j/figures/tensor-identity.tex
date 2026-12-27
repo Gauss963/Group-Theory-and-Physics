@@ -1,0 +1,10 @@
+\begin{tikzpicture}[every node/.style={inner sep=2pt},arr/.style={-{Stealth},semithick,BodyBlue}]
+\node (x) at (0,0) {$V\times W$};
+\node (z) at (2.3,0) {$Z$};
+\node (u) at (0,-1.85) {$Z$};
+\draw[arr] (x)--node[above] {$b$} (z);
+\draw[arr] (x)--node[left] {$b$} (u);
+\draw[arr] (z.south west)--node[above left] {$\mathrm{id}$} (u.north east);
+\draw[arr,FieldTeal] (z.south)--node[below right] {$l_b\circ l_{b'}$} (u.east);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.tensor-identity}{}};
+\end{tikzpicture}

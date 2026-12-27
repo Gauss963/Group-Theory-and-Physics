@@ -1,0 +1,7 @@
+for n in pages:
+ s=pages[n].replace(r'\mathcal{F}',r'\mathscr{F}')
+ s=re.sub(r'(?<![a-zA-Z\\])v(?![a-zA-Z])',lambda m:r'\nu',s) if n>=344 and n<=350 or n==354 else s
+ s=s.replace(r"\section{The ring of virtual representation of all the $S_n$}",r"\section{The ring of virtual representation of all the \texorpdfstring{$S_n$}{Sn}}")
+ if n==341:s=re.sub("'([^']+)'",lambda m:'‘'+m[1]+'’',s.replace("Gel'fand","Gel’fand"))
+ pages[n]=s
+save()

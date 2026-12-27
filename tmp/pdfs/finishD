@@ -1,0 +1,3 @@
+from post import finish
+finish(pages)
+save()

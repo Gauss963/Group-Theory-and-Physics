@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth]
+\draw[<->,Guide,thick] (0,3.7)--node[left] {$E$} (0,0)--node[below] {$N$} (2.13,0);
+\foreach \x/\y in {3.4/1.17,4.86/1.17,6.32/.89,7.78/2.6,9.24/.89,10.7/.89}{
+ \draw[BodyBlue,line width=1.35pt] (\x-.46,.28)--++(.92,0);
+ \draw[FieldTeal,line width=1.35pt] (\x-.46,\y)--++(.92,0);
+}
+\node[below] at (7.78,.2) {$N=126$};
+\end{tikzpicture}

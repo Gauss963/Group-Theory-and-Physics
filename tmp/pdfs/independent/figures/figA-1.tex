@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1.48cm,y=.74cm,vec/.style={-{Stealth},ForceRed,thick,shorten >=2.8pt}]
+\foreach \offset/\lab in {0/a,5/b}{
+ \begin{scope}[shift={(\offset,0)}]
+ \foreach \i in {0,...,3}\foreach \j in {0,...,3}
+   \fill[BodyBlue] (\i,\j) circle(2pt);
+ \node at (1.5,-.98) {(\textit{\lab})};
+ \end{scope}}
+\foreach \i in {5,6,7}\foreach \j in {0,1,2}
+  \fill[BodyBlue] (\i+.5,\j+.5) circle(2pt);
+\draw[vec] (1,1)--(1,2);
+\draw[vec] (1,1)--(2,1);
+\draw[vec] (6,1)--(6.5,1.5);
+\draw[vec] (6,1)--(6.5,.5);
+\end{tikzpicture}

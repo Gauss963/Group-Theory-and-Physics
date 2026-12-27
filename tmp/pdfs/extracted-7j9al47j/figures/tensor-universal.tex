@@ -1,0 +1,9 @@
+\begin{tikzpicture}[every node/.style={inner sep=2pt},arr/.style={-{Stealth},semithick,BodyBlue}]
+\node (x) at (0,0) {$V\times W$};
+\node (z) at (2.15,0) {$Z$};
+\node (u) at (1.07,-1.76) {$U$};
+\draw[arr] (x)--node[above] {$b$} (z);
+\draw[arr] (x)--node[left=4pt] {$f$} (u);
+\draw[arr,FieldTeal] (z)--node[right=4pt] {$l_f$} (u);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.tensor-universal}{}};
+\end{tikzpicture}

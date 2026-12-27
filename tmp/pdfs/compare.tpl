@@ -22,7 +22,7 @@ img{display:block;width:var(--zoom,100%);background:white;box-shadow:0 1px 5px #
 <nav>
 <button id="prev" aria-label="上一張掃描頁">←</button><label>掃描頁 <input id="scan" type="number" min="1" max="__SCANS__"> / __SCANS__</label><button id="next" aria-label="下一張掃描頁">→</button>
 <select id="section" aria-label="選擇章節"></select><select id="graph" aria-label="選擇圖表"></select>
-<form id="search"><input id="tag" aria-label="公式編號" placeholder="式 6.1" autocomplete="off"><button>查公式</button></form>
+<form id="search"><input id="tag" aria-label="公式編號" placeholder="例 E.15" autocomplete="off"><button>查公式</button></form>
 <button id="minus" aria-label="縮小">−</button><output id="scale">100%</output><button id="plus" aria-label="放大">＋</button><button id="fit">適合欄寬</button>
 </nav>
 <aside><span id="info"></span><span id="error" role="status"></span><div id="hits"></div></aside>
@@ -30,7 +30,7 @@ img{display:block;width:var(--zoom,100%);background:white;box-shadow:0 1px 5px #
 <div class="panel"><h2><a id="oldLink" target="_blank"></a><span id="folio"></span></h2><div class="pane" id="left"><img id="old" alt="原稿掃描頁"></div></div>
 <div class="panel"><h2><a id="newLink" target="_blank"></a><span id="range"></span><button id="back" aria-label="新版上一頁">‹</button><button id="forward" aria-label="新版下一頁">›</button></h2><div class="pane" id="right"><img id="new" alt="新版頁面"><div id="blank" class="blank" hidden>原稿此頁留白，重排時已合併。</div></div></div>
 </main>
-<div id="note">← → 切換原稿掃描頁，右欄的 ‹ › 可獨立翻動新版。頁碼範圍包含跨頁文字與浮動插圖。點上方公式或圖名可切到對應頁，點欄名可開啟該頁原圖。新版第 1、2 頁為TikZ 封面與留白。</div>
+<div id="note">← → 切換原稿掃描頁，右欄的 ‹ › 可獨立翻動新版。頁碼範圍包含跨頁文字與浮動插圖。點上方公式或圖名可切到對應頁，點欄名可開啟該頁原圖。新版第 1、2 頁為 TikZ 封面與留白。</div>
 <script>
 const data=__DATA__;
 const el=id=>document.getElementById(id), opt=(id,label,v)=>el(id).add(new Option(label,v));
@@ -38,7 +38,7 @@ const path=(kind,p)=>'proof/'+kind+'/'+String(p).padStart(3,'0')+'.png';
 let n=1,p=1,zoom=100;
 const jump=(v,q)=>{const h='#'+v+(q?'/'+q:'');if(location.hash!==h)location.hash=h;else refresh()};
 const chapters=[[1,'半書名頁'],[3,'書名頁'],[4,'出版資料'],[5,'目錄'],[9,'序言'],...data.sections];
-for(const [v,label] of chapters)opt('section',label,v);
+for(const [i,[v,label]] of chapters.entries())opt('section',label,i);
 opt('graph','選擇圖表','');
 for(const [label,v,,q] of data.figures)opt('graph',label,v+'/'+q);
 function setPage(q){
@@ -56,7 +56,7 @@ function refresh(){
  const [scan,folio,title,section,anchor,a,b,file,line,tags,graphs]=data.pages[n-1];
  el('error').textContent='';el('scan').value=n;
  el('prev').disabled=n===1;el('next').disabled=n===__SCANS__;
- el('section').value=chapters.filter(x=>x[0]<=n).at(-1)[0];
+ el('section').value=chapters.findLastIndex(x=>x[0]<=n);
  el('graph').value='';el('info').textContent=(title==='Blank'?'原稿留白':title)+(file?'　'+file+(line?'  L'+line:''):'');
  el('folio').textContent=folio?'原書頁碼 '+folio:'';
  el('range').textContent=a?'對應 '+a+(a!==b?'–'+b:''):'';
@@ -67,6 +67,7 @@ function refresh(){
  const hits=el('hits');hits.replaceChildren();
  function hit(label,page){const btn=document.createElement('button');btn.textContent=label;btn.title='新版 PDF 第 '+page+' 頁';btn.onclick=()=>setPage(page);hits.append(btn)}
 
+ for(const [v,label,q] of data.sections)if(v===n&&q!==anchor)hit(label,q);
  if(n===1){hit('TikZ 封面',1);hit('留白',2)}
  for(const [t,v,j] of data.eqs)if(v===n)hit('('+t+')',j);
  for(const [t,v,,j] of data.figures)if(v===n)hit(t,j);
@@ -75,11 +76,11 @@ function step(dir){if(n+dir>0&&n+dir<=__SCANS__)jump(n+dir)}
 el('next').onclick=()=>step(1);el('prev').onclick=()=>step(-1);
 el('back').onclick=()=>setPage(p-1);el('forward').onclick=()=>setPage(p+1);
 el('scan').onchange=e=>{const v=Number(e.target.value);if(Number.isInteger(v)&&v>=1&&v<=__SCANS__)jump(v);else e.target.value=n};
-el('section').onchange=e=>jump(+e.target.value);
+el('section').onchange=e=>{const [v,,q]=chapters[+e.target.value];jump(v,q)};
 el('graph').onchange=e=>{if(e.target.value)jump(...e.target.value.split('/'))};
-el('search').onsubmit=e=>{e.preventDefault();const t=el('tag').value.replace(/[()\s]/g,'').toLowerCase();const a=data.eqs.filter(r=>r[0].toLowerCase()===t);if(a.length===1)jump(a[0][1],a[0][2]);else {
+el('search').onsubmit=e=>{e.preventDefault();const t=el('tag').value.replace(/^式\s*/,'').replace(/[()\s]/g,'').toLowerCase();const a=data.eqs.filter(r=>r[0].toLowerCase()===t);if(a.length===1)jump(a[0][1],a[0][2]);else {
  const err=el('error');err.textContent=a.length?'請選公式所在的掃描頁　':'查無此式，請輸入完整編號。';
- for(const [,v,j] of a){const btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>jump(v,j);err.append(btn)}
+ for(const [,v,j] of a){const btn=document.createElement('button');btn.textContent=v+' → '+j;btn.onclick=()=>jump(v,j);err.append(btn)}
 }};
 function scale(x){zoom=Math.min(260,Math.max(60,x));document.documentElement.style.setProperty('--zoom',zoom+'%');el('scale').textContent=zoom+'%'}
 el('minus').onclick=()=>scale(zoom-20);el('plus').onclick=()=>scale(zoom+20);el('fit').onclick=()=>scale(100);

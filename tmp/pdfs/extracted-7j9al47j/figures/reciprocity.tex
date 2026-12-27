@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth]
+\node (g) at (0,1.6) {$\hat{\Gamma}$};
+\node[left=0pt of g,inner sep=0pt] {$\Gamma(E)\sim$};
+\node (f) at (0,0) {$F$};
+\node (w) at (2.7,1.6) {$W$};
+\draw[->,profile] (g)--node[above,black] {$T_S$} (w);
+\draw[->,profile] (f)--node[left,black] {$c$} (g);
+\draw[->,FieldTeal,thick] (f)--node[below right,black] {$S$} (w);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.reciprocity}{}};
+\end{tikzpicture}

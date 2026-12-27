@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \x/\l/\p/\q/\r/\s in {0/a/5/172/-49/174,6.5/b/20/86/-42/-117}{
+ \begin{scope}[xshift=\x cm]
+ \coordinate (A) at (-1.13,2.29);
+ \coordinate (B) at (.85,.74);
+ \coordinate (C) at (-2.24,-1.92);
+ \coordinate (D) at (2.07,-1.43);
+ \draw[Guide] (A)--(B)--(C)--(D)--(A)--(C) (B)--(D);
+ \foreach \i/\a in {A/\p,B/\q,C/\r,D/\s}{
+  \draw[profile] (0,0)--(\i);
+  \fill[FieldTeal] (\i) circle(3pt);
+  \draw[ForceRed,thick,->,shorten <=3pt] (\i)--++(\a:.9);
+ }
+ \fill[BodyBlue] (0,0) circle(5pt);
+ \node at (0,-3.1) {$(\l)$};
+ \end{scope}
+}
+\end{tikzpicture}

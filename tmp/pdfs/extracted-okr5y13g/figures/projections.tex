@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth,baseline=(T.base)]
+\node (T) {$G\times M$};
+\node[right=1.5cm of T] (M) {$M$};
+\node[below=1cm of T] (G) {$G$};
+\draw[BodyBlue,->] (T)--node[above] {$\theta$}(M);
+\draw[BodyBlue,->] (T)--node[left] {$\tau$}(G);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.projections}{}};
+\end{tikzpicture}

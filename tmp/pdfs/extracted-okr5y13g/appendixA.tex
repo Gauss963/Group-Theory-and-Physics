@@ -1,0 +1,217 @@
+% Source PDF 323
+\chapter{The Bravais lattices and the arithmetical crystal classes}
+\origpage{309}%
+The purpose of this appendix is to take the study of crystallography a bit further than in the main text. In particular, we wish to explain the work of Bravais and indicate some of the mathematical considerations that go into the study of the crystallographic groups. A thorough presentation of the classification of the crystallographic groups in two and three dimensions can be found in the book Burckhardt (1966). Recall that a \emph{lattice} is a discrete subgroup of the group $E(3)$. A subgroup $G$ of the group of Euclidean motions, $E(n)$, is called crystallographic if it satisfies the following two conditions:
+
+(1) Discreteness: for any $x \in \mathbb{R}^n$ there is an $\varepsilon > 0$ such that $\|ax - bx\| < \varepsilon, a, b \in G$ implies that $ax = bx$, and
+
+(2) Space filling: there is a compact subset $K$ of $\mathbb{R}^n$ such that $\bigcup_{a \in G} aK = \mathbb{R}^n$. These two conditions reflect the idea that the group $G$ represents the symmetry of a discrete repetitive pattern that fills up all of space. A subgroup $L$ of the group of \emph{translations} which satisfies these two conditions is called a \emph{lattice}. It is true, but surprisingly tricky to prove, that any crystallographic group contains a lattice. In other words, that there are enough \emph{translational} symmetries of the discrete repetitive pattern to fill up all of space. Rather than go into the details of this proof, we shall simply take its conclusion as our starting point. We will be interested in discrete subgroups of $E(n)$ which contain lattices. We must begin with some basic facts about lattices.
+
+\section{The lattice basis and the primitive cell}
+
+The purpose of this section is to prove that every lattice has a basis. Let $L$ be a discrete subgroup of the group of translations of $\mathbb{R}^n$.
+
+We wish to show that there exist vectors $\mathbf{v}_1, \dots, \mathbf{v}_k$ which are linearly independent, which are elements of $L$, and such that every element of $L$ is a combination of the $\mathbf{v}_i$ with \emph{integer} coefficients. By general vector space theory, we know that we can always choose a maximum set $\mathbf{u}_1, \dots, \mathbf{u}_k$ of linearly independent vectors in $L$, and then every element of $L$ is a linear combination of the $\mathbf{u}$'s with \emph{real} coefficients. Our strategy is to show that for any such choice of $\mathbf{u}$'s each element of $L$ can be expressed as a \emph{rational} combination of the $\mathbf{u}$'s and to estimate the common denominator of these coefficients in terms of a property of the parallelepiped spanned by the $\mathbf{u}$'s. We let $P(\mathbf{u}_1, \dots, \mathbf{u}_k)$ denote the half
+% Source PDF 324
+\origpage{310}%
+open parallelepiped spanned by the $\mathbf{u}$'s, so that
+\[P(\mathbf{u}_1, \dots, \mathbf{u}_k) = x_1 \mathbf{u}_1 + \dots + x_k \mathbf{u}_k \quad 0 \leq x_i < 1, \text{ all } i.\]
+By the discreteness of $L$, any bounded set can contain only finitely many elements of $L$. Thus the above parallelepiped contains finitely many, say $N$, elements, $\mathbf{w}_1, \dots, \mathbf{w}_N$ of $L$. The coefficients of each of the $\mathbf{w}$'s, when expressed in terms of the $\mathbf{u}$'s all lie between zero and one and are strictly less than one. Thus no two $\mathbf{w}$'s can differ from one another by a linear combination of the $\mathbf{u}$'s with integer coefficients. Let us introduce the following notation. For any real number, $x$, the symbol $[x]$ denotes the largest integer less than or equal to $x$. For any vector
+\[\mathbf{c} = x_1 \mathbf{u}_1 + \dots + x_k \mathbf{u}_k\]
+we set
+\[[\mathbf{c}] = [x_1] \mathbf{u}_1 + \dots + [x_k] \mathbf{u}_k.\]
+Thus, for any $\mathbf{c} \in L$,
+\[\mathbf{c} - [\mathbf{c}] \in P(\mathbf{u}_1, \dots, \mathbf{u}_k),\]
+and also
+\[\mathbf{c} + \mathbf{w}_j - [\mathbf{c} + \mathbf{w}_j] \in P(\mathbf{u}_1, \dots, \mathbf{u}_k) \quad j = 1, \dots, N.\]
+We can thus write
+\[\mathbf{c} + \mathbf{w}_j - [\mathbf{c} + \mathbf{w}_j] = \mathbf{w}_{\phi(j)} \tag*{$(*)_j$}\]
+for some $\phi(j)$, where the assignment $j \rightarrow \phi(j)$ depends on $\mathbf{c}$. We claim that $\phi$ is one-to-one: if $\phi(i) = \phi(j)$ then subtracting $(*)_i$ from $(*)_j$ will express $\mathbf{w}_j - \mathbf{w}_i$ as a linear combination of the $\mathbf{u}$'s with integer coefficients, which is impossible. If we add all the equations $(*)_j$, the $\mathbf{w}$'s cancel since each $\mathbf{w}$ occurs exactly once on both sides. We get
+\[N\mathbf{c} = [\mathbf{c} + \mathbf{w}_1] + \dots + [\mathbf{c} + \mathbf{w}_N].\]
+Thus every $\mathbf{c} \in L$ can be written as
+\[\mathbf{c} = r_1 \mathbf{u}_1 + \dots + r_k \mathbf{u}_k\]
+where each $r$ is a rational number with denominator $N$, where $N$ is the number of elements of $L$ in $P(\mathbf{u}_1, \dots, \mathbf{u}_k)$. We would like to choose the $\mathbf{u}$'s so that $N = 1$, i.e. that 0 is the only element of $L$ lying in the parallelepiped. Any other choice of $k$ linearly independent $\mathbf{v}$'s in $L$ can be written as
+\[\mathbf{v}_i = r_{ij} \mathbf{u}_j\]
+where the matrix $(r_{ij})$ has rational entries. Let $\text{Vol } P$ denote the $(k$-dimensional) volume of the parallelepiped, $P$. Then
+\[\text{Vol } P(\mathbf{v}_1, \dots, \mathbf{v}_k) = \det(r_{ij}) \text{Vol } P(\mathbf{u}_1, \dots, \mathbf{u}_k).\]
+Now $\det(r_{ij})$ is a positive rational number with denominator $N^k$. Thus we can choose the $\mathbf{v}$'s so that their parallelepiped has minimal volume. We claim that $P(\mathbf{v}_1, \dots, \mathbf{v}_k)$
+% Source PDF 325
+\origpage{311}%
+contains no non-zero element of $L$. Suppose $\mathbf{w} = x_1\mathbf{v}_1 + \dots + x_k\mathbf{v}_k$ lies in $P(\mathbf{v})$ with, say $x_1 \neq 0$. Then $\mathbf{w}, \mathbf{v}_2, \dots, \mathbf{v}_k$ are linearly independent and $\text{Vol } P(\mathbf{w}, \mathbf{v}_2, \dots, \mathbf{v}_k) = x_1 \text{Vol } P(\mathbf{v}_1, \dots, \mathbf{v}_k)$ with $0 \leq x_1 < 1$, contradicting our choice of $\mathbf{v}$'s.
+
+For simplicity in discussion, let us restrict attention to the case where the lattice spans the whole vector space $V$, i.e. that there are $k$ linearly independent vectors in $L$, where $k$ is the dimension of $V$. Let us call any half open parallelepiped whose vertices are lattice points a \emph{cell}. The translates of any cell cover all of the space $V$. A cell is called a \emph{primitive cell} if its translates cover $V$ in a one-to-one fashion, i.e. that no point lies in two translates of the cell, or, what amounts to the same thing, that no translate of the cell under any non-zero element of $L$ has any non-empty intersection with the original cell. We have seen that there are cells of minimal volume, and these cells are precisely the primitive cells. Since the cell is half open, in any primitive cell exactly one vertex actually lies in the cell. If we choose a primitive cell whose vertex is the origin, then the vectors spanning this parallelepiped form an integral basis for $L$.
+
+The notion of a primitive cell of a lattice is related to a more general notion, that of a cross section for a group action. Let the group $G$ act on the set $M$. We say that a subset, $C$, of $M$ is a \emph{cross section} if $C$ contains exactly one point from each orbit. Thus $G(C) = M$ and $ax$ does not lie in $C$ for any $x$ in $C$ if $ax \neq x$. In our present case, we can think of $L$ as a group of transformations of $V$, acting by translations, and a primitive cell is a particular kind of cross section for the action of $L$ on $V$, namely a parallelepiped. (Sometimes the word primitive cell is used to describe any (half open) polyhedron which is a cross section. Notice that the volume of all such polyhedra must be equal, so that one can still talk about \emph{the} volume of a primitive cell.)
+
+Frequently we would like our cross sections to have additional nice properties, and these are usually hard to come by. For instance, consider the group $\mathbb{R}$ acting on $\mathbb{R}^n$, the action being replaced by a vector field, i.e. a system of first order time independent ordinary differential equations. Here the orbits are all curves in $n$-dimensional space, and we would like to choose our cross section to be a nice $(n-1)$-dimensional surface. The fact is that in general we are unable to do this, and, in a sense, this is why there is a subject called the qualitative theory of ordinary differential equations. We sometimes have to make do with something less than a cross section in order to have a set, $C$, with reasonable geometric properties.
+
+\section{The 14 Bravais lattices}
+
+Let $G$ be a subgroup of the group of Euclidean motions of $\mathbb{R}^n$. Remember that we have agreed to call a group $G$ \emph{crystallographic} if
+\begin{description}
+\item (i) $G$ is discrete, and
+
+\item (ii) $L_G$ contains $n$ linearly independent translations, where $L_G$ denotes the translation subgroup of $G$.
+\end{description}
+
+In particular, $L_G$ is a lattice which spans all of $\mathbb{R}^n$.
+
+% Source PDF 326
+\origpage{312}%
+When should two crystallographic groups be regarded as the ‘same’? Well, suppose that $G$ is the symmetry group of some subset, $T$, of $\mathbb{R}^n$, i.e.
+\[G = E(n)_T\]
+where $E(n)$ denotes the group of Euclidean motions. Let $b$ denote any Euclidean motion. We do not want to regard the patterns $T$ and $bT$ as being essentially different. From equaton (6.1), Chapter~1, we know that
+\[E(n)_{bT} = b(E(n)_T)b^{-1}\]
+so that we should regard $G$ and $bGb^{-1}$ as being the same, where $b$ is any Euclidean motion. Suppose that $b$ is not a Euclidean motion, but is a similarity transformation. For instance, suppose that $b$ were a dilatation by a factor of two. Then $bT$ and $T$ look more or less the same, except that the spacing between the points has been doubled. Thus we should regard $G$ and $bGb^{-1}$ as equivalent if $b$ is any similarity transformation. But even with this notion of equivalence we still are in some trouble. Consider the case where $G$ is itself a lattice, i.e. $G = L_G$, and that we are interested in classifying lattices under similarity transformations. It is clear that the set of angles between the vectors joining the origin to its nearest neighbors is invariant under similarity transformations, and thus we will get a continuum of different lattices. It is more convenient to use a rougher classification, which would have the effect of identifying all purely lattice groups, and have the advantage of giving a finite list. Further refinements, such as reintroducing the angles, could then be introduced as additional parameters used in the description of each class. The definition that is used is that
+
+$G$ and $bGb^{-1}$ are regarded as equivalent, where $b$ is any orientation preserving affine motion, i.e. $bx = Bx + v$, where $\det B > 0$.
+
+The result of Fedorov, Schoenflies and Barrow was that there are 230 different crystallographic groups in three-space. Hilbert, in his list of outstanding mathematical problems, presented in 1900, raised the question as to whether there are only a finite number of different crystallographic groups in any dimension. This was proved by Bieberbach in 1910.
+
+Let $G$ be a crystallographic group and let $L$ be its lattice subgroup of translations. If $a:x \rightarrow Ax + v$ lies in $G$, then $a$ acts on $L$ by conjugation, and $ata^{-1} = At$. If we compose $a$ with any translation, we get the same action on $L$. Thus the quotient group
+\[F = G/L\]
+acts as orthogonal transformations preserving $L$. (In general, suppose that $G$ is a group and $N$ a commutative normal subgroup. Then $a:n \rightarrow ana^{-1}$ defines an action of $G$ on $N$, since $N$ is normal, and this action is trivial for $a \in N$, and so gives a well defined action of $G/N$ on $N$.)
+
+The elements of $F$ act \emph{faithfully} on $L$, i.e. if $a \in G$ acts trivially on $L$, then $a$ must be a translation. Since $F$ is a discrete subgroup of the orthogonal group, it is finite. Thus each crystallographic group gives rise to a pair, $(F, L)$, consisting of a finite subgroup of the orthogonal group which acts on the lattice $L$. If $G' = bGb^{-1}$ then we must
+% Source PDF 327
+\origpage{313}%
+have
+\[L' = BL \text{ and } F' = BFB^{-1}\]
+where $B$ is the linear part of $b$. This introduces the appropriate notion of equivalence of the pairs $(F, L)$. We can analyse the procedure for classifying the crystallographic groups in three steps:
+\begin{description}
+\item (1) find all finite subgroups of the orthogonal group that can preserve a lattice;
+
+\item (2) for each such finite group, $F$, find the possible actions of $F$ on the lattices, i.e. find the possible $(F, L)$ (up to equivalence);
+
+\item (3) for a given pair $(F, L)$, find the various crystallographic groups with $L$ as lattice subgroup and $F = G/L$.
+\end{description}
+
+Step (1) has already been accomplished with our classification of the 32 point groups in Chapter~1. We shall discuss step (2) in the present section.
+
+Suppose that the group $F$ acts on the lattice, $L$. If we choose a basis for the lattice, then each element of $F$ is represented by a matrix with integral entries. If we change the basis, then each matrix, $B$, is replaced by $ABA^{-1}$, where $A$ is again a matrix with integer coefficients, since $A$ is the matrix expressing one basis of the lattice in terms of another. Thus the pair $(F, L)$ determines a representation of the elements of $F$ by integer matrices, this representation being determined up to conjugacy by integer matrices. Now conjugacy by integer matrices is a more stringent condition than conjugacy by real matrices. Consider, for example, the two matrices
+\[\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \text{ and } \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}\]
+in the plane. They both represent reflections, the first through the $x$ axis, and the second through the line $x = y$. Since all reflections are conjugate to one another by an appropriate rotation, we conclude that these two matrices are indeed conjugate if we allow conjugation by real matrices. On the other hand, these two matrices are not conjugate over the integers, i.e. that there is no invertible matrix
+\[\begin{pmatrix} p & r \\ q & s \end{pmatrix}\]
+with integer entries so that
+\[\begin{pmatrix} p & r \\ q & s \end{pmatrix} \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix} \begin{pmatrix} p & r \\ q & s \end{pmatrix}.\]
+The slickest way to see this is to observe that if such an equation were to hold, then it would hold if we reduced all the integers mod 2. But $1 \equiv -1 \pmod{2}$, and the matrix $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ becomes the identity matrix which is conjugate to no other matrix. In more pedestrian fashion, we can multiply out and see that the above equation implies $p = q$
+% Source PDF 328
+\origpage{314}%
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-1}
+  \caption{}\label{fig:A.1}
+\end{figure}
+and $r = -s$ which implies
+\[\det \begin{pmatrix} p & r \\ q & s \end{pmatrix} = 2ps \neq 1\]
+so that the matrix will not be invertible over the integers. (The method of reducing modulo a prime is a very useful technique in studying equations over the integers.)
+
+This example shows that the two lattices in the plane (Fig.~A.1) are different. For both lattices, the group of all automorphisms consists of $I$, $-I$, $\tau$ and $-\tau$, where $\tau$ is a reflection. In Fig.~A.1(a) the matrix of $\tau$ is $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and in (b) it is $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ in terms of the bases we have drawn. (In both cases the axis of reflection is the $x$ axis.)
+
+Thus, in three-space, each of the 32 groups may give rise to several different integral representations. Each of these is known as an arithmetical crystal class. It turns out that there are 73 of them in all. In order to classify the arithmetical crystal classes, it is more convenient to classify the maximal ones first. That is, we look for pairs $(F, L)$, where $F$ is the group of \emph{all} orthogonal transformations preserving the lattice. Now not every group on our list of 32 can actually arise as the group of \emph{all} transformations preserving a lattice. For instance, every lattice is invariant under $-I$. Thus, only a group appearing in the second column of Table~4 of Chapter~1 can be the group of all automorphisms of a lattice. Not all of these can occur either. It turns out, as shall emerge from the ensuing discussion, that only seven of the eleven groups can so arise, namely
+\[S_2, C_{2h}, D_{2h}, D_{4h}, D_{3d}, D_{6d} \text{ and } O_h\]
+These correspond to the ‘seven crystal systems’. Some of these groups have several inequivalent integral representations. If we list all the possibilities for $(F, L)$ with $F$ the group of all automorphisms of $L$, it turns out that there are 14 possibilities altogether. These are known as the 14 \emph{Bravais lattices}. We proceed with the computations.
+
+(1) The generic lattice will admit only $I$ and $-I$ as automorphisms. It is called the \emph{triclinic} lattice. If we choose the three shortest vectors as basis then they will all have different lengths and the angles between them will be unequal, hence the name triclinic. The group, of course, is $S_2$. In all bases $I$ has the same matrix representation and so does $-I$.
+
+(2) Suppose that the group of automorphisms of the lattice $L$ (i.e. the group of orthogonal transformations preserving $L$) contains a rotation through $180^\circ$, about
+% Source PDF 329
+\origpage{315}%
+some axis, which we might as well take to be the $z$ axis. Let $r$ be this rotation and let $u'$ be some vector in $L$. Then $r(u' - ru') = -(u' - ru')$ so that $u = u' - ru'$ is orthogonal to the $z$ axis. Since we can always choose $u'$ to lie off the $z$ axis, we can arrange that $u \neq 0$. We can choose some $v' \in L$ which is independent of $u$ and the $z$ direction. Then $v = v' - rv'$ is also orthogonal to the $z$ axis and is independent of $u$. Thus $u$ and $v$ span the $xy$ plane, $P$. We conclude that $L \cap P$ is a lattice which spans the plane $P$. We now modify our choice of $u$ and $v$, if necessary, so that they form a basis for the two-dimensional lattice, $L \cap P$. Let $w$ be some lattice vector not in the $xy$ plane, whose $z$ component is smallest in absolute value. There always exists such a $w$ in view of the discreteness of the lattice. If $w'$ is any other lattice vector not in the $xy$ plane we can subtract suitable multiples of $w$ from $w'$, i.e. consider $w' - kw$, such that the $z$ component of $w' - kw$ is smaller than the $z$ component of $w$. Hence $w' - kw \in L \cap P$ and is hence an integral combination of $u$ and $v$. We have thus established that $u, v$ and $w$ form a basis of $L$. Let us normalize our choice of $w$ somewhat further. Let $\bar{w}$ be the projection of $w$ onto the plane $P$. Notice that $w - rw = 2\bar{w}$ is a lattice vector. There are thus two possibilities:
+
+(i) $\bar{w}$ is a lattice vector. In this case, by subtracting off suitable multiples of $u$ and $v$, we can arrange that $w$ lies on the $z$ axis
+
+(ii) $\bar{w}$ is not a lattice vector. In this case there is no way of choosing a basis $u, v, w'$, with $w'$ on the $z$ axis, since there is no way of writing $\bar{w}$ as an integral combination of such vectors. By subtracting off suitable multiples of $u$ and $v$ we can arrange that $\bar{w}$ is either $\frac{1}{2}u, \frac{1}{2}v$ or $\frac{1}{2}(u + v)$. Replacing the basis $u, v$ by $u, (u + v)$ or $(u + v), v$, if necessary, we can arrange that $\bar{w} = \frac{1}{2}(u + v)$.
+
+Suppose that the group of automorphisms of $L$ contains a rotation through $180^\circ$ and that in the preceding analysis the lattice $L \cap P$ is the generic plane lattice. In particular, assume that we have chosen $u$ and $v$ to be a basis in $L \cap P$ where $u$ is the vector of shortest length in $L \cap P$ and $v$ is the vector of next shortest length, that the angle between $u$ and $v$ is not $\pi/2$ or $\pi/4$ and that $u, v$ and $w$ all have unequal lengths. Any automorphism of the lattice must then carry $u \rightarrow \pm u, v \rightarrow \pm v$ and $w \rightarrow \pm w$. A \emph{rotation} sending $w \rightarrow -w$ is impossible, since the induced transformation in the $xy$ plane would be a reflection about some axis in that plane, implying that the angle between $u$ and $v$ is either $\pi/2$ or $\pi/4$. Thus the only rotation is the original one we started with and the group in question is $C_{2h}$. The lattice in this case is called \emph{monoclinic}, since a single angle, that between $u$ and $v$, is at our disposal. The two cases, (i) and (ii) give rise to two Bravais lattices, the primitive monoclinic lattice ($P$) and the face centered monoclinic lattice ($C$) (Fig.~A.2).
+
+(3) Suppose that $F$ contains a rotation, $r_4$, through $90^\circ$. We can apply the preceding analysis to the rotation $r_4^2$, but now we can specify that $u$ and $v$ are orthogonal and have equal length. This limits our choice so that we must consider now four distinct alternatives for $\bar{w}$, namely $\bar{w} = 0, \frac{1}{2}u, \frac{1}{2}v$, or $\frac{1}{2}(u + v)$. If $\bar{w} = \frac{1}{2}u$, then
+\[w - r_4w = \frac{1}{2}(u - v)\]
+This vector lies in $L \cap P$, but is shorter in length than $u$, which is impossible. Thus $\bar{w} = \frac{1}{2}u$ or $\frac{1}{2}v$ cannot occur. There are thus two possibilities:
+\[\bar{w} = 0 \quad \text{or} \quad \bar{w} = \frac{1}{2}(u + v)\]
+% Source PDF 330
+\origpage{316}%
+
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-2}
+  \caption{}\label{fig:A.2}
+\end{figure}
+
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-3}
+  \caption{}\label{fig:A.3}
+\end{figure}
+In either case, the group of the lattice clearly contains rotations about the $x$ and $y$ axes, i.e. the group contains $D_4$ (so that $C_{4h}$ cannot arise as the group of all automorphisms of a lattice). If $w$ has a different length from $u$ and $v$, then these, together with powers of $r_4$, are clearly the only rotations and the group of automorphisms is $D_{4h}$. The two cases above give rise to two Bravais lattices, the primitive tetragonal lattice (P) and the body centered tetragonal lattice (I) (Fig.~A.3).
+
+(4) Suppose that $F$ contains $D_2$. We can apply the above analysis to one of the non-trivial rotations, with the additional conclusion that the plane lattice, $P \cap L$ is invariant under reflection about some line in the plane. We need a lemma about plane lattices.
+
+\topic{Lemma}
+
+If the plane lattice $P \cap L$ is invariant under reflection through a line, then the lattice is either rectangular or diamond shaped, i.e. we can choose basis vectors so that the fundamental cell is either a rectangle or a rhombus.
+
+\medskip\noindent\emph{Proof}\enspace We may assume that the $x$ axis is the axis of the reflection, $s$. If $u''$ is any lattice vector, then $u'' + su''$ lies on the $x$ axis and $u'' - su''$ lies on the $y$ axis. By linear independence we conclude that there exist non-zero lattice vectors on both the $x$ and $y$ axes. Let $u'$ be a shortest lattice vector on the $x$ axis and $v'$ be a shortest lattice vector on the $y$ axis. Then for any $l \in P \cap L$ we have $l + sl = mu'$ and $l - sl = nv'$, where $m$ and $n$ are integers; thus $2l = mu' + nv'$, i.e. every $l$ can be written as a half integral combination of $u'$ and $v'$. There are now two possibilities: $u'$ and $v'$ form a basis, i.e. all the $m$'s and $n$'s are even. In this case the lattice is rectangular. If not, an element of the form $\frac{1}{2}u' + (n/2)v'$ is in the lattice (or $(m/2)u' + \frac{1}{2}v'$, interchanging $u'$ and $v'$ reduces one case to the other).
+
+% Source PDF 331
+\origpage{317}%
+Then $n$ cannot be even, since $\frac{1}{2}u'$ does not belong to the lattice. Subtracting off suitable multiples of $v'$ gives that $u = \frac{1}{2}(u' + v')$ and hence $v = su = \frac{1}{2}(u' + v')$ belong to the lattice, and it is easy to see that they generate $P \cap L$. This $P \cap L$ is diamond shaped in this case. QED.
+
+We return to the three-dimensional considerations. Suppose that $u, v$ and $w$ all have different lengths. Then $D_2$ contains all the rotations and the group is $D_{2h}$. Suppose that the lattice $P \cap L$ is rectangular. Then there are three possibilities:
+\[\bar{w} = 0, \bar{w} = \frac{1}{2}u \text{ or } \bar{w} = \frac{1}{2}(u + v)\]
+(the case $w = \frac{1}{2}v$ becomes $\bar{w} = \frac{1}{2}u$ upon interchanging the $x$ and $y$ axis.) Suppose that $P \cap L$ is diamond shaped. Then $\bar{w} = \frac{1}{2}u$ is impossible because there is a rotation $r''$ which interchanges $u$ and $v$ about an axis in the $xy$ plane, yielding $w + r''w = \frac{1}{2}(u + v)$ and this is not a lattice vector. Thus either $\bar{w} = 0$ or $\bar{w} = \frac{1}{2}(u + v)$. If $\bar{w} = 0$, then $w$ is perpendicular to $u$ and $v$, and hence $u$ and $w$ span a rectangular plane lattice and we are back into the previous case under a rotation of the axes. Thus the only new case is $\bar{w} = \frac{1}{2}(u + v)$. The four alternatives are called primitive orthorhombic ($P$), base centered orthorhombic ($C$) (which is case (2), but usually drawn rotated so as to correspond to diamond shaped $P \cap L$ with $\bar{w} = 0$) body centered orthorhombic ($I$) and face centered orthorhombic ($F$) (see Fig.~A.4).
+
+(5) Suppose $F$ contains a rotation, $r_3$, through $2\pi/3$. We may assume the rotation is about the $z$ axis. Choose some lattice vector $u'$ off the $z$ axis. Then $u', r_3u'$ and $r_3^2u'$ form an equilateral triangle in the plane $P$. The lattice $P \cap L$ is a planar lattice invariant under rotations through $2\pi/3$. Let $u$ be a vector of shortest length in this plane lattice. Then $r_3u$ has the same length as $u$, and we claim that the parallelogram spanned by $u$ and $r_3u$ contains no other vector in $P \cap L$. Indeed, the triangle whose vertices consist of the origin, $u$, and $r_3u$ is an equilateral triangle, and hence can contain no other lattice vector since such a lattice vector would have to be shorter than $u$. Similarly for the triangle. Thus $u$ and $r_3u$ span $P \cap L$. Let $w$ be a lattice vector not in $P$, and $\bar{w}$ its projection onto $P$. As before, we may assume that $\bar{w}$ lies in the parallelogram spanned by $u$ and $v = r_3u$ and has shorter length. Thus $\|\bar{w}\| \leq \|u\|$. Now $r_3w - w$ lies in $P$ and is a lattice vector. Furthermore,
+\[\|r_3w - w\| = \|r_3\bar{w} - \bar{w}\| = 3^{\frac{1}{2}}\|\bar{w}\| < 3^{\frac{1}{2}}\|u\|.\]
+Now the only lattice vectors in $P \cap L$ whose length is $< 3^{\frac{1}{2}}u$ are $0, u, u + v, v, -u, -u - v$ and $u - v$, the last six all having the same length. Thus either $r_3w - w = 0$ or is
+
+
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-4}
+  \caption{}\label{fig:A.4}
+\end{figure}
+% Source PDF 332
+\origpage{318}%
+\begin{table}[!tbp]
+\centering\caption{}\label{tab:47}
+\renewcommand{\arraystretch}{1.18}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lcccc}
+\toprule
+System & Group & \shortstack{Number of lattices\\in system} & \shortstack{Bravais\\lattices} & \shortstack{Number of arithmetical\\crystal classes\\in system} \\
+\midrule
+triclinic & $S_2$ & 1 & $P$ & 2 \\
+monoclinic & $C_{2h}$ & 2 & $P, C$ & 6 \\
+orthorhombic & $D_{2h}$ & 4 & $P, C, I, F$ & 13 \\
+tetragonal & $D_{4h}$ & 2 & $P, I$ & 16 \\
+cubic & $O_h$ & 3 & $P, I, F$ & 15 \\
+trigonal & $D_{3d}$ & 1 & $P$ & 5 \\
+hexagonal & $D_{6h}$ & 1 & $P$ & 16 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+one of the above six vectors. Any one of the six can serve as part of a basis so that there are two alternatives
+\[\bar{w} = 0 \text{ or } r_3 \bar{w} - \bar{w} = -u,\]
+which solves to
+\[\bar{w} = \frac{2}{3}u + \frac{1}{3}v\]
+In the first case the lattice is invariant under the group $D_{6d}$ and the lattice is called hexagonal (Fig.~A.5(a)). In the second case the symmetry group is $D_{3d}$ and the lattice is called trigonal (Fig.~A.5(b)).
+
+(6) Finally, suppose that the group of automorphisms of $L$ contains $T$. Since $T$ contains $D_2$ we can apply the analysis of case (4). Let $u$ be the shortest of the three vectors, $u, v$ and $w$. Since $T$ contains rotations, $r_3$, of order 3, we conclude that $r_3 u \neq \pm u$ for a suitable choice of $r_3$, and hence that $r_3 u = \pm v$ and $r_3^2 u = \pm w$. Hence $u, v$ and $w$ all have the same length. Thus we are in the case of the orthorhombic situations except the rectangular parallelepiped is actually a cube. The base centered lattice is not invariant under the elements of order 3. There are thus three possibilities, simple (primitive) cubic ($P$) body centered cubic ($I$) and face centered cubic ($F$). The figures are the same as for
+
+
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-5}
+  \caption{}\label{fig:A.5}
+\end{figure}
+% Source PDF 333
+\origpage{319}%
+\begin{figure}[!tbp]
+  \centering\input{figures/figA-6}
+  \caption{}\label{fig:A.6}
+\end{figure}
+the orthorhombic case drawn on p. 317, with the understanding that the outside figure is meant to now be a cube.
+
+We summarize our results in the Table~47. We have not derived the results in the last column. They can be easily obtained by examining the representations of the various subgroups of the seven listed groups in terms of the Bravais lattices. The detailed list of arithmetical classes can be found in the book by Burkhardt.
+
+We close this section with a brief discussion of why the knowledge of $(F, L)$ still does not determine the crystallographic group. Consider the patterns shown in Fig.~A.6 in the plane. Both patterns admit the same set of translations as symmetries. The first pattern (a) also admits the linear transformation, $\tau$, as a symmetry, where $\tau$ is a reflection about the $x$ axis, $\tau = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$. The reflection, $\tau$, does not occur as a symmetry of the second pattern (b), but only the glide reflection
+\[\begin{pmatrix} x \\ y \end{pmatrix} \rightarrow \begin{pmatrix} x + \frac{1}{2} \\ -y \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatrix} + \begin{pmatrix} \frac{1}{2} \\ 0 \end{pmatrix}\]
+For both cases, the group $F$ consists of $I$ and $\tau$ and it acts in the same way on $L$. But in the first case, the group of all symmetries actually contains a subgroup isomorphic to $F$. In the second case, the group, $G$, of all symmetries does not contain a subgroup isomorphic to $F$, even though $F = G/L$.
+
+From an abstract point of view, it turns out that the question boils down to the following: given a group $F$ which acts as automorphisms of some commutative group, $N$, in how many different (i.e. non-isomorphic) ways can we find a group $G$ which has $N$ as a normal commutative subgroup with $G/N \sim F$ and such that the induced action of $G/N$ on $N$ is the specified action of $F$ on $N$. Such a group, $G$, is called an \emph{extension} of the group $F$ by $N$. The general analysis of the problem of group extensions, together with some of the key tools in the theory, was developed by Frobenius as an outgrowth of his study of the crystallographic groups. The subject is now part of the theory of cohomology of groups, a branch of homologial algebra.

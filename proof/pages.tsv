@@ -3,321 +3,442 @@ scan	folio	title	section	anchor_pdf	first_pdf	last_pdf	file	line	tags	drawings	a
 2	ii	Blank		4	4	4	publication.tex	9			0
 3	iii	Title		5	5	5	publication.tex	11		press-shield	70.9
 4	iv	Copyright		6	6	6	publication.tex	36			70.9
-5	v	Contents		7	7	8	main.tex				0
+5	v	Contents		7	7	7	main.tex				0
 6	vi	Contents		8	8	8	main.tex				0
-7	vii	Contents		8	8	8	main.tex				0
-8	viii	Blank		9	9	9	main.tex				0
-9	ix	Preface		10	10	10	preface.tex	2			176.1
-10	x	Preface		10	10	11	preface.tex	39			676.4
-11	xi	Preface		11	11	12	preface.tex	89			655.5
-12	xii	Preface		12	12	13	preface.tex	140			591.1
-13	xiii	Preface		13	13	14	preface.tex	189		preface-signature	591.1
-14	xiv	Blank		15	15	15	main.tex				0
-15	1	Basic definitions and examples	1.1	16	16	16	chapter1.tex	1			220.3
-16	2	Basic definitions and examples	1.1	16	16	17	chapter1.tex	24			720.5
-17	3	Basic definitions and examples	1.1	17	17	18	chapter1.tex	51			659.9
-18	4	Basic definitions and examples	1.1	18	18	19	chapter1.tex	69		Table 1,Table 2	599.6
-19	5	Basic definitions and examples	1.1	19	19	20	chapter1.tex	108		Fig. 1.1	337.0
-20	6	Basic definitions and examples	1.2	20	20	21	chapter1.tex	130		Fig. 1.2	276.6
-21	7	Basic definitions and examples	1.2	21	21	22	chapter1.tex	155			263.9
-22	8	Basic definitions and examples	1.2	22	22	23	chapter1.tex	175			168.0
-23	9	Basic definitions and examples	1.2	23	23	24	chapter1.tex	199			150.0
-24	10	Basic definitions and examples	1.2	24	24	25	chapter1.tex	223			198.5
-25	11	Basic definitions and examples	1.2	25	25	25	chapter1.tex	247			197.8
-26	12	Basic definitions and examples	1.3	26	26	26	chapter1.tex	270			82.8
-27	13	Basic definitions and examples	1.3	26	26	27	chapter1.tex	295		Fig. 1.3	727.7
-28	14	Basic definitions and examples	1.4	27	27	28	chapter1.tex	313			726.5
-29	15	Basic definitions and examples	1.4	28	28	29	chapter1.tex	330			663.1
-30	16	Basic definitions and examples	1.5	29	29	30	chapter1.tex	367		Fig. 1.4	582.9
-31	17	Basic definitions and examples	1.5	30	30	31	chapter1.tex	385			547.9
-32	18	Basic definitions and examples	1.5	31	31	33	chapter1.tex	398		Fig. 1.5,Fig. 1.6	467.7
-33	19	Basic definitions and examples	1.5	33	33	34	chapter1.tex	415		Fig. 1.7	100.3
-34	20	Basic definitions and examples	1.5	34	34	35	chapter1.tex	416		Fig. 1.7 (cont.)	142.1
-35	21	Basic definitions and examples	1.6	35	35	36	chapter1.tex	422	6.1	Fig. 1.8	140.6
-36	22	Basic definitions and examples	1.6	36	36	37	chapter1.tex	439		Fig. 1.9	253.9
-37	23	Basic definitions and examples	1.6	37	37	38	chapter1.tex	456		Fig. 1.10	241.7
-38	24	Basic definitions and examples	1.7	37	37	38	chapter1.tex	463			689.6
-39	25	Basic definitions and examples	1.7	39	39	40	chapter1.tex	487	*	projections,restrictions,fibres	82.8
-40	26	Basic definitions and examples	1.7	40	40	40	chapter1.tex	511			111.7
-41	27	Basic definitions and examples	1.8	40	40	41	chapter1.tex	535			738.7
-42	28	Basic definitions and examples	1.8	41	41	42	chapter1.tex	561			660.1
-43	29	Basic definitions and examples	1.8	42	42	43	chapter1.tex	592			551.4
-44	30	Basic definitions and examples	1.8	43	43	44	chapter1.tex	619		Fig. 1.11	682.6
-45	31	Basic definitions and examples	1.8	44	44	45	chapter1.tex	628		Table 3	398.1
-46	32	Basic definitions and examples	1.8	45	45	46	chapter1.tex	651			314.0
-47	33	Basic definitions and examples	1.9	46	46	47	chapter1.tex	672			270.6
-48	34	Basic definitions and examples	1.9	47	47	48	chapter1.tex	687		Fig. 1.12,Fig. 1.13	169.5
-49	35	Basic definitions and examples	1.9	48	48	49	chapter1.tex	713			160.0
-50	36	Basic definitions and examples	1.9	49	49	49	chapter1.tex	737			111.7
-51	37	Basic definitions and examples	1.9	49	49	50	chapter1.tex	756		Fig. 1.14	733.8
-52	38	Basic definitions and examples	1.9	50	50	51	chapter1.tex	770		Fig. 1.15	698.5
-53	39	Basic definitions and examples	1.9	51	51	52	chapter1.tex	789		Fig. 1.16,Fig. 1.17,Fig. 1.18	641.0
-54	40	Basic definitions and examples	1.9	51	51	53	chapter1.tex	804		Table 4	771.0
-55	41	Basic definitions and examples	1.9	53	53	55	chapter1.tex	838			386.2
-56	42	Basic definitions and examples	1.9	55	55	56	chapter1.tex	845		Fig. 1.19	95.2
-57	43	Basic definitions and examples	1.10	56	56	57	chapter1.tex	849		Fig. 1.19 (cont.)	117.4
-58	44	Basic definitions and examples	1.10	57	57	58	chapter1.tex	855		Fig. 1.19 (cont.)	117.4
-59	45	Basic definitions and examples	1.10	58	58	59	chapter1.tex	857			239.7
-60	46	Basic definitions and examples	1.10	59	59	59	chapter1.tex	876			140.6
-61	47	Basic definitions and examples	1.10	59	59	60	chapter1.tex	885			732.9
-62	48	Representation theory of finite groups	2.1	61	61	61	chapter2.tex	1			242.2
-63	49	Representation theory of finite groups	2.1	61	61	62	chapter2.tex	18			737.8
-64	50	Representation theory of finite groups	2.1	62	62	63	chapter2.tex	40			669.9
-65	51	Representation theory of finite groups	2.1	63	63	64	chapter2.tex	56			614.8
-66	52	Representation theory of finite groups	2.2	64	64	65	chapter2.tex	71			525.9
-67	53	Representation theory of finite groups	2.2	65	65	66	chapter2.tex	90			488.2
-68	54	Representation theory of finite groups	2.2	66	66	67	chapter2.tex	108			433.4
-69	55	Representation theory of finite groups	2.3	67	67	68	chapter2.tex	121			314.3
-70	56	Representation theory of finite groups	2.3	68	68	69	chapter2.tex	148	3.1,3.2		246.2
-71	57	Representation theory of finite groups	2.3	69	69	69	chapter2.tex	175	3.3,3.4	Table 5	226.9
-72	58	Representation theory of finite groups	2.4	69	69	70	chapter2.tex	198	4.1,4.2,4.3,4.4,4.5,4.6,4.7		715.9
-73	59	Representation theory of finite groups	2.4	70	70	71	chapter2.tex	225	4.8,4.9,4.10		667.9
-74	60	Representation theory of finite groups	2.5	71	71	72	chapter2.tex	255	4.11		666.0
-75	61	Representation theory of finite groups	2.5	72	72	73	chapter2.tex	280		vertex-f,vertex-af,vertex-constant,vertex-alternating,vertex-f1,vertex-f2	591.2
-76	62	Representation theory of finite groups	2.5	73	73	74	chapter2.tex	300	5.1		490.1
-77	63	Representation theory of finite groups	2.5	74	74	75	chapter2.tex	321			466.0
-78	64	Representation theory of finite groups	2.6	75	75	76	chapter2.tex	349	5.2,5.3	orbit-splitting	420.2
-79	65	Representation theory of finite groups	2.6	76	76	77	chapter2.tex	371	6.1,6.2		275.6
-80	66	Representation theory of finite groups	2.6	77	77	78	chapter2.tex	394			223.9
-81	67	Representation theory of finite groups	2.6	78	78	79	chapter2.tex	419			163.0
-82	68	Representation theory of finite groups	2.6	79	79	79	chapter2.tex	455	6.3,6.4,6.5		129.5
-83	69	Representation theory of finite groups	2.7	80	80	80	chapter2.tex	479	6.6,6.7,7.1,7.2		82.8
-84	70	Representation theory of finite groups	2.7	80	80	81	chapter2.tex	504		Table 6	742.1
-85	71	Representation theory of finite groups	2.7	81	81	82	chapter2.tex	533	7.3,7.4	Table 7	671.7
-86	72	Representation theory of finite groups	2.7	82	82	83	chapter2.tex	568		Table 8	592.4
-87	73	Representation theory of finite groups	2.7	83	83	84	chapter2.tex	595		Table 9,Table 10,Table 11	517.5
-88	74	Representation theory of finite groups	2.7	84	84	85	chapter2.tex	649		Table 12,Fig. 2.1	445.3
-89	75	Representation theory of finite groups	2.7	85	85	86	chapter2.tex	677		Table 13	319.1
-90	76	Representation theory of finite groups	2.8	86	86	87	chapter2.tex	711		hexagon-function	222.3
-91	77	Representation theory of finite groups	2.8	87	87	88	chapter2.tex	728			187.4
-92	78	Representation theory of finite groups	2.8	88	88	88	chapter2.tex	748		young-78-1	140.6
-93	79	Representation theory of finite groups	2.8	89	89	89	chapter2.tex	770		young-79-1,partitions-six	82.8
-94	80	Representation theory of finite groups	2.8	89	89	90	chapter2.tex	785		young-80-1,young-80-2,young-80-3,young-80-4	664.5
-95	81	Representation theory of finite groups	2.8	90	90	91	chapter2.tex	801		young-81-1	625.5
-96	82	Representation theory of finite groups	2.8	91	91	92	chapter2.tex	816		young-82-1,young-82-2,young-82-3,young-82-4,young-82-5	519.6
-97	83	Representation theory of finite groups	2.8	92	92	93	chapter2.tex	845		young-83-1,young-83-2,young-83-3,young-83-4	516.5
-98	84	Representation theory of finite groups	2.8	93	93	94	chapter2.tex	872		young-84-1	391.0
-99	85	Representation theory of finite groups	2.8	94	94	95	chapter2.tex	896			269.9
-100	86	Representation theory of finite groups	2.8	95	95	96	chapter2.tex	924		young-86-1,young-86-2	225.2
-101	87	Representation theory of finite groups	2.8	96	96	96	chapter2.tex	951		young-87-1,young-87-2,young-87-3,young-87-4,young-87-5,young-87-6,young-87-7,young-87-8	99.7
-102	88	Representation theory of finite groups	2.8	96	96	97	chapter2.tex	972		young-88-1,young-88-2,young-88-3,young-88-4,young-88-5,young-88-6	749.5
-103	89	Representation theory of finite groups	2.8	97	97	98	chapter2.tex	999		young-89-1,young-89-2,young-89-3,young-89-4,young-89-5	728.6
-104	90	Representation theory of finite groups	2.8	98	98	99	chapter2.tex	1019		young-90-1,young-90-2,young-90-3,young-90-4,young-90-5,young-90-6,young-90-7	657.1
-105	91	Representation theory of finite groups	2.8	99	99	100	chapter2.tex	1040		young-91-1,young-91-2,young-91-3,young-91-4,young-91-5	555.5
-106	92	Representation theory of finite groups	2.8	100	100	101	chapter2.tex	1071		Table 14,Table 15,Table 16	490.8
-107	93	Representation theory of finite groups	2.8	101	101	102	chapter2.tex	1135		Table 17	771.0
-108	94	Molecular vibrations and homogeneous vector bundles	3.1	103	103	103	chapter3.tex	1			242.2
-109	95	Molecular vibrations and homogeneous vector bundles	3.1	103	103	104	chapter3.tex	15		Fig. 3.1	638.6
-110	96	Molecular vibrations and homogeneous vector bundles	3.1	104	104	105	chapter3.tex	36		Table 18	525.4
-111	97	Molecular vibrations and homogeneous vector bundles	3.2	105	105	106	chapter3.tex	60		Fig. 3.2	461.4
-112	98	Molecular vibrations and homogeneous vector bundles	3.2	106	106	107	chapter3.tex	79		Fig. 3.3	182.0
-113	99	Molecular vibrations and homogeneous vector bundles	3.2	107	107	108	chapter3.tex	94		Fig. 3.4,three-displacements	360.8
-114	100	Molecular vibrations and homogeneous vector bundles	3.2	108	108	109	chapter3.tex	115	2.1	Fig. 3.5	366.3
-115	101	Molecular vibrations and homogeneous vector bundles	3.2	109	109	110	chapter3.tex	142	2.2	Fig. 3.6	155.1
-116	102	Molecular vibrations and homogeneous vector bundles	3.2	110	110	111	chapter3.tex	163	2.3,2.4	Table 19	154.8
-117	103	Molecular vibrations and homogeneous vector bundles	3.2	111	111	112	chapter3.tex	191		Fig. 3.7	294.5
-118	104	Molecular vibrations and homogeneous vector bundles	3.3	111	111	113	chapter3.tex	212		Fig. 3.8	709.0
-119	105	Molecular vibrations and homogeneous vector bundles	3.3	113	113	114	chapter3.tex	229	3.1_r,3.1_χ		399.0
-120	106	Molecular vibrations and homogeneous vector bundles	3.3	114	114	115	chapter3.tex	253	3.2		354.8
-121	107	Molecular vibrations and homogeneous vector bundles	3.3	115	115	116	chapter3.tex	276		Fig. 3.9	301.9
-122	108	Molecular vibrations and homogeneous vector bundles	3.3	116	116	117	chapter3.tex	301	3.3		295.6
-123	109	Molecular vibrations and homogeneous vector bundles	3.3	117	117	118	chapter3.tex	319	3.4,3.5,3.6		190.8
-124	110	Molecular vibrations and homogeneous vector bundles	3.3	118	118	119	chapter3.tex	346			176.9
-125	111	Molecular vibrations and homogeneous vector bundles	3.3	119	119	119	chapter3.tex	369	3.7	reciprocity	97.3
-126	112	Molecular vibrations and homogeneous vector bundles	3.4	119	119	120	chapter3.tex	394	3.8,3.9		756.6
-127	113	Molecular vibrations and homogeneous vector bundles	3.4	120	120	121	chapter3.tex	422	4.1		690.6
-128	114	Molecular vibrations and homogeneous vector bundles	3.4	121	121	122	chapter3.tex	445			612.3
-129	115	Molecular vibrations and homogeneous vector bundles	3.5	122	122	123	chapter3.tex	460			545.1
-130	116	Molecular vibrations and homogeneous vector bundles	3.6	123	123	124	chapter3.tex	485			465.9
-131	117	Molecular vibrations and homogeneous vector bundles	3.6	124	124	125	chapter3.tex	501			431.5
-132	118	Molecular vibrations and homogeneous vector bundles	3.6	125	125	126	chapter3.tex	516			381.2
-133	119	Molecular vibrations and homogeneous vector bundles	3.6	126	126	127	chapter3.tex	537	6.1		286.6
-134	120	Molecular vibrations and homogeneous vector bundles	3.6	127	127	128	chapter3.tex	562	6.2,6.3		222.3
-135	121	Molecular vibrations and homogeneous vector bundles	3.6	128	128	129	chapter3.tex	588	6.4,6.5,6.6		214.3
-136	122	Molecular vibrations and homogeneous vector bundles	3.6	129	129	129	chapter3.tex	603	6.7		126.2
-137	123	Molecular vibrations and homogeneous vector bundles	3.6	129	129	130	chapter3.tex	618			747.3
-138	124	Molecular vibrations and homogeneous vector bundles	3.6	130	130	132	chapter3.tex	641			686.8
-139	125	Molecular vibrations and homogeneous vector bundles	3.6	132	132	132	chapter3.tex	660		Fig. 3.10	120.8
-140	126	Molecular vibrations and homogeneous vector bundles	3.6	133	133	133	chapter3.tex	667		Table 20	70.9
-141	127	Molecular vibrations and homogeneous vector bundles	3.6	133	133	134	chapter3.tex	697			653.6
-142	128	Molecular vibrations and homogeneous vector bundles	3.6	134	134	135	chapter3.tex	720	6.8,6.9,6.10		588.0
-143	129	Molecular vibrations and homogeneous vector bundles	3.7	135	135	136	chapter3.tex	743	6.11,6.12		575.5
-144	130	Molecular vibrations and homogeneous vector bundles	3.7	136	136	137	chapter3.tex	758			491.2
-145	131	Molecular vibrations and homogeneous vector bundles	3.7	137	137	138	chapter3.tex	784			431.6
-146	132	Molecular vibrations and homogeneous vector bundles	3.7	138	138	139	chapter3.tex	806	7.1		389.8
-147	133	Molecular vibrations and homogeneous vector bundles	3.7	139	139	140	chapter3.tex	824	7.2		353.6
-148	134	Molecular vibrations and homogeneous vector bundles	3.7	140	140	141	chapter3.tex	839	7.3		294.3
-149	135	Molecular vibrations and homogeneous vector bundles	3.8	141	141	142	chapter3.tex	858	8.1		198.4
-150	136	Molecular vibrations and homogeneous vector bundles	3.8	142	142	142	chapter3.tex	885	8.2,8.3		97.3
-151	137	Molecular vibrations and homogeneous vector bundles	3.8	142	142	143	chapter3.tex	910	8.4		701.3
-152	138	Molecular vibrations and homogeneous vector bundles	3.8	143	143	144	chapter3.tex	935		Fig. 3.11	627.3
-153	139	Molecular vibrations and homogeneous vector bundles	3.8	144	144	145	chapter3.tex	960		Table 21,Fig. 3.12	559.7
-154	140	Molecular vibrations and homogeneous vector bundles	3.8	145	145	146	chapter3.tex	997		Table 22	325.2
-155	141	Molecular vibrations and homogeneous vector bundles	3.8	146	146	147	chapter3.tex	1035	8.5	Table 23,Table 24	265.6
-156	142	Molecular vibrations and homogeneous vector bundles	3.8	147	147	147	chapter3.tex	1077	8.6,8.7,8.8,8.9	Table 25,Table 26	223.1
-157	143	Molecular vibrations and homogeneous vector bundles	3.9	147	147	148	chapter3.tex	1118	9.1,9.2,9.3		771.0
-158	144	Molecular vibrations and homogeneous vector bundles	3.9	148	148	149	chapter3.tex	1141		Fig. 3.13	727.7
-159	145	Molecular vibrations and homogeneous vector bundles	3.9	149	149	150	chapter3.tex	1165		Table 27	463.3
-160	146	Molecular vibrations and homogeneous vector bundles	3.9	150	150	151	chapter3.tex	1196			626.3
-161	147	Molecular vibrations and homogeneous vector bundles	3.9	151	151	152	chapter3.tex	1219		Table 28	560.4
-162	148	Molecular vibrations and homogeneous vector bundles	3.9	152	152	153	chapter3.tex	1250			517.1
-163	149	Molecular vibrations and homogeneous vector bundles	3.9	153	153	154	chapter3.tex	1263			444.0
-164	150	Molecular vibrations and homogeneous vector bundles	3.10	154	154	155	chapter3.tex	1274			357.3
-165	151	Molecular vibrations and homogeneous vector bundles	3.10	155	155	156	chapter3.tex	1293	10.1		274.9
-166	152	Molecular vibrations and homogeneous vector bundles	3.10	156	156	157	chapter3.tex	1321	10.2,10.3a,10.3b		194.1
-167	153	Molecular vibrations and homogeneous vector bundles	3.10	157	157	157	chapter3.tex	1345	10.4a,10.4b		164.9
-168	154	Molecular vibrations and homogeneous vector bundles	3.10	158	158	158	chapter3.tex	1361	10.5a,10.5b,10.6b,10.6a		88.8
-169	155	Molecular vibrations and homogeneous vector bundles	3.10	158	158	159	chapter3.tex	1380		Table 29,Fig. 3.14	726.4
-170	156	Molecular vibrations and homogeneous vector bundles	3.10	159	159	160	chapter3.tex	1404			512.6
-171	157	Molecular vibrations and homogeneous vector bundles	3.10	160	160	161	chapter3.tex	1419			602.9
-172	158	Molecular vibrations and homogeneous vector bundles	3.10	161	161	162	chapter3.tex	1433			554.3
-173	159	Molecular vibrations and homogeneous vector bundles	3.10	162	162	163	chapter3.tex	1444			485.1
-174	160	Molecular vibrations and homogeneous vector bundles	3.10	163	163	164	chapter3.tex	1462			412.3
-175	161	Molecular vibrations and homogeneous vector bundles	3.11	164	164	165	chapter3.tex	1488	11.1,11.2,11.3		241.6
-176	162	Molecular vibrations and homogeneous vector bundles	3.11	165	165	166	chapter3.tex	1510	11.4,11.5,11.6		135.6
-177	163	Molecular vibrations and homogeneous vector bundles	3.11	166	166	166	chapter3.tex	1534	11.7,11.8		131.8
-178	164	Molecular vibrations and homogeneous vector bundles	3.11	167	167	167	chapter3.tex	1554	11.9,11.10,11.11		82.8
-179	165	Molecular vibrations and homogeneous vector bundles	3.11	167	167	168	chapter3.tex	1582			718.4
-180	166	Molecular vibrations and homogeneous vector bundles	3.11	168	168	169	chapter3.tex	1598	11.12,11.13,11.14	young-166-1,young-166-2	697.0
-181	167	Molecular vibrations and homogeneous vector bundles	3.11	169	169	170	chapter3.tex	1617	11.15,11.16,11.17		657.9
-182	168	Molecular vibrations and homogeneous vector bundles	3.12	170	170	171	chapter3.tex	1634	11.18	young-168-1,young-168-2	617.6
-183	169	Molecular vibrations and homogeneous vector bundles	3.12	171	171	172	chapter3.tex	1660	12.1		588.0
-184	170	Molecular vibrations and homogeneous vector bundles	3.12	172	172	173	chapter3.tex	1690	12.2,12.3,12.4,12.5,12.6		509.7
-185	171	Molecular vibrations and homogeneous vector bundles	3.12	173	173	174	chapter3.tex	1718	12.7,12.8,12.9		460.0
-186	172	Compact groups and Lie groups	4	175	175	175	chapter4.tex	1			220.3
-187	173	Compact groups and Lie groups	4.1	175	175	176	chapter4.tex	13			676.6
-188	174	Compact groups and Lie groups	4.1	176	176	177	chapter4.tex	36			583.0
-189	175	Compact groups and Lie groups	4.1	177	177	178	chapter4.tex	56			502.5
-190	176	Compact groups and Lie groups	4.1	178	178	179	chapter4.tex	87			478.9
-191	177	Compact groups and Lie groups	4.2	179	179	180	chapter4.tex	114			437.5
-192	178	Compact groups and Lie groups	4.2	180	180	181	chapter4.tex	143	2.1,2.2,2.3		389.0
-193	179	Compact groups and Lie groups	4.2	181	181	182	chapter4.tex	173			366.8
-194	180	Compact groups and Lie groups	4.2	182	182	183	chapter4.tex	208			225.8
-195	181	Compact groups and Lie groups	4.3	183	183	184	chapter4.tex	235	2.4,3.1,3.2		140.6
-196	182	Compact groups and Lie groups	4.3	184	184	184	chapter4.tex	254	3.3,3.4		97.3
-197	183	Compact groups and Lie groups	4.3	184	184	185	chapter4.tex	281			690.7
-198	184	Compact groups and Lie groups	4.3	185	185	186	chapter4.tex	302	3.5,3.6		652.0
-199	185	Compact groups and Lie groups	4.4	186	186	187	chapter4.tex	323			487.1
-200	186	Compact groups and Lie groups	4.4	187	187	188	chapter4.tex	352	4.1,4.2		431.9
-201	187	Compact groups and Lie groups	4.4	188	188	189	chapter4.tex	382	4.3,4.4		388.2
-202	188	Compact groups and Lie groups	4.4	189	189	190	chapter4.tex	408	4.5,4.6,4.7,4.8		286.2
-203	189	Compact groups and Lie groups	4.4	190	190	190	chapter4.tex	431	4.9,4.10		197.0
-204	190	Compact groups and Lie groups	4.5	190	190	191	chapter4.tex	449	5.1,5.2,5.3,5.4		771.0
-205	191	Compact groups and Lie groups	4.5	191	191	193	chapter4.tex	468	5.5	Fig. 4.1	668.1
-206	192	Compact groups and Lie groups	4.5	193	193	193	chapter4.tex	480	5.6,5.7,5.8		158.2
-207	193	Compact groups and Lie groups	4.5	194	194	194	chapter4.tex	508	5.9,5.10,5.11,5.12		82.8
-208	194	Compact groups and Lie groups	4.5	194	194	195	chapter4.tex	533	5.13,5.14		677.6
-209	195	Compact groups and Lie groups	4.5	195	195	196	chapter4.tex	557	5.15	Table 30	620.1
-210	196	Compact groups and Lie groups	4.5	196	196	197	chapter4.tex	583		Fig. 4.2,Fig. 4.3	519.8
-211	197	Compact groups and Lie groups	4.5	197	197	198	chapter4.tex	600		Fig. 4.4	541.5
-212	198	Compact groups and Lie groups	4.6	197	197	199	chapter4.tex	607	6.1,6.2		640.2
-213	199	Compact groups and Lie groups	4.6	199	199	200	chapter4.tex	621	6.3	Fig. 4.5	596.8
-214	200	Compact groups and Lie groups	4.6	200	200	201	chapter4.tex	640		Fig. 4.6,Fig. 4.7	285.1
-215	201	Compact groups and Lie groups	4.6	200	200	202	chapter4.tex	654			662.8
-216	202	Compact groups and Lie groups	4.6	202	202	203	chapter4.tex	679		Fig. 4.8	554.2
-217	203	Compact groups and Lie groups	4.6	203	203	204	chapter4.tex	690		Fig. 4.9,Fig. 4.10	509.2
-218	204	Compact groups and Lie groups	4.6	203	203	205	chapter4.tex	703			682.6
-219	205	Compact groups and Lie groups	4.6	205	205	206	chapter4.tex	722			637.9
-220	206	Compact groups and Lie groups	4.6	206	206	207	chapter4.tex	745			555.1
-221	207	Compact groups and Lie groups	4.6	207	207	208	chapter4.tex	778		nitrogen,Fig. 4.11	486.6
-222	208	Compact groups and Lie groups	4.7	208	208	209	chapter4.tex	802			299.5
-223	209	Compact groups and Lie groups	4.7	209	209	210	chapter4.tex	825		Fig. 4.12	433.2
-224	210	Compact groups and Lie groups	4.7	209	209	211	chapter4.tex	838		Fig. 4.13,Fig. 4.14	727.7
-225	211	Compact groups and Lie groups	4.7	211	211	212	chapter4.tex	851		Fig. 4.15,Table 31,Table 32	479.2
-226	212	Compact groups and Lie groups	4.7	212	212	213	chapter4.tex	894		Fig. 4.16	457.1
-227	213	Compact groups and Lie groups	4.8	212	212	214	chapter4.tex	905		Table 33,oscillator-splitting	564.0
-228	214	Compact groups and Lie groups	4.8	214	214	215	chapter4.tex	920			514.6
-229	215	Compact groups and Lie groups	4.8	215	215	216	chapter4.tex	938			520.7
-230	216	Compact groups and Lie groups	4.8	216	216	217	chapter4.tex	956			478.2
-231	217	Compact groups and Lie groups	4.8	217	217	218	chapter4.tex	976			452.3
-232	218	Compact groups and Lie groups	4.8	218	218	219	chapter4.tex	1000			381.0
-233	219	Compact groups and Lie groups	4.8	219	219	220	chapter4.tex	1017			335.1
-234	220	Compact groups and Lie groups	4.8	220	220	221	chapter4.tex	1038		Fig. 4.17	280.9
-235	221	Compact groups and Lie groups	4.8	221	221	222	chapter4.tex	1056			291.1
-236	222	Compact groups and Lie groups	4.8	222	222	223	chapter4.tex	1071			208.9
-237	223	Compact groups and Lie groups	4.8	223	223	223	chapter4.tex	1091		Table 34,Table 35	161.2
-238	224	Compact groups and Lie groups	4.8	223	223	225	chapter4.tex	1135		Table 36,Table 37	767.2
-239	225	Compact groups and Lie groups	4.9	225	225	226	chapter4.tex	1180	9.1,9.2,9.3		178.5
-240	226	Compact groups and Lie groups	4.9	226	226	227	chapter4.tex	1204	9.4,9.5,9.6,9.7,9.8,9.9,9.10,9.11		143.5
-241	227	Compact groups and Lie groups	4.9	227	227	227	chapter4.tex	1229	9.12,9.13,9.14		121.0
-242	228	Compact groups and Lie groups	4.9	228	228	228	chapter4.tex	1253	9.15,9.16,9.17		82.8
-243	229	Compact groups and Lie groups	4.9	229	229	229	chapter4.tex	1276	9.18		82.8
-244	230	Compact groups and Lie groups	4.9	229	229	230	chapter4.tex	1296	9.19,9.20,9.21,9.22,9.23,9.24		716.6
-245	231	Compact groups and Lie groups	4.9	230	230	231	chapter4.tex	1321	9.25,9.26,9.27		684.8
-246	232	Compact groups and Lie groups	4.9	231	231	232	chapter4.tex	1343	9.28		599.8
-247	233	Compact groups and Lie groups	4.9	232	232	233	chapter4.tex	1363	9.29_+		505.3
-248	234	Compact groups and Lie groups	4.10	233	233	234	chapter4.tex	1393	9.29,10.1,10.2,10.3		476.7
-249	235	Compact groups and Lie groups	4.10	234	234	235	chapter4.tex	1421	10.4		467.4
-250	236	Compact groups and Lie groups	4.10	235	235	236	chapter4.tex	1451	10.5,10.6		444.6
-251	237	Compact groups and Lie groups	4.10	236	236	237	chapter4.tex	1478	10.7,10.8,10.9,10.10,10.11,10.12		414.0
-252	238	Compact groups and Lie groups	4.11	237	237	238	chapter4.tex	1502			353.0
-253	239	Compact groups and Lie groups	4.11	238	238	239	chapter4.tex	1524	11.1,11.2		255.7
-254	240	Compact groups and Lie groups	4.11	239	239	240	chapter4.tex	1543	11.3,11.4		169.5
-255	241	Compact groups and Lie groups	4.11	240	240	240	chapter4.tex	1562			111.7
-256	242	Compact groups and Lie groups	4.11	240	240	241	chapter4.tex	1586			771.0
-257	243	Compact groups and Lie groups	4.11	241	241	242	chapter4.tex	1615			729.7
-258	244	Compact groups and Lie groups	4.11	242	242	243	chapter4.tex	1643			707.2
-259	245	Compact groups and Lie groups	4.11	243	243	244	chapter4.tex	1668			698.7
-260	246	The irreducible representations of SU(n)	5.1	245	245	245	chapter5.tex	1			242.2
-261	247	The irreducible representations of SU(n)	5.1	245	245	246	chapter5.tex	13			684.1
-262	248	The irreducible representations of SU(n)	5.2	246	246	247	chapter5.tex	34			629.9
-263	249	The irreducible representations of SU(n)	5.2	247	247	248	chapter5.tex	58			507.7
-264	250	The irreducible representations of SU(n)	5.3	248	248	249	chapter5.tex	84			523.9
-265	251	The irreducible representations of SU(n)	5.3	249	249	250	chapter5.tex	103			440.3
-266	252	The irreducible representations of SU(n)	5.4	250	250	251	chapter5.tex	129		young-252-1	397.4
-267	253	The irreducible representations of SU(n)	5.4	251	251	252	chapter5.tex	159		young-253-1,young-253-2,young-253-3,young-253-4,young-253-5,young-253-6,young-253-7,young-253-8,young-253-9,young-253-10,young-253-11	410.2
-268	254	The irreducible representations of SU(n)	5.5	252	252	252	chapter5.tex	182		young-254-1,young-254-2,young-254-3,young-254-4,young-254-5,young-254-6,young-254-7,young-254-8	272.1
-269	255	The irreducible representations of SU(n)	5.5	253	253	253	chapter5.tex	199		young-255-1,young-255-2	82.8
-270	256	The irreducible representations of SU(n)	5.5	253	253	254	chapter5.tex	223		young-256-1	745.2
-271	257	The irreducible representations of SU(n)	5.5	254	254	255	chapter5.tex	249		young-257-1,young-257-2,young-257-3	680.2
-272	258	The irreducible representations of SU(n)	5.6	255	255	256	chapter5.tex	273		young-258-1,young-258-2,young-258-3,young-258-4,young-258-5,young-258-6,young-258-7,young-258-8,young-258-9,young-258-10,young-258-11,young-258-12,young-258-13	626.2
-273	259	The irreducible representations of SU(n)	5.6	256	256	257	chapter5.tex	297			506.2
-274	260	The irreducible representations of SU(n)	5.6	257	257	258	chapter5.tex	313			431.6
-275	261	The irreducible representations of SU(n)	5.6	258	258	259	chapter5.tex	342			443.9
-276	262	The irreducible representations of SU(n)	5.6	259	259	260	chapter5.tex	355			399.6
-277	263	The irreducible representations of SU(n)	5.7	260	260	261	chapter5.tex	378	7.1,7.2,7.3		309.4
-278	264	The irreducible representations of SU(n)	5.7	261	261	262	chapter5.tex	404		young-264-1,young-264-2,young-264-3,young-264-4	199.9
-279	265	The irreducible representations of SU(n)	5.7	262	262	262	chapter5.tex	428			143.2
-280	266	The irreducible representations of SU(n)	5.8	263	263	263	chapter5.tex	452	8.1,8.2		82.8
-281	267	The irreducible representations of SU(n)	5.8	263	263	264	chapter5.tex	477	8.3,8.4		732.0
-282	268	The irreducible representations of SU(n)	5.8	264	264	265	chapter5.tex	502	8.5		668.0
-283	269	The irreducible representations of SU(n)	5.8	265	265	266	chapter5.tex	532			643.2
-284	270	The irreducible representations of SU(n)	5.8	266	266	267	chapter5.tex	564	8.6	young-270-1,young-270-2,young-270-3	587.6
-285	271	The irreducible representations of SU(n)	5.8	267	267	268	chapter5.tex	586		Table 38,young-271-1,young-271-2,young-271-3,young-271-4,young-271-5,young-271-6	547.2
-286	272	The irreducible representations of SU(n)	5.8	268	268	269	chapter5.tex	613		Fig. 5.1,Table 39,young-272-1,young-272-2,young-272-3,Fig. 5.2	427.1
-287	273	The irreducible representations of SU(n)	5.8	269	269	270	chapter5.tex	636		Table 40,young-273-1,young-273-2,young-273-3,young-273-4,young-273-5,young-273-6,Fig. 5.3	510.1
-288	274	The irreducible representations of SU(n)	5.8	270	270	271	chapter5.tex	658		Table 41,young-274-1,young-274-2,young-274-3,young-274-4,young-274-5,young-274-6,young-274-7,young-274-8,Fig. 5.4	392.7
-289	275	The irreducible representations of SU(n)	5.9	271	271	272	chapter5.tex	682		Fig. 5.5,Fig. 5.6	321.7
-290	276	The irreducible representations of SU(n)	5.9	272	272	273	chapter5.tex	697			542.8
-291	277	The irreducible representations of SU(n)	5.9	273	273	274	chapter5.tex	730		Table 42,Table 43	637.0
-292	278	The irreducible representations of SU(n)	5.9	274	274	275	chapter5.tex	776		associated-production	427.5
-293	279	The irreducible representations of SU(n)	5.9	275	275	276	chapter5.tex	791		Fig. 5.7	358.6
-294	280	The irreducible representations of SU(n)	5.9	276	276	277	chapter5.tex	806		Table 44	556.9
-295	281	The irreducible representations of SU(n)	5.9	277	277	278	chapter5.tex	846			317.2
-296	282	The irreducible representations of SU(n)	5.9	278	278	279	chapter5.tex	873		Fig. 5.8,Fig. 5.9	648.0
-297	283	The irreducible representations of SU(n)	5.9	279	279	280	chapter5.tex	888		Table 45	426.4
-298	284	The irreducible representations of SU(n)	5.10	280	280	281	chapter5.tex	915		Fig. 5.10,Fig. 5.11	324.9
-299	285	The irreducible representations of SU(n)	5.10	280	280	281	chapter5.tex	934		Fig. 5.12	659.2
-300	286	The irreducible representations of SU(n)	5.10	281	281	282	chapter5.tex	956		Fig. 5.13,Fig. 5.14	756.6
-301	287	The irreducible representations of SU(n)	5.10	282	282	283	chapter5.tex	973		Fig. 5.15,Fig. 5.16	722.3
-302	288	The irreducible representations of SU(n)	5.11	283	283	284	chapter5.tex	988		Fig. 5.17,omega-decay	655.5
-303	289	The irreducible representations of SU(n)	5.11	284	284	285	chapter5.tex	1001		Table 46,young-289-1,young-289-2,young-289-3,young-289-4	633.8
-304	290	The irreducible representations of SU(n)	5.11	285	285	287	chapter5.tex	1030		Fig. 5.18,Fig. 5.19,Fig. 5.20	737.0
-305	291	The irreducible representations of SU(n)	5.11	287	287	287	chapter5.tex	1048		young-291-6,young-291-7,young-291-8,young-291-9,young-291-10,young-291-11,young-291-12,young-291-13,young-291-14,young-291-15,young-291-16,young-291-17,young-291-18,young-291-19,young-291-20,young-291-21,young-291-22,young-291-23,young-291-24,young-291-25,young-291-26,young-291-27,young-291-28,young-291-1,young-291-2,young-291-3,young-291-4,young-291-5	158.7
-306	292	The irreducible representations of SU(n)	5.11	288	288	288	chapter5.tex	1063		young-292-2,young-292-3,young-292-1,young-292-4,young-292-5,young-292-6	82.8
-307	293	The irreducible representations of SU(n)	5.11	288	288	289	chapter5.tex	1086		young-293-1,young-293-2	719.1
-308	294	The irreducible representations of SU(n)	5.11	289	289	290	chapter5.tex	1113		young-294-6,young-294-7,young-294-8,young-294-9,young-294-10,young-294-11,young-294-12,young-294-13,young-294-14,young-294-1,young-294-2,young-294-3,young-294-4,young-294-5,young-294-15,young-294-16,young-294-17,young-294-18,young-294-19	666.4
-309	295	The irreducible representations of SU(n)	5.11	290	290	291	chapter5.tex	1137		young-295-10,young-295-1,young-295-2,young-295-3,young-295-4,young-295-5,young-295-6,young-295-7,young-295-8,young-295-9	559.3
-310	296	The irreducible representations of SU(n)	5.11	291	291	292	chapter5.tex	1159		young-296-1,young-296-2	536.9
-311	297	The irreducible representations of SU(n)	5.12	292	292	293	chapter5.tex	1177		young-297-1	640.3
-312	298	The irreducible representations of SU(n)	5.12	293	293	294	chapter5.tex	1204		young-298-1,young-298-2	566.7
-313	299	The irreducible representations of SU(n)	5.12	294	294	295	chapter5.tex	1221			496.6
-314	300	The irreducible representations of SU(n)	5.13	295	295	296	chapter5.tex	1229			403.5
-315	301	The irreducible representations of SU(n)	5.13	296	296	297	chapter5.tex	1249			285.1
-316	302	The irreducible representations of SU(n)	5.13	297	297	298	chapter5.tex	1258	13.1,13.2		198.4
-317	303	The irreducible representations of SU(n)	5.13	298	298	298	chapter5.tex	1267	13.3		111.7
-318	304	The irreducible representations of SU(n)	5.13	298	298	299	chapter5.tex	1283	13.4,13.5,13.6,13.7		741.1
-319	305	The irreducible representations of SU(n)	5.13	299	299	300	chapter5.tex	1302	13.8,13.9,13.10,13.11,13.12,13.13		625.8
-320	306	The irreducible representations of SU(n)	5.13	300	300	301	chapter5.tex	1324	13.14,13.15,13.16,13.17,13.18,13.19		639.2
-321	307	The irreducible representations of SU(n)	5.13	301	301	302	chapter5.tex	1346	13.20,13.21,13.22		559.1
-322	308	The irreducible representations of SU(n)	5.13	302	302	303	chapter5.tex	1369	13.23		506.1
+7	vii	Contents		9	9	9	main.tex				0
+8	viii	Blank		10	10	10	main.tex				0
+9	ix	Preface		11	11	11	preface.tex	2			176.1
+10	x	Preface		11	11	12	preface.tex	39			676.4
+11	xi	Preface		12	12	13	preface.tex	89			655.5
+12	xii	Preface		13	13	14	preface.tex	140			591.1
+13	xiii	Preface		14	14	15	preface.tex	189		preface-signature	591.1
+14	xiv	Blank		16	16	16	main.tex				0
+15	1	Basic definitions and examples	1.1	17	17	17	chapter1.tex	1			220.3
+16	2	Basic definitions and examples	1.1	17	17	18	chapter1.tex	24			720.5
+17	3	Basic definitions and examples	1.1	18	18	19	chapter1.tex	51			659.9
+18	4	Basic definitions and examples	1.1	19	19	20	chapter1.tex	69		Table 1,Table 2	599.6
+19	5	Basic definitions and examples	1.1	20	20	21	chapter1.tex	108		Fig. 1.1	337.0
+20	6	Basic definitions and examples	1.2	21	21	22	chapter1.tex	130		Fig. 1.2	276.6
+21	7	Basic definitions and examples	1.2	22	22	23	chapter1.tex	155			263.9
+22	8	Basic definitions and examples	1.2	23	23	24	chapter1.tex	175			168.0
+23	9	Basic definitions and examples	1.2	24	24	25	chapter1.tex	199			150.0
+24	10	Basic definitions and examples	1.2	25	25	26	chapter1.tex	223			198.5
+25	11	Basic definitions and examples	1.2	26	26	26	chapter1.tex	247			197.8
+26	12	Basic definitions and examples	1.3	27	27	27	chapter1.tex	270			82.8
+27	13	Basic definitions and examples	1.3	27	27	28	chapter1.tex	295		Fig. 1.3	727.7
+28	14	Basic definitions and examples	1.4	28	28	29	chapter1.tex	313			726.5
+29	15	Basic definitions and examples	1.4	29	29	30	chapter1.tex	330			663.1
+30	16	Basic definitions and examples	1.5	30	30	31	chapter1.tex	367		Fig. 1.4	582.9
+31	17	Basic definitions and examples	1.5	31	31	32	chapter1.tex	385			547.9
+32	18	Basic definitions and examples	1.5	32	32	34	chapter1.tex	398		Fig. 1.5,Fig. 1.6	467.7
+33	19	Basic definitions and examples	1.5	34	34	35	chapter1.tex	415		Fig. 1.7	100.3
+34	20	Basic definitions and examples	1.5	35	35	36	chapter1.tex	416		Fig. 1.7 (cont.)	142.1
+35	21	Basic definitions and examples	1.6	36	36	37	chapter1.tex	422	6.1	Fig. 1.8	140.6
+36	22	Basic definitions and examples	1.6	37	37	38	chapter1.tex	439		Fig. 1.9	253.9
+37	23	Basic definitions and examples	1.6	38	38	39	chapter1.tex	456		Fig. 1.10	241.7
+38	24	Basic definitions and examples	1.7	38	38	39	chapter1.tex	463			689.6
+39	25	Basic definitions and examples	1.7	40	40	41	chapter1.tex	487	*	projections,restrictions,fibres	82.8
+40	26	Basic definitions and examples	1.7	41	41	41	chapter1.tex	511			111.7
+41	27	Basic definitions and examples	1.8	41	41	42	chapter1.tex	535			738.7
+42	28	Basic definitions and examples	1.8	42	42	43	chapter1.tex	561			660.1
+43	29	Basic definitions and examples	1.8	43	43	44	chapter1.tex	592			551.4
+44	30	Basic definitions and examples	1.8	44	44	45	chapter1.tex	619		Fig. 1.11	682.6
+45	31	Basic definitions and examples	1.8	45	45	46	chapter1.tex	628		Table 3	398.1
+46	32	Basic definitions and examples	1.8	46	46	47	chapter1.tex	651			314.0
+47	33	Basic definitions and examples	1.9	47	47	48	chapter1.tex	672			270.6
+48	34	Basic definitions and examples	1.9	48	48	49	chapter1.tex	687		Fig. 1.12,Fig. 1.13	169.5
+49	35	Basic definitions and examples	1.9	49	49	50	chapter1.tex	713			160.0
+50	36	Basic definitions and examples	1.9	50	50	50	chapter1.tex	737			111.7
+51	37	Basic definitions and examples	1.9	50	50	51	chapter1.tex	756		Fig. 1.14	733.8
+52	38	Basic definitions and examples	1.9	51	51	52	chapter1.tex	770		Fig. 1.15	698.5
+53	39	Basic definitions and examples	1.9	52	52	53	chapter1.tex	789		Fig. 1.16,Fig. 1.17,Fig. 1.18	641.0
+54	40	Basic definitions and examples	1.9	52	52	54	chapter1.tex	804		Table 4	771.0
+55	41	Basic definitions and examples	1.9	54	54	56	chapter1.tex	838			386.2
+56	42	Basic definitions and examples	1.9	56	56	57	chapter1.tex	845		Fig. 1.19	95.2
+57	43	Basic definitions and examples	1.10	57	57	59	chapter1.tex	849		Fig. 1.19 (cont.)	117.4
+58	44	Basic definitions and examples	1.10	58	58	59	chapter1.tex	855		Fig. 1.19 (cont.)	117.4
+59	45	Basic definitions and examples	1.10	59	59	60	chapter1.tex	857			239.7
+60	46	Basic definitions and examples	1.10	60	60	60	chapter1.tex	876			140.6
+61	47	Basic definitions and examples	1.10	60	60	61	chapter1.tex	885			732.9
+62	48	Representation theory of finite groups	2.1	62	62	62	chapter2.tex	1			242.2
+63	49	Representation theory of finite groups	2.1	62	62	63	chapter2.tex	18			737.8
+64	50	Representation theory of finite groups	2.1	63	63	64	chapter2.tex	40			669.9
+65	51	Representation theory of finite groups	2.1	64	64	65	chapter2.tex	56			614.8
+66	52	Representation theory of finite groups	2.2	65	65	66	chapter2.tex	71			525.9
+67	53	Representation theory of finite groups	2.2	66	66	67	chapter2.tex	90			488.2
+68	54	Representation theory of finite groups	2.2	67	67	68	chapter2.tex	108			433.4
+69	55	Representation theory of finite groups	2.3	68	68	69	chapter2.tex	121			314.3
+70	56	Representation theory of finite groups	2.3	69	69	70	chapter2.tex	148	3.1,3.2		246.2
+71	57	Representation theory of finite groups	2.3	70	70	70	chapter2.tex	175	3.3,3.4	Table 5	226.9
+72	58	Representation theory of finite groups	2.4	70	70	71	chapter2.tex	198	4.1,4.2,4.3,4.4,4.5,4.6,4.7		715.9
+73	59	Representation theory of finite groups	2.4	71	71	72	chapter2.tex	225	4.8,4.9,4.10		667.9
+74	60	Representation theory of finite groups	2.5	72	72	73	chapter2.tex	255	4.11		666.0
+75	61	Representation theory of finite groups	2.5	73	73	74	chapter2.tex	280		vertex-f,vertex-af,vertex-constant,vertex-alternating,vertex-f1,vertex-f2	591.2
+76	62	Representation theory of finite groups	2.5	74	74	75	chapter2.tex	300	5.1		490.1
+77	63	Representation theory of finite groups	2.5	75	75	76	chapter2.tex	321			466.0
+78	64	Representation theory of finite groups	2.6	76	76	77	chapter2.tex	349	5.2,5.3	orbit-splitting	420.2
+79	65	Representation theory of finite groups	2.6	77	77	78	chapter2.tex	371	6.1,6.2		275.6
+80	66	Representation theory of finite groups	2.6	78	78	79	chapter2.tex	394			223.9
+81	67	Representation theory of finite groups	2.6	79	79	80	chapter2.tex	419			163.0
+82	68	Representation theory of finite groups	2.6	80	80	80	chapter2.tex	455	6.3,6.4,6.5		129.5
+83	69	Representation theory of finite groups	2.7	81	81	81	chapter2.tex	479	6.6,6.7,7.1,7.2		82.8
+84	70	Representation theory of finite groups	2.7	81	81	82	chapter2.tex	504		Table 6	742.1
+85	71	Representation theory of finite groups	2.7	82	82	83	chapter2.tex	533	7.3,7.4	Table 7	671.7
+86	72	Representation theory of finite groups	2.7	83	83	84	chapter2.tex	568		Table 8	592.4
+87	73	Representation theory of finite groups	2.7	84	84	85	chapter2.tex	595		Table 9,Table 10,Table 11	517.5
+88	74	Representation theory of finite groups	2.7	85	85	86	chapter2.tex	649		Table 12,Fig. 2.1	445.3
+89	75	Representation theory of finite groups	2.7	86	86	87	chapter2.tex	677		Table 13	319.1
+90	76	Representation theory of finite groups	2.8	87	87	88	chapter2.tex	711		hexagon-function	222.3
+91	77	Representation theory of finite groups	2.8	88	88	89	chapter2.tex	728			187.4
+92	78	Representation theory of finite groups	2.8	89	89	89	chapter2.tex	748		young-78-1	140.6
+93	79	Representation theory of finite groups	2.8	90	90	90	chapter2.tex	770		young-79-1,partitions-six	82.8
+94	80	Representation theory of finite groups	2.8	90	90	91	chapter2.tex	785		young-80-1,young-80-2,young-80-3,young-80-4	664.5
+95	81	Representation theory of finite groups	2.8	91	91	92	chapter2.tex	801		young-81-1	625.5
+96	82	Representation theory of finite groups	2.8	92	92	93	chapter2.tex	816		young-82-1,young-82-2,young-82-3,young-82-4,young-82-5	519.6
+97	83	Representation theory of finite groups	2.8	93	93	94	chapter2.tex	845		young-83-1,young-83-2,young-83-3,young-83-4	516.5
+98	84	Representation theory of finite groups	2.8	94	94	95	chapter2.tex	872		young-84-1	391.0
+99	85	Representation theory of finite groups	2.8	95	95	96	chapter2.tex	896			269.9
+100	86	Representation theory of finite groups	2.8	96	96	97	chapter2.tex	924		young-86-1,young-86-2	225.2
+101	87	Representation theory of finite groups	2.8	97	97	97	chapter2.tex	951		young-87-1,young-87-2,young-87-3,young-87-4,young-87-5,young-87-6,young-87-7,young-87-8	99.7
+102	88	Representation theory of finite groups	2.8	97	97	98	chapter2.tex	972		young-88-1,young-88-2,young-88-3,young-88-4,young-88-5,young-88-6	749.5
+103	89	Representation theory of finite groups	2.8	98	98	99	chapter2.tex	999		young-89-1,young-89-2,young-89-3,young-89-4,young-89-5	728.6
+104	90	Representation theory of finite groups	2.8	99	99	100	chapter2.tex	1019		young-90-1,young-90-2,young-90-3,young-90-4,young-90-5,young-90-6,young-90-7	657.1
+105	91	Representation theory of finite groups	2.8	100	100	101	chapter2.tex	1040		young-91-1,young-91-2,young-91-3,young-91-4,young-91-5	555.5
+106	92	Representation theory of finite groups	2.8	101	101	102	chapter2.tex	1071		Table 14,Table 15,Table 16	490.8
+107	93	Representation theory of finite groups	2.8	102	102	103	chapter2.tex	1135		Table 17	771.0
+108	94	Molecular vibrations and homogeneous vector bundles	3.1	104	104	104	chapter3.tex	1			242.2
+109	95	Molecular vibrations and homogeneous vector bundles	3.1	104	104	105	chapter3.tex	15		Fig. 3.1	638.6
+110	96	Molecular vibrations and homogeneous vector bundles	3.1	105	105	106	chapter3.tex	36		Table 18	525.4
+111	97	Molecular vibrations and homogeneous vector bundles	3.2	106	106	107	chapter3.tex	60		Fig. 3.2	461.4
+112	98	Molecular vibrations and homogeneous vector bundles	3.2	107	107	108	chapter3.tex	79		Fig. 3.3	182.0
+113	99	Molecular vibrations and homogeneous vector bundles	3.2	108	108	109	chapter3.tex	94		Fig. 3.4,three-displacements	360.8
+114	100	Molecular vibrations and homogeneous vector bundles	3.2	109	109	110	chapter3.tex	115	2.1	Fig. 3.5	366.3
+115	101	Molecular vibrations and homogeneous vector bundles	3.2	110	110	111	chapter3.tex	142	2.2	Fig. 3.6	155.1
+116	102	Molecular vibrations and homogeneous vector bundles	3.2	111	111	112	chapter3.tex	163	2.3,2.4	Table 19	154.8
+117	103	Molecular vibrations and homogeneous vector bundles	3.2	112	112	113	chapter3.tex	191		Fig. 3.7	294.5
+118	104	Molecular vibrations and homogeneous vector bundles	3.3	112	112	114	chapter3.tex	212		Fig. 3.8	709.0
+119	105	Molecular vibrations and homogeneous vector bundles	3.3	114	114	115	chapter3.tex	229	3.1_r,3.1_χ		399.0
+120	106	Molecular vibrations and homogeneous vector bundles	3.3	115	115	116	chapter3.tex	253	3.2		354.8
+121	107	Molecular vibrations and homogeneous vector bundles	3.3	116	116	117	chapter3.tex	276		Fig. 3.9	301.9
+122	108	Molecular vibrations and homogeneous vector bundles	3.3	117	117	118	chapter3.tex	301	3.3		295.6
+123	109	Molecular vibrations and homogeneous vector bundles	3.3	118	118	119	chapter3.tex	319	3.4,3.5,3.6		190.8
+124	110	Molecular vibrations and homogeneous vector bundles	3.3	119	119	120	chapter3.tex	346			176.9
+125	111	Molecular vibrations and homogeneous vector bundles	3.3	120	120	120	chapter3.tex	369	3.7	reciprocity	97.3
+126	112	Molecular vibrations and homogeneous vector bundles	3.4	120	120	121	chapter3.tex	394	3.8,3.9		756.6
+127	113	Molecular vibrations and homogeneous vector bundles	3.4	121	121	122	chapter3.tex	422	4.1		690.6
+128	114	Molecular vibrations and homogeneous vector bundles	3.4	122	122	123	chapter3.tex	445			612.3
+129	115	Molecular vibrations and homogeneous vector bundles	3.5	123	123	124	chapter3.tex	460			545.1
+130	116	Molecular vibrations and homogeneous vector bundles	3.6	124	124	125	chapter3.tex	486			465.9
+131	117	Molecular vibrations and homogeneous vector bundles	3.6	125	125	126	chapter3.tex	502			431.5
+132	118	Molecular vibrations and homogeneous vector bundles	3.6	126	126	127	chapter3.tex	517			381.2
+133	119	Molecular vibrations and homogeneous vector bundles	3.6	127	127	128	chapter3.tex	538	6.1		286.6
+134	120	Molecular vibrations and homogeneous vector bundles	3.6	128	128	129	chapter3.tex	563	6.2,6.3		222.3
+135	121	Molecular vibrations and homogeneous vector bundles	3.6	129	129	130	chapter3.tex	589	6.4,6.5,6.6		214.3
+136	122	Molecular vibrations and homogeneous vector bundles	3.6	130	130	130	chapter3.tex	604	6.7		126.2
+137	123	Molecular vibrations and homogeneous vector bundles	3.6	130	130	131	chapter3.tex	619			747.3
+138	124	Molecular vibrations and homogeneous vector bundles	3.6	131	131	133	chapter3.tex	642			686.8
+139	125	Molecular vibrations and homogeneous vector bundles	3.6	133	133	133	chapter3.tex	661		Fig. 3.10	120.8
+140	126	Molecular vibrations and homogeneous vector bundles	3.6	134	134	134	chapter3.tex	668		Table 20	70.9
+141	127	Molecular vibrations and homogeneous vector bundles	3.6	134	134	135	chapter3.tex	698			653.6
+142	128	Molecular vibrations and homogeneous vector bundles	3.6	135	135	136	chapter3.tex	721	6.8,6.9,6.10		588.0
+143	129	Molecular vibrations and homogeneous vector bundles	3.7	136	136	137	chapter3.tex	744	6.11,6.12		575.5
+144	130	Molecular vibrations and homogeneous vector bundles	3.7	137	137	138	chapter3.tex	759			491.2
+145	131	Molecular vibrations and homogeneous vector bundles	3.7	138	138	139	chapter3.tex	785			431.6
+146	132	Molecular vibrations and homogeneous vector bundles	3.7	139	139	140	chapter3.tex	807	7.1		389.8
+147	133	Molecular vibrations and homogeneous vector bundles	3.7	140	140	141	chapter3.tex	825	7.2		353.6
+148	134	Molecular vibrations and homogeneous vector bundles	3.7	141	141	142	chapter3.tex	840	7.3		294.3
+149	135	Molecular vibrations and homogeneous vector bundles	3.8	142	142	143	chapter3.tex	859	8.1		198.4
+150	136	Molecular vibrations and homogeneous vector bundles	3.8	143	143	143	chapter3.tex	886	8.2,8.3		97.3
+151	137	Molecular vibrations and homogeneous vector bundles	3.8	143	143	144	chapter3.tex	911	8.4		701.3
+152	138	Molecular vibrations and homogeneous vector bundles	3.8	144	144	145	chapter3.tex	936		Fig. 3.11	627.3
+153	139	Molecular vibrations and homogeneous vector bundles	3.8	145	145	146	chapter3.tex	961		Table 21,Fig. 3.12	559.7
+154	140	Molecular vibrations and homogeneous vector bundles	3.8	146	146	147	chapter3.tex	998		Table 22	325.2
+155	141	Molecular vibrations and homogeneous vector bundles	3.8	147	147	148	chapter3.tex	1036	8.5	Table 23,Table 24	265.6
+156	142	Molecular vibrations and homogeneous vector bundles	3.8	148	148	148	chapter3.tex	1078	8.6,8.7,8.8,8.9	Table 25,Table 26	223.1
+157	143	Molecular vibrations and homogeneous vector bundles	3.9	148	148	149	chapter3.tex	1119	9.1,9.2,9.3		771.0
+158	144	Molecular vibrations and homogeneous vector bundles	3.9	149	149	150	chapter3.tex	1142		Fig. 3.13	727.7
+159	145	Molecular vibrations and homogeneous vector bundles	3.9	150	150	151	chapter3.tex	1166		Table 27	463.3
+160	146	Molecular vibrations and homogeneous vector bundles	3.9	151	151	152	chapter3.tex	1197			626.3
+161	147	Molecular vibrations and homogeneous vector bundles	3.9	152	152	153	chapter3.tex	1220		Table 28	560.4
+162	148	Molecular vibrations and homogeneous vector bundles	3.9	153	153	154	chapter3.tex	1251			517.1
+163	149	Molecular vibrations and homogeneous vector bundles	3.9	154	154	155	chapter3.tex	1264			444.0
+164	150	Molecular vibrations and homogeneous vector bundles	3.10	155	155	156	chapter3.tex	1275			357.3
+165	151	Molecular vibrations and homogeneous vector bundles	3.10	156	156	157	chapter3.tex	1294	10.1		274.9
+166	152	Molecular vibrations and homogeneous vector bundles	3.10	157	157	158	chapter3.tex	1322	10.2,10.3a,10.3b		194.1
+167	153	Molecular vibrations and homogeneous vector bundles	3.10	158	158	158	chapter3.tex	1346	10.4a,10.4b		164.9
+168	154	Molecular vibrations and homogeneous vector bundles	3.10	159	159	159	chapter3.tex	1362	10.5a,10.5b,10.6b,10.6a		88.8
+169	155	Molecular vibrations and homogeneous vector bundles	3.10	159	159	160	chapter3.tex	1381		Table 29,Fig. 3.14	726.4
+170	156	Molecular vibrations and homogeneous vector bundles	3.10	160	160	161	chapter3.tex	1405			512.6
+171	157	Molecular vibrations and homogeneous vector bundles	3.10	161	161	162	chapter3.tex	1420			602.9
+172	158	Molecular vibrations and homogeneous vector bundles	3.10	162	162	163	chapter3.tex	1434			554.3
+173	159	Molecular vibrations and homogeneous vector bundles	3.10	163	163	164	chapter3.tex	1445			485.1
+174	160	Molecular vibrations and homogeneous vector bundles	3.10	164	164	165	chapter3.tex	1463			412.3
+175	161	Molecular vibrations and homogeneous vector bundles	3.11	165	165	166	chapter3.tex	1489	11.1,11.2,11.3		241.6
+176	162	Molecular vibrations and homogeneous vector bundles	3.11	166	166	167	chapter3.tex	1511	11.4,11.5,11.6		135.6
+177	163	Molecular vibrations and homogeneous vector bundles	3.11	167	167	167	chapter3.tex	1535	11.7,11.8		131.8
+178	164	Molecular vibrations and homogeneous vector bundles	3.11	168	168	168	chapter3.tex	1555	11.9,11.10,11.11		82.8
+179	165	Molecular vibrations and homogeneous vector bundles	3.11	168	168	169	chapter3.tex	1583			718.4
+180	166	Molecular vibrations and homogeneous vector bundles	3.11	169	169	170	chapter3.tex	1599	11.12,11.13,11.14	young-166-1,young-166-2	697.0
+181	167	Molecular vibrations and homogeneous vector bundles	3.11	170	170	171	chapter3.tex	1618	11.15,11.16,11.17		657.9
+182	168	Molecular vibrations and homogeneous vector bundles	3.12	171	171	172	chapter3.tex	1635	11.18	young-168-1,young-168-2	617.6
+183	169	Molecular vibrations and homogeneous vector bundles	3.12	172	172	173	chapter3.tex	1661	12.1		588.0
+184	170	Molecular vibrations and homogeneous vector bundles	3.12	173	173	174	chapter3.tex	1691	12.2,12.3,12.4,12.5,12.6		509.7
+185	171	Molecular vibrations and homogeneous vector bundles	3.12	174	174	175	chapter3.tex	1719	12.7,12.8,12.9		460.0
+186	172	Compact groups and Lie groups	4	176	176	176	chapter4.tex	1			220.3
+187	173	Compact groups and Lie groups	4.1	176	176	177	chapter4.tex	13			676.6
+188	174	Compact groups and Lie groups	4.1	177	177	178	chapter4.tex	36			583.0
+189	175	Compact groups and Lie groups	4.1	178	178	179	chapter4.tex	56			502.5
+190	176	Compact groups and Lie groups	4.1	179	179	180	chapter4.tex	87			478.9
+191	177	Compact groups and Lie groups	4.2	180	180	181	chapter4.tex	114			437.5
+192	178	Compact groups and Lie groups	4.2	181	181	182	chapter4.tex	143	2.1,2.2,2.3		389.0
+193	179	Compact groups and Lie groups	4.2	182	182	183	chapter4.tex	173			366.8
+194	180	Compact groups and Lie groups	4.2	183	183	184	chapter4.tex	208			225.8
+195	181	Compact groups and Lie groups	4.3	184	184	185	chapter4.tex	235	2.4,3.1,3.2		140.6
+196	182	Compact groups and Lie groups	4.3	185	185	185	chapter4.tex	254	3.3,3.4		97.3
+197	183	Compact groups and Lie groups	4.3	185	185	186	chapter4.tex	281			690.7
+198	184	Compact groups and Lie groups	4.3	186	186	187	chapter4.tex	302	3.5,3.6		652.0
+199	185	Compact groups and Lie groups	4.4	187	187	188	chapter4.tex	323			487.1
+200	186	Compact groups and Lie groups	4.4	188	188	189	chapter4.tex	352	4.1,4.2		431.9
+201	187	Compact groups and Lie groups	4.4	189	189	190	chapter4.tex	382	4.3,4.4		388.2
+202	188	Compact groups and Lie groups	4.4	190	190	191	chapter4.tex	408	4.5,4.6,4.7,4.8		286.2
+203	189	Compact groups and Lie groups	4.4	191	191	191	chapter4.tex	431	4.9,4.10		197.0
+204	190	Compact groups and Lie groups	4.5	191	191	192	chapter4.tex	449	5.1,5.2,5.3,5.4		771.0
+205	191	Compact groups and Lie groups	4.5	192	192	194	chapter4.tex	468	5.5	Fig. 4.1	668.1
+206	192	Compact groups and Lie groups	4.5	194	194	194	chapter4.tex	480	5.6,5.7,5.8		158.2
+207	193	Compact groups and Lie groups	4.5	195	195	195	chapter4.tex	508	5.9,5.10,5.11,5.12		82.8
+208	194	Compact groups and Lie groups	4.5	195	195	196	chapter4.tex	533	5.13,5.14		677.6
+209	195	Compact groups and Lie groups	4.5	196	196	197	chapter4.tex	557	5.15	Table 30	620.1
+210	196	Compact groups and Lie groups	4.5	197	197	198	chapter4.tex	583		Fig. 4.2,Fig. 4.3	519.8
+211	197	Compact groups and Lie groups	4.5	198	198	199	chapter4.tex	600		Fig. 4.4	541.5
+212	198	Compact groups and Lie groups	4.6	198	198	200	chapter4.tex	607	6.1,6.2		640.2
+213	199	Compact groups and Lie groups	4.6	200	200	201	chapter4.tex	621	6.3	Fig. 4.5	596.8
+214	200	Compact groups and Lie groups	4.6	201	201	202	chapter4.tex	640		Fig. 4.6,Fig. 4.7	285.1
+215	201	Compact groups and Lie groups	4.6	201	201	203	chapter4.tex	654			662.8
+216	202	Compact groups and Lie groups	4.6	203	203	204	chapter4.tex	679		Fig. 4.8	554.2
+217	203	Compact groups and Lie groups	4.6	204	204	205	chapter4.tex	690		Fig. 4.9,Fig. 4.10	509.2
+218	204	Compact groups and Lie groups	4.6	204	204	206	chapter4.tex	703			682.6
+219	205	Compact groups and Lie groups	4.6	206	206	207	chapter4.tex	722			637.9
+220	206	Compact groups and Lie groups	4.6	207	207	208	chapter4.tex	745			555.1
+221	207	Compact groups and Lie groups	4.6	208	208	209	chapter4.tex	778		nitrogen,Fig. 4.11	486.6
+222	208	Compact groups and Lie groups	4.7	209	209	210	chapter4.tex	802			299.5
+223	209	Compact groups and Lie groups	4.7	210	210	211	chapter4.tex	825		Fig. 4.12	433.2
+224	210	Compact groups and Lie groups	4.7	210	210	212	chapter4.tex	838		Fig. 4.13,Fig. 4.14	727.7
+225	211	Compact groups and Lie groups	4.7	212	212	213	chapter4.tex	851		Fig. 4.15,Table 31,Table 32	479.2
+226	212	Compact groups and Lie groups	4.7	213	213	214	chapter4.tex	894		Fig. 4.16	457.1
+227	213	Compact groups and Lie groups	4.8	213	213	215	chapter4.tex	905		Table 33,oscillator-splitting	564.0
+228	214	Compact groups and Lie groups	4.8	215	215	216	chapter4.tex	920			514.6
+229	215	Compact groups and Lie groups	4.8	216	216	217	chapter4.tex	938			520.7
+230	216	Compact groups and Lie groups	4.8	217	217	218	chapter4.tex	956			478.2
+231	217	Compact groups and Lie groups	4.8	218	218	219	chapter4.tex	976			452.3
+232	218	Compact groups and Lie groups	4.8	219	219	220	chapter4.tex	1000			381.0
+233	219	Compact groups and Lie groups	4.8	220	220	221	chapter4.tex	1017			335.1
+234	220	Compact groups and Lie groups	4.8	221	221	222	chapter4.tex	1038		Fig. 4.17	280.9
+235	221	Compact groups and Lie groups	4.8	222	222	223	chapter4.tex	1056			291.1
+236	222	Compact groups and Lie groups	4.8	223	223	224	chapter4.tex	1071			208.9
+237	223	Compact groups and Lie groups	4.8	224	224	224	chapter4.tex	1091		Table 34,Table 35	161.2
+238	224	Compact groups and Lie groups	4.8	224	224	226	chapter4.tex	1135		Table 36,Table 37	767.2
+239	225	Compact groups and Lie groups	4.9	226	226	227	chapter4.tex	1180	9.1,9.2,9.3		178.5
+240	226	Compact groups and Lie groups	4.9	227	227	228	chapter4.tex	1204	9.4,9.5,9.6,9.7,9.8,9.9,9.10,9.11		143.5
+241	227	Compact groups and Lie groups	4.9	228	228	228	chapter4.tex	1229	9.12,9.13,9.14		121.0
+242	228	Compact groups and Lie groups	4.9	229	229	229	chapter4.tex	1253	9.15,9.16,9.17		82.8
+243	229	Compact groups and Lie groups	4.9	230	230	230	chapter4.tex	1276	9.18		82.8
+244	230	Compact groups and Lie groups	4.9	230	230	231	chapter4.tex	1296	9.19,9.20,9.21,9.22,9.23,9.24		716.6
+245	231	Compact groups and Lie groups	4.9	231	231	232	chapter4.tex	1321	9.25,9.26,9.27		684.8
+246	232	Compact groups and Lie groups	4.9	232	232	233	chapter4.tex	1343	9.28		599.8
+247	233	Compact groups and Lie groups	4.9	233	233	234	chapter4.tex	1363	9.29_+		505.3
+248	234	Compact groups and Lie groups	4.10	234	234	235	chapter4.tex	1393	9.29,10.1,10.2,10.3		476.7
+249	235	Compact groups and Lie groups	4.10	235	235	236	chapter4.tex	1421	10.4		467.4
+250	236	Compact groups and Lie groups	4.10	236	236	237	chapter4.tex	1451	10.5,10.6		444.6
+251	237	Compact groups and Lie groups	4.10	237	237	238	chapter4.tex	1478	10.7,10.8,10.9,10.10,10.11,10.12		414.0
+252	238	Compact groups and Lie groups	4.11	238	238	239	chapter4.tex	1502			353.0
+253	239	Compact groups and Lie groups	4.11	239	239	240	chapter4.tex	1524	11.1,11.2		255.7
+254	240	Compact groups and Lie groups	4.11	240	240	241	chapter4.tex	1543	11.3,11.4		169.5
+255	241	Compact groups and Lie groups	4.11	241	241	241	chapter4.tex	1562			111.7
+256	242	Compact groups and Lie groups	4.11	241	241	242	chapter4.tex	1586			771.0
+257	243	Compact groups and Lie groups	4.11	242	242	243	chapter4.tex	1615			729.7
+258	244	Compact groups and Lie groups	4.11	243	243	244	chapter4.tex	1643			707.2
+259	245	Compact groups and Lie groups	4.11	244	244	245	chapter4.tex	1668			698.7
+260	246	The irreducible representations of SU(n)	5.1	246	246	246	chapter5.tex	1			242.2
+261	247	The irreducible representations of SU(n)	5.1	246	246	247	chapter5.tex	13			684.1
+262	248	The irreducible representations of SU(n)	5.2	247	247	248	chapter5.tex	34			629.9
+263	249	The irreducible representations of SU(n)	5.2	248	248	249	chapter5.tex	58			507.7
+264	250	The irreducible representations of SU(n)	5.3	249	249	250	chapter5.tex	84			523.9
+265	251	The irreducible representations of SU(n)	5.3	250	250	251	chapter5.tex	103			440.3
+266	252	The irreducible representations of SU(n)	5.4	251	251	252	chapter5.tex	129		young-252-1	397.4
+267	253	The irreducible representations of SU(n)	5.4	252	252	253	chapter5.tex	159		young-253-1,young-253-2,young-253-3,young-253-4,young-253-5,young-253-6,young-253-7,young-253-8,young-253-9,young-253-10,young-253-11	410.2
+268	254	The irreducible representations of SU(n)	5.5	253	253	253	chapter5.tex	182		young-254-1,young-254-2,young-254-3,young-254-4,young-254-5,young-254-6,young-254-7,young-254-8	272.1
+269	255	The irreducible representations of SU(n)	5.5	254	254	254	chapter5.tex	199		young-255-1,young-255-2	82.8
+270	256	The irreducible representations of SU(n)	5.5	254	254	255	chapter5.tex	223		young-256-1	745.2
+271	257	The irreducible representations of SU(n)	5.5	255	255	256	chapter5.tex	249		young-257-1,young-257-2,young-257-3	680.2
+272	258	The irreducible representations of SU(n)	5.6	256	256	257	chapter5.tex	273		young-258-1,young-258-2,young-258-3,young-258-4,young-258-5,young-258-6,young-258-7,young-258-8,young-258-9,young-258-10,young-258-11,young-258-12,young-258-13	626.2
+273	259	The irreducible representations of SU(n)	5.6	257	257	258	chapter5.tex	297			506.2
+274	260	The irreducible representations of SU(n)	5.6	258	258	259	chapter5.tex	313			431.6
+275	261	The irreducible representations of SU(n)	5.6	259	259	260	chapter5.tex	342			443.9
+276	262	The irreducible representations of SU(n)	5.6	260	260	261	chapter5.tex	355			399.6
+277	263	The irreducible representations of SU(n)	5.7	261	261	262	chapter5.tex	378	7.1,7.2,7.3		309.4
+278	264	The irreducible representations of SU(n)	5.7	262	262	263	chapter5.tex	404		young-264-1,young-264-2,young-264-3,young-264-4	199.9
+279	265	The irreducible representations of SU(n)	5.7	263	263	263	chapter5.tex	428			143.2
+280	266	The irreducible representations of SU(n)	5.8	264	264	264	chapter5.tex	452	8.1,8.2		82.8
+281	267	The irreducible representations of SU(n)	5.8	264	264	265	chapter5.tex	477	8.3,8.4		732.0
+282	268	The irreducible representations of SU(n)	5.8	265	265	266	chapter5.tex	502	8.5		668.0
+283	269	The irreducible representations of SU(n)	5.8	266	266	267	chapter5.tex	532			643.2
+284	270	The irreducible representations of SU(n)	5.8	267	267	268	chapter5.tex	564	8.6	young-270-1,young-270-2,young-270-3	587.6
+285	271	The irreducible representations of SU(n)	5.8	268	268	269	chapter5.tex	586		Table 38,young-271-1,young-271-2,young-271-3,young-271-4,young-271-5,young-271-6	547.2
+286	272	The irreducible representations of SU(n)	5.8	269	269	270	chapter5.tex	613		Fig. 5.1,Table 39,young-272-1,young-272-2,young-272-3,Fig. 5.2	427.1
+287	273	The irreducible representations of SU(n)	5.8	270	270	271	chapter5.tex	636		Table 40,young-273-1,young-273-2,young-273-3,young-273-4,young-273-5,young-273-6,Fig. 5.3	510.1
+288	274	The irreducible representations of SU(n)	5.8	271	271	272	chapter5.tex	658		Table 41,young-274-1,young-274-2,young-274-3,young-274-4,young-274-5,young-274-6,young-274-7,young-274-8,Fig. 5.4	392.7
+289	275	The irreducible representations of SU(n)	5.9	272	272	273	chapter5.tex	682		Fig. 5.5,Fig. 5.6	321.7
+290	276	The irreducible representations of SU(n)	5.9	273	273	274	chapter5.tex	697			542.8
+291	277	The irreducible representations of SU(n)	5.9	274	274	275	chapter5.tex	730		Table 42,Table 43	637.0
+292	278	The irreducible representations of SU(n)	5.9	275	275	276	chapter5.tex	776		associated-production	427.5
+293	279	The irreducible representations of SU(n)	5.9	276	276	277	chapter5.tex	791		Fig. 5.7	358.6
+294	280	The irreducible representations of SU(n)	5.9	277	277	278	chapter5.tex	806		Table 44	556.9
+295	281	The irreducible representations of SU(n)	5.9	278	278	279	chapter5.tex	846			317.2
+296	282	The irreducible representations of SU(n)	5.9	279	279	280	chapter5.tex	873		Fig. 5.8,Fig. 5.9	648.0
+297	283	The irreducible representations of SU(n)	5.9	280	280	281	chapter5.tex	888		Table 45	426.4
+298	284	The irreducible representations of SU(n)	5.10	281	281	282	chapter5.tex	915		Fig. 5.10,Fig. 5.11	324.9
+299	285	The irreducible representations of SU(n)	5.10	281	281	282	chapter5.tex	934		Fig. 5.12	659.2
+300	286	The irreducible representations of SU(n)	5.10	282	282	283	chapter5.tex	956		Fig. 5.13,Fig. 5.14	756.6
+301	287	The irreducible representations of SU(n)	5.10	283	283	284	chapter5.tex	973		Fig. 5.15,Fig. 5.16	722.3
+302	288	The irreducible representations of SU(n)	5.11	284	284	285	chapter5.tex	988		Fig. 5.17,omega-decay	655.5
+303	289	The irreducible representations of SU(n)	5.11	285	285	286	chapter5.tex	1001		Table 46,young-289-1,young-289-2,young-289-3,young-289-4	633.8
+304	290	The irreducible representations of SU(n)	5.11	286	286	288	chapter5.tex	1030		Fig. 5.18,Fig. 5.19,Fig. 5.20	737.0
+305	291	The irreducible representations of SU(n)	5.11	288	288	288	chapter5.tex	1048		young-291-6,young-291-7,young-291-8,young-291-9,young-291-10,young-291-11,young-291-12,young-291-13,young-291-14,young-291-15,young-291-16,young-291-17,young-291-18,young-291-19,young-291-20,young-291-21,young-291-22,young-291-23,young-291-24,young-291-25,young-291-26,young-291-27,young-291-28,young-291-1,young-291-2,young-291-3,young-291-4,young-291-5	158.7
+306	292	The irreducible representations of SU(n)	5.11	289	289	289	chapter5.tex	1063		young-292-2,young-292-3,young-292-1,young-292-4,young-292-5,young-292-6	82.8
+307	293	The irreducible representations of SU(n)	5.11	289	289	290	chapter5.tex	1086		young-293-1,young-293-2	719.1
+308	294	The irreducible representations of SU(n)	5.11	290	290	291	chapter5.tex	1113		young-294-6,young-294-7,young-294-8,young-294-9,young-294-10,young-294-11,young-294-12,young-294-13,young-294-14,young-294-1,young-294-2,young-294-3,young-294-4,young-294-5,young-294-15,young-294-16,young-294-17,young-294-18,young-294-19	666.4
+309	295	The irreducible representations of SU(n)	5.11	291	291	292	chapter5.tex	1137		young-295-10,young-295-1,young-295-2,young-295-3,young-295-4,young-295-5,young-295-6,young-295-7,young-295-8,young-295-9	559.3
+310	296	The irreducible representations of SU(n)	5.11	292	292	293	chapter5.tex	1159		young-296-1,young-296-2	536.9
+311	297	The irreducible representations of SU(n)	5.12	293	293	294	chapter5.tex	1177		young-297-1	640.3
+312	298	The irreducible representations of SU(n)	5.12	294	294	295	chapter5.tex	1204		young-298-1,young-298-2	566.7
+313	299	The irreducible representations of SU(n)	5.12	295	295	296	chapter5.tex	1221			496.6
+314	300	The irreducible representations of SU(n)	5.13	296	296	297	chapter5.tex	1229			403.5
+315	301	The irreducible representations of SU(n)	5.13	297	297	298	chapter5.tex	1249			285.1
+316	302	The irreducible representations of SU(n)	5.13	298	298	299	chapter5.tex	1258	13.1,13.2		198.4
+317	303	The irreducible representations of SU(n)	5.13	299	299	299	chapter5.tex	1267	13.3		111.7
+318	304	The irreducible representations of SU(n)	5.13	299	299	300	chapter5.tex	1283	13.4,13.5,13.6,13.7		741.1
+319	305	The irreducible representations of SU(n)	5.13	300	300	301	chapter5.tex	1302	13.8,13.9,13.10,13.11,13.12,13.13		625.8
+320	306	The irreducible representations of SU(n)	5.13	301	301	302	chapter5.tex	1324	13.14,13.15,13.16,13.17,13.18,13.19		639.2
+321	307	The irreducible representations of SU(n)	5.13	302	302	303	chapter5.tex	1346	13.20,13.21,13.22		559.1
+322	308	The irreducible representations of SU(n)	5.13	303	303	304	chapter5.tex	1369	13.23		506.1
+323	309	The Bravais lattices and the arithmetical crystal classes	A.1	305	305	305	appendixA.tex	1			242.2
+324	310	The Bravais lattices and the arithmetical crystal classes	A.1	305	305	306	appendixA.tex	15	*_j		703.0
+325	311	The Bravais lattices and the arithmetical crystal classes	A.2	306	306	307	appendixA.tex	38			641.0
+326	312	The Bravais lattices and the arithmetical crystal classes	A.2	307	307	308	appendixA.tex	59			536.9
+327	313	The Bravais lattices and the arithmetical crystal classes	A.2	308	308	309	appendixA.tex	76			467.9
+328	314	The Bravais lattices and the arithmetical crystal classes	A.2	309	309	310	appendixA.tex	98		Fig. A.1	548.3
+329	315	The Bravais lattices and the arithmetical crystal classes	A.2	310	310	311	appendixA.tex	117			323.2
+330	316	The Bravais lattices and the arithmetical crystal classes	A.2	311	311	312	appendixA.tex	131		Fig. A.2,Fig. A.3	587.3
+331	317	The Bravais lattices and the arithmetical crystal classes	A.2	312	312	313	appendixA.tex	153		Fig. A.4	279.6
+332	318	The Bravais lattices and the arithmetical crystal classes	A.2	313	313	314	appendixA.tex	170		Table 47,Fig. A.5	450.8
+333	319	The Bravais lattices and the arithmetical crystal classes	A.2	313	313	314	appendixA.tex	203		Fig. A.6	700.9
+334	320	Tensor product	B	315	315	315	appendixB.tex	1		tensor-universal	220.3
+335	321	Tensor product	B	315	315	316	appendixB.tex	24		tensor-second,tensor-identity	698.7
+336	322	Tensor product	B	316	316	317	appendixB.tex	54			668.1
+337	323	Tensor product	B	317	317	318	appendixB.tex	80			689.5
+338	324	Tensor product	B	318	318	319	appendixB.tex	102			677.7
+339	325	Tensor product	B	319	319	320	appendixB.tex	128			661.7
+340	326	Tensor product	B	320	320	320	appendixB.tex	153			576.9
+341	327	Integral geometry and the representations of the symmetric group	C	321	321	321	appendixC.tex	1		incidence	264.2
+342	328	Integral geometry and the representations of the symmetric group	C	321	321	322	appendixC.tex	12		young-328-1,young-328-2	717.2
+343	329	Integral geometry and the representations of the symmetric group	C	322	322	323	appendixC.tex	36			699.4
+344	330	Integral geometry and the representations of the symmetric group	C.1	323	323	324	appendixC.tex	55		young-330-1	694.4
+345	331	Integral geometry and the representations of the symmetric group	C.1	324	324	325	appendixC.tex	69		partition-pair,partition-operations,partition-order	598.2
+346	332	Integral geometry and the representations of the symmetric group	C.1	325	325	326	appendixC.tex	83			596.9
+347	333	Integral geometry and the representations of the symmetric group	C.1	326	326	327	appendixC.tex	110	C.1		548.4
+348	334	Integral geometry and the representations of the symmetric group	C.1	327	327	328	appendixC.tex	128		sequence-short	487.9
+349	335	Integral geometry and the representations of the symmetric group	C.1	328	328	329	appendixC.tex	147		sequence-long,enclosed	370.7
+350	336	Integral geometry and the representations of the symmetric group	C.1	329	329	330	appendixC.tex	165	C.1		339.2
+351	337	Integral geometry and the representations of the symmetric group	C.1	330	330	331	appendixC.tex	187	C.2,C.3		302.6
+352	338	Integral geometry and the representations of the symmetric group	C.2	331	331	332	appendixC.tex	205	C.4,C.5		259.2
+353	339	Integral geometry and the representations of the symmetric group	C.2	332	332	333	appendixC.tex	229			220.8
+354	340	Integral geometry and the representations of the symmetric group	C.3	333	333	333	appendixC.tex	250		lr-first	169.5
+355	341	Integral geometry and the representations of the symmetric group	C.3	334	334	335	appendixC.tex	270	C.6,C.7,C.8,C.9,C.10	lr-second,lr-result	82.8
+356	342	Integral geometry and the representations of the symmetric group	C.3	335	335	335	appendixC.tex	291	C.11,C.12		147.0
+357	343	Integral geometry and the representations of the symmetric group	C.3	336	336	336	appendixC.tex	303	C.13		82.8
+358	344	Integral geometry and the representations of the symmetric group	C.4	336	336	337	appendixC.tex	320			659.6
+359	345	Integral geometry and the representations of the symmetric group	C.4	337	337	338	appendixC.tex	334			559.7
+360	346	Integral geometry and the representations of the symmetric group	C.4	338	338	339	appendixC.tex	348	C.14,C.15	rim-three	472.1
+361	347	Integral geometry and the representations of the symmetric group	C.4	339	339	340	appendixC.tex	364	C.16	rim-two,rim-minors	440.7
+362	348	Integral geometry and the representations of the symmetric group	C.5	340	340	341	appendixC.tex	373	C.16	rim-return	352.0
+363	349	Integral geometry and the representations of the symmetric group	C.5	341	341	342	appendixC.tex	387	C.17,C.18,C.19,C.20		221.8
+364	350	Integral geometry and the representations of the symmetric group	C.6	342	342	342	appendixC.tex	416	C.22	skew-four,skew-six	126.2
+365	351	Integral geometry and the representations of the symmetric group	C.7	343	343	343	appendixC.tex	427	C.22,C.23,C.24	skew-nine	82.8
+366	352	Integral geometry and the representations of the symmetric group	C.7	343	343	344	appendixC.tex	442	C.25,C.26,C.27,C.28		674.8
+367	353	Integral geometry and the representations of the symmetric group	C.7	344	344	345	appendixC.tex	465			606.6
+368	354	Wigner's theorem on quantum mechanical symmetries	D	346	346	346	appendixD.tex	1	D.1,D.2,D.3,D.4,D.5,D.6		242.2
+369	355	Wigner's theorem on quantum mechanical symmetries	D	346	346	347	appendixD.tex	21	D.7,D.8		692.7
+370	356	Wigner's theorem on quantum mechanical symmetries	D	347	347	348	appendixD.tex	44			546.6
+371	357	Wigner's theorem on quantum mechanical symmetries	D	348	348	349	appendixD.tex	75			501.3
+372	358	Wigner's theorem on quantum mechanical symmetries	D	349	349	349	appendixD.tex	102			485.3
+373	359	Compact groups, Haar measure, and the Peter–Weyl theorem	E	350	350	350	appendixE.tex	1	E.1,E.2,E.3		242.2
+374	360	Compact groups, Haar measure, and the Peter–Weyl theorem	E	350	350	351	appendixE.tex	11			698.8
+375	361	Compact groups, Haar measure, and the Peter–Weyl theorem	E	351	351	352	appendixE.tex	43			645.0
+376	362	Compact groups, Haar measure, and the Peter–Weyl theorem	E	352	352	353	appendixE.tex	68	E.4,E.2,E.5,E.3		631.9
+377	363	Compact groups, Haar measure, and the Peter–Weyl theorem	E	353	353	354	appendixE.tex	90	E.6,E.7		565.5
+378	364	Compact groups, Haar measure, and the Peter–Weyl theorem	E	354	354	355	appendixE.tex	109	E.8,E.9		425.3
+379	365	Compact groups, Haar measure, and the Peter–Weyl theorem	E	355	355	356	appendixE.tex	122			284.5
+380	366	Compact groups, Haar measure, and the Peter–Weyl theorem	E	356	356	356	appendixE.tex	141			155.1
+381	367	Compact groups, Haar measure, and the Peter–Weyl theorem	E	356	356	357	appendixE.tex	170			752.7
+382	368	Compact groups, Haar measure, and the Peter–Weyl theorem	E	357	357	358	appendixE.tex	189			666.6
+383	369	Compact groups, Haar measure, and the Peter–Weyl theorem	E	358	358	359	appendixE.tex	209			574.0
+384	370	Compact groups, Haar measure, and the Peter–Weyl theorem	E	359	359	360	appendixE.tex	224			473.5
+385	371	Compact groups, Haar measure, and the Peter–Weyl theorem	E	360	360	361	appendixE.tex	237			399.2
+386	372	Compact groups, Haar measure, and the Peter–Weyl theorem	E	361	361	362	appendixE.tex	253	E.10,E.11,E.12,E.13,E.14,E.15		288.2
+387	373	Compact groups, Haar measure, and the Peter–Weyl theorem	E	362	362	363	appendixE.tex	280	E.16,E.17,E.18		254.9
+388	374	Compact groups, Haar measure, and the Peter–Weyl theorem	E	363	363	364	appendixE.tex	304	E.19		295.5
+389	375	Compact groups, Haar measure, and the Peter–Weyl theorem	E	364	364	365	appendixE.tex	328			268.8
+390	376	Compact groups, Haar measure, and the Peter–Weyl theorem	E	365	365	366	appendixE.tex	352			171.8
+391	377	Compact groups, Haar measure, and the Peter–Weyl theorem	E	366	366	367	appendixE.tex	373	E.20,E.21,E.22,E.23		154.6
+392	378	Compact groups, Haar measure, and the Peter–Weyl theorem	E	367	367	367	appendixE.tex	396			97.3
+393	379	Compact groups, Haar measure, and the Peter–Weyl theorem	E	367	367	368	appendixE.tex	417			751.6
+394	380	Compact groups, Haar measure, and the Peter–Weyl theorem	E	368	368	369	appendixE.tex	434	E.24		661.2
+395	381	Compact groups, Haar measure, and the Peter–Weyl theorem	E	369	369	369	appendixE.tex	451			577.1
+396	382	A history of 19th century spectroscopy	F	370	370	370	appendixF.tex	1			242.2
+397	383	A history of 19th century spectroscopy	F	370	370	371	appendixF.tex	8			700.9
+398	384	A history of 19th century spectroscopy	F	371	371	372	appendixF.tex	32			629.0
+399	385	A history of 19th century spectroscopy	F	372	372	373	appendixF.tex	41			516.2
+400	386	A history of 19th century spectroscopy	F	373	373	374	appendixF.tex	46			429.5
+401	387	A history of 19th century spectroscopy	F	374	374	375	appendixF.tex	67			342.9
+402	388	A history of 19th century spectroscopy	F	375	375	376	appendixF.tex	84			283.0
+403	389	A history of 19th century spectroscopy	F	376	376	377	appendixF.tex	101			222.4
+404	390	A history of 19th century spectroscopy	F	377	377	377	appendixF.tex	118			140.6
+405	391	A history of 19th century spectroscopy	F	377	377	378	appendixF.tex	129			771.0
+406	392	A history of 19th century spectroscopy	F	378	378	379	appendixF.tex	138			675.1
+407	393	A history of 19th century spectroscopy	F	379	379	380	appendixF.tex	154			621.2
+408	394	A history of 19th century spectroscopy	F	380	380	381	appendixF.tex	167			516.2
+409	395	A history of 19th century spectroscopy	F	381	381	382	appendixF.tex	178			444.0
+410	396	A history of 19th century spectroscopy	F	382	382	383	appendixF.tex	192			354.0
+411	397	A history of 19th century spectroscopy	F	383	383	384	appendixF.tex	216			272.9
+412	398	A history of 19th century spectroscopy	F	384	384	384	appendixF.tex	229			111.7
+413	399	A history of 19th century spectroscopy	F	384	384	385	appendixF.tex	243			756.6
+414	400	A history of 19th century spectroscopy	F	385	385	386	appendixF.tex	254			684.4
+415	401	A history of 19th century spectroscopy	F	386	386	387	appendixF.tex	267			614.3
+416	402	A history of 19th century spectroscopy	F	387	387	388	appendixF.tex	278			523.5
+417	403	A history of 19th century spectroscopy	F	388	388	389	appendixF.tex	296			439.5
+418	404	A history of 19th century spectroscopy	F	389	389	390	appendixF.tex	322			372.8
+419	405	A history of 19th century spectroscopy	F	390	390	391	appendixF.tex	348			280.2
+420	406	A history of 19th century spectroscopy	F	391	391	391	appendixF.tex	360			212.8
+421	407	Characters and fixed point formulas for Lie groups	G	392	392	392	appendixG.tex	1			242.2
+422	408	Characters and fixed point formulas for Lie groups	G	392	392	393	appendixG.tex	12	G.1,G.2		701.5
+423	409	Characters and fixed point formulas for Lie groups	G	393	393	394	appendixG.tex	28	G.3,G.4		614.3
+424	410	Characters and fixed point formulas for Lie groups	G	394	394	395	appendixG.tex	41	G.5		528.0
+425	411	Characters and fixed point formulas for Lie groups	G	395	395	396	appendixG.tex	58			434.3
+426	412	Characters and fixed point formulas for Lie groups	G	396	396	397	appendixG.tex	76	G.6		291.5
+427	413	Characters and fixed point formulas for Lie groups	G	397	397	398	appendixG.tex	89	G.7		183.9
+428	414	Characters and fixed point formulas for Lie groups	G	398	398	398	appendixG.tex	101	G.8,G.9		135.7
+429	415	Characters and fixed point formulas for Lie groups	G	398	398	399	appendixG.tex	117	G.10,G.11,G.12		756.6
+430	416	Characters and fixed point formulas for Lie groups	G	399	399	400	appendixG.tex	133	G.13		678.2
+431	417	Characters and fixed point formulas for Lie groups	G	400	400	401	appendixG.tex	154	G.14,G.15		600.1
+432	418	Characters and fixed point formulas for Lie groups	G	401	401	402	appendixG.tex	176	G.16		486.6
+433	419	Characters and fixed point formulas for Lie groups	G	402	402	403	appendixG.tex	193	G.17,G.18,G.19,G.20		395.1
+434	420	Characters and fixed point formulas for Lie groups	G	403	403	404	appendixG.tex	208	G.21,G.22		337.5
+435	421	Characters and fixed point formulas for Lie groups	G	404	404	405	appendixG.tex	231			266.6
+436	422	Characters and fixed point formulas for Lie groups	G	405	405	405	appendixG.tex	244			126.2
+437	423	Characters and fixed point formulas for Lie groups	G	405	405	406	appendixG.tex	268			721.9
+438	424	Further reading	reading	407	407	407	reading.tex	1			173.1
+439	425	Further reading	reading	407	407	408	reading.tex	11			597.7
+440	426	Further reading	reading	408	408	409	reading.tex	18			477.5
+441	427	Further reading	reading	409	409	409	reading.tex	29			348.8
+442	428	Index	index	410	410	410	index.tex	1			173.1
+443	429	Index	index	411	411	411	index.tex	108			70.9

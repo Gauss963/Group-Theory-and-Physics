@@ -1,0 +1,19 @@
+% Shape and scale read from Fig. 4.17. These are not tabulated data.
+\begin{tikzpicture}[x=.019cm,y=.032cm,font=\small,line cap=round]
+\draw[Guide,semithick] (0,200)--(0,0)--(600,0);
+\foreach \x in {100,200,...,600} \draw (\x,6)--(\x,0) node[below] {\x};
+\foreach \y in {100,200} \draw (11,\y)--(0,\y) node[left] {\y};
+\node[below=17pt] at (300,0) {Kinetic energy, MeV};
+\node[rotate=90] at (-78,100) {Cross section, mb};
+\draw[BodyBlue,line width=1.25pt] (42,15) .. controls (70,33) and (91,59) .. (102,84)
+ .. controls (134,158) and (150,193) .. (181,193)
+ .. controls (211,193) and (226,158) .. (254,118)
+ .. controls (293,62) and (345,44) .. (378,34)
+ .. controls (452,14) and (508,15) .. (589,15);
+\draw[FieldTeal,line width=1.25pt] (60,18) .. controls (121,32) and (127,62) .. (163,62)
+ .. controls (185,62) and (196,46) .. (279,31)
+ .. controls (336,21) and (383,15) .. (405,15)
+ .. controls (440,15) and (478,24) .. (510,31);
+\node[BodyBlue,right] at (230,176) {$\pi^+\mathrm{p}$};
+\node[FieldTeal,right] at (186,68) {$\pi^-\mathrm{p}$};
+\end{tikzpicture}

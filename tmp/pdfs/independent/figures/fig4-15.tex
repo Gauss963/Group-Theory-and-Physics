@@ -1,0 +1,6 @@
+\begin{tikzpicture}[font=\small]
+\draw[Guide,thick] (0,0)--(0,5.7) (0,4)--(4.35,4);
+\draw[ForceRed,thick,dashed,domain=0:3.45] plot (\x,{1+.36*\x*\x}) node[above] {Oscillator potential};
+\draw[profile,line width=1.24pt] (0,1.56) .. controls (1.1,1.6) and (1.92,1.63) .. (2.08,2.01) .. controls (2.32,2.45) and (2.12,3.36) .. (2.55,3.62) .. controls (2.95,3.9) and (3.84,3.92) .. (4,3.92);
+\node[right] at (2.14,1.84) {Smeared potential};
+\end{tikzpicture}

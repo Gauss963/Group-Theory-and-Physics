@@ -1,0 +1,103 @@
+368 trpq tpys forany | 
+369 elle | 
+370 lbpwpll yixso | aligned
+371 bias reid haha bada | 
+372 pyugig tpore | 
+D 372 0 tags 0 sections 0 problems 0 solutions
+373 tule fortade rtanaa | rule
+math 373 \int_G f(a) da
+math 373 \int_G f(b^{-1}a) da = \int_G f(a) da \quad \text{for all } b \in G \tag{E.1}
+math 373 \int_G 1 da = 1. \tag{E.2}
+math 373 \int_G f(ab) da = \int_G f(a) da. \tag{E.3}
+374 ofall elol | description aligned
+375 ttmw elfge | 
+376 forsome sothat forall | 
+math 376 \int_G f(g) dg
+math 376 \text{the map } f \rightsquigarrow \int_G f(g) dg \text{ is linear,} \tag{E.4}
+math 376 \int_G 1 dg = 1 \tag{E.2}
+math 376 \text{if } f(g) \geq 0 \text{ for all } g \in G \text{ then } \int_G f(g) dg \geq 0. 
+math 376 \int_G f(gh) dg = \int_G f(g) dg. \tag{E.3}
+math 376 \int_G f(g) dg
+377 lajbefg sastay fapaa faraa foraa | 
+math 377 \sup_{g \in G} \left| \sum a_k f(h_k^{-1} g) - \int_G f(g) dg \right| < \varepsilon. 
+math 377 \bar{\int}_G f(p^{-1} g) dg = \bar{\int}_G f(g) dg
+math 377 \sup_{g \in G} \left| \sum b_k f(gq_k) - \bar{\int}_G f(g) dg \right| < \varepsilon. 
+math 377 \sup_{g \in G} \left| \sum a_j b_k f(g_j^{-1} gq_k) - \int_G f(g) dg \right| < \varep
+math 377 \sup_{g \in G} \left| \sum a_j b_k f(g_j^{-1} gq_k) - \bar{\int}_G f(g) dg \right| < 
+math 377 \int_G f(g) dg = \bar{\int}_G f(g) dg,
+math 377 \int_G f(g) dg
+math 377 \int_G f(g) dg - \varepsilon \leq \sum b_j f(gq_j) \leq \int_G f(g) dg + \varepsilon
+math 377 \left| \int_G f(g) dg - \bar{\int}_G f(g) dg \right| \leq \varepsilon.
+378 fala | 
+math 378 \int_G f(g) dg > 0
+math 378 (f_1, f_2) = \int_G f_1(g) \overline{f_2(g)} dg
+math 378 S = \int_G r_a^2 S_0(r_a^1)^{-1} da.
+math 378 \text{If } r^1 \not\sim r^2 \quad \text{then} \quad \int_G r_{kl}^2(a) r_{ij}^1(a) da
+math 378 \int_G r_{kl}(a) r_{ij}(a^{-1}) da = \frac{1}{n} \delta_{li} \delta_{kj}. \tag{E.9}
+379 lagan thigadhi lhilga finitedimensional | 
+380 haoma | description aligned
+math 380 k_f(a, b) = \int_G \overline{f(ga)} f(gb) dg.
+math 380 K_f = \int_G g^{-1} P_f g dg,
+math 380 \begin{aligned} (K_f v, w) &= \int_G (P_f g v, gw) dg \\ &= \int_G (gv, f)(f, gw) dg.
+math 380 \begin{aligned} \int_G (gv, f)(f, gw) dg &= \int_G \int_G v(g^{-1}a) \overline{f(a)} 
+381 eraranag ryvlb flao sfaab filba | aligned
+math 381 K_f v = \int_G k_f(a, \cdot) v(a) da.
+math 381 (K_f f, f) = \int_G (P_f g f, g f) dg > 0
+math 381 \int |f_i(g)| dg = 1
+math 381 R_i = R_{f_i} = \int_G f(a) a da
+math 381 R_i v(b) = \int_G f_i(a) v(a^{-1}b) da = \int_G f_i(ab^{-1}) v(a^{-1}) da = \int_G f_
+math 381 \begin{aligned} \|R_i v - v\| &= \left\| \int_G f_i(a) (av - v) da \right\| \\ &\leq 
+math 381 \int_G |f_i(a)| da = 1
+382 expresson | expression
+383 abtm vere slab daab | 
+math 383 \int dg
+math 383 \|\theta f\|^2 = \int_G \int_G |f(ab^{-1})|^2 da db = \int_G |f(a)|^2 da = \|f\|^2
+384 yufgah yuwie yulewi yuleaig foginuoe squont sagu | aligned
+385 homg tehomg rafntar agtm fonda | 
+math 385 (f_1 * f_2)(a) = \int_G f(ag^{-1})f_2(g)dg.
+math 385 R_r = \int_G f(a)r_a da
+386 ryry revase risra snkeh eiehine | cases
+math 386 R_{f_1} R_{f_2} = \int_G \int_G f_1(a) f_2(b) r_{ab} da db = \int_G \int_G f_1(ab^{-1
+math 386 r_{ij}^1 * r_{kl}^2(g) = \sum r_{ij}^1(g) \int_G r_{ij}^1(b^{-1}) r_{kl}^2(b) db = 0
+math 386 \overline{f * \chi^i}(a) = \int_G \langle v, \chi^i(b) r_{ab^{-1}} v \rangle db = (1/
+387 trrerg yingte reri smtr fxxe rypiv | aligned weyl
+math 387 \begin{aligned} \tr  R_f^k R_{f^*}^k &= \sum_{i,j} \int_G f(a) r_{ij}^k(a) da \int \b
+math 387 \begin{aligned} f(ga) &= n_i \int_G f(gab^{-1}) \chi_i(b) db \\ &= n_i \int_G f(ba^{-
+388 fibay ifhis | 
+math 388 C_f = \int_G f(a)r_{a^{-1}} da
+math 388 C_f r_b = \int_G f(a)r_{a^{-1}b} da = \int_G f(ba)r_{a^{-1}} da = \int_G f(ab)r_{a^{-
+math 388 (R_h v)(a) = \int_G h(g) v(g^{-1}a) dg = \int_G h(ag^{-1}) v(g) dg = h^* v.
+389 acompact represention | 
+math 389 \int_G h(g) dg = 1
+390 itcontains tppt ftose onda reoaae gniko tope mtat eked | contains aligned pmatrix
+math 390 \int_G f(g) dg = \frac{1}{4\pi} \int_0^{2\pi} f(\rho_\theta) \dd \theta + \frac{1}{4\
+391 bybz | aligned
+392 mind expidx igaao toot oifand | aligned
+math 392 v(\phi) = \lim_{T \rightarrow \infty} \frac{1}{T} \int_0^T \phi(t) dt
+393 cjexpidja fopdt valder | 
+math 393 \mu(f) = \lim \frac{1}{T} \int_0^T f(t) dt
+math 393 a_f(\lambda) = (f, \chi_\lambda) = \lim \frac{1}{T} \int_0^T f(t)(\exp - i\lambda t) 
+math 393 \lim 1/T \int_0^T |f(t)|^2 dt = \sum_\lambda |a_f(\lambda)|^2.
+math 394 (s_1, s_2) = \int_M \langle s_1(x), s_2(x) \rangle_x dx
+math 394 \int_M f(x) dx = \int_G \hat{f}(g) dg.
+E 395 0 tags 0 sections 0 problems 0 solutions
+396 appendix | 
+398 unsucccessful | 
+400 itis | 
+403 absorbtion | 
+406 bare | 
+math 406 \int F(v, T) dv
+math 406 F(v, T) dv = \lambda^{-5} \Phi(\lambda T) \dd \lambda,
+math 406 F(v, T) dv = C \lambda^{-5} (\exp -b/\lambda T) \dd \lambda
+math 406 F(v, T) dv = 8\pi k T \lambda^{-4} \dd \lambda
+math 406 k = 1.38 \times 10^{-16} \text{ erg deg}^{-1}
+407 expinjkt absorbtion | 
+408 anda | 
+410 discrepency | tabular cccc
+411 cmtm pognaye | 
+413 succesively | successively
+418 kisa | 
+419 seme | 
+math 419 \lim(\tau^2 F_1(\tau)) = \lim(\tau^2 F_2(\tau)) = \dots = \frac{2\pi^2 me^4}{h^3}
+420 anumber measuremet | number measurement
+F 420 0 tags 0 sections 0 problems 0 solutions

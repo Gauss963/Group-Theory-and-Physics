@@ -1,0 +1,12 @@
+% Schematic resonance curve. Axis values are in MeV.
+\begin{tikzpicture}[x=.024cm,y=.034cm,font=\small]
+\draw[Guide,semithick,-Stealth] (450,0)--(60,0)--(60,140);
+\foreach \x in {100,200,300,400} \draw[Guide] (\x,7)--(\x,0) node[below] {\x};
+\node[rotate=90] at (40,66) {Cross section};
+\node[below=16pt] at (255,0) {Energy, MeV};
+\draw[profile] (93,16) .. controls (102,11) and (144,18) .. (160,49)
+ -- (183,97) .. controls (188,119) and (187,114) .. (202,112)
+ .. controls (220,111) and (218,98) .. (225,92)
+ .. controls (234,81) and (241,85) .. (260,73)
+ .. controls (291,50) and (339,51) .. (391,71);
+\end{tikzpicture}

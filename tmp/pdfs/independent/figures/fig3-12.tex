@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\draw[profile,rounded corners=10pt,fill=BodyBlue!5] (3.61,-.39) rectangle (5.59,.39);
+\foreach \x/\j in {0/0,2/2,4/1,5.2/3}{
+ \ifdim\x pt<3pt \draw[profile,fill=BodyBlue!5] (\x,0) circle (.39);\fi
+ \fill[FieldTeal] (\x,0) circle (3.6pt) node[below=12pt,black] {$\chi_{\j}$};
+}
+\end{tikzpicture}

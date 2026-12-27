@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \x/\k in {0/a,5/b}{
+\begin{scope}[xshift=\x cm]
+\draw[profile] (0,0) circle(1.8);
+\draw[construction] (-1.8,0) arc(180:0:1.8 and .47);
+\draw[Guide] (-1.8,0) arc(180:360:1.8 and .47);
+\node at (0,-2.55) {$(\k)$};
+\end{scope}}
+\fill[BodyBlue] (0,1.8) circle(2pt) node[above] {$n$};
+\draw[ForceRed,thick,->] (0,1.8)--(-.85,1.29);
+\fill[BodyBlue] (4.29,1.04) circle(2pt) node[above right] {$Rn$};
+\draw[ForceRed,thick,->] (4.29,1.04)--(5.12,.78);
+\end{tikzpicture}

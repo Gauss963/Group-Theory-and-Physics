@@ -1,0 +1,1383 @@
+% Source PDF 260
+\chapter{The irreducible representations of \texorpdfstring{$SU(n)$}{SU(n)}}
+\origpage{246}%
+In this chapter we will construct all the irreducible representations of the groups $SU(n)$ for any $n$, and also describe the Clebsch--Gordan decomposition for the tensor product of two such irreducibles. In the course of doing so, we will call on a large variety of techniques and describe many applications. Before embarking on the details, it is best to describe in outline how we intend to proceed.
+
+We will begin by establishing the remarkable connection between the irreducible representations of the symmetric group, described at the end of Chapter~2, and certain (actually all polynomial) irreducible representations of the general linear group, $Gl(n)$. This connection was first discovered by Issai Schur and exploited by Hermann Weyl, and the methods involved are purely algebraic. Since $SU(n) \subset Sl(n, \mathbb{C}) \subset Gl(n, \mathbb{C})$, we will have constructed representations of the groups $SU(n)$. We will see that these representations are irreducible, and, in fact, are all the irreducible representations of $SU(n)$. To prove this fact, we will need some detailed information about the structure of the group $Sl(n, \mathbb{C})$, a little bit of complex analysis and some information about representations of Lie algebras. Many of the theorems have a broad range of validity. We shall try to adhere to the policy of formulating the results as theorems about general Lie groups, but proving them in the special cases needed. Having collected our results, we will then describe some of the applications to nuclear and elementary particle physics.
+
+\section{The representation of \texorpdfstring{$Gl(V)$}{Gl(V)} on the \texorpdfstring{$r$}{r}-fold tensor product}
+
+Let $V$ be a finite-dimensional vector space. The vector space $V \otimes V$ is spanned by decomposable tensors of the forms $\mathbf{x} \otimes \mathbf{y}$, where $\mathbf{x}$ and $\mathbf{y}$ are vectors in $V$. The symmetric group on two letters, $S_2$, acts on $V \otimes V$ by the formula
+\[(12) \mathbf{x} \otimes \mathbf{y} = \mathbf{y} \otimes \mathbf{x}\]
+on decomposable tensors and extending linearly to all tensors. The group $S_2$ has two irreducible (one-dimensional) representations: the trivial representation and the sgn representation in which (12) is sent into $-1$. Correspondingly, the space $V \otimes V$ decomposes into the direct sum $V \otimes V = S^2(V) \oplus \Lambda^2 V$ where $S^2 V$ consists of
+% Source PDF 261
+\origpage{247}%
+symmetric tensors and the space $\Lambda^2 V$ consists of anti-symmetric tensors. The space $S^2 V$ is spanned by vectors of the form $\frac{1}{2}(\mathbf{x} \otimes \mathbf{y} + \mathbf{y} \otimes \mathbf{x})$ and is a direct sum of $\frac{1}{2}n(n+1)$ copies of the trivial irreducible representation of $S_2$ while $\Lambda^2 V$ is spanned by tensors of the form $\frac{1}{2}(\mathbf{x} \otimes \mathbf{y} - \mathbf{y} \otimes \mathbf{x})$ and is thus a direct sum of $\frac{1}{2}n(n-1)$ copies of the sgn representation of $S_2$. Here $n = \dim V$. Notice that if $\dim V = 1$ then there are no anti-symmetric tensors, i.e. $\Lambda^2 V = 0$. If $A$ is a linear transformation on $V$ then $A$ acts on $V \otimes V$ by sending $\mathbf{x} \otimes \mathbf{y}$ into $A\mathbf{x} \otimes A\mathbf{y}$ (and extending linearly to all tensors). This action commutes with the action of $S_2$. In fact,
+\[A(12)\mathbf{x} \otimes \mathbf{y} = A(\mathbf{y} \otimes \mathbf{x}) = A\mathbf{y} \otimes A\mathbf{x} = (12)A\mathbf{x} \otimes A\mathbf{y} = (12)A(\mathbf{x} \otimes \mathbf{y}).\]
+Thus the group, $Gl(V)$, of all linear transformations of $V$, acts on $V \otimes V$ in such a way that all of its elements commute with the action of $S_2$. In particular, each of the spaces $S^2 V$ and $\Lambda^2 V$ is invariant under the action of $Gl(V)$. It is not hard to check directly that the representation of $Gl(V)$ on each of these subspaces is irreducible. The purpose of the present section is to develop the corresponding facts when the two-fold tensor product, $V \otimes V$, is replaced by the $r$-fold tensor product $V \otimes \cdots \otimes V$.
+
+Let $T_r V$ denote the space $V \otimes \cdots \otimes V$ ($r$ times). Thus $T_r V$ is spanned by the decomposable tensors $\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r$. The group $S_r$ acts on the set of such decomposable tensors by
+\[s(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{v}_{s^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{s^{-1}(r)}, \quad s \in S_r.\]
+In other words, regard the set of entries $\mathbf{v}_1, \dots, \mathbf{v}_r$ occurring in the decomposable tensor as a function from the $r$-element set $\{1, \dots, r\}$ to $V$ and let $S_r$ act as it usually does on functions. From this point of view it is clear that we do indeed have a group action, but we repeat the proof:
+\[\begin{aligned} s(t(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r)) &= s(\mathbf{v}_{t^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{t^{-1}(r)}) \\ &= \mathbf{v}_{t^{-1}s^{-1}(1)} \otimes \cdots \otimes \mathbf{v}_{t^{-1}s^{-1}(r)} \\ &= (st)(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r). \end{aligned}\]
+We emphasize that the elements of $S_r$ permute the positions of the vectors occurring in the tensor product but do not change the vectors themselves. For example, when $r = 3$,
+\[(123)(\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z}) = \mathbf{z} \otimes \mathbf{x} \otimes \mathbf{y}.\]
+It is clear that this action of $S_r$ on decomposable tensors extends by linearity to give a representation of $S_r$ on $T_r V$.
+
+If $A$ is a linear transformation on $V$ we define the transformation $T_r A$ on $T_r V$ by
+\[T_r A(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = A\mathbf{v}_1 \otimes \cdots \otimes A\mathbf{v}_r\]
+for decomposable tensors and extending by linearity to all of $T_r V$. It is clear that every transformation of the form $T_r A$ commutes with the action of any $s \in S_r$.
+
+It is also clear that
+\[T_r AB = T_r A T_r B\]
+so we get a representation of $Gl(V)$ on $T_r V$. The main task of the next two sections is to
+% Source PDF 262
+\origpage{248}%
+show that the representation of $Gl(V)$ on $T_r V$ is completely reducible and to describe its decomposition into irreducibles.
+
+\section{\texorpdfstring{$Gl(V)$}{Gl(V)} spans \texorpdfstring{$\Hom_{S_r}(T_r V,T_r V)$}{HomSr(Tr V,Tr V)}}
+
+Let $S^r V$ denote the subspace of $T_r V$ consisting of symmetric tensors, i.e. those $w \in T_r V$ which satisfy $sw = w$ for all $s \in S_r$. There is an obvious projection operator from $T_r V$ to $S^r V$ given by averaging over $S_r$:
+
+Namely, set
+\[\&w = \frac{1}{r!} \sum sw\]
+where the sum ranges over all $s$ in $S_r$. Let us denote $\&(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r)$ by $\mathbf{v}_1 \cdots \mathbf{v}_r$, and, if some of the $\mathbf{v}$'s are repeated, use the power notation; so, for example, $\&(\mathbf{e} \otimes \mathbf{e} \otimes \mathbf{e} \otimes \mathbf{f} \otimes \mathbf{f}) = \mathbf{e}^3 \mathbf{f}^2$. With this notation, if $\mathbf{e}_1, \dots, \mathbf{e}_n$ is a basis of $V$ then the elements
+\[\mathbf{e}_1^{k_1} \mathbf{e}_2^{k_2} \cdots \mathbf{e}_n^{k_n}\]
+form a basis of $S^r V$ as the $k = (k_1, \dots, k_n)$ range over all $n$-tuplets of non-negative integers $k_i$ with $k_1 + \cdots + k_n = r$. The dimension of $S^r V$ is equal to the number of such possible $k$. We can count them as follows. For each $k_i$ write a sequence of $k_i X$'s followed by a slash, $/$, to separate the sequence of $X$'s from the next $k_{i+1} X$'s. Thus, for example, corresponding to 5-tuple $(7, 2, 0, 1, 3)$ we write
+\[XXXXXXX/XX//X/XXX.\]
+We can recover the original $n$-tuplet from a knowledge of the position of the slashes. The total number of symbols, $X$'s and slashes, is $n + r - 1$, and there are $n - 1$ slashes which can occupy any positions. Thus the number of $k$'s is the same as the number of ways of selecting $n - 1$ objects from $n + r - 1$ so
+\[\dim S^r V = \binom{n + r - 1}{n - 1} = \frac{n(n + 1) \cdots (n + r - 1)}{r!}.\]
+Thus, for example, if $\dim V = 3$ then
+\[\dim S^3 V = 10.\]
+Let $a_1, \dots, a_n$ be numbers and set $\mathbf{v} = a_1 \mathbf{e}_1 + \cdots + a_n \mathbf{e}_n$. Then
+\[\mathbf{v}^r = \&(\mathbf{v} \otimes \cdots \otimes \mathbf{v}) = \sum k_1! \cdots k_n! a_1^{k_1} \cdots a_n^{k_n} \mathbf{e}_1^{k_1} \cdots \mathbf{e}_n^{k_n}.\]
+As the $a$'s vary, the $\mathbf{v}$'s range over all of $V$. We claim that the elements of the form $\mathbf{v}^r$ span all of $S^r V$; in other words that
+
+every element of $S^r V$ can be written as a linear combination of elements of the form $\mathbf{v}^r$.
+
+% Source PDF 263
+\origpage{249}%
+Indeed, let $W$ denote the subspace spanned by all the $v^r$. We must show that $W = S^r V$. For this it suffices to show that all the elements $e_1^{k_1} \cdots e_r^{k_r}$ lie in $W$. But the limit of elements in $W$ lie in $W$ since $W$ is a subspace. So if we apply the differential operator $(\partial/\partial a_1)^{k_1} \cdots (\partial/\partial a_n)^{k_n}$ to the above formula for $v^r$ we find that a non-zero multiple of $e_1^{k_1} \cdots e_n^{k_n}$ and hence $e_1^{k_1} \cdots e_n^{k_n}$ itself lies in $W$.
+
+We now turn to the question of describing all elements of $\Hom (T_r V, T_r V)$ which commute with $S_r$. For this purpose it is convenient to make the following identification. The space $\Hom (V, V)$ of all linear transformations of $V$ is itself a vector space so we can form its 'tensor power'
+\[T_r(\Hom (V, V)) = \Hom (V, V) \otimes \Hom (V, V) \otimes \cdots \otimes \Hom (V, V) \quad (r \text{ times}).\]
+We can define the map $\phi: T_r(\Hom (V, V)) \rightarrow \Hom (T_r V, T_r V)$ by
+\[\phi(\mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r)(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_1 \mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_r \mathbf{v}_r\]
+on decomposable elements, and extending by linearity (in the $\mathbf{A}$'s and in the $\mathbf{v}$'s). It is clear that
+\[\phi(\mathbf{A}_1 \mathbf{B}_1 \otimes \cdots \otimes \mathbf{A}_r \mathbf{B}_r) = \phi(\mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r) \phi(\mathbf{B}_1 \otimes \cdots \otimes \mathbf{B}_r)\]
+where the multiplications on the left are in $\Hom (V, V)$ and the multiplication on the right is in $\Hom (T_r V, T_r V)$. It is easy to see that the map $\phi$ is injective, and since $\Hom (T_r V, T_r V)$ and $T_r \Hom (V, V)$ both have the same dimension, $n^{2r}$, we see that $\phi$ is an isomorphism. The symmetric group acts on $T_r V$. Thus each element of $S_r$ defines an element of $\Hom (T_r V, T_r V)$; and in particular each $s$ in $S_r$ acts on $\Hom (T_r V, T_r V)$ by conjugation, sending $Y \in \Hom (T_r V, T_r V)$ into $sYs^{-1}$. The symmetric group also acts on $T_r \Hom (V, V)$ when we regard $\Hom (V, V)$ as a vector space. We claim that
+\[\phi(sX) = s\phi(X)s^{-1} \quad \text{for any } X \in T_r \Hom (V, V) \text{ and } s \in S_r.\]
+To prove this, it suffices to check it on decomposable $X = \mathbf{A}_1 \otimes \cdots \otimes \mathbf{A}_r$ and evaluate both sides on decomposable $\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r$. Now
+\[sX = \mathbf{A}_{s^{-1}(1)} \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}\]
+so
+\[\phi(sX)\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r = \mathbf{A}_{s^{-1}(1)}\mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}\mathbf{v}_r\]
+while
+\[s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{v}_{s(1)} \otimes \cdots \otimes \mathbf{v}_{s(r)}\]
+so
+\[\phi(X)s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_1 \mathbf{v}_{s(1)} \otimes \cdots \otimes \mathbf{A}_r \mathbf{v}_{s(r)}\]
+so that
+\[s\phi(X)s^{-1}(\mathbf{v}_1 \otimes \cdots \otimes \mathbf{v}_r) = \mathbf{A}_{s^{-1}(1)}\mathbf{v}_1 \otimes \cdots \otimes \mathbf{A}_{s^{-1}(r)}\mathbf{v}_r\]
+as was to be proved.
+
+Now an element $Y$ of $\Hom (T_r V, T_r V)$ commutes with all $s \in S_r$, i.e. belongs to $\Hom _{S_r}(T_r V, T_r V)$ if and only if $sYs^{-1} = Y$ for all $s \in S_r$. If $Y = \phi(X)$ this means that $sX = X$ for all $s \in S_r$; in other words that $X$ lies in $S^r(\Hom (V, V))$. We thus see that
+\[\Hom _{S_r}(T_r V, T_r V) = \phi(S^r(\Hom (V, V))).\]
+% Source PDF 264
+\origpage{250}%
+Now $S^r \Hom (V, V)$ is spanned by elements of the form $\mathbf{A} \otimes \mathbf{A} \otimes \cdots \otimes \mathbf{A}$ and the image under $\varphi$ of such an element is just $T_r A$. Thus the set of elements of the form $T_r A$, as $A$ ranges over $\Hom (V, V)$ spans $\Hom _{S_r}(T_r V, T_r V)$. The group $Gl(V)$ consists of those $A$ in $\Hom (V, V)$ which are invertible. The set of linear combinations of $T_r A$, as $A$ ranges over $Gl(V)$, will span a subspace of $\Hom _{S_r}(T_r V, T_r V)$. On the other hand, any linear transformation can be approximated as closely as we like by an invertible transformation. Hence every element of $\Hom _{S_r}(T_r V, T_r V)$ can be approximated by a linear combination of $T_r A$ as the $A$ range over $Gl(V)$ and hence the subspace spanned by these linear combinations must already be the whole space. We have thus proved
+
+the space of linear combinations of $T_r A$, $A \in Gl(V)$ is all of $\Hom _{S_r}(T_r V, T_r V)$.
+
+\section{Decomposition of \texorpdfstring{$T_r V$}{Tr V} into irreducibles}
+
+Let $F_1, \dots, F_p$ be the various inequivalent irreducible representations of $S_r$. We can decompose $T_r V$ into a direct sum of irreducibles under $S_r$ and collect together all the irreducibles equivalent to a given irreducible representation. That is, we can write
+\[T_r V = W_1 \oplus W_2 \oplus \cdots \oplus W_p\]
+where $W_1$ is a direct sum of $m_1$ irreducible subspaces all equivalent to $F_1$, $W_2$ is a direct sum of $m_2$ irreducible subspaces all equivalent to $F_2$, etc., with possibly some of the $m_i = 0$, in which case the corresponding $W_i$ do not occur. No element of $\Hom _{S_r}(T_r V, T_r V)$ can carry any vector in $W_i$ out of $W_i$ so that every element of $\Hom _{S_r}(T_r V, T_r V)$ is a direct sum of operators on each $W_i$, and commuting with $S_r$ there. Conversely, given an element of $\Hom _{S_r}(W_i, W_i)$ for each $i$, we can take the direct sum of these operators to get an operator of $T_r V$ which commutes with $S_r$. Thus $\Hom _{S_r}(T_r V, T_r V) = \oplus \Hom _{S_r}(W_i, W_i)$.
+
+Let us write
+\[W_i = U_i \otimes F_i\]
+where $U_i = \mathbb{C}^{m_i}$. By equation (6.6) of Chapter~2 we know that the linear combinations of the linear transformations coming from elements of $S_r$ on $F_i$ span all of $\Hom (F_i, F_i)$. Thus, if $L \in \Hom _{S_r}(W_i, W_i)$, then $L$ must commute with all transformations of the form $I \otimes Q$, where $Q$ is any transformation of $F_i$. (Let us drop the subscript $i$ temporarily in the discussion, since the argument holds for every $i$.) Now any transformation of the form $P \otimes I$ commutes with all $I \otimes Q$, since
+\[\begin{aligned} (P \otimes I)(I \otimes Q)(u \otimes f) &= (P \otimes I)(u \otimes Q f) = Pu \otimes Q f \\ &= (I \otimes Q)(Pu \otimes f) \\ &= (I \otimes Q)(P \otimes I)(u \otimes f). \end{aligned}\]
+Conversely, if $f_1, \dots, f_N$ is a basis of $F$, then we may write
+\[L(u \otimes f_i) = \sum_j L_{ij} u_i \otimes f_j\]
+as the most general operator on $U \otimes F$, where $L_{ij} \in \Hom (U, U)$. Let $\pi_1$ be the
+% Source PDF 265
+\origpage{251}%
+projection operator of $F$ onto the subspace spanned by $f_1$ given by $\pi_1(f_j) = 0, j \neq 1$, $\pi_1(f_1) = f_1$. Then $(I \otimes \pi_1)(u \otimes f_1) = u \otimes f_1$, so the condition $(I \otimes \pi_1)L = L(I \otimes \pi_1)$ implies that
+\[L(u \otimes f_1) = L_{11}u \otimes f_1\]
+and similarly $L(u \otimes f_i) = L_{ii}u \otimes f_i$ for each $i$. Let $\pi_{ij}f_i = f_j$, $\pi_{ij}f_j = f_i$. Then we see that $L_{ii} = L_{jj}$ is the same operator, say $P$. Thus $L = P \otimes I$.
+
+We thus see that $\Hom _{S_r}(W, W) \sim \Hom (U, U)$. We thus write
+\[\Hom _{S_r}(T_r V, T_r V) = \oplus \Hom (U_i, U_i).\]
+Now suppose that $R \in \Hom (T_r V, T_r V)$ commutes with all elements of $\Hom _{S_r}(T_r V, T_r V)$. In terms of the decomposition
+\[T_r(V) = \oplus W_i = \oplus U_i \otimes F_i\]
+let us write $R$ in 'block form' as
+\[R = (R_{ij})\]
+where $R_{ij} \in \Hom (W_j, W_i)$. The assumption that $R$ commutes with all of $\Hom _{S_r}(T_r V, T_r V)$ says that
+\[R_{ij} = (P_j \otimes I) = (P_i \otimes I)R_{ij},\]
+where the $P_i$ and $P_j$ can be chosen independently for $i \neq j$. Taking $P_i = I$ and $P_j = 0$ shows that $R_{ij} = 0$ if $i \neq j$ and $R_{ii}$ commutes with all the $P_i \otimes I$ on $W_i$. But then the argument that we gave above, this time with the roles of $U$ and $F$ interchanged, shows that $R$ must be of the form $R = R_1 + \dots + R_r$ with $R_i = I \otimes Q_i$ on $W_i$. But all such operators are linear combinations of elements coming from $S_r$. We thus have proved that
+
+if $R$ is a linear transformation which commutes with all of $\Hom _{S_r}(T_r V, T_r V)$, then $R$ is a linear combination of elements coming from $S_r$.
+
+Each $A \in Gl(V)$ determines $T_r A$ which then gives a linear operator on each $U_i$. Since $T_r AB = T_r A T_r B$, we see that we get a linear representation, $\rho_i$, of $Gl(V)$ on $U_i$. Since the linear combinations of the $T_r A$ span all of $\Hom _{S_r}(T_r V, T_r V)$, we see that the $\rho_i(A)$ span all of $\Hom (U_i, U_i)$. In particular, the representation $\rho_i$ of $Gl(V)$ on $U_i$ is irreducible.
+
+We claim that all the different $(\rho_i, U_i)$ are inequivalent. Indeed, if $L: U_i \xrightarrow{\sim} U_j$ commutes with all of $Gl(V)$, then for any $B \in \Hom (F_i, F_j)$, $L \otimes B: W_i \rightarrow W_j$ commutes with $\Hom _{S_r}(T_r V, \overline T_r V)$. But, by the preceding, this implies that $L \otimes B$ is a linear combination of the elements of $S_r$. But each such element leaves the spaces $W_i$ invariant. Hence $L = 0$. To summarize:
+
+There exist distinct irreducible representations $(\rho_i, U_i)$ of $Gl(V)$, each associated with a different representation of $(\sigma_i, F_i)$ of $S_r$. We have the decomposition
+\[T_r V = U_1 \otimes F_1 \oplus \dots \oplus U_p \otimes F_p.\]
+If $f_i = \dim F_i$ and $s_i = \dim U_i$, we see that each $T_r V$ decomposes, under $Gl(V)$ into a direct sum of $f_i$ copies of each $U_i$ and that $T_r V$ decomposes under $S_r$ into a direct sum of $s_i$ copies of each $F_i$. Some of the $s_i$ may equal zero, meaning that the corresponding $U_i$ do not occur.
+
+% Source PDF 266
+\origpage{252}%
+We can describe the Clebsch--Gordan decomposition for these irreducible representations of $Gl(V)$ in terms of the corresponding representations of $S_r$.
+
+Let $\mu$ parametrize the various irreducible representations of $S_m$ and let $\nu$ parametrize the various irreducible representations of $S_n$. Let $F_\lambda$ be a representation of $S_{m+n}$ and regard $S_m \times S_n$ as a subgroup of $S_{m+n}$. Suppose that for each $\lambda$
+\[F_\lambda | S_m \times S_n = \sum a_{\mu \nu}^\lambda F_\mu \otimes F_\nu.\]
+We claim that then
+\[U_\mu \otimes U_\nu = \sum a_{\mu \nu}^\lambda U_\lambda\]
+is the Clebsch--Gordan decomposition for $Gl(V)$. Indeed, let $l = m + n$ and write
+\[\begin{aligned} T_l V &= \oplus W_\lambda = \oplus U_\lambda \otimes F_\lambda \quad \text{under } S_l \\ &= \oplus U_\lambda \otimes (\oplus a_{\mu \nu}^\lambda F_\mu \otimes F_\nu) \quad \text{under } S_m \times S_n. \end{aligned}\]
+On the other hand, $T_l V = T_m V \otimes T_n V$ so, under $S_m \times S_n$, we have
+\[\begin{aligned} T_l V &= (\oplus W_\mu) \otimes (\oplus W_\nu) = (\oplus U_\mu \otimes F_\mu) \otimes (\oplus U_\nu \otimes F_\nu) \\ &= \oplus U_\mu \otimes U_\nu \otimes F_\mu \otimes F_\nu. \end{aligned}\]
+Comparing the ‘coefficients’ of the unique irreducible representation $F_\mu \otimes F_\nu$ of $S_m \times S_n$ gives the desired result.
+
+We thus see that the Clebsch--Gordan decomposition for these representations of $Gl(V)$ can be completely determined from facts about the representation theory of the various symmetric groups.
+
+\section{Computational rules}
+
+The following computational rules are easy to state but relatively hard to prove. Proofs will be given in Appendix~C. We will provide rules for
+
+(i) $\dim F_\lambda$, where $F_\lambda$ is the irreducible representation of $S_n$ associated with the diagram $\lambda$ (we have already described this in Chapter~2); and
+
+(ii) $\dim U_\lambda$, where $U_\lambda$ is the irreducible representation of $Gl(V)$ associated with $\lambda$ and $\dim V = d$.
+
+(iii) The Clebsch--Gordan decomposition:
+\[U_\mu \otimes U_\nu = \sum a_{\mu \nu}^\lambda U_\lambda.\]
+Recall that for any node in a Young diagram its ‘hook length’ is the sum of the nodes to the right of its plus the nodes underneath it plus one. Here is a Young diagram with the hook length printed at each node:
+\[\input{figures/young-252-1}\]
+Then for a Young diagram $\lambda$ with $n$ nodes
+\[\dim F_\lambda = \frac{n!}{\prod (\text{all hook lengths})}.\]
+% Source PDF 267
+\origpage{253}%
+Thus in the above example $n = 8$ and
+\[(i) \quad \dim F_\lambda = \frac{8!}{6 \cdot 4 \cdot 3 \cdot 4 \cdot 2} = 70.\]
+We shall see in the next section that if $\dim V = d$, no $U_\lambda$ can appear if $\lambda$ has more than $d$ rows. At the $i, j$ node of $\lambda$, put $d + j - i$, where $i$ is the row and $j$ is the column. Thus in the above diagram we would have
+\[\begin{array}{cccc}d&d+1&d+2&d+3\\ d-1&d&d+1&\\ d-2&&&\end{array}.\]
+Multiply all these numbers and divide by the product of the hook lengths. This gives $\dim U_\lambda$. Thus, if $d = 3$,
+\[(ii) \quad \dim U_\lambda = \frac{3 \cdot 4 \cdot 5 \cdot 6 \cdot 2 \cdot 3 \cdot 4}{6 \cdot 4 \cdot 3 \cdot 4 \cdot 2} = 15.\]
+Thus, if $\dim V = 3$ and
+\[\lambda=\input{figures/young-253-1},\]
+
+the 15-dimensional representation $U_\lambda$ occurs 70 times in $T_8 V$.
+
+(iii) The Clebsch--Gordan decomposition. Let $\lambda$ and $\mu$ be diagrams. Write down $\mu_1$, $1$'s, $\mu_2$, $2$'s, etc:
+\[\underset{\lambda}{\input{figures/young-253-2}}\qquad\underset{\mu}{\input{figures/young-253-3}}\quad\begin{matrix}1&1\\2&\end{matrix}.\]
+
+Add the $1$'s to $\lambda$ so as to be a legitimate diagram, with no two $1$'s in the same column:
+\[\input{figures/young-253-4}\quad \input{figures/young-253-5}\quad \input{figures/young-253-6}\quad \input{figures/young-253-7}\quad \input{figures/young-253-8}\]
+
+Now add the $2$'s so as to be a legitimate diagram, with no two $2$'s in the same column.
+\[\underset{\text{discard}}{\input{figures/young-253-9}}\qquad \underset{\text{keep}}{\input{figures/young-253-10}}\qquad \underset{\text{keep}}{\input{figures/young-253-11}}\qquad\cdots\]
+
+Continue. Discard any diagram which, when reading from right to left in successive rows, has the $j$th $2$ appearing before the $j$th $1$, or the $j$th $3$ appearing before the $j$th $2$, etc.,
+% Source PDF 268
+\origpage{254}%
+for all integers and any $j$. Erase the numbers in the added nodes. The diagrams so obtained, counted with multiplicity, give the Clebsch--Gordan coefficients. Example:
+\[\begin{aligned}\lambda&=\input{figures/young-254-1}\\[4pt]\mu&=\input{figures/young-254-2}=\begin{matrix}1\\2\end{matrix}\end{aligned}\qquad\qquad \input{figures/young-254-3}\quad \input{figures/young-254-4}\]
+so
+\[U_{\input{figures/young-254-5}}\otimes U_{\input{figures/young-254-6}}=U_{\input{figures/young-254-7}}\otimes U_{\input{figures/young-254-8}}.\]
+(Check the dimensions on both sides of this equation when $d = 3$.)
+
+\section{Description of tensors belonging to \texorpdfstring{$W_\lambda$}{Wλ}}
+
+In this section we make use of the notations and arguments of Section~2.8. We advise the reader to review that section before proceeding.
+
+Let $\lambda$ be a Young diagram and $F_\lambda$ the corresponding irreducible representation of $S_r$. We know that $T_r V$ has a component $W_\lambda = U_\lambda \otimes F_\lambda$. We now wish to describe which tensors actually belong to $W_\lambda$. More precisely, let $t$ be a tableau of type $\lambda$. For any $\phi \in \Hom _{S_r}(F_\lambda, T_r V)$, the element $\phi(\mathbf{e}_t)$ will be in $W_\lambda$. We would like to describe the set of all such tensors as $\phi$ ranges over all of $\Hom _{S_r}(F_\lambda, T_r V)$. In terms of the decomposition $T_r V = \oplus W_\lambda$ and $W_\lambda = U_\lambda \otimes F_\lambda$, these elements will, of course, all lie in $W_\lambda$ and be of the form $u \otimes \mathbf{e}_t$. But we would like a more transparent description in terms of the symmetry properties of the tensor. We claim the following: let $R_t$ denote the subgroup of $S_r$, which is the isotropy subgroup of $\{t\}$ (so that $\pi \in R_t$ if and only if $\pi$ permutes the elements in the various rows of $t$). Let $C_t$ be the subgroup permuting the elements of the columns of $t$. Set
+\[B_t = \sum_{\pi \in R_t} \pi\]
+\[A_t = \sum_{\sigma \in C_t} (\sgn  \sigma) \sigma\]
+and
+\[E_t = A_t B_t\]
+% Source PDF 269
+\origpage{255}%
+so
+\[\begin{gathered} E_t = \sum_{\substack{\sigma \in C_t \\ \pi \in R_t}} (\sgn  \sigma) \sigma \pi. \end{gathered}\]
+(The elements $A_t$, $B_t$ and $E_t$ are in the 'group algebra' of $S_r$ -- the space of linear combinations of group elements. We can think of this space as $\mathscr{F}(S_r)$ -- the space of functions on $S_r$ if we identify the group element $\tau$ with the delta function $\delta_\tau$.)
+
+The element $E_t$ acts on $T_r V$ and we claim that
+\[U_\lambda \otimes \mathbf{e}_t = \{\phi(\mathbf{e}_t), \phi \in \Hom _{S_r}(F_\lambda, T_r V)\} = E_t(T_r V).\]
+In other words, we claim that the desired set of tensors is precisely the image of $T_r V$ under $E_t$. For example, if $t = \input{figures/young-255-1}$, then we claim that the corresponding space $\{\phi(\mathbf{e}_t)\}$ is spanned by all tensors of the form
+\[\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z} + \mathbf{y} \otimes \mathbf{x} \otimes \mathbf{z} - \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x} - \mathbf{z} \otimes \mathbf{x} \otimes \mathbf{y}\]
+while if $t = \input{figures/young-255-2}$ we would get the space spanned by all tensors of the form
+\[\mathbf{x} \otimes \mathbf{y} \otimes \mathbf{z} + \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x} - \mathbf{y} \otimes \mathbf{x} \otimes \mathbf{z} - \mathbf{z} \otimes \mathbf{y} \otimes \mathbf{x}.\]
+To prove the claim, we first point out that for any $\pi \in S_r$
+\[\pi B_t = B_t \text{ if and only if } \pi \in R_t, \text{ i.e. if and only if } \pi\{t\} = \{t\}.\]
+Thus the map of $S_r \cdot B_t \rightarrow M_\lambda$ sending $\pi B_t$ into $\{\pi t\} = \pi\{t\}$ is well defined. This extends to an identification of the space $\{(S_r \cdot B_t)\}$ of all expressions $(\sum_{\pi \in S_r} a_\pi \pi) \cdot B_t \rightarrow \mathscr{F}(M_\lambda)$ sending $(\sum a_\pi \pi) \cdot B_t$ into $\sum a_\pi \delta_{\pi\{t\}}$. Under this map, $E_t = A_t \cdot B_t$ goes into $\mathbf{e}_t$. Now $F_\lambda$ is spanned by all linear combinations of $\tau \mathbf{e}_t$ as $\tau$ ranges over all of $S_r$. Since $F_\lambda$ is irreducible, this means that we can identify $F_\lambda$ with the space of all left multiples of $E_t$ in the 'group ring' $F(S_r)$ of $S_r$, i.e. with the set of all expressions $f \cdot E_t$, where $f = \sum a_\tau \tau$.
+
+We let $L_t$ denote this space. In Chapter~2 we proved that multiplication by $E_t$ on $F_\lambda$ carries every element into some multiple of $\mathbf{e}_t$, hence left multiplication by $E_t$ on $L_t$ carries every element into some multiple of $E_t$. In particular,
+\[E_t^2 = c_\lambda E_t\]
+where $c_\lambda$ is some constant. We claim that $c_\lambda \neq 0$. In fact, let $f_\lambda = \dim L_t = \dim F_\lambda$. We claim that
+\[c_\lambda = \frac{r!}{f_\lambda}.\]
+Indeed, consider the operation $\alpha$ of right multiplication by $E_t$ on the group ring, i.e.
+\[\alpha(f) = f E_t.\]
+Then $\alpha(\mathscr{F}(S_r)) \subset L_t$ and, for each $g E_t \in L_t$,
+\[\alpha(g E_t) = g E_t E_t = c_\lambda g E_t.\]
+% Source PDF 270
+\origpage{256}%
+Thus, if we choose a basis of $\mathscr{F}(S_r)$ whose first $f_\lambda$ elements form a basis of $L_t$, we see that
+\[\tr  \alpha = f_\lambda c_\lambda,\]
+since the matrix of $\alpha$ with respect to this basis has $c_\lambda$ on the first $f_\lambda$ diagonal elements and zero elsewhere. On the other hand, if we write
+\[E_t = \sum (\sgn  \sigma) \sigma \pi,\]
+the only term in this sum which is a multiple of the identity $e$ is the term corresponding to $\sigma = e$ and $\pi = e$. Indeed, if $\sigma \pi = \mathbf{e}$, then $\sigma^{-1} = \pi$ is a permutation of $t$ which preserves both the rows and the columns of $t$ and hence must be the identity. Let us now choose the basis of $\mathscr{F}(S_r)$ consisting of the elements $\tau$, as $\tau$ ranges over $S_r$. Then the $\tau$ component of $\tau E_t$ is exactly $\tau$. Thus $\alpha$ has 1 at all the diagonal elements relative to this basis. Thus
+\[\tr  \alpha = r!,\]
+proving that
+\[c_\lambda = r! / f_\lambda.\]
+Thus
+\[E_t \mathbf{e}_t = c_\lambda \mathbf{e}_t, \quad \text{with } c_\lambda = r! / f_\lambda \neq 0.\]
+Now let $\phi \in \Hom _{S_r}(F_\lambda, Z)$ for any representation space, $Z$, of $S_r$. Let
+\[x = \phi(\mathbf{e}_t).\]
+Then
+\[E_t x = E_t \phi(\mathbf{e}_t) = \phi(E_t \mathbf{e}_t) = c_\lambda \phi(\mathbf{e}_t) = c_\lambda x\]
+so
+\[x = E_t z, \quad \text{where } z = \frac{1}{c_\lambda} x.\]
+Conversely, for any $z$, the map $L_t \rightarrow Z$ sending $f E_t \rightarrow f E_t z$ is clearly an $S_r$ morphism from $L_t$ (and hence from $F_\lambda$) to $T_r V$. This proves our claim that the elements of $U_\lambda \otimes \mathbf{e}_t$ in $T_r E$ is spanned by all tensors of the form $E_t z$.
+
+Let $p$ be the number of rows in the Young diagram $\lambda$. The operation $A_t$ will involve complete anti-symmetrization with respect to certain tensor positions, namely those which correspond to $p$ entries of $t$ all lying in the same column. In particular,
+\[E_t z = A_t B_t z\]
+will be completely anti-symmetric in this position. For example, if $t = \input{figures/young-256-1}$.
+\[\begin{aligned} E_t(\mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3) &= A_t(\mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3 + \mathbf{x}_2 \otimes \mathbf{x}_1 \otimes \mathbf{x}_3) \\ &= \mathbf{x}_1 \otimes \mathbf{x}_2 \otimes \mathbf{x}_3 - \mathbf{x}_3 \otimes \mathbf{x}_2 \otimes \mathbf{x}_1 \\ &\quad + \mathbf{x}_2 \otimes \mathbf{x}_1 \otimes \mathbf{x}_3 - \mathbf{x}_3 \otimes \mathbf{x}_1 \otimes \mathbf{x}_2 \end{aligned}\]
+is completely anti-symmetric in the first and third positions.
+
+% Source PDF 271
+\origpage{257}%
+If $\dim V < p$, this cannot happen unless $E_t z = 0$. In fact, if $\mathbf{v}_1, \dots, \mathbf{v}_d$ is a basis of $V$, every tensor in $T_r V$ is a linear combination of tensors of the form $\mathbf{v}_{i_1} \otimes \cdots \otimes \mathbf{v}_{i_r}$, where the $\mathbf{v}_{i_j}$ are chosen from $\mathbf{v}_1, \dots, \mathbf{v}_d$. So it suffices to show that $E_t z = 0$ for a tensor of this form. But if $p > d$, then at least two of the $p$ anti-symmetric positions, say $i$ and $j$, must be occupied by the same $\mathbf{v}_i = \mathbf{v}_j$. Then $(ij)z = z$, since $\mathbf{v}_i = \mathbf{v}_j$, but $(ij)z = -z$, since $z$ is anti-symmetric in this position. Thus $z = 0$.
+
+On the other hand, suppose that $d \geq p$. Choose $z$ to be given as a product of the $\mathbf{v}_i$, where $\mathbf{v}_1$ occurs at all positions given by the entries in the first row of $t$, where $\mathbf{v}_2$ occurs at all positions corresponding to the entries in the second row of $t$, etc. Thus, for example, if
+\[t=\input{figures/young-257-1},\]
+choose
+\[z = \mathbf{v}_1 \otimes \mathbf{v}_2 \otimes \mathbf{v}_1 \otimes \mathbf{v}_2 \otimes \mathbf{v}_3 \otimes \mathbf{v}_1.\]
+Then $\pi z = z$ for any $\pi \in R_t$ and hence $B_t z$ is a positive multiple of $z$. But then $E_t Z = A_t B_t z$ is a positive multiple of $A_t z \neq 0$, since $v_1 \wedge \cdots \wedge v_p \neq 0$.
+
+Thus the non-zero $W_\lambda$ are those that correspond to Young diagrams having at most $d$ rows, where $d = \dim V$.
+
+Let $\lambda$ be a Young diagram. Let us choose a single Young tableau $t$ with this diagram. We have just proved that the space $E_t(T_r V)$ gives one copy of the irreducible representation $U_\lambda$. In particular the elements
+\[E_t(\mathbf{v}_{i_1} \otimes \cdots \otimes \mathbf{v}_{i_r})\]
+will span the space $E_t(T_r V)$ when $\mathbf{v}_1, \dots, \mathbf{v}_n$ is a basis of $V$ and the $i_j$ range from 1 to $n$. Of course these elements will not be linearly independent. We must select from among them to get a basis of $E_t(T_r V)$.
+
+Let us choose $t$ to be the tableau given by writing the integers $1, \dots, n$ in natural order from left to right in successive rows of $\lambda$. Thus for
+\[\input{figures/young-257-2}\]
+
+we take $t$ to be
+\[\input{figures/young-257-3}.\]
+We then will express the element
+\[E_t(\mathbf{v}_{i_1} \otimes \cdots \otimes \mathbf{v}_{i_r})\]
+by putting the $\mathbf{v}_{i_j}$ in order in the successive rows of $\lambda$. So, in the above example we
+% Source PDF 272
+\origpage{258}%
+would write
+\[E_t(\mathbf{v}_1 \otimes \mathbf{v}_2 \otimes \mathbf{v}_3 \otimes \mathbf{v}_4 \otimes \mathbf{v}_5 \otimes \mathbf{v}_6 \otimes \mathbf{v}_7)\]
+as
+\[\input{figures/young-258-1}\]
+
+and
+\[E_t(\mathbf{v}_1 \otimes \mathbf{v}_1 \otimes \mathbf{v}_1 \otimes \mathbf{v}_2 \otimes \mathbf{v}_2 \otimes \mathbf{v}_2 \otimes \mathbf{v}_3)\]
+as
+\[\input{figures/young-258-2}\]
+
+It is not hard to prove that the following elements form a basis. Arrange the vectors so that the subscripts $i_j$ are non-decreasing along the rows and strictly increasing on the columns of $\lambda$. Then the set of all such elements give a basis of $U_\lambda$. For example, if $\dim V = 3$ and
+\[\lambda=\input{figures/young-258-3},\]
+then
+\[\begin{gathered}\input{figures/young-258-4}\quad \input{figures/young-258-5}\quad \input{figures/young-258-6}\quad \input{figures/young-258-7}\\[6pt]\input{figures/young-258-8}\quad \input{figures/young-258-9}\quad \input{figures/young-258-10}\quad \input{figures/young-258-11}\end{gathered}\]
+
+form a basis for the eight-dimensional space
+\[E_{\input{figures/young-258-12}}(T_3 V),\]
+which we can take as a copy of
+\[U_{\input{figures/young-258-13}}.\]
+\section{Representations of \texorpdfstring{$Gl(V)$}{Gl(V)} and \texorpdfstring{$Sl(V)$}{Sl(V)} on \texorpdfstring{$U_\lambda$}{Uλ}}
+
+We now wish to examine the representations of $Gl(V)$ and $Sl(V)$ on $U_\lambda$ more closely. The main result, to be proved in Section~5.8, is that the $U_\lambda$ are all the irreducible finite-
+% Source PDF 273
+\origpage{259}%
+dimensional representations of $Sl(V)$. To prove this, we need some structural facts about $Sl(V)$. We may take $V = \mathbb{C}^d$ and so we study the groups
+\[Gl(d, \mathbb{C}) = Gl(\mathbb{C}^d) = \text{all invertible } d \times d \text{ matrices}\]
+and
+\[Sl(d, \mathbb{C}) = Sl(\mathbb{C}^d) = \text{all } d \times d \text{ matrices of determinant 1.}\]
+We let $N_+$ denote the subgroup consisting of all upper triangular matrices with ones on the diagonal. So
+\[N_+ = \left\{\begin{pmatrix}1&-&-&-&-&-&-\\&1&-&-&-&-&-\\&&1&-&-&-&-\\&&&\cdot&-&-&-\\&&&&\cdot&-&-\\&&&&&\cdot&-\\0&&&&&&1\end{pmatrix}\right\}\]
+Strictly speaking, we should write $N_+(d)$ if we wish to be precise. But $d$ will be held fixed throughout this section, so we will not need to make it explicit. Similarly, we let $N_-$ denote the group of lower triangular matrices with ones on the diagonal:
+\[N_+ = \left\{\begin{pmatrix}1&&&&&&0\\-&1&&&&&\\-&-&1&&&&\\-&-&-&\cdot&&&\\-&-&-&-&\cdot&&\\-&-&-&-&-&\cdot&\\-&-&-&-&-&-&1\end{pmatrix}\right\}\]
+Finally, let $\hat{H}$ denote the subgroup of all non-singular diagonal matrices, so $\delta \in \hat{H}$ looks like
+\[\delta = \left\{ \begin{pmatrix} \delta_1 & & \\ & \ddots & \\ & & \delta_d \end{pmatrix} \right\}\]
+For any matrix $A$, let $\Delta_i(A)$ denote the determinant of the $i \times i$ submatrix in the upper left corner, so if
+\[A = \begin{pmatrix} a_{11} & a_{12} & a_{13} & \cdots \\ a_{21} & a_{22} & a_{23} & \cdots \\ a_{31} & a_{32} & a_{33} & \cdots \\ \vdots & \vdots & \vdots & \vdots \end{pmatrix}\]
+then
+\[\Delta_1(A) = a_{11}\]
+% Source PDF 274
+\origpage{260}%
+\[\Delta_2(A) = a_{11}a_{22} - a_{12}a_{21} = \det \begin{pmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{pmatrix}\]
+\[\Delta_3(A) = \det \begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \\ a_{31} & a_{32} & a_{33} \end{pmatrix}\]
+etc. The main fact we will need is the so-called 'Gauss decomposition': if $A$ is a matrix with $\Delta_i(A) \neq 0$, $i = 1, \dots, d$, then there exist unique matrices
+\[C_+ \in N_+, \quad C_- \in N_- \quad \text{and} \quad \delta \in \hat{H},\]
+such that
+\[A = C_- \delta C_+.\]
+\medskip\noindent\emph{Proof}\enspace The uniqueness is easy: if
+\[C'_- \delta' C'_+ = A = C_- \delta C_+\]
+then
+\[C_-^{\prime-1} C_- = \delta' C'_+ C_+^{-1} \delta^{-1}.\]
+But the left-hand side of this equation is a lower triangular matrix with ones on the diagonal, while the right-hand side is upper triangular. The only way this can happen is for both sides to equal the identity. Thus
+\[C_- = C'_- \quad \text{and} \quad \delta' C'_+ C'_+ \delta^{-1} = I.\]
+This second equation implies that $\delta^{\prime-1} \delta = C'_+ C_+^{-1}$. Again, the left-hand side is diagonal and the right-hand side is upper triangular with 1's on the diagonal. This can only happen if $\delta = \delta'$ and $C_+ = C'_+$. This proves the uniqueness.
+
+To prove the existence, let us write a matrix $C \in N_+$ as
+\[C = \begin{pmatrix} 1 & x_{12} & x_{13} & \cdots \\ 0 & 1 & x_{23} & \cdots \\ \vdots & \vdots & \vdots & \end{pmatrix}\]
+and write out the equations which say that
+\[AC \text{ is lower triangular,}\]
+i.e. that
+\[(AC)_{ij} = 0 \text{ for } i < j.\]
+For example
+\[(AC)_{12} = a_{11}x_{12} + a_{12}\]
+and the equation
+\[a_{11}x_{12} + a_{12} = 0\]
+can be solved for $x_{12}$ since $a_{11} \neq 0$. Similarly
+\[(AC)_{13} = a_{11}x_{13} + a_{12}x_{23} + a_{13}\]
+\[(AC)_{23} = a_{21}x_{13} + a_{22}x_{23} + a_{23}\]
+% Source PDF 275
+\origpage{261}%
+so the conditions that $(AC)_{13} = 0$ and $(AC)_{23} = 0$ are a pair of linear equations for $x_{13}$ and $x_{23}$ which can be solved since $\Delta_2(A) \neq 0$. Proceeding this way it is clear that the conditions that the entries in the $k$th column of $AC$ above the diagonal all vanish is a system of linear equations for $x_{1k}, \dots, x_{k-1,k}$ which can be solved since $\Delta_{k-1}(A) \neq 0$. Thus $AC$ is a lower triangular matrix. Also, $\det(AC) = \det A = \Delta_d(A) \neq 0$, so that none of the diagonal entries of $AC$ can vanish. Thus we can write
+\[AC = C_- \delta \quad C_- \in N_-, \delta \in \hat{H}.\]
+Letting $C_+ = C^{-1}$ we get the desired decomposition.
+
+Notice that each of the conditions $\Delta_i(A) = 0$ defines a lower-dimensional set in $Sl(s, \mathbb{C})$ or $Gl(d, \mathbb{C})$. Thus, given any matrix $A$, we can always find a matrix $A^1$ arbitrarily close to $A$ and for which the conditions $\Delta_i(A^1) \neq 0$ are all satisfied. In particular, a continuous function on $Sl(d, \mathbb{C})$ or $Gl(d, \mathbb{C})$ is completely determined by its values on all matrices of the form $C_- \delta C_+$.
+
+We let $B$ (or $B_+$) denote the subgroup of all matrices of the form $\delta C_+$, i.e. of all non-singular upper triangular matrices. If $A_1$ and $A_2$ are two elements of $B$, then $A_1 A_2$ and $A_2 A_1$ have the same diagonal elements. Thus $A_1 A_2 A_1^{-1} A_2^{-1} \in N_+$. If $C_1$ and $C_2$ are two elements of $N_+$, then the entries in $C_1 C_2$ along the diagonal immediately above the main diagonal (i.e. at all the positions $i, i+1$) are obtained by adding the corresponding entries in $C_1$ and $C_2$. Thus $C_1 C_2$ and $C_2 C_1$ have the same entries in that diagonal, and $C_1 C_2 C_1^{-1} C_2^{-1}$ has zero there. Let $N'_+$ denote the group of all such matrices, i.e. all matrices of the form
+\[\begin{pmatrix} 1 & 0 & - & - & - & - \\ & 1 & - & - & - & - \\ & & \cdot & - & - & - \\ & & & \cdot & - & - \\ 0 & & & & \cdot & - \\ & & & & & 1 \end{pmatrix}\]
+If $D_1$ and $D_2$ are two matrices in $N'_+$, then the same argument shows that $D_1 D_2 D_1^{-1} D_2^{-1}$ has all zeros in the two diagonals above the main diagonal. That is, $D_1 D_2 D_1^{-1} D_2^{-1}$ belong to the subgroup $N''_+$ of all matrices of the form
+\[\begin{pmatrix} 1 & 0 & 0 & - & - & - & - & - \\ & 1 & - & - & - & - & - & - \\ & & \cdot & - & - & - & - & - \\ & & & \cdot & - & - & - & - \\ & & & & \cdot & - & - & - \\ & & & & & \cdot & 0 & 0 \\ & & & & & & 1 & 0 \\ 0 & & & & & & & 1 \end{pmatrix}\]
+Continuing this eventually gets us to the trivial, identity subgroup. We claim that this fact implies that
+% Source PDF 276
+\origpage{262}%
+the only irreducible finite-dimensional representations of $B$ are one dimensional.
+
+Indeed, this is a consequence of a general group theoretical result known as Lie's theorem. In order to formulate this result, we first need to make some general group theoretical definitions. Let $G$ be any group. The subgroup $[G, G]$ generated by all elements of the form $aba^{-1}b^{-1}$ is called the commutator subgroup of $G$. If $G$ is a topological group, the closure of $[G, G]$ is called the (first) derived subgroup of $G$ and is denoted by $G'$. Since
+\[c(aba^{-1}b^{-1})c^{-1} = cac^{-1}cbc^{-1}ca^{-1}c^{-1}cb^{-1}c^{-1}\]
+we see that $[G, G]$ and hence $G'$ is a normal subgroup of $G$. Notice that $G/G'$ is commutative.
+
+The $k$th derived subgroup, $G^{(k)}$, is defined inductively as
+\[G^{(k)} = (G^{k-1})'.\]
+A group $G$ is called \emph{solvable} if $G^{(k)} = \{e\}$ for some $k$. The smallest $k$ for which this holds is called the rank of $G$. Thus a solvable group of rank 1 is Abelian (and hence we know that its irreducible finite-dimensional representations are one dimensional). Lie's theorem states
+
+Let $G$ be a connected solvable group and $(\rho, V)$ a finite-dimensional irreducible representation of $G$. Then $V$ is one dimensional.
+
+(The reader may prefer to skip or postpone the proof of this basic theorem until after he sees how we will use it.)
+
+\medskip\noindent\emph{Proof}\enspace By induction on the rank. We know the theorem for all solvable groups of rank 1. Let us assume the theorem for all solvable groups of rank $k-1$. Let $G$ be a connected solvable group of rank $k$. Then $G'$ is connected and solvable of rank $k-1$. Choose some subspace $V_0$ of $V$ irreducible for $G'$. By induction, $V_0$ is one dimensional and hence there is some function $\lambda: G' \rightarrow \mathbb{C}$ such that
+\[\rho(b)v = \lambda(b)v \quad \text{for any } v \neq 0 \text{ in } V_0,\]
+and all $b \in G'$.
+
+Now for any $a \in G$ and $b \in G'$, we have $a^{-1}ba \in G'$. Therefore
+\[\begin{aligned} \rho(b)\rho(a)v &= \rho(a)\rho(a^{-1}ba)v \\ &= \rho(a)\lambda_a(b)v \\ &= \lambda_a(b)\rho(a)v \end{aligned}\]
+where $\lambda_a(b) = \lambda(a^{-1}ba)$. Thus $\rho(a)v$ is another simultaneous eigenvector of $G'$ with eigenvalues $\lambda_a(b)$. Since $V$ is finite dimensional, there are only finitely many possibilities for the values $\lambda_a(b)$, hence these values form a discrete set. Since $G$ is connected, they must all be equal, i.e. $\lambda_a(b) = \lambda(b)$ for all $a$ and $b$. This implies that the set of simultaneous
+% Source PDF 277
+\origpage{263}%
+eigenvectors, i.e. all $v$, such that
+\[\rho(b)v = \lambda(b)v\]
+is an invariant subspace, hence all of $V$.
+
+Now $\rho(b) = \lambda(b)I$ so $\det \rho(b) = \lambda(b)^n$, where $n = \dim V$. On the other hand,
+\[\det \rho(a_1 a_2 a_1^{-1} a_2^{-1}) = \det \rho(a_1) \rho(a_2) \rho(a_1)^{-1} \rho(a_2)^{-1} = 1.\]
+Thus $\det \rho(b) = 1$ for all $b \in [G, G]$ and hence for all $b \in G^1$. Thus $\lambda(b)^n = 1$. Since $G'$ is connected, this implies that $\lambda(b) \equiv 1$.
+
+Thus $\rho(b) = I$ for all $b \in G'$. This implies that $\rho$ gives a representation of the commutative group $G/G'$. By Schur's lemma, $V$ must be one dimensional.
+
+\section{Weight vectors}
+
+Let $(\rho, V)$ be a finite-dimensional representation of the group $Sl(d, \mathbb{C})$. A vector $v \in V$ is called a \emph{weight vector} if it is a simultaneous eigenvector for all the elements of the subgroup $H$, where $H$ denotes the subgroup of $\hat{H}$ consisting of those elements with determinant 1, i.e. $\delta_1, \dots, \delta_n = 1$. Thus $v$ is a weight vector if there exists some complex-valued function $\mu$ on $H$ such that
+\[\rho(\delta)v = \mu(\delta)v\]
+for all $\delta \in H$. This implies that
+\[\mu(\delta \delta^1) = \mu(\delta) \mu(\delta^1). \tag{7.1}\]
+Let us write
+\[\delta = \begin{pmatrix} \delta_1 & & \mathbf{0} \\ & \ddots & \\ \mathbf{0} & & \delta_d \end{pmatrix}\]
+Since $\delta_1 \dots \delta_d = 1$, we can use $\delta_1, \dots, \delta_{d-1}$ as coordinates on $H$ and (7.1) clearly implies that
+\[\mu(\delta) = \delta_1^{n_1} \dots \delta_{d-1}^{n_{d-1}} \tag{7.2}\]
+where the exponents $n_1, \dots, n_{d-1}$ are integers. It is more convenient not to single out the last coordinate and to write
+\[\mu(\delta) = \delta_1^{m_1} \dots \delta_d^{m_d} \tag{7.3}\]
+where the vector $\mathbf{m} = (m_1, \dots, m_d)$ is only determined up to adding a vector $\mathbf{r} = (r, \dots, r)$, i.e. $\mathbf{m}$ and $\mathbf{m} + \mathbf{r}$ determine the same $\mu$. The relation between (7.2) and (7.3) is
+\[n_i = m_i - m_d \quad \text{for } i = 1, \dots, d-1.\]
+% Source PDF 278
+\origpage{264}%
+For example, take $V = \mathbb{C}^d$ and let $\mathbf{e}_1, \dots, \mathbf{e}_d$ be the standard basis, and take the standard representation of $Sl(\mathbb{C}^d)$ on $\mathbb{C}^d$. Then
+\[\rho(\delta)\mathbf{e}_i = \delta_i\mathbf{e}_i\]
+so $\mathbf{e}_i$ is a weight vector with $\mathbf{m} = (0, \dots, 1, \dots, 0)$ with 1 in the $i$th position and zeros elsewhere. The $\mathbf{e}_i$ are clearly the only weight vectors in $\mathbb{C}^d$. If we take $V = T_3(\mathbb{C}^d)$ with the representation of $Sl(d, \mathbb{C})$ we have been considering above, then
+\[\input{figures/young-264-1}\]
+is a weight vector with $\mathbf{m} = (1, 1, 1, 0, \dots, 0)$, and
+\[\input{figures/young-264-2}\]
+is a weight vector with $\mathbf{m} = (2, 1, 0, \dots, 0)$. If $\lambda = (\lambda_1, \dots, \lambda_p)$ is an $r$th order diagram, then in the representation of $Sl(d, \mathbb{C})$ on $T_r(\mathbb{C}^d)$
+\[\input{figures/young-264-3}\]
+is a weight vector with $\mathbf{m} = (\lambda_1, \lambda_2, \dots, \lambda_p, 0, \dots, 0)$.
+
+A vector $v$ is called a \emph{maximal weight vector} if it is a weight vector and if it is left fixed by all the elements of $N_+$.
+
+Thus, in $\mathbb{C}^d$, the vector $\mathbf{e}_1$ is the only maximal weight vector since $\mathbf{e}_1$ is left fixed by all elements of $N_+$, while elements of $N_+$ move the remaining $\mathbf{e}_i$. For example
+\[\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \mathbf{e}_2 = \mathbf{e}_2 + \mathbf{e}_1.\]
+The element
+\[\input{figures/young-264-4}\]
+is a maximal weight vector. Indeed, any element of $N_+$ sends each $\mathbf{e}_i$ into $\mathbf{e}_i + ($a combination of $\mathbf{e}_j$ with $j < i$). Now replacing any $\mathbf{e}_i$ by an $\mathbf{e}_j$ with $j < i$ in the above expression will give zero, since we will get a column with a repeated vector.
+
+If $v$ is a maximal weight vector, it is a simultaneous eigenvector for all of $B_+ = H \cdot N_+$. Conversely, let $v$ be a simultaneous eigenvector for $B_+$. Thus $\rho(n)v = \lambda(n)v$ for all $n \in N_+$. But every element of $N_+$ can be written as a commutator of elements of $B_+$. This implies that $\lambda(n) = 1$. Thus
+
+$v$ is a maximal weight vector if and only if it is a simultaneous eigenvector of $B_+$.
+
+% Source PDF 279
+\origpage{265}%
+If $(\rho, W)$ is a finite-dimensional representation of $Sl(d, \mathbb{C})$, choose a subspace $W_0$ which is irreducible under $B_+$. Since $B_+$ is solvable, by Lie's theorem, this is one dimensional. Thus we have proved
+
+every finite-dimensional representation of $Sl(d, \mathbb{C})$ has a maximal weight vector.
+
+We will now show that an irreducible representation $(\sigma, W)$ of $Sl(d, \mathbb{C})$ possesses a unique maximal weight vector (up to multiples); in other words, that there is a unique one-dimensional subspace of vectors $w$ in $W$ satisfying
+\[\sigma(\delta C_+)v = \mu(\delta)v\]
+for all $\delta \in H$, $C_+ \in N_+$. Furthermore, we will prove that the function $\mu$ completely determines the representation $(\sigma, W)$ up to equivalence.
+
+For this we recall from Chapter~2 that we have an $Sl(d, \mathbb{C})$ morphism from $W \otimes W^* \rightarrow \mathscr{F}(Sl(d, \mathbb{C}))$ sending $w \otimes l$ into $f_w^l$, where
+\[f_w^l(a) = \langle \rho(a^{-1})w, l \rangle\]
+for $w \in W$, $l \in W$ and $a \in Sl(d, \mathbb{C})$. Fix some $l \in W^*$. Let $\mathscr{F}_w^l$ denote the space of functions $f_w^l$ as $w$ ranges over $W$. We know that $\mathscr{F}_w^l$ is a subspace of $\mathscr{F}(Sl(d, \mathbb{C}))$ which is invariant, and the representation of $Sl(d, \mathbb{C})$ on $\mathscr{F}_w^l$ is equivalent to its representation on $W$. Furthermore, each of the functions $f_w^l$ is continuous, and hence determined by its values on elements $a$ of the form $a = C_- \delta C_+$.
+
+Now choose $l \in W^*$ to be a 'minimal weight vector' for the representation on $W^*$, i.e.
+\[\rho^{*-1}(C_- \delta)l = \nu(\delta)l = \nu(\delta)l\]
+for $C_- \in N_-$ and $\delta \in H$. By Lie's theorem, we know that such an $l \neq 0$ exists. Then
+\[\begin{aligned} f_w^l(C_+ \delta C_-) &= \langle \rho(C_+ \delta C_-)^{-1}w, l \rangle = \langle \rho(C_+^{-1})w, \rho^{*-1}(C_- \delta)l \rangle \\ &= \nu(\delta) f_w^l(C_+). \end{aligned}\]
+If we choose $w = v$ to be a maximal weight vector, we have
+\[f_v^l(C_+ \delta C_-) = \langle \rho(C_+ \delta)^{-1}v, f(C_-)^{*-1}l \rangle = \mu(\delta^{-1}) \langle v, l \rangle.\]
+The function $f_v^l$ cannot vanish on all $C_+ \delta C_-$ for then it would vanish on all of $Sl(d, \mathbb{C})$ by continuity, contradicting the fact that $f_v^l \neq 0$. So $\langle v, l \rangle \neq 0$. We may choose $v$ so that $\langle v, l \rangle = 1$. Then
+\[f_v^l(\delta) = \mu(\delta^{-1}) = \nu(\delta).\]
+This shows that the function $\mu$ is completely determined -- having chosen a minimal weight vector $l$, with corresponding function $\nu$, we must have $\mu(\delta) = \nu(\delta^{-1})$ which also shows that $v$ is unique. Now consider the function $f_v^l \in \mathscr{F}_w^l$. It is completely determined by the formula
+\[f_v^l(C_+ \delta C_-) = \mu(\delta^{-1}).\]
+% Source PDF 280
+\origpage{266}%
+Let $r$ denote the regular representation of $G = Sl(d, \mathbb{C})$ on $\mathscr{F}(G)$. Thus
+\[(r(b)f)(a) = f(b^{-1}a).\]
+The set of all linear combinations of elements of the form
+\[\rho(b)f_v^l\]
+is an invariant subspace of $\mathscr{F}_w^l$ and hence must coincide with $\mathscr{F}_w^l$ as $\mathscr{F}_w^l$ is irreducible. It is also equivalent to $W$. Since any maximal weight vector gives rise to a function which must be a multiple of $f_v^l$, we see that there is a unique one-dimensional space of maximal weight vectors. We have thus proved the following.
+
+Let $(\rho, W)$ be an irreducible finite-dimensional representation of the group $G = Sl(d, \mathbb{C})$. Then it has a unique one-dimensional space of maximal weight vectors and a corresponding function $\mu$. Define the function $f \in \mathscr{F}(G)$ by the formula
+\[f(C_+ \delta C_-) = \mu(\delta^{-1})\]
+and extend by continuity to all of $G$. The space $\mathscr{F}^\mu$ of linear combinations of the $r(a)f$ forms a finite-dimensional subspace of $\mathscr{F}(G)$ and the representation of $G$ on $\mathscr{F}^\mu$ is equivalent to $(\rho, W)$. In particular, every irreducible representation of $G$ is determined, up to equivalence, by its function $\mu$.
+
+\section{Determination of the irreducible finite-dimensional representations of \texorpdfstring{$Sl(d,\mathbb C)$}{Sl(d,C)}}
+
+We have seen that any finite-dimensional irreducible representation of $Sl(d, \mathbb{C})$ is completely determined by its function
+\[\mu(\delta) = \delta_1^{m_1} \cdots \delta_d^{m_d} \tag{8.1}\]
+where the $m_i$ are integers, determined up to replacing the $m_i$ by $m_i + \mathbf{r}$, i.e. by
+\[m = (m_1, \dots, m_d) \rightarrow m + r(1, \dots, 1).\]
+A Young diagram gives rise to an irreducible representation with $m$ satisfying
+\[m_1 \geq m_2 \geq \cdots \geq m_d. \tag{8.2}\]
+Here the $m_i$ are the number of boxes in the $i$th row of the Young diagram. (Since we are allowed to subtract $m_d(1, \dots, 1)$ from $m$ without changing the representation, we may assume that $m_d = 0$, i.e. that the Young diagram has at most $d - 1$ rows.)
+
+If we can show that any $m$ occurring in the $\mu$ of an irreducible representation must satisfy (8.2), then we will have proved that the representations associated to Young diagrams give all the irreducible finite-dimensional representations of $Sl(d, \mathbb{C})$. This is precisely what we shall prove in this section. It will be convenient and instructive to prove this by passing to the Lie algebra.
+
+The Lie algebra, $sl(d, \mathbb{C})$ of $Sl(d, \mathbb{C})$, consists of all complex $d \times d$ matrices of trace
+% Source PDF 281
+\origpage{267}%
+zero. Let $E_{ij}$ denote the matrix which has 1 in the $(i, j)$th position and 0 elsewhere.
+
+Thus $E_{ij} \in sl(d, \mathbb{C})$ if $i \neq j$ while
+\[e_i = E_{ii} - E_{i+1, i+1} \in sl(d, \mathbb{C}).\]
+It is clear that the $E_{ij}$, all $i \neq j$, and $e_i$ ($i = 1, \dots, d-1$) form a basis of $sl(d, \mathbb{C})$.
+
+Now matrix multiplication yields
+\[E_{ij} E_{kl} = \delta_{jk} E_{il}\]
+so
+\[[E_{ij}, E_{kl}] = \delta_{jk} E_{il} - \delta_{il} E_{kj}. \tag{8.3}\]
+In particular,
+\[[\sum X_i E_{ii}, E_{kl}] = (X_k - X_l) E_{kl}. \tag{8.4}\]
+Let $n_+$ denote the space of strictly upper triangular matrices, i.e. matrices whose non-zero entries all lie above the main diagonal. It is clear that $n_+$ is a subalgebra of $sl(d, \mathbb{C})$. If $X \in n_+$, then $\exp X = I + X + \frac{1}{2}X^2 \cdots$ is in $N_+$. This sum is finite since $X^d = 0$. Conversely, suppose that $C = I + L \in N_+$. Then
+\[\log C = L - \frac{1}{2}L^2 + \cdots \text{ (finite sum)}\]
+is in $n_+$ and $\exp(\log C) = C$. Thus $n_+$ is the Lie algebra of $N_+$. Similarly, we let $h$ denote the set of diagonal matrices in $sl(d, \mathbb{C})$. It is the Lie algebra of $H$. Finally, we let $n_-$ consist of all lower triangular matrices. It is the Lie algebra of $N_-$. Notice that $h$ is a maximal commutative subalgebra of $g = sl(d, \mathbb{C})$, in the sense that any two elements of $h$ commute and any $X \in g$ commuting with all elements of $h$ must belong to $h$. Also, each of the spaces $\{E_{ij}\}$ is a one-dimensional simultaneous eigenspace under bracket by $X \in h$. This is the content of (8.4). The subalgebra $h$ is called a \emph{Cartan subalgebra} of $g$.
+
+Recall that a representation $(R, V)$ of the Lie algebra $g$ is a linear map $R: g \rightarrow \Hom (V, V)$ such that
+\[R(X)R(Y) - R(Y)R(X) = R([X, Y])\]
+for all $X$ and $Y$ in $g$. Any representation $(\rho, V)$ of $G$ gives rise to a representation $(\dot{\rho}, V)$ of $g$ by the formula
+\[\dot{\rho}(X) = \frac{\dd}{\dd t} \rho(\exp tX)|_{t=0}.\]
+Not every representation of $g$ comes from a representation of $G$. A subspace $W \subset V$ is called invariant if $R(X)W \subset W$ for all $X \in g$. The representation is called irreducible if it has no proper invariant subspaces.
+
+Suppose that $(\rho, V)$ is a representation of $G$ and $W$ is an invariant subspace for $\rho$. Then clearly $W$ is an invariant subspace for the representation $\dot{\rho}$ of $g$. Conversely, suppose that $W$ is an invariant subspace for $\dot{\rho}$. In particular, $\dot{\rho}(L)W \subset W$ for all $L \in n_+$ and so $\rho(C_+)W \subset W$ for all $C_+ \in N_+$. Similarly, $W$ is invariant under all of $H$ and under all of $N_-$. Hence $\rho(C_- \delta C_+)W \subset W$ and hence by continuity $\rho(a)W \subset W$ for all $a \in G$. Thus
+% Source PDF 282
+\origpage{268}%
+$(\rho, V)$ is irreducible under $G$ if and only if $(\rho, V)$ is irreducible as a representation of $g$.
+
+Let $v \in V$. The cyclic subspace of $v$ is defined to be the set of all linear combinations of $v$ and all the vectors
+\[R(X_n) \cdots R(X_1)v \tag{8.5}\]
+where the $X_1, \dots, X_n$ are arbitrary elements of $g$ and where $n = 1, 2, 3, \dots$. This is an invariant subspace since $R(X)$ applied to an element of the form (8.5) is an expression of the same form, with $n$ replaced by $n + 1$ and $X_{n+1} = X$.
+
+A vector $v \in V$ is called a weight vector for the representation $R$ if it is a simultaneous eigenvector for all the elements of $h$, i.e. if
+\[R(X)v = \alpha(X)v\]
+for all $X \in h$. Here $\alpha$ is clearly a linear function on $h$ called the \emph{weight} of the vector $v$.
+
+If $(\rho, V)$ is a representation of $G$ and $v$ is a weight vector for $\rho$, so
+\[\rho(\delta)v = \mu(\delta)v\]
+\[\mu(\delta) = \delta_1^{m_1} \cdots \delta_d^{m_d},\]
+then $v$ is a weight vector for $\rho$ with $\alpha = \alpha_m$ given by
+\[\alpha_m(X) = m_1 x_1 + \cdots + m_d x_d\]
+\[\text{if } X = \begin{pmatrix} x_1 & & 0 \\ & \ddots & \\ 0 & & x_d \end{pmatrix}.\]
+(Notice that the linear function $\alpha_m$ is unambiguously defined since $\tr  X = 0$; adding a constant to all the $m_i$ does not change $\alpha_m$.)
+
+For example, consider the adjoint representation of $G$ on $g$ given by
+\[\rho(a)Y = aYa^{-1}.\]
+The corresponding representation, $\rho$, of $g$ on itself is denoted by $ad$ and given by
+\[\operatorname{ad}(X)Y = [X, Y].\]
+Equation (8.4) says that each of the elements $E_{ij}$ is a weight vector for the adjoint representation with weight $\alpha_{ij}$ given by
+\[\alpha_{ij}(X) = x_i - x_j.\]
+The weights of the adjoint representation are called \emph{roots} and the corresponding eigenvectors, $E_{ij}$, are called \emph{root vectors}.
+
+Let $(R, V)$ be a representation of $g$ and suppose that $v \in V$ is a weight vector with weight $\alpha$. Then
+\[R(X)R(E_{ij})v = R(X)R(E_{ij}) - R(E_{ij})R(X) + R(E_{ij})R(X)v\]
+% Source PDF 283
+\origpage{269}%
+\[\begin{aligned} &= R([X, E_{ij}])v + R(E_{ij})R(X)v \\ &= (x_i - x_j)R(E_{ij})v + \alpha(X)R(E_{ij})v. \end{aligned}\]
+In other words, $R(E_{ij})v$ is again a weight vector, this time with weight $\alpha + \alpha_{ij}$.
+
+Since the $E_{ij}$ together with $h$ span all of $g$, this shows that the cyclic subspace of $h$ is spanned by weight vectors. In particular, if an irreducible representation space contains a weight vector, then it is spanned by weight vectors.
+
+We now restrict attention to the representations $(\rho, V)$ of $G = Sl(V)$ and the corresponding representations $\dot{\rho}$ of $g$. Let $v$ be a weight vector with weight $\alpha$ and let $S$ be a permutation matrix, i.e. $S$ is the matrix obtained by applying a permutation $\sigma \in S_d$ to the columns of the identity matrix. Then $S \in U(d)$ and, for any diagonal matrix $X$,
+\[S^{-1}XS = X_\sigma\]
+where $X_\sigma$ is the diagonal matrix with its entries permuted by $\sigma$. (The group $S_d$ acting on $h$ is called the Weyl group.)
+
+Now
+\[\begin{aligned} \dot{\rho}(X)\rho(S)v &= \rho(S)\rho(S^{-1})\dot{\rho}(X)\rho(S)v \\ &= \rho(S)\dot{\rho}(S^{-1}XS)v \\ &= \rho(S)\dot{\rho}(X_\sigma)v \\ &= \alpha(X_\sigma)\rho(S)v. \end{aligned}\]
+So $\rho(S)v$ is again a weight vector whose weight is obtained by applying the permutation $\sigma$ to $\alpha$. In other words,
+
+if $(m_1, \dots, m_d)$ gives a weight, so does $(m_{\sigma(1)}, \dots, m_{\sigma(d)})$ for any permutation $\sigma \in S_d$.
+
+Now all the weights of a representation of $G$ are given by $\mathbf{m} = (m_1, \dots, m_d)$, where the $m_i$ can be taken to be integers, in particular real numbers.
+
+Let us (temporarily) agree to choose our representatives $m$ of weights $\sigma$ such that $m_d = 0$. We then order the weights lexicographically:
+\[\mathbf{m} = (m_1, \dots, m_{d-1}, 0) > \mathbf{n} = (n_1, \dots, n_{d-1}, 0)\]
+if
+\[m_1 > n_1, \text{ or, if } m_1 = n_1\]
+if
+\[m_2 > n_2, \text{ or, if } m_1 = n_1 \text{ and } m_2 = n_2\]
+if
+\[m_3 > n_3, \text{ etc.}\]
+This puts a total order on the space of all weights of a given representation.
+
+Suppose that $v$ is a weight vector with weight $\alpha$ given by $\mathbf{m}$ and $E_{ij} \in n_+$, so $i < j$. Then
+\[\dot{\rho}(E_{ij})v\]
+is a weight vector with weight $\alpha + \alpha_{ij}$, where the $\mathbf{m}'$ representing this weight is obtained
+% Source PDF 284
+\origpage{270}%
+from $\mathbf{m}$ by increasing the $i$th entry by one and decreasing the $j$th entry by one. Thus
+\[\mathbf{m}' > \mathbf{m}.\]
+In particular, if we choose $v$ to be a weight vector whose weight is highest among all weights of the representation, we must have
+\[\dot{\rho}(E_{ij})v = 0 \quad \text{for all } i < j\]
+or
+\[\dot{\rho}(C)v = 0 \quad \text{for all } C \in n_+.\]
+This implies that $\rho(\exp C)v = v$, i.e. that $v$ is a maximal weight vector in the sense of the preceding paragraph.
+
+Finally, we come to the punch line: if $\mathbf{m}$ is the highest weight, then
+\[m_1 \geq m_2 \geq \dots \geq m_{d-1} \geq m_d. \tag{8.6}\]
+Indeed, given any weight $\mathbf{m}$ we can apply a permutation $\sigma$ to its entries so that the new weight $\sigma\mathbf{m}$ has the same entries as $\mathbf{m}$, but in decreasing order. But then $\sigma\mathbf{m} \geq \mathbf{m}$ by the lexicographical ordering. Thus if $\mathbf{m}$ is the highest weight, its entries must be in decreasing order.
+
+Now we are done! We know that any irreducible representation of $G = Sl(d, \mathbb{C})$ has a unique highest weight vector and is determined up to equivalence by the corresponding highest weight. We have just shown that these highest weights must all satisfy (8.2). But a set of integers satisfying (8.2) (with $m_d = 0$) is just a Young diagram with $d - 1$ rows, and the maximal weight of the corresponding representation is given by $\mathbf{m}$. Thus the representation of $Sl(d, \mathbb{C})$ constructed from the Young diagrams give all the irreducible finite-dimensional representations.
+
+In particular, we obtain all the irreducible representations of $SU(d)$. Now we claim that two distinct Young diagrams with at most $d - 1$ rows give rise to two inequivalent representations of $SU(d)$. In fact, if two representations of $SU(d)$ are equivalent, then so are the corresponding representations of the Lie algebra $su(d)$. But any representation of $su(d)$ extends to a representation of its complexification, $su(d) \otimes \mathbb{C}$ which is $sl(d, \mathbb{C})$. Equivalent representations of $su(d)$ give equivalent representations of $sl(d, \mathbb{C})$. The representations of $sl(d, \mathbb{C})$ that we would get would be the ones given by the Young diagrams. But we know that two distinct Young diagrams with at most $d - 1$ rows have different highest weight vectors and so are inequivalent.
+
+For $SU(2)$ we have only the representations $\input{figures/young-270-1}, \input{figures/young-270-2}, \input{figures/young-270-3}, $\text{etc.} We know that these correspond to the symmetric power $S^k(\mathbb{C}^2)$. This gives still another proof of the classification of the irreducible representations for $SU(2)$.
+
+Let us graph some of the weight diagrams for the low-dimensional representations of $SU(3)$. We first must choose a basis for subalgebra $h$. Let
+\[I_3 = \begin{pmatrix} \frac{1}{2} & 0 & 0 \\ 0 & -\frac{1}{2} & 0 \\ 0 & 0 & 0 \end{pmatrix}\]
+% Source PDF 285
+\origpage{271}%
+\begin{table}[htbp]
+\centering\caption{}\label{tab:38}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{15pt}
+\begin{tabular}{ccccc}
+\toprule
+Weight vector & $\mathbf{m}$ & $\alpha(I_3)$ & $\alpha(Y)$ & $\alpha(T_8)$  \\
+\midrule
+$\input{figures/young-271-1}$ & $(1,0,0)$ & $\dfrac{1}{2}$ & $\dfrac{1}{3}$ & $\dfrac{1}{2\cdot 3^{1/2}}$ \\[13pt]
+$\input{figures/young-271-2}$ & $(0,1,0)$ & $-\dfrac{1}{2}$ & $\dfrac{1}{3}$ & $\dfrac{1}{2\cdot 3^{1/2}}$ \\[13pt]
+$\input{figures/young-271-3}$ & $(0,0,1)$ & $0$ & $-\dfrac{2}{3}$ & $-\dfrac{1}{3^{1/2}}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+and
+\[Y = \begin{pmatrix} \frac{1}{3} & 0 & 0 \\ 0 & \frac{1}{3} & 0 \\ 0 & 0 & -\frac{2}{3} \end{pmatrix}.\]
+These matrices clearly span $h$, and, as we shall see, play a crucial role in the theory of elementary particles. These matrices also have the desirable property that they are orthogonal relative to the scalar product on $h$ given by the trace:
+\[\tr  I_3 Y = 0.\]
+Unfortunately, they do not have the same length relative to the trace form:
+\[\tr  I_3^2 = \frac{1}{2}, \quad \tr  Y^2 = \frac{2}{3}.\]
+To exhibit the symmetry of the figures under the Weyl group ($= S_3$), it is best to use a basis with elements of the same length, so we will replace $Y$ by
+\[T_8 = \frac{3^{1/2}}{2} Y.\]
+Next to each weight we shall, however, write down its values on $I_3$ and $Y$ since these are of physical interest. So, for example, in the fundamental representation of $SU(3)$ on $\mathbb{C}^3$, the three weight vectors, corresponding $m$, and values on $I_3$ and $Y$ and $T_8$ are tabulated in Table~38, and plotted in Fig.~5.1. For the Young diagram $\input{figures/young-271-4}$ we would have Table~39, and graph as in Fig.~5.2. Again, we repeat that the symbol $(\frac{1}{2}, -\frac{1}{3})$ next to the lower right-hand point means that the $I_3$ value is $\frac{1}{2}$ and the $Y$ value is $-\frac{1}{3}$. The actual coordinates of this point in terms of the orthogonal basis $I_3$, $T_8$ are $(\frac{1}{2}, -\frac{1}{2 \cdot 3^{1/2}})$.
+
+For the Young diagram $\input{figures/young-271-5}$ we have Table~40, and graph as in Fig.~5.3. For the Young diagram $\input{figures/young-271-6}$ we get Table~41. Notice that the weight 0 occurs with multiplicity 2.
+% Source PDF 286
+\origpage{272}%
+\begin{figure}[H]
+  \centering\input{figures/fig5-1}
+  \caption{}\label{fig:5.1}
+\end{figure}
+\begin{table}[H]
+\centering\caption{}\label{tab:39}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{15pt}
+\begin{tabular}{ccccc}
+\toprule
+Weight vector & $\mathbf{m}$ & $\alpha(I_3)$ & $\alpha(Y)$ & $\alpha(T_8)$  \\
+\midrule
+$\input{figures/young-272-1}$ & $(1,1,0)$ & $0$ & $\dfrac{2}{3}$ & $\dfrac{1}{3^{1/2}}$ \\[13pt]
+$\input{figures/young-272-2}$ & $(1,0,1)$ & $\dfrac{1}{2}$ & $-\dfrac{1}{3}$ & $-\dfrac{1}{2\cdot 3^{1/2}}$ \\[13pt]
+$\input{figures/young-272-3}$ & $(0,1,1)$ & $-\dfrac{1}{2}$ & $-\dfrac{1}{3}$ & $-\dfrac{1}{2\cdot 3^{1/2}}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[H]
+  \centering\input{figures/fig5-2}
+  \caption{}\label{fig:5.2}
+\end{figure}
+% Source PDF 287
+\origpage{273}%
+\begin{table}[H]
+\centering\caption{}\label{tab:40}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{15pt}
+\begin{tabular}{ccccc}
+\toprule
+Weight vector & $\mathbf{m}$ & $\alpha(I_3)$ & $\alpha(Y)$ & $\alpha(T_8)$  \\
+\midrule
+$\input{figures/young-273-1}$ & $(2,0,0)$ & $1$ & $\dfrac{2}{3}$ & $\dfrac{1}{3^{1/2}}$ \\[13pt]
+$\input{figures/young-273-2}$ & $(1,1,0)$ & $0$ & $\dfrac{2}{3}$ & $\dfrac{1}{3^{1/2}}$ \\[13pt]
+$\input{figures/young-273-3}$ & $(0,2,0)$ & $-1$ & $\dfrac{2}{3}$ & $\dfrac{1}{3^{1/2}}$ \\[13pt]
+$\input{figures/young-273-4}$ & $(1,0,1)$ & $\dfrac{1}{2}$ & $-\dfrac{1}{3}$ & $-\dfrac{1}{2\cdot 3^{1/2}}$ \\[13pt]
+$\input{figures/young-273-5}$ & $(0,1,1)$ & $-\dfrac{1}{2}$ & $-\dfrac{1}{3}$ & $-\dfrac{1}{2\cdot 3^{1/2}}$ \\[13pt]
+$\input{figures/young-273-6}$ & $(0,0,2)$ & $0$ & $-\dfrac{4}{3}$ & $-\dfrac{4}{3^{1/2}}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[H]
+  \centering\input{figures/fig5-3}
+  \caption{}\label{fig:5.3}
+\end{figure}
+% Source PDF 288
+\origpage{274}%
+\begin{table}[H]
+\centering\caption{}\label{tab:41}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{15pt}
+\begin{tabular}{ccccc}
+\toprule
+Weight vector & $\mathbf{m}$ & $\alpha(I_3)$ & $\alpha(Y)$ & $\alpha(T_8)$  \\
+\midrule
+$\input{figures/young-274-1}$ & $(2,1,0)$ & $\dfrac{1}{2}$ & $1$ & $\dfrac{3^{1/2}}{2}$ \\[13pt]
+$\input{figures/young-274-2}$ & $(1,2,0)$ & $-\dfrac{1}{2}$ & $1$ & $\dfrac{3^{1/2}}{2}$ \\[13pt]
+$\input{figures/young-274-3}$ & $(2,0,1)$ & $1$ & $0$ & $0$ \\[13pt]
+$\input{figures/young-274-4}$ & $(1,1,1)$ & $0$ & $0$ & $0$ \\[13pt]
+$\input{figures/young-274-5}$ & $(1,1,1)$ & $0$ & $0$ & $0$ \\[13pt]
+$\input{figures/young-274-6}$ & $(0,2,1)$ & $-1$ & $0$ & $0$ \\[13pt]
+$\input{figures/young-274-7}$ & $(1,0,2)$ & $\dfrac{1}{2}$ & $-1$ & $-\dfrac{3^{1/2}}{2}$ \\[13pt]
+$\input{figures/young-274-8}$ & $(0,1,2)$ & $-\dfrac{1}{2}$ & $-1$ & $-\dfrac{3^{1/2}}{2}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[H]
+  \centering\input{figures/fig5-4}
+  \caption{}\label{fig:5.4}
+\end{figure}
+% Source PDF 289
+\origpage{275}%
+\begin{figure}[H]
+  \centering\input{figures/fig5-5}
+  \caption{}\label{fig:5.5}
+\end{figure}
+\begin{figure}[H]
+  \centering\input{figures/fig5-6}
+  \caption{}\label{fig:5.6}
+\end{figure}
+This is indicated in the graph (Fig.~5.4) by a circle around the dot at the origin. Some more diagrams are shown in Figs.~5.5 and 5.6.
+
+\section{Strangeness}
+
+It is now time to return to the study of elementary particles. We begin with a rapid review of what we have presented so far. By the end of the 1930s, it was recognized that there are four types of forces of nature:
+% Source PDF 290
+\origpage{276}%
+\begin{quote}
+The strong interaction, which, for example, is responsible for the forces holding the nucleus together. It is of short range ($10^{-13}$ cm). A particle decaying via the strong interaction typically has a lifetime of about $10^{-23}$ s.
+
+The electromagnetic interaction. Of long range. About $10^{-2}$ as strong as the strong interaction.
+
+The weak interaction. Of short range and about $10^{-12}$ of the strength of the electromagnetic interactions. The weak interaction is responsible for the instability of the neutron, and other forms of $\beta$ decay.
+
+Gravitation. Of long range, but only $10^{-37}$ of the strength of the strong interaction. Usually ignored in elementary particle physics.
+\end{quote}
+
+The particles were also classified by various schemes:
+
+\topic{Classification by interaction: hadrons and leptons}
+
+Not all particles seem to participate in the strong interaction. Examples are electrons, muons and (their) neutrinos. Such particles are called \emph{leptons}. Particles which do participate in the strong interaction are called \emph{hadrons}. Examples are the nucleons -- neutrons and protons -- and the pions.
+
+\topic{Classification by end product of decays: mesons and baryons}
+
+Any hadron will eventually decay into some collection of protons, electrons, photons and neutrinos (and their anti-particles). There may be various decay modes. But the total number of protons -- the total number of anti-protons in the final product -- is independent of the mode of decay. This integer, called the \emph{baryon number}, and denoted by $B$, is thus an intrinsic property of the particle. A particle with $B \neq 0$ is called a \emph{baryon}. The earliest examples were the neutron and proton, both with $B = 1$. The pion $\pi^+$ has a decay mode
+\[\begin{aligned}\pi^+\to{}&\mu^+ +\nu \\ &\lhook\joinrel\longrightarrow e^++\nu+\bar\nu\end{aligned}\]
+so $B(\pi^+) = 0$. Hadrons with $B = 0$ are called \emph{mesons}.
+
+\topic{Electric charge}
+
+This is conserved in all interactions. Thus the charge, $Q$, of a particle is an invariant.
+
+\topic{Classification by mass and spin}
+
+Each elementary particle corresponds to an irreducible representation of $P = Sl(2, \mathbb{C}) \sprod \mathbb{R}^{1,3}$. It thus is labeled by $m$ and $s$, where, for $m^2 > 0$, $s = 0, \frac{1}{2}, 1, \frac{3}{2}, \dots$ and for $m = 0, s = 0, \pm \frac{1}{2}, \pm 1, \pm \frac{3}{2}$, etc. In elementary particle physics it is customary to use $J$ as the symbol for the spin. Baryons have half-integer spins and mesons have integer spins.
+
+(We have also seen that as far as strong interactions are concerned, $P$ seemed to
+% Source PDF 291
+\origpage{277}%
+\begin{table}[!tbp]
+\centering\caption{\emph{Hadrons}}\label{tab:42}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{8pt}\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{cccccccc}
+\toprule
+&  & \emph{I} & $I_3$ & \emph{J} & \emph{Q} & \shortstack{Mass\\(MeV/$c^2$)} & Mean lifetime (s) \\
+\midrule
+Baryons & p & $\frac{1}{2}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & 1 & 938.3 & stable \\
+\emph{B} = 1 & n & $\frac{1}{2}$ & $-\frac{1}{2}$ & $\frac{1}{2}$ & 0 & 939.6 & $9.6 \times 10^2$ \\
+Mesons & $\pi^+$ & 1 & 1 & 0 & 1 & 139.6 & $2.6 \times 10^{-8}$ \\
+\emph{B} = 0 & $\pi^0$ & 1 & 0 & 0 & 0 & 135.0 & $0.89 \times 10^{-16}$ \\
+& $\pi^-$ & 1 & $-1$ & 0 & $-1$ & 139.6 & $2.6 \times 10^{-8}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!tbp]
+\centering\caption{\emph{Leptons}}\label{tab:43}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{12pt}\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{ccccc}
+\toprule
+& \emph{J} & \emph{Q} & \shortstack{Mass\\(MeV/$c^2$)} & Mean lifetime (s) \\
+\midrule
+$\nu_e$ & $\frac{1}{2}$ & 0 & 0? & stable \\
+$\nu_\mu$ & $\frac{1}{2}$ & 0 & 0? & stable \\
+$e^+$ & $\frac{1}{2}$ & 1 & 0.51 & stable \\
+$\mu^+$ & $\frac{1}{2}$ & 1 & 105.6 & $2.2 \times 10^{-6}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+be a symmetry of nature. Thus, in the fast world of strong interactions, hadrons with positive mass would have an additional invariant -- the $\pm$ of intrinsic parity.)
+
+\topic{Classification by statistics: fermions and bosons}
+
+The spin-statistics theorem asserts that particles with integer spin are \emph{bosons} (the \emph{k} particle states lie in $S^k(W)$, where $W$ is the space of one particle states) while the particles of non-integer spin are \emph{fermions} (whose \emph{k} particle states transform as $\Lambda^k(W)$).
+
+\topic{Classification by isospin}
+
+As we explained in Chapter~4, Heisenberg suggested that, as far as strong interactions are concerned, the proton and neutrons should be regarded as different eigenstates of the operator $I_3 = \left(\begin{smallmatrix}1/2 & -0\\ 0&-1/2\end{smallmatrix}\right)$ in a two-dimensional representation of a group $SU(2)$. This was fully justified, as we explained, by the pion--nucleon scattering experiments if we group the three pions into the $V_1$ representations of $SU(2)$. Thus, for hadrons, we have two additional labels -- the isospin $I$ labelling the representation of $SU(2)$, and a label of the eigenvalue of $\dot{\rho}_I\left(\begin{smallmatrix}1/2 & -0\\ 0&-1/2\end{smallmatrix}\right)$ (corresponding to the particle which is an eigenvector) which is conventionally written as $I_3$.
+
+Thus, the known particles in 1947 had the labels shown in Tables 42 and 43, and, in a class by itself, the photon with $m = 1$, $J = 1$, $Q = 0$ (and it is stable).
+
+Each of the particles in Tables 42 and 43 comes equipped with an anti-particle with
+% Source PDF 292
+\origpage{278}%
+opposite charge (and opposite value of $I_3$ where applicable). Notice that for the hadrons we have
+\[Q = I_3 + \frac{1}{2}B.\]
+In 1947 a number of new particles were discovered in cloud chamber photographs of ‘showers’ produced by penetrating cosmic ray particles. These new particles were studied intensely over the next few years, at sea level in cloud chambers (where one had to wait a long time between events), and by sending stacks of layers of photographic emulsion up in balloons to great altitudes. There was a great advance when accelerators were able to produce these particles in the laboratory (Brookhaven, 1954).
+
+The new particles fell into two main groups. One consisted of particles heavier than the nucleon which yielded nucleons as parts of their decay products. They thus had baryon number $B = 1$ (or $B = -1$ for their anti-particles). At the time they were called hyperons and denoted by the symbols $\Lambda$, $\Sigma$ and $\Xi$. The other group were bosons with spin 0 and baryon number 0. They are called K-mesons.
+
+A typical hyperon is the $\Lambda^0$, an uncharged particle which decays with a mean lifetime of $2.5 \times 10^{-10}$ s, the main mode of decay being into a proton and a pion: $\Lambda^0 \rightarrow p + \pi^-$. The ‘interaction time’ for the strong interaction is around $10^{-23}$ s, the time it takes for a particle moving with the velocity of light to traverse the range of the nuclear forces. Thus the $\Lambda^0$ lives a long time on the strong interaction scale -- it decays by the weak interaction. On the other hand, the rate at which the $\Lambda^0$ and the other new particles were produced was typical of the strong interactions. So these particles can be produced in the strong interaction but decay via the weak interaction. In 1952, Pais made a suggestion of how to explain this phenomenon. Perhaps the new particles were produced in pairs, via the strong interaction, and could only mutually annihilate one another in pairs. If the two particles moved apart, they could no longer individually decay by the strong interaction, and so decayed by the much slower weak interaction. The idea was that the process would be similar to the production
+\[\gamma \rightarrow e^+ + e^-\]
+of an electron position pair from a high energy photon. Once produced (via the electromagnetic interaction), the individual electrons are stable particles. They can only disappear by mutual annihilation. This notion of ‘associated production’ was confirmed in the laboratory. Thus, for example, a $1.5 \times 10^9$ eV pion upon collision with a proton produces a $K^0$ and a $\Lambda^0$ (via the strong interaction). Each subsequently decays (via the weak interaction):
+\[\input{figures/associated-production}\]
+Fig.~5.7 is a diagram drawn from a cloud chamber photograph of this interaction.
+
+Now the fact that electrons are stable -- that they only disappear by mutual annihilation -- is usually expressed by saying that (or by ‘attributing’ the stability to) the conservation of electric charge. Thus, in 1953, Gell-Mann and Nishijiwa suggested that
+% Source PDF 293
+\origpage{279}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-7}
+  \caption{}\label{fig:5.7}
+\end{figure}
+there is a new quantum number (unfortunately) called strangeness, $S$, which is conserved in strong interactions. Thus, the familiar particles were assigned $S = 0$. Assigning $S = -1$ to $\Lambda^0$ and $S = 1$ to $K^0$ explains why the reaction
+\[\pi^- + p \rightarrow \Lambda^0 + K^0\]
+could take place. The decays $\Lambda^0 \rightarrow p + \pi^-$ and $K^0 \rightarrow \pi^+ + \pi^-$ could not take place via the strong interaction. They do proceed via the weak interaction with $|\Delta S| = 1$. The $\Xi$ particles (there are two of them, $\Xi^0$ and $\Xi^-$ (with their anti-particles)) do not decay, even via the weak interaction, directly into nucleons and pions. Rather, they decay via a 'cascade'
+\[\Xi^- \rightarrow \Lambda^0 + \pi^- \text{ or } \Xi^0 \rightarrow \Lambda^0 + \pi^0\]
+and
+\[\Lambda^0\longrightarrow\quad\begin{gathered}p+\pi^-\\\text{or}\\n+\pi^0.\end{gathered}\]
+This could be explained if we assume that $|\Delta S| \leq 1$ in the weak interaction. That is, that although the weak interaction does not preserve strangeness, the change in strangeness is at most one unit at a time. Recall that we were led to a similar hypothesis concerning isospin at the end of Section~4.8. The list of known hadrons in 1957 was as in Table~44, and, of course, their anti-particles with the values of $S$, $B$ and $Q$ reversed.
+
+Before we give the corresponding table for the mesons, we have to discuss the neutral kaon, $K^0$, a little more closely. As we have already indicated in our discussion of parity, as far as decay modes are concerned, there seem to be two types of kaons, one which decays into two pions and one which decays into three. Those which decay into two pions have a relatively short lifetime of $8.9 \times 10^{-11}$ s and those which decay into three pions have a longer lifetime of about $5.2 \times 10^{-8}$ s. This effect can be readily observed since a beam consisting of a mixture of the two types will exhibit the two pion decay mode within a distance of at most $c \cdot (5.2 \times 10^{-8} \text{ s}) = 2.59 \text{ cm}$, from the source. All decays at a further distance will be into three pions. A careful experiment showed that there was a minute mass difference: the 'long lived' kaon $K_L^0$ was about $3.6 \times 10^{-12}$ MeV heavier than the 'short lived' kaon $K_S^0$. Thus $K_L^0$ and $K_S^0$ are not the anti-particles
+% Source PDF 294
+\origpage{280}%
+\begin{table}[!tbp]
+\centering\caption{\emph{Baryons $B = 1$}}\label{tab:44}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{9pt}\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{cccccccc}
+\toprule
+& $S$ & $I$ & $I_3$ & $Q$ & $J$ & \shortstack{Mass\\(MeV/$c^2$)} & Lifetime (s) \\
+\midrule
+$\Xi^-$ & $-2$ & $\frac{1}{2}$ & $-\frac{1}{2}$ & $-1$ & $\frac{1}{2}$ & 1321 & $1.7 \times 10^{-10}$ \\
+$\Xi^0$ & $-2$ & $\frac{1}{2}$ & $\frac{1}{2}$ & 0 & $\frac{1}{2}$ & 1314 & $3 \times 10^{-10}$ \\
+$\Sigma^-$ & $-1$ & 1 & $-1$ & $-1$ & $\frac{1}{2}$ & 1197 & $1.4 \times 10^{-10}$ \\
+$\Sigma^0$ & $-1$ & 1 & 0 & 0 & $\frac{1}{2}$ & 1192 & $< 1 \times 10^{-14}$ \\
+$\Sigma^+$ & $-1$ & 1 & $+1$ & 1 & $\frac{1}{2}$ & 1189 & $0.8 \times 10^{-10}$ \\
+$\Lambda^0$ & $-1$ & 0 & 0 & 0 & $\frac{1}{2}$ & 1115 & $2.5 \times 10^{-10}$ \\
+$n$ & 0 & $\frac{1}{2}$ & $-\frac{1}{2}$ & 0 & $\frac{1}{2}$ & 939 & $10^3$ \\
+$p$ & 0 & $\frac{1}{2}$ & $\frac{1}{2}$ & 1 & $\frac{1}{2}$ & 938 & stable \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+of one another. On the other hand, as far as the strong interaction is concerned, the indications were that the $K^0$ particle has strangeness $S = 1$, and so its anti-particle should have strangeness $S = -1$. Thus certain reactions would proceed strongly for $K^0$ and not for its anti-particle $CK^0 = \overline{K^0}$. (We use the symbol $C = \text{charge conjugation}$ to denote the operation which takes a particle into its anti-particle.) Thus
+\[\begin{array}{rccclccc}
+& K^0+p & \to & K^++n & \qquad & \overline{K^0}+p &\not\to& K^++n\\
+S={}&1+0&&1+0&&-1+0&&1+0
+\end{array}\]
+and
+\[\begin{array}{rccclccc}
+& K^0+n &\not\to& K^-+n &\qquad& \overline{K^0}+p &\to& K^-+n\\
+S={}&1+0&&-1+0&&-1+0&&-1+0.
+\end{array}\]
+Thus the $K^0$ and $\overline{K^0}$ would be produced in different reactions: for example
+\[\begin{array}{ccc}
+ p + n & \rightarrow & p + \Lambda^0 + K^0 \\
+ S = 0 + 0 & & 0 + -1 + 1 \\
+ K^- + p & \rightarrow & \overline{K^0} + n \\
+ S = -1 +0 & & -1 + 0.
+ \end{array}\]
+The explanation for this behavior of the neutral kaons was given by a brilliant insight of Pais and Gell-Mann in 1955. (In fact, the Gell-Mann-Pais theory was created before many of the experiments were performed, and served as a guide for future experimentation.) Their proposal was that what was at issue here was the symmetry $CP$ -- supposed to be conserved in weak interactions. Suppose we assign to the kaons the intrinsic parity $-1$. As far as the strong interaction is concerned, we have already mentioned that the pions have intrinsic parity $-1$. Now by our parity assignments to the kaon
+\[PK^0 = -K^0\]
+% Source PDF 295
+\origpage{281}%
+and
+\[CK^0 = \exp \ii \theta \overline{K^0}\]
+where $\exp \ii \theta$ is some phase factor. The convention in the choice of this phase factor is 1 so that
+\[CPK^0 = \overline{K^0}\]
+and
+\[CP\overline{K^0} = K^0.\]
+Thus $K^0$ and $\overline{K^0}$ are not eigenstates of $CP$ but
+\[\frac{1}{2^{1/2}}(K^0 + \overline{K^0})\]
+and
+\[\frac{1}{2^{1/2}}(K^0 - \overline{K^0})\]
+are, with eigenvalues $+1$ and $-1$, respectively.
+
+For the pions, let us assume that $C\pi^0 = \pi^0$ and $C\pi^+ = \pi^-$, $C\pi^- = \pi^+$. Thus (with all the pions eigenvectors of $P$ with eigenvalue $-1$) we have
+\[CP(\pi^0 \otimes \pi^0) = \pi^0 \otimes \pi^0\]
+and
+\[CP(\pi^+ \otimes \pi^- + \pi^- \otimes \pi^+) = \pi^+ \otimes \pi^- + \pi^- \otimes \pi^+\]
+while
+\[CP(\pi^0 \otimes \pi^0 \otimes \pi^0) = -\pi^0 \otimes \pi^0 \otimes \pi^0\]
+and
+\[\begin{aligned} CP(\pi^+ \otimes \pi^- \otimes \pi^0 + \pi^- \otimes \pi^+ \otimes \pi^0) \\ = -(\pi^+ \otimes \pi^- \otimes \pi^0 + \pi^- \otimes \pi^+ \otimes \pi^0). \end{aligned}\]
+Thus we can assume that
+\[K_s = \frac{1}{2^{1/2}}(K^0 + \overline{K^0})\]
+and
+\[K_L = \frac{1}{2^{1/2}}(K^0 - \overline{K^0})\]
+Then, assuming $CP$ is conserved in weak interaction, $K_s^0$ can decay into two pions but not into three, while $K_L^0$ can decompose into three pions, but not into two. The two seemingly different particles $K_s$ and $K_L$ are just (quantum mechanical) superpositions of the $K^0$ and $\overline{K^0}$. As far as the strong interaction is concerned, where $S$ is a conserved quantum number, the $K^0$ and $\overline{K^0}$ arise differently. As far as the weak decay is concerned, it is the operator $CP$ which controls. This was strikingly confirmed by the
+% Source PDF 296
+\origpage{282}%
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-8}
+  \caption{}\label{fig:5.8}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-9}
+  \caption{}\label{fig:5.9}
+\end{figure}
+following type of experiment. Consider a beam of $K^0$ particles produced by the reaction
+\[p + n \rightarrow p + \pi^0 + K^0.\]
+Half the beam decays quickly as $K_S^0$ into two pions. The other half travels further to decay into three pions as shown in Fig.~5.8. However, if we place a target in the remaining $K_L^0$ beam (Fig.~5.9), the $K^0$ and $\overline{K^0}$ components will interact differently because of the conservation of $S$ in strong interactions. As a result, when the beam emerges from the target the relative amplitudes of the $K^0$ and $\overline{K^0}$ components will have changed. The emerging beam will no longer be pure $K_L^0$. Some $K_S^0$ particles will reappear and two pion decays will have been 'regenerated'.
+
+The mesons known in 1957 are given in Table~45. The $K^+$ and $K^0$ have been grouped into a single $I = \frac{1}{2}$ representation of the isospin $SU(3)$, while $K^0$ and $K^-$, their anti-particles, form another $SU(2)$ representation with $I = \frac{1}{2}$. The anti-particle of the $\pi^+$ is the $\pi^-$ and $\pi^0$ is its own anti-particle. The three pions group together to form an $I = 1$ representation of $SU(2)$. There are several important lessons to be
+% Source PDF 297
+\origpage{283}%
+\begin{table}[!tbp]
+\centering\caption{Mesons $B = 0$}\label{tab:45}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{cccccccc}
+\toprule
+& $S$ & $I$ & $I_3$ & $Q$ & $J$ & \shortstack{Mass\\(MeV/$c^2$)} & Lifetime (s) \\
+\midrule
+$K^+$ & 1 & $\frac{1}{2}$ & $\frac{1}{2}$ & 1 & 0 & 493.89 & $1.2 \times 10^{-8}$ \\
+$K^0$ & 1 & $\frac{1}{2}$ & $-\frac{1}{2}$ & 0 & 0 & 497.0 & $K_S = \frac{1}{2^{1/2}} (K^0 + \overline{K^0})$ \\
+$\overline{K^0}$ & $-1$ & $\frac{1}{2}$ & $\frac{1}{2}$ & 0 & 0 & 497.0 & $K_L = \frac{1}{2^{1/2}} (K^0 - \overline{K^0})$ \\ & & & & & & & $\rightarrow 5.2 \times 10^{-5}$ \\
+$K^-$ & $-1$ & $\frac{1}{2}$ & $-\frac{1}{2}$ & $-1$ & 0 & 493.84 & $1.2 \times 10^{-8}$ \\
+$\pi^+$ & 0 & 1 & 1 & 1 & 0 & 139.5 & $2.6 \times 10^{-8}$ \\
+$\pi^0$ & 0 & 1 & 0 & 0 & 0 & 139.9 & $8 \times 10^{-11}$ \\
+$\pi^-$ & 0 & 1 & $-1$ & $-1$ & 0 & 139.5 & $2.6 \times 10^{-8}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+learned from an examination of the table of baryons and mesons. First of all, for all particles, the charge $Q$ is related to $I_3$, $B$ and $S$ by the formula
+\[Q = I_3 + \frac{1}{2}(B + S).\]
+This is remarkable, since both $B$ and $S$ were introduced as conserved quantities to explain the non-occurrence of certain types of strong interactions. The combination $B + S$ was denoted by $Y$ and called the 'hypercharge'. Thus the preceding equation would be written as
+\[Q = I_3 + \frac{1}{2}Y.\]
+In fact, at the time that Gell-Mann and Nishijima defined strangeness, the short lived $\Sigma^0$ had not been discovered, although on the basis of the preceding formula they had predicted its existence. Similarly, the $\Xi^-$ with its anti-particle was known and the $\Xi^0$ was predicted and then discovered.
+
+Another important point (whose importance will become clear in terms of the quark model) has to do with relation between particles and anti-particles. For the baryons (with half integer spin), the particles are all different from their corresponding anti-particles. For the mesons (with integral spin) certain neutral particles (the $\pi^0$) are identical with their anti-particles, while others (the $K^0$) are distinct from their anti-particles. This could be explained if we assume that all hadrons are composite -- built up from more fundamental spin $\frac{1}{2}$ fermions. The bosons would be made up of an odd number of these particles, such as abc or aab or aaa, etc. So no such composite could be identical to its anti-particle. The mesons would be made up of an even combination of these fundamental particles with their anti-particles, for example, $a\bar{a}$ or $a\bar{b}$. Then $a\bar{a}$ would be identical to its anti-particle $\overline{a\bar{a}} = \bar{a}a = a\bar{a}$, while $a\bar{b}$ would not: $\overline{a\bar{b}} = \bar{a}b \neq a\bar{b}$. We shall see in detail how this is implemented when we study the quark model.
+% Source PDF 298
+\origpage{284}%
+\section{The eight-fold way}
+
+Towards the end of the 1950s, with several major particle accelerators in action, many new particles were discovered. Most of them decayed by the strong interaction, and so had a lifetime of about $10^{-23}$ s. At the time, there was some reluctance to call them particles because of their ephemeral existence. At the time they were called 'resonances'. Since they were short lived, they could not be detected in the bubble chamber or on any photographic emulsion. There were two principal means of detection:
+
+\topic{(i) Resonances in scattering experiments}
+
+We have already briefly described this method in our discussion of the $\Delta$ resonance in pion-nucleon scattering. A blip in the (total) scattering cross section as a function of energy (Fig.~5.10) indicates the formations of an intermediate particle at this energy which subsequently decays. Thus, we interpreted the blip at 180 MeV in the $\pi^+ p \rightarrow \pi^+ p$ scattering as being caused by the formation of a short lived $\Delta^{++}$ which subsequently decays back into a $\pi^+$ and a proton, as shown in Fig.~5.11. The protons were targets, i.e. at rest. At 180 MeV for the pion, we find that its (total) momentum $P_\pi$ is given by $P_\pi = 288 \text{ MeV}/c$, so at collision we have the total energy (in GeV) as
+\[E = 0.14 + 0.94 + 0.18\]
+where 0.14 is the rest mass of the pion and 0.94 is the rest mass of the proton. Thus the
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-10}
+  \caption{}\label{fig:5.10}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-11}
+  \caption{}\label{fig:5.11}
+\end{figure}
+% Source PDF 299
+\origpage{285}%
+mass of the $\Delta^{++}$ is
+\[\begin{gathered} m(\Delta^{++}) = (E^2 - P^2)^{\frac{1}{2}} \\ = \{(0.14 + 0.94 + 0.18)^2 - (0.288)^2\}^{\frac{1}{2}} = 1.23. \end{gathered}\]
+An analysis of the various angles of scattering -- the differential scattering cross section together with the principle of conservation of angular momentum -- can be used to determine the spin of the short lived particle. (We refer to any text on elementary particle physics for details.) For the $\Delta$ particles, the spin was found to be $\frac{3}{2}$.
+
+\topic{(ii) Detection by energy momentum correlations}
+
+Very few particles live long enough to serve as targets in scattering experiments. So the number of different resonances detected in scattering experiments was rather limited. We now go on to describe the simplest version of another procedure, although the idea extends to more complicated interactions. Suppose a particle A decays at rest into two known particles B and C and we only choose to measure the kinetic energy of B. This kinetic energy is completely determined by the (known) rest masses of A, B and C via the law of conservation of energy--momentum. Indeed, an elementary computation will show that the kinetic energy $T_B$ is given by
+\[\frac{(m(A) - m(B))^2 - m(C)^2}{2m(A)}.\]
+Thus the distribution of the observed value of the kinetic energy will be a sharp spike at this value of $T_B$. If particle A decays into three particles
+\[A \rightarrow B + D + E,\]
+then the kinetic energy of B is not uniquely determined by the law of conservation of energy--momentum. In fact, it can take any value on the interval
+\[0 \leq T_B \leq \frac{(m(A) - m(B))^2 - (m_D + m_E)^2}{2m_A}.\]
+Furthermore, quantum statistics predicts a definite probability distribution for $T_B$ in this range. Thus we expect a probability curve of the shape shown in Fig.~5.12.
+
+Now if, on occasion, we have
+\[\begin{aligned}A\to B+{}&C\\ &\lhook\joinrel\longrightarrow D+E\end{aligned}\]
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-12}
+  \caption{}\label{fig:5.12}
+\end{figure}
+% Source PDF 300
+\origpage{286}%
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-13}
+  \caption{}\label{fig:5.13}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-14}
+  \caption{}\label{fig:5.14}
+\end{figure}
+in addition to the direct decay $A \rightarrow B + D + E$, we would get a mix of these two distributions, and so a probability curve of the form shown in Fig.~5.13 would result. The blip in this curve indicates the formation of an intermediate particle whose mass we can compute from $T_{B^0}$. In practice, the situation is more complicated in that, instead of a decay of a single particle from rest, one studies collisions and subsequent decays. But the principle is the same.
+
+Thus, in 1961, in pion--deuteron scattering experiments
+\[\pi^+ + d \rightarrow p + p + \pi^+ + \pi^0 + \pi^-,\]
+two peaks were observed. One, corresponding to a mass of 549 MeV, was called the $\eta$ and the other at 794 MeV the $\omega$.
+
+A large proliferation of particles emerged, and a search was on for finding some organizational principle. The idea was to find some group larger than $SU(2)$ whose representations would give some order to the growing list of particles. After various attempts and false starts, this was achieved by Gell-Mann and Ne’eman working independently. Consider the collection of eight baryons listed at the end of Section~5.9. Suppose we plot this collection on a graph with coordinates $Y$ and $I_3$ (Fig.~5.14). Notice that they fit the same pattern as the weights for the eight-dimensional (adjoint) representation of $SU(3)$. On the right of the figure we have listed the average mass in MeV for the given isospin family. Similarly, if we add the $\eta$ to the list of seven mesons in Table~45, we can plot these mesons on the same weight diagram (Fig.~5.15). A number of meson resonances also fit into this octet pattern; for example, see Fig.~5.16. It therefore became reasonable to search for other representations whose weight
+% Source PDF 301
+\origpage{287}%
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-15}
+  \caption{}\label{fig:5.15}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-16}
+  \caption{}\label{fig:5.16}
+\end{figure}
+diagrams could be associated to particles. In particular, a scheme was derived which included the four $\Delta$ particles which correspond to the $\frac{3}{2}$ representation of $SU(2)$. Remember that we are considering $SU(2)$ as the subgroup of $SU(3)$ which fixes a vector, say
+\[\begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}\]
+so it sits as
+\[\begin{pmatrix} SU(2) & 0 \\ 0 & 1 \end{pmatrix}\]
+in $SU(3)$. Now the representation $V_{\frac32}$ is $S^3(\mathbb{C}^2)$, so the simplest representation of $SU(3)$ which contains it is the ten-dimensional $S^3(\mathbb{C}^3)$. Known particles which fit part of this scheme were $Z$ and $\Xi$ resonances at 1385 and 1530 MeV, respectively. Thus one obtained Fig.~5.17. Notice the difference of about 150 MeV between the two levels. This suggested that the apex of the triangle should be completed at about 1680 MeV. Notice that since $B = 1$ and $Y = -2$, we would have to have $S = -3$ for this particle. Now the only way this particle could decay via the strong interaction so as to preserve
+% Source PDF 302
+\origpage{288}%
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-17}
+  \caption{}\label{fig:5.17}
+\end{figure}
+strangeness would be into an $S = -2$ particle and an $S = -1$ particle. The lightest such known combination would be into $\Xi^- + \overline{K^0}$. For this to be energetically possible, the mass of the missing particle would have to be at least the sum of the masses of $\Xi$ and $K$, i.e. $1321 + 497 = 1818$. As this is more than 1680, the missing particle could not decay via the strong interaction. Thus, we contrast to the other members of the decouplet which are resonances, the missing particle would be observable via its tracks. Furthermore, as $|\Delta S| \leq 1$ in the weak interaction, this particle would have to decay in three stages. This particle was named the $\Omega^-$, and its possible decay modes were predicted by Gell-Mann and Ne'eman at a conference at CERN in 1962. In fact, two years later the $\Omega^-$ was discovered in the bubble chamber with the decay mode
+\[\input{figures/omega-decay}\]
+This was justly regarded as a triumph of the $SU(3)$ theory. Indeed, many baryon and meson resonances fit into either the octets, decouplets or singlets. It thus appeared that $SU(3)$ was an approximate symmetry of nature.
+
+\section{Quarks}
+
+What was puzzling in the $SU(3)$ classification scheme was that the only observed multiplets were singlets, octets and decouplets. No other representations of $SU(3)$ seemed to enter. The most obvious representation would be the basic representation on $\mathbb{C}^3$. The three basic vectors (relative to which $I_3$ and $Y$ are diagonal) were called 'quarks' by Gell-Mann. Assume that such particles exist and call them $u$, $d$ and $s$. We wish to regard the baryons and the mesons as composite particles, built up out of the
+% Source PDF 303
+\origpage{289}%
+\begin{table}[!tbp]
+\centering\caption{}\label{tab:46}
+\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{9pt}\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{lcccccccc}
+\toprule
+Name of quark & Symbol & $J$ & $I$ & $I_3$ & $B$ & $S$ & $Y$ & $Q$ \\
+\midrule
+up & u & $\frac{1}{2}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & $\frac{1}{3}$ & 0 & $\frac{1}{3}$ & $\frac{2}{3}$ \\
+down & d & $\frac{1}{2}$ & $\frac{1}{2}$ & $-\frac{1}{2}$ & $\frac{1}{3}$ & 0 & $\frac{1}{3}$ & $-\frac{1}{3}$ \\
+strange & s & $\frac{1}{2}$ & 0 & 0 & $\frac{1}{3}$ & $-1$ & $-\frac{2}{3}$ & $-\frac{1}{3}$ \\
+(anti) $\overline{\mathrm{up}}$ & $\bar{u}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & $-\frac{1}{3}$ & 0 & $-\frac{1}{3}$ & $-\frac{2}{3}$ \\
+(anti) $\overline{\mathrm{down}}$ & $\bar{d}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & $-\frac{1}{2}$ & $-\frac{1}{3}$ & 0 & $-\frac{1}{3}$ & $\frac{1}{3}$ \\
+(anti) $\overline{\mathrm{strange}}$ & $\bar{s}$ & $\frac{1}{2}$ & $\frac{1}{2}$ & 0 & $-\frac{1}{3}$ & 1 & $\frac{2}{3}$ & $\frac{1}{3}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+quarks. As the baryons have half integral spin, so must the quarks. Thus the simplest assumption is that the quarks have spin $\frac{1}{2}$ and that the baryons are built up out of three quarks. Then since
+\[T_3(V) = S^3(V) + 2T_{\input{figures/young-289-1}}(V) + \Lambda^3(V) \quad V = \mathbb{C}^3\]
+\[27 = 10 + 2 \times 8 + 1\]
+we can understand why only 10's, 8's and 1's occur in the number of elements in baryon multiplets. This suggests that the quarks be assigned spin $\frac{1}{2}$ and baryon number $\frac{1}{3}$. We would then identify the anti-particles of the quarks with the dual space $V^* \sim \Lambda^2(V)$, corresponding to the diagram
+\[\input{figures/young-289-2}.\]
+
+Then
+\[V \otimes V^* = sl(V) + \text{trivial}\]
+\[=\input{figures/young-289-3}+\input{figures/young-289-4}\]\[8+1.\]
+Thus, if we assume that mesons are built out of a quark-anti-quark pair, we can understand why only octets and singlets of mesons were observed. We also understand why the mesons all have spin 0 or spin 1. Also, as explained at the end of Section~5.9, we understand why some neutral mesons are their own anti-particles while this does not occur for baryons. Thus, we can construct Table~46 of the quarks and anti-quarks. Then, for example, the baryon octet containing the nucleons would be given (in terms of the basis we have indicated in Section~5.10) as in Fig.~5.18, and the mesons would
+% Source PDF 304
+\origpage{290}%
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-18}
+  \caption{}\label{fig:5.18}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-19}
+  \caption{}\label{fig:5.19}
+\end{figure}
+\begin{figure}[!tbp]
+  \centering\input{figures/fig5-20}
+  \caption{}\label{fig:5.20}
+\end{figure}
+be described in terms of quark-anti-quark pairs as in Fig.~5.19. The two weight zero particles will be traceless diagonal matrices, for example
+\[\frac{1}{6^{\frac{1}{2}}} (-d \otimes \bar{d} - u \otimes \bar{u} + 2s \otimes \bar{s}) \quad \text{and} \quad \frac{1}{2^{\frac{1}{2}}} (u \otimes \bar{u} - d \otimes \bar{d})\]
+if we want two normalized elements. The decouplet of baryon resonances would then be described by Fig.~5.20.
+
+% Source PDF 305
+\origpage{291}%
+Let us now take the spin into account. We are assuming that the quarks are spin $\frac{1}{2}$ particles. Thus we are regarding a quark state as lying in $\mathbb{C}^3 \otimes \mathbb{C}^2$ under $SU(3) \times SU(2)$. Now we have already mentioned that the $\Delta$'s are spin $\frac{3}{2}$ particles. Thus, if the $\Delta$ is to be regarded as an element of $T_3(\mathbb{C}^3 \otimes \mathbb{C}^2) = T_3(\mathbb{C}^3) \otimes T_3(\mathbb{C}^2)$, the $T_3(\mathbb{C}^2)$ component is $S^3(\mathbb{C}^2)$ since this is the $J = \frac{3}{2}$ representation of $SU(2)$. Thus, the decouplet will correspond to the irreducible representation of $SU(3) \times SU(2)$ on $S^3(\mathbb{C}^3) \otimes S^3(\mathbb{C}^2)$. Notice that
+\[S^3(\mathbb{C}^3) \otimes S^3(\mathbb{C}^2) \subset S^3(\mathbb{C}^3 \otimes \mathbb{C}^2).\]
+Also notice that $\mathbb{C}^3 \otimes \mathbb{C}^2$ is six dimensional so that $\dim S^3(\mathbb{C}^3 \otimes \mathbb{C}^2) = 56$. We claim that
+\[S^3(\mathbb{C}^3 \otimes \mathbb{C}^2) = S^3(\mathbb{C}^3) \otimes S^3(\mathbb{C}^2) \oplus U^{\input{figures/young-291-6}}(Sl(3)) \otimes U^{\input{figures/young-291-7}}(Sl(2))\]
+\[\begin{array}{ccccc} 56 & = & 40 & + & 16 \\ & = & 10 \times 4 & + & 8 \times 2 \end{array}\]
+as representations of $SU(3) \times SU(2)$. A dimension count will show that to prove the above decomposition, it is enough to prove that
+\[T_{\input{figures/young-291-8}}(\mathbb{C}^3) \otimes T_{\input{figures/young-291-9}}(\mathbb{C}^3)\]
+contains some symmetric tensors. Here we use
+\[T_{\input{figures/young-291-10}}(\mathbb{C}^3)\]
+to denote the subspace of $T_3(\mathbb{C}^3)$ transforming as the representation $\input{figures/young-291-11}$ of $S_3$. That is, it is the space we denoted $W^{\input{figures/young-291-12}}$ for the space $V = \mathbb{C}^3$, and similarly for $\mathbb{C}^2$. Indeed, the space $T_{\input{figures/young-291-13}}(V)$ is a direct sum of copies of $U_{\input{figures/young-291-14}}(Sl(V))$ for $V = \mathbb{C}^2$ or $\mathbb{C}^3$. So $T_{\input{figures/young-291-15}}(\mathbb{C}^3) \otimes T_{\input{figures/young-291-16}}(\mathbb{C}^2)$ is a direct sum of the irreducible representations $U_{\input{figures/young-291-17}}(SL(3)) \otimes U_{\input{figures/young-291-18}}(Sl(2))$. If we think of $T_{\input{figures/young-291-19}}(\mathbb{C}^3) \otimes T_{\input{figures/young-291-20}}(\mathbb{C}^2)$ as a subspace of $T_3(\mathbb{C}^3) \otimes T_3(\mathbb{C}^2) = T_3(\mathbb{C}^3 \otimes \mathbb{C}^2)$, the set of symmetric tensors in $T_{\input{figures/young-291-21}}(\mathbb{C}^3) \otimes T_{\input{figures/young-291-22}}(\mathbb{C}^2)$ is an invariant subspace, and so must be a direct sum of copies of $U_{\input{figures/young-291-23}}(SL(3)) \otimes U_{\input{figures/young-291-24}}(Sl(2))$. However, this space is already 16 dimensional. So if we prove that
+\[S^3(\mathbb{C}^3 \otimes \mathbb{C}^2) \cap T_{\input{figures/young-291-25}}(\mathbb{C}^3) \otimes T_{\input{figures/young-291-26}}(\mathbb{C}^2) \neq \{0\},\]
+then, since $56 - 40 = 16$, we will know that the above intersection consists precisely of one copy of $U_{\input{figures/young-291-27}}(SL(3)) \otimes U_{\input{figures/young-291-28}}(Sl(2))$. Now we know from the representation theory of $S_3$ (indeed it is a trivial computation with characters) that
+\[F^{\input{figures/young-291-1}}\otimes F^{\input{figures/young-291-2}}=F^{\input{figures/young-291-3}}\oplus F^{\input{figures/young-291-4}}\oplus F^{\input{figures/young-291-5}}.\]
+% Source PDF 306
+\origpage{292}%
+Thus
+\[T_{\input{figures/young-292-2}}(\mathbb{C}^3) \otimes T_{\input{figures/young-292-3}}(\mathbb{C}^2)\]
+contains a non-trivial subspace which transforms as the
+\[\input{figures/young-292-1}\]
+
+(trivial) representation under $S_3$, i.e. contains symmetric tensors. Thus
+\[S^3(\mathbb{C}^3 \otimes \mathbb{C}^2) = S^3(\mathbb{C}^3) \otimes S^3(\mathbb{C}^2) + T_{\input{figures/young-292-4}}(\mathbb{C}^3) \otimes T_{\input{figures/young-292-5}}(\mathbb{C}^2).\]
+Now
+\[T_{\input{figures/young-292-6}}(\mathbb{C}^2) \sim V_{\frac{1}{2}}\]
+as a representation of $SU(2)$, and this is the spin of the nucleon. This suggests that the baryon decouplet and the octet both fit together as $S^3(\mathbb{C}^3 \otimes \mathbb{C}^2)$ according to the above decomposition. This is given striking confirmation from the study of nucleon magnetic moments, which will also allow us to compute quark masses. We first need to make some preliminary remarks.
+
+In (classical, non-relativistic) electromagnetic theory, the magnetic energy of a small magnet in the presence of magnetic field $\mathbf{B}$ is given by
+\[E_{\text{mag}} = -\bm{\mu} \cdot \mathbf{B}\]
+where $\bm{\mu}$ is the magnetic (dipole) moment. Now the magnetic field $\mathbf{B}$ (at a given point) is an element of $\Lambda^2(\mathbb{R}^3) \sim su(2) = o(3)$. So, in quantum mechanics, $\bm{\mu}$ should be considered as a representation operator corresponding to the (coadjoint) representation of $SU(2)$ on $su(2)^* \sim su(2)$. Since the angular momentum is also such a representation operator, we expect that
+\[\bm{\mu} = \mu \mathbf{J}\]
+where $\mu$ is a scalar and $\mathbf{J}$ is the angular momentum. Indeed, in classical physics, a magnet is considered as coming from a small current loop: if a particle of charge $q$ moves with velocity $v$ in a circular orbit of radius $r$, the particle revolves $v/2\pi r$ times/s and hence produces a current $qv/2\pi r$. The magnetic moment of such a magnet is given by
+\[\frac{1}{c} \text{current} \times \text{area} = \frac{1}{2c} qvr\]
+(pointing in the direction perpendicular to the plane). The angular momentum of a particle moving in such a circle is
+\[mvr\]
+(pointing in the same direction). So classically we have
+\[\bm{\mu} = \frac{q}{2mc} \mathbf{J}\]
+% Source PDF 307
+\origpage{293}%
+or $\mu = q/2mc (= q/2m$ in units where $c = 1$). If this simple-minded model is correct, we would expect that the magnetic moment of the proton would be the nuclear magneton defined as
+\[\mu_N = \frac{q\hbar}{2m_p c}\]
+(where $q$ is the proton charge and $m_p$ the proton mass and $\hbar = h/2\pi$, where $h$ is Planck's constant). It would also predict that the neutron magnetic moment should be zero. The observed values are
+\[\mu_p = 2.78 \mu_N\]
+\[\mu_n = -1.92 \mu_N.\]
+These values can be explained in terms of our picture of the nucleons being composite -- in particular the assumption that the nucleon octet sits as inside $T_3(\mathbb{C}^3 \otimes \mathbb{C}^2)$ as the completely symmetric component of
+\[T_{\input{figures/young-293-1}} \mathbb{C}^3 \otimes T_{\input{figures/young-293-2}} \mathbb{C}^2.\]
+Indeed, we shall see that it follows from this hypothesis about the nucleon octet that $\mu_p = 3\mu_N$ and $\mu_n = -2\mu_N$, which are reasonably close to the observed values.
+
+Let us make the following two assumptions:
+
+(i) That there is no orbital component to the magnetic moment of the ‘composite’ nucleons, so the magnetic dipole moment of the member of the nucleon octet is the sum of the magnetic dipole moments of the component quarks.
+
+(ii) For the individual quarks, we have the formula
+\[\bm{\mu} = \frac{q}{2m} \mathbf{J}.\]
+Let us explain in more detail what we mean by condition (i). We assume that each quark has its own magnetic moment, so we have
+\[\bm{\mu}_u = \mu_u \mathbf{J}\]
+\[\bm{\mu}_d = \mu_d \mathbf{J}\]
+\[\bm{\mu}_s = \mu_s \mathbf{J}\]
+for each of the three quarks. Then, in $T_3(\mathbb{C}^3 \otimes \mathbb{C}^2) = T_3(\mathbb{C}^2) \otimes T_3(\mathbb{C}^2)$, we would have an $SU(2)$ representation operator $\bm{\mu}_3$ in
+\[\Hom _{SU(2)}(su(2)), \Hom (T_3(\mathbb{C}^3 \otimes \mathbb{C}^2), T_3(\mathbb{C}^3 \otimes \mathbb{C}^2))\]
+defined by
+\[\bm{\mu}_3(\xi)(u \otimes u \otimes d \otimes \alpha \otimes \beta \otimes \gamma)\]
+\[\begin{aligned} &= u \otimes u \otimes d \otimes (\mu_u \mathbf{J}(\xi) \alpha \otimes \beta \otimes \gamma \\&\qquad + \alpha \otimes \mu_u \mathbf{J}(\xi) \beta \otimes \gamma + \alpha \otimes \beta \otimes \mu_d \mathbf{J}(\xi) \gamma)\end{aligned}\]
+for any $\xi \in su(2)$, where $\alpha, \beta, \gamma \in \mathbb{C}^2$, and with similar expressions for all the basis
+% Source PDF 308
+\origpage{294}%
+elements. Let $P$ denote the projection of $T_3(\mathbb{C}^3 \otimes \mathbb{C}^2)$ onto the subspace $Bar$ corresponding to the 16-dimensional baryon subspace of $S^3(\mathbb{C}^3 \otimes \mathbb{C}^2)$. Thus
+\[P = R \circ \left( E_{\input{figures/young-294-6}}^3 \otimes E_{\input{figures/young-294-7}}^2 \right)\]
+where
+\[E_{\input{figures/young-294-8}}^3 \text{ is the projection of } T_3(\mathbb{C}^3) \text{ onto } T_{\input{figures/young-294-9}}(\mathbb{C}^3)\]
+and
+\[E_{\input{figures/young-294-10}}^2 \text{ is the projection of } T_3(\mathbb{C}^2) \text{ onto } T_{\input{figures/young-294-11}}(\mathbb{C}^2)\]
+(both corresponding to the character
+\[\chi_{\input{figures/young-294-12}}\]
+of $S^3$), and where $R$ is the projection of
+\[T_{\input{figures/young-294-13}}(\mathbb{C}^3) \otimes T_{\input{figures/young-294-14}}(\mathbb{C}^2)\]
+onto the symmetric subspace under $S_3$ (in the decomposition
+\[\input{figures/young-294-1}\otimes \input{figures/young-294-2}=\input{figures/young-294-3}\otimes \input{figures/young-294-4}+\input{figures/young-294-5}\]
+under $S^3$). Thus $R$ is given by complete symmetrization So assumption (i) says that
+\[P\bm{\mu}_3 P \in \Hom _{su(2)}(su(2), \Hom (Bar, Bar)).\]
+Since
+\[\begin{aligned} Bar &= U_{\input{figures/young-294-15}}(\mathbb{C}^3) \otimes U_{\input{figures/young-294-16}}(\mathbb{C}^2) \\ &= U_{\input{figures/young-294-17}}(\mathbb{C}^3) \otimes V_{\frac{1}{2}}, \end{aligned}\]
+we conclude that
+\[P\bm{\mu} P = A \otimes \mathbf{J}_{\frac{1}{2}}\]
+where
+\[A \in \Hom  \left( U_{\input{figures/young-294-18}}(\mathbb{C}^3) \otimes U_{\input{figures/young-294-19}}(\mathbb{C}^3) \right)\]
+and $\mathbf{J}_{\frac{1}{2}}$ is the vector operator which assigns to each $\xi \in su(2)$ its image in the representation of $su(2)$ on $V_{\frac{1}{2}}$, i.e.
+\[\mathbf{J}(\xi) = \dot{\rho}_{\frac{1}{2}}(\xi).\]
+% Source PDF 309
+\origpage{295}%
+The baryons form a basis, $p, n, \Sigma^+, \Sigma^0, \Sigma^-, \Lambda^0, \Xi^0, \Xi^-$ of $U_{\input{figures/young-295-10}}(\mathbb{C}^3)$. We can write the operator $A$ as a matrix relative to this basis. For any one of the baryons, $y$, the corresponding diagonal entry $A_{yy}$ will give the magnetic moment coefficient. In other words, the magnetic moment coefficient of the proton for example will be
+\[\mu_p = A_{pp}\]
+so that the magnetic dipole moment of the proton in a definite spin state $\alpha$ will be the vector $\bm{\mu}_{p,\alpha} \in \mathbb{R}^{3*}$ given by
+\[\bm{\mu}_{p,\alpha}(\xi) = A_{pp} \langle \alpha, \dot{\rho}_{\frac{1}{2}}(\xi) \alpha \rangle.\]
+The non-zero weight vectors, that is $p, n, \Sigma^+, \Sigma^-, \Xi^0$ and $\Xi^-$ are determined (up to a phase factor), because these weight spaces are one dimensional. The zero weight space is two dimensional and there is no preferred way of choosing a basis. So further information will be needed to specify the magnetic moments of $\Sigma^0$ and $\Lambda^0$.
+
+To compute the coefficient $A_{pp}$ (and similar coefficients), we can proceed as follows. Choose the element $\alpha$ in some definite spin state, say in the eigenstate $+\frac{1}{2}$ for the operator $\dot{\rho}_{\frac{1}{2}}(\xi)$, where
+\[\xi = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & -\frac{1}{2} \end{pmatrix}.\]
+Then choose the $z \in T_3(\mathbb{C}^3) \otimes T_3(\mathbb{C}^2)$ which corresponds to this element (and has unit length). Then
+\[\frac{1}{2}A_{pp} = A_{pp} \langle \alpha, \dot{\rho}_{\frac{1}{2}}(\xi) \alpha \rangle = \langle z, \mathbf{J}_3(\xi) z \rangle.\]
+Our problem, therefore, is to find the elements $z$ corresponding to the different baryons. There will be two types of baryons: an
+\[\input{figures/young-295-1}\text{ type: }\Sigma^0,\Lambda^0=\input{figures/young-295-2}\text{ and }\input{figures/young-295-3}\]
+
+and the
+\[\begin{aligned}aab\text{ type: }\quad p&=\input{figures/young-295-4},& n&=\input{figures/young-295-5},&\Sigma^+&=\input{figures/young-295-6}\\[5pt]\Xi^0&=\input{figures/young-295-7},&\Xi^-&=\input{figures/young-295-8},&\Xi^-&=\input{figures/young-295-9}\end{aligned}\]
+
+It is immediate to check that
+\[\begin{aligned} &\frac{1}{2 \cdot 3^{\frac{1}{2}}} \{ (u \otimes d \otimes s - d \otimes u \otimes s) \otimes (\uparrow \otimes \downarrow \otimes \uparrow - \downarrow \otimes \uparrow \otimes \uparrow) \\&\qquad + \text{cyclic permutation} \}\end{aligned}\]
+and
+\[\begin{aligned} &\frac{1}{2 \cdot 3^{\frac{1}{2}}} \{ (u \otimes s \otimes d - s \otimes u \otimes d) \otimes (\uparrow \otimes \downarrow \otimes \uparrow - \downarrow \otimes \uparrow \otimes \uparrow) \\&\qquad + \text{cyclic permutation} \}\end{aligned}\]
+% Source PDF 310
+\origpage{296}%
+lie in $S^3(\mathbb{C}^3 \otimes \mathbb{C}^2)$ and in
+\[T_{\input{figures/young-296-1}}(\mathbb{C}^3) \otimes T_{\input{figures/young-296-2}}(\mathbb{C}^2)\]
+and hence span the two-dimensional space spanned by $\Lambda^0$ and $\Sigma^0$. Similarly, any state of the form aab will have its spin $+\frac{1}{2}$ given by $z$ of the form
+\[\begin{aligned} &\frac{1}{3 \cdot 2^{\frac{1}{2}}} \{a \otimes a \otimes b \otimes (2\uparrow \otimes \uparrow \otimes \downarrow - \uparrow \otimes \downarrow \otimes \uparrow - \downarrow \otimes \uparrow \otimes \uparrow) \\&\qquad + \text{cyclic permutation}\}.\end{aligned}\]
+Now for a state of type aab and $\xi = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, we have
+\[\begin{aligned} \bm{\mu}_3(\xi)z &= \frac{1}{3 \cdot 2^{\frac{1}{2}}} \{a \otimes a \otimes b \otimes (\\&\quad \mu_a[2\uparrow \otimes \uparrow \otimes \downarrow - \uparrow \otimes \downarrow \otimes \uparrow + \downarrow \otimes \uparrow \otimes \uparrow] \\ &\quad + \mu_a[2\uparrow \otimes \uparrow \otimes \downarrow + \uparrow \otimes \downarrow \otimes \uparrow - \downarrow \otimes \uparrow \otimes \uparrow] \\ &\quad + \mu_b[-2\uparrow \otimes \uparrow \otimes \downarrow - \uparrow \otimes \downarrow \otimes \uparrow - \downarrow \otimes \uparrow \otimes \uparrow]) \\ &\quad + \text{cyclic permutations}\} \\ &= \frac{1}{3 \cdot 2^{\frac{1}{2}}} \{a \otimes a \otimes b \otimes [(4\mu_a - 2\mu_b)\uparrow \otimes \uparrow \otimes \downarrow \\&\qquad - \mu_b\uparrow \otimes \downarrow \otimes \uparrow - \mu_b\downarrow \otimes \uparrow \otimes \uparrow] \\ &\quad + \text{cyclic permutations}\}. \end{aligned}\]
+Thus
+\[\begin{aligned} \langle z, \bm{\mu}_3(\xi)z \rangle &= \frac{1}{9 \cdot 2} \cdot 3[8\mu_a - 4\mu_b + \mu_b + \mu_b] \\ &= \frac{1}{3}[4\mu_a - \mu_b]. \end{aligned}\]
+Thus we obtain
+\[\begin{aligned} \mu_p &= \frac{1}{3}[4\mu_u - \mu_d], \quad \mu_n = \frac{1}{3}[4\mu_d - \mu_u], \quad \mu_{\Sigma^+} = \frac{1}{3}(4\mu_u - \mu_s) \\ \mu_{\Xi^0} &= \frac{1}{3}[4\mu_s - \mu_u], \quad \mu_{\Xi^-} = \frac{1}{3}[4\mu_s - \mu_d], \quad \mu_{\Xi^-} = \frac{1}{3}(4\mu_d - \mu_s). \end{aligned}\]
+So far we have only used assumption (i), that the baryon magnetic moments are sums of the quark magnetic moments. Let us now assume that the individual quark magnetic moment coefficients are given by
+\[\mu_a = \frac{q(a)}{2m_a}.\]
+Thus
+\[\mu_u = \frac{1}{3m_u}, \quad \mu_d = \frac{-1}{6m_d} \quad \text{and} \quad \mu_s = \frac{-1}{6m_s}.\]
+Now, since the proton and neutron have approximately the same mass, it is reasonable to assume, to first approximation, that $m_u = m_d = \frac{1}{3}m_p = \frac{1}{3}m_n$. Then
+\[\mu_u = \frac{1}{m_p} \quad \text{and} \quad \mu_d = \frac{-1}{2m_p}\]
+% Source PDF 311
+\origpage{297}%
+so, in terms of the nuclear magneton $\mu_n = 1/2m_p$, we have
+\[\mu_p = \frac{1}{3m_p} \left[ 4 + \frac{1}{2} \right] = \frac{9}{3 \cdot 2m_p} = 3\mu_N\]
+and
+\[\mu_n = \frac{1}{3m_p} \left[ -4 \cdot \frac{1}{2} - 1 \right] = -2\mu_N\]
+which compares reasonably well with the observed values of
+\[\mu_p = 2.79\mu_N\]
+and
+\[\mu_n = -1.9\mu_N\]
+We have taken the mass of the u and d quarks to be $\frac{1}{3}$ of the proton mass -- and so equal to about 313 MeV. The observed magnetic moment of the $\Lambda^0$ is about $-0.614$ nuclear magnetons. If we take
+\[\Lambda^0=\input{figures/young-297-1}\]
+then the computation using the expression for $z$ given about yields $\mu(\Lambda^0) = \mu_s$. This gives the mass of the strange quark at about 500 MeV.
+
+Another way of getting an estimate for the quark masses is to assume that the binding energies in the formation of baryons are small in comparison with the quark masses. Assuming $m_u = m_d$, we would have
+\[m_u = \frac{1}{6}(m_p + m_\Delta) = \frac{1}{6}(938 + 1232) \sim 360 \text{ MeV}\]
+and
+\[m_s = \frac{1}{3}m_{\Omega^-} = \frac{1}{3}1672 = 557.\]
+These do not differ too much from the masses as estimated from the magnetic moment calculations. Furthermore,
+\[m_{1115.6}(\Omega^0) \approx m_{1190}(\Sigma) \approx m_{1380}(\Sigma^*) \approx 2m_u + m_s = 1280 \text{ MeV}\]
+and
+\[m_{1314}(\Xi) \approx m_{1532}(\Xi^*) \approx m_u + 2m_s = 1480 \text{ MeV}\]
+are not too far from the mark.
+
+\section{Color and beyond}
+
+Despite the successes of the quark model -- only some of which were described in the preceding section -- a number of puzzling features were recognized. Immediately after the proposal of the quark model in 1964, an intensive search was begun for the quarks. Various procedures were attempted all over the world. The number of ions produced
+% Source PDF 312
+\origpage{298}%
+per centimeter of track by a particle of charge $q$ is proportional to $q^2$. Thus a particle of charge $\frac{2}{3}$ should produce a track whose droplet density is $\frac{4}{9}$, and a particle of charge $\frac{1}{3}$ should produce a track whose droplet density is $\frac{1}{9}$ of the density of a normal particle. Despite intensive searches in cloud and bubble chambers, no such tracks were found. Similarly, accelerator experiments, which should detect quarks by the radius of their circular orbit in a uniform magnetic field, gave negative results. Only one experiment, the modern analog of the Millikan oil drop experiment using supercooled mobium pellets instead of oil drops, gave any indications of the existence of particles of fractional charge. This experiment, performed by Fairbank at Stanford from 1964--77 has not been reproduced elsewhere, and its status remains unclear.
+
+From a theoretical point of view the following questions arose: Why are only the ten-dimensional
+\[\input{figures/young-298-1}\]
+
+and the eight-dimensional
+\[\input{figures/young-298-2}\]
+
+representations observed as baryon multiplets; why are only the eight-dimensional representations consisting of quark--anti-quark pairs and the corresponding singlet observed for the mesons? Our discussion of the spin of the decouplets and the magnetic moments of the baryons showed that quarks enter symmetrically: the correct tensor space was the third \emph{symmetric} power $S^3(\mathbb{C}^3 \otimes \mathbb{C}^2)$. (Furthermore the magnetic moment computation posited no orbital contribution, so the quarks were all in the same symmetrical ground state.) But the quarks are spin $\frac{1}{2}$ particles, so the Pauli exclusion principle should apply, forbidding formation of such symmetric states. It was therefore suggested (Greenberg, Gell-Mann) that the quarks possess an additional internal degree of freedom which is three dimensional. Thus a quark (at rest) lies in a space of the form
+\[V \otimes \mathbb{C}^2 \otimes W\]
+where $V\,(= \mathbb{C}^3)$ is spanned by $u, d, s$, where $\mathbb{C}^2 = V_{\frac{1}{2}}$ gives the spin and the three-dimensional space $W$ describes the additional degree of freedom which, unfortunately, is called color. Thus, if we call a basis of $W$ ‘red’, ‘blue’ and ‘green’, the $u$ quark can exist in a linear combination of these three color states. This introduces an entirely new group, the group $SU(W) \sim SU(3)$ which is called $SU(3)_{\text{color}}$. Assume that only color singlets, i.e. the trivial representation of $SU(3)_{\text{color}}$, can arise. If we combine this with the Pauli exclusion principle, we see that the baryon states are the totally anti-symmetric states given by
+\[S^3(V \otimes \mathbb{C}^2) \otimes \Lambda^3(W).\]
+The meson states would then be given by $[V \otimes \mathbb{C}^2 \otimes W] \otimes [V \otimes \mathbb{C}^2 \otimes W]^*$.
+
+At the time, this appeared as a rather outrageous \emph{ad hoc} assumption made in order to reconcile the Pauli exclusion principle with the quark model. However, it has gained a
+% Source PDF 313
+\origpage{299}%
+central role in recent theories of elementary particles. First of all, it was soon realized that there were experiments which could be interpreted as counting the number of quarks, and these only gave the right answer if the three-fold multiplicity implied by color was taken into account. For example, the rate of decay of $\pi^0$ into two photons depends on the number of quark--anti-quark states available, and the factor of nine resulting in the three internal color states is just what is needed to make the computations in the quark model agree with experiment. Similarly, computations for electron--positron annihilation involved the creation of quark--anti-quark pairs, and the factor of three coming from the color states made its contribution. Indeed, the fact that observed particles must be ‘color neutral’ suggested that the forces between quarks involve ‘color charges’ just as the electrical charges are involved in electromagnetic forces. This led to a theory called ‘quantum chromodynamics’ in analogy to quantum electrodynamics. There would then be ‘particles which carry the color force’ in analog to photons which ‘carry the electromagnetic forces’. These particles correspond to elements of the Lie algebra of $SU(3)$. There would thus be eight linearly independent particles which were called \emph{gluons}. No free gluons have been observed, just as there is no confirmed observation of free quarks. However, indirect evidence for their existence developed in terms of electron--proton scattering experiments and electron--positron annihilation.
+
+Additional experimental support for the existence of color came from electron--positron annihilations in the GeV range. From the energy blob created by this annihilation various new particles can be formed: a new electron--positron pair, a muon--anti-muon pair, or a quark--anti-quark pair (which is converted into a jet of hadrons). Quantum electrodynamics predicts the hadrons and a muon--anti-muon pair as being equal to the sum over all quarks of the squares of their charges. This factor is called $R$. For the $u, d, s$ quarks we get contributions of $(2/3)^2, (-1/3)^2$ and $(-1/3)^2$, respectively, which add up to 2/3. If we multiply by 3 for the colors, we get $R = 2$. Experiments in 1974 showed that up to 3 GeV the value of $R$ is between 2 and 2.5, agreeing with this prediction. In the 1960s, Glashow had predicted the existence of a fourth quark with charge 2/3. If this also came in three colors, this would add $3\cdot 4/9$ to the $R$ factor giving a value of $R = 4/3$. In the range from 3 to 4 GeV the $R$ value did move up. But instead of stabilizing around 3-1/3, there was a sharp peak in hadron formation at about 3.1 GeV. This was interpreted as being due to the formation of a new meson resonance with a lifetime of about $10^{-20}$ s, an unusually long lifetime for such a heavy particle. This particle, discovered independently by Ting and Richter, was interpreted as being of the form $c\bar{c}$, where $c$ is the fourth quark, a particle whose existence had been predicted earlier by Appelquist and Politzer.
+
+So, by the mid 1970s, the original $SU(3)$ -- the one proposed by Gell-Mann and Ne'eman -- no longer was regarded as fundamental. There were four quarks, $u, d, s$ and $c$, instead of the original three. But they still come in three colors. Indeed, with the advent of the charmed quark, a more natural grouping appeared to be
+\[\begin{array}{cc} d & -\frac{1}{3} \\ u & \frac{2}{3} \end{array}\]
+% Source PDF 314
+\origpage{300}%
+and
+\[\begin{array}{cc} s & -\frac{1}{3} \\ c & \frac{2}{3}, \end{array}\]
+where we have listed the electric charge next to each quark.
+
+Up until 1975 the only known leptons were the electron and its neutrino and the muon with its neutrino. In 1975 a new lepton (named $\tau$) was discovered by Perl. In 1977 a new heavy resonance was discovered, which was interpreted as being a quark--anti-quark meson built out of a new quark labelled $b$, of charge $-1/3$. This led to the conjecture of the existence of still another quark, $t$, of charge $2/3$ so that we would have the ‘families’
+\[e, \nu_e, u, d\]
+\[\mu, \nu_\mu, c, s\]
+\[\tau, \nu_\tau, t, b\]
+of leptons and hadrons, with each of the quarks coming in three colors. (At present, the existence of the $t$ has not yet been established.)
+
+This suggests that there should be some more fundamental symmetry which underlies and unites the leptons and hadrons, and also the various forces of nature. At the moment, several such theories have been proposed, but must still be considered speculative.
+
+\section{Where do we stand?}
+
+In this section we summarize the results discussed so far in the application of group theory to elementary particle physics. We will allow ourselves to use a little differential geometry, as the current ‘standard model’ postulates a gauge theory of forces. We refer to any standard text such as [S] or [K--N] for background.
+
+As we have seen in Section~3.9, an elementary particle ‘is’ an irreducible representation of the group $G$ of nature, and so a primary task is to determine $G$ and its ‘physically admissable’ representations. One of the requirements on $G$ is that it be related to the geometry of space time. For example, if we have a theory which does not include gravitational interaction, we would demand that $G$ act on space time so as to include all the isometries, or some connected components. In a flat space time this amounts to the requirement that we be given a homomorphism of $G$ onto the Poincaré group. (One might want to replace the Poincaré group by one of the other isometry groups for a homogeneous space time, such as the deSitter or anti-deSitter groups.) For example, in Wigner’s original paper, $G$ is taken to be the Poincaré group itself, i.e. $G = Sl(2, \mathbb{C}) \otimes \mathbb{R}^{1,3}$, the semidirect product of $G = Sl(2, \mathbb{C})$ with the group of translations, $\mathbb{R}^{1,3}$. His celebrated result, as we saw in Section~3.9, was that the physically relevant irreducible representations of the Poincaré group are parametrized by a non-negative parameter, $m$, the mass, and a half-integer parameter, $s$, the spin, where $s = 0, \frac{1}{2}, 1, \dots$, if $m > 0$, and $s = 0 \pm \frac{1}{2}, \pm 1, \dots$, if $m = 0$.
+
+% Source PDF 315
+\origpage{301}%
+Since the mass and the spin are not the only physical parameters describing particles, and since the observed values of the masses cannot be explained by the Poincaré group alone, this implies the need for a larger group.
+
+An important issue is that of localizability, that is the existence of a ‘current’. Let $M$ denote space time, and let $Z = Z^3(M)$ denote the space of closed three-forms on $M$ (which vanish sufficiently rapidly at spacelike infinity if we take $M$ to be ordinary Minkowski space). Suppose that we have a unitary representation of $G$ on a Hilbert space $H$. Let $V$ be some representation (usually finite dimensional) of $G$. A $V$-valued current on $H$ is a sesquilinear form
+\[J: H \times H \rightarrow V \otimes Z,\]
+which is equivariant for the action of $G$. The fact that $J(\phi, \psi)$ is closed implies that its integral over any spacelike surface, $\int_S J(\phi, \psi)$, is a $V$-valued sesquilinear form on $H$ which is independent of the choice of $S$. If $V$ is the trivial one-dimensional representation of $G$ then $J$ is simply called a current. In the case that $H$ is irreducible, then $\int_S J(\phi, \psi)$ is an invariant scalar valued sesquilinear form which then must be some multiple of the scalar product $(\phi, \psi)$. For example, if we take $G$ to be the Poincaré group, and consider mass-zero representations, then the representations with $s = 0$ and $s = \frac{1}{2}$ have currents, but the representations with $s \geq 1$ do not; see [WW80]. For $s = 1$ this expresses the well known fact that the photon cannot be localized. On the other hand, if we take $V = \mathbb{R}^{1,3*} = M^*$ and let $G$ act on $V$ via the homomorphism from $G$ to $Sl(2, \mathbb{C})$ then a $V$-valued current exists. Thus, although the photon cannot be localized, its energy or momentum \emph{can} be localized, a fact that was known to Poincaré. For $s > 1$ such a $V$-valued current does not exist either. The mass-zero representations have the property that they all extend to irreducible unitary representations of $SU(2, 2)$ the (four-fold cover of the connected component of) the group of conformal transformations of conformally completed Minkowski space. The $s = 0$ representation does not have an $SU(2, 2)$ current, but the $s = \pm \frac{1}{2}$ representations do. This suggests that ‘matter’ is built up out of spin-$\frac{1}{2}$ particles. One of the reasons why the currents are of importance is that, to lowest order in perturbation theory, many of the standard interactions involve the currents associated to the in and out states of the scattered particles.
+
+In order to describe interactions, it is assumed that the irreducible representations are realized on a space of sections of some vector bundle on space time. That is, it is assumed that $H$ is the Hilbert space completion of a space $\mathbf{E}$ of smooth sections of a vector bundle $E \rightarrow M$, where $\mathbf{E}$ is characterized as being the space of solutions of a differential operator expressed in terms of a flat connection on $E$. For example, for particles whose behavior under the Poincaré group is that of a spin-$\frac{1}{2}$ particle, the vector bundle $E$ would be of the form $W \otimes S$, where $S$ is the spin bundle and $W$ is a vector bundle with a flat connection. Then the \emph{gauge theory of forces} says that interactions are manifested by the presence of a non-flat connection on $W$. More specifically, suppose that $W$ is an associated bundle to a principal bundle $P$ with structure group $K$. Let $\mathscr{C}$ denote the space of all connections on $P$ and $\mathscr{A}^0(M, E)$ the space of sections of $E$. Then the interactions are expressed in terms of a Lagrangian
+% Source PDF 316
+\origpage{302}%
+which is a local map from $\mathscr{C} \times \mathscr{A}^0(M, E)$ to functions on $M$. For example, the Yang--Mills Lagrangian is given by
+\[L(A, s) = \frac{1}{2}(\|\mathbf{F}\|^2 + (\mathbf{D}_A s - ms, s)) \tag{13.1}\]
+where $\mathbf{F} = \mathbf{F}(A)$ denotes the curvature of the connection $A$, and where $\mathbf{D}_A s$ denotes the Dirac operator associated to the connection $A$. The metric and scalar product on the right-hand side of (13.1) are determined by the Lorentzian metric on $M$, by an invariant metric on $W$ and by an invariant bilinear form on the Lie algebra of $K$, and $m$ denotes the mass matrix. The relation with the representation point of view is then the following. We consider the Lagrangian $L$ in the neighborhood of the trivial connection on $P$ and the zero section of $E$. Then the quadratic terms in (13.1) will give a quadratic Lagrangian,
+\[L_0 = L_{01} + L_{02}. \tag{13.2}\]
+The terms on the right-hand side of (13.2) correspond to the two terms on the right-hand side of (13.1). Here $L_{02}$ does not involve the connection $A$ and so it is a quadratic Lagrangian on $E$. The Euler--Lagrange equations of $L_{02}$ then define the representation space $\mathbf{E}$. Upon restriction to the Poincaré group, $\mathbf{E}$ decomposes into a direct sum of $\text{spin-}\frac{1}{2}$ representations with masses given by the eigenvalues of the mass matrix $m$. Similarly, $L_{01}$ does not involve $s$; it is purely a function of $A$. In fact, the space, $\mathscr{C}$, of all connections is an affine space whose associated linear space is $\mathscr{A}^1(k)$ the space of one-forms on $M$ with values in $k$, where $k$ is the Lie algebra of $K$. Hence $L_{01}$ is a quadratic Lagrangian on $\mathscr{A}^1(k)$. The corresponding Euler--Lagrange equations define a subspace, $\mathbf{C}$, of the space of connections, which is a representation space for $G$. Upon restriction to the Poincaré group this decomposes into a direct sum of $\dim k$ copies of the $m = 0, s = \pm 1$ representations. These are regarded as the ‘force carriers’ in that the forces giving rise to bound states and to the scattering matrix are determined from the higher order terms in (13.1) according to the Feynman rules. A detailed discussion of the Feynman rules from the point of view of quantum field theory can be found in any text on the subject, for example [IZ]. For a clear and elementary presentation of these rules without invoking the entire machinery of quantum field theory (but essentially dealing with the lowest order in perturbation theory, the tree diagrams) see [G].
+
+The above described theory, although beautiful from a mathematical point of view, must be modified in order to conform to physical reality. The trouble is that it predicts too many ($\dim k$) massless vector bosons, i.e. particles with $m = 0, s = \pm 1$. For example, in the theory of strong interactions, where $k = \text{su}(3)$, the theory would predict $8 = \dim \text{su}(3)$ such particles, and in electroweak interactions, where $k = \text{su}(2) \times u(1)$, it predicts four. \emph{But only the photon is observed.} This problem is dealt with differently in the two domains. In the theory of strong interactions, it is believed that these particles are not observed as free particles because of ‘confinement’. In the electroweak theory, the three extra vector bosons are ‘given a mass’ by the Higgs mechanism of spontaneous symmetry breaking. In addition, the Higgs mechanism gives masses to some of the massless fermions. That is, one starts with a theory with
+% Source PDF 317
+\origpage{303}%
+$m = 0$ in (13.1), but the Higgs mechanism ends up with some of the fermions having mass. The mathematics of confinement is not yet understood. However, the Higgs mechanism, and the associated notion of spontaneous symmetry breaking, has a differential geometric meaning in terms of the ‘reduction of the principal bundle’.
+
+Let $P_K \rightarrow M$ be a principal bundle with structure group $K$ over the base manifold $M$. There are various geometrical objects that we can associate with $P_K$. For example, if the vector space $F$ is a $K$ module, then we can construct the associated bundle to $F$ and then consider the space of $j$-forms on the base with values in this vector bundle. Let us denote the space of all such $j$-forms by $\mathscr{A}^j(M, F)$ or $\mathscr{A}^j(F)$. Let us denote the direct sum (over $j$) of all the $\mathscr{A}^j(M, F)$ spaces by $\mathscr{A}^*(M, F)$. We may want to consider various different modules, $F$. Summing over various different $F$’s that come into consideration gives us a space which we shall denote by $\mathscr{A}^*(P_K)$. We can also consider the space of all connections on $P_K$ which we have denoted by $\mathscr{C}$. By a \emph{field} we shall mean an element of the space $\mathscr{A}^*(P_K) \times \mathscr{C}$. We shall denote the general field by $\phi$.
+
+Let $\Aut P_K$ denote the group of all diffeomorphisms of $P_K$ which commute with the action of $K$. Then $\Aut P_K$ acts on the space of all fields, $\mathscr{A}^*(P_K) \times \mathscr{C}$. We can construct Lagrangian densities
+\[L: \mathscr{A}^*(P_K) \times \mathscr{C} \rightarrow C^\infty(M)\]
+out of geometric data which will be equivariant for the action of $\Aut P_K$, or at least for the action of a large subgroup of $\Aut P_K$. For example, the Lagrangian density given in (13.1) will be equivariant under the subgroup of $\Aut P_K$ which induces a transformation of $M$, which is an isometry. More generally, suppose that $M$ has a (pseudo-) Riemann metric and that the Lie algebra of $K$ is given a $K$ invariant scalar product as is each of the representation spaces, $F$, that enter into our definition of the geometrical fields. Then we can consider various scalar valued functions on $M$ built out of the geometrical fields such as
+\[\begin{aligned} \|\omega\|^2 & & \omega \in \mathscr{A}^k(F) \\ \|\dd _A \omega\|^2 & & \omega \in \mathscr{A}^k(F), A \in \mathscr{C} \\ \|\text{curv}(A)\|^2 & & A \in \mathscr{C} \\ V(f) & & f \in \mathscr{A}^0(F), V: F \rightarrow \mathbb{R}, \end{aligned}\]
+where in the last item $V$ is a $K$ invariant function on $F$. If we have a projection of $P_K$ onto a sub-bundle of the bundle of orthonormal frames of $M$, so that $T(M)$ and $T^*(M)$ are associated bundles to $P_K$, then we might also have expressions such as
+\[W(f, \omega),\]
+where $W$ is some $K$ invariant polynomial.
+
+In any event, we can build some Lagrangian density, $L$, out of these objects and then integrate $L(\phi)$ with respect to some volume density, $\dd\mathrm{vol}$, to obtain
+\[\mathbf{L}(\phi) = \int L(\phi) \dd\mathrm{vol}. \tag{13.3}\]
+% Source PDF 318
+\origpage{304}%
+In quantum field theory one starts from the ‘functional integral’
+\[\int \e^{\ii \mathbf{L}(\phi)} \mathscr{D}(\phi) = \int \e^{\ii \int L(\phi)\,\dd\mathrm{vol}} \mathscr{D}(\phi). \tag{13.4}\]
+Of course, these functional integrals are not very well defined in a mathematical sense, but via perturbation theory they give rise to the Feynman rules of physics. However, even within the framework of perturbation theory there is a problem of interpretation due to the fact that the integrand in (13.4) is invariant under a very large group of symmetries. Indeed, let $\operatorname{Gau}(P_K)$ denote the subgroup of $\Aut (P_K)$ consisting of those automorphisms which induce the identity transformation on $M$. It is what the mathematicians call the \emph{gauge group}, and what the physicists call the \emph{group of local gauge transformations}. Then (13.3) is invariant under $\operatorname{Gau}(P_K)$. One of the ideas of spontaneous symmetry breaking is to remove some of the redundancy in (13.4) by providing a partial cross section for the action of $\operatorname{Gau}(P_K)$.
+
+In order to describe how this works, we first recall an alternative description of the group $\operatorname{Gau}(P_K)$. Let $K$ act on itself by conjugation. Then the associated bundle of $P_K$ relative to this conjugation action is a fiber bundle over $M$, each of whose fibers is a group. This makes the space of smooth sections of this associated bundle into a group. This group of sections can be identified with $\operatorname{Gau}(P_K)$ as follows. A section of the bundle associated to the conjugation action can be thought of as a function $\tau: P_K \rightarrow K$, which satisfies the identity
+\[\tau(pb) = b^{-1}\tau(p)b. \tag{13.5}\]
+To each such $\tau$ one associates the diffeomorphism $\psi_\tau$ of $P_K$ defined by
+\[\psi_\tau(p) = p\tau(p). \tag{13.6}\]
+It is easy to check that the map $\tau \mapsto \psi_\tau$ is a homomorphism from the group of sections $\tau$ onto $\operatorname{Gau}(P_K)$.
+
+Next, one singles out a particular space, $U$, on which $K$ acts, a section of the associated bundle to the space $U$ being called a \emph{Higgs field}. (In the Weinberg--Salam model the group $K$ is taken to be $SU(2) \times U(1)$ and the space $U$ is then taken to be $\mathbb{C}^2$.)
+
+We assume the following about the action of $K$ on $U$: that outside of a small $G$ invariant singular set $S \subset U$ there is a cross section, $\Gamma$, for the $K$ action. Thus we assume that
+\[U - S = \Gamma \times (K/H) \tag{13.7}\]
+as $K$ spaces, where $H$ is the common isotropy group of all points of $\Gamma$. For example, in the case of the Weinberg--Salam model with $K = SU(2) \times U(1)$ and $U = \mathbb{C}^2$ we could take $S = 0$ and $\Gamma$ to consist of all vectors of the form $\begin{pmatrix} 0 \\ \rho \end{pmatrix}$ with $\rho$ real and positive, and $H$ is isomorphic to $U(1)$.
+
+Let $\mathscr{B}(U)$ denote the space of all sections of the bundle associated to $U$ which do not intersect the sub-bundle determined by $S$. Thus $\mathscr{B}(U)$ consists of those smooth
+% Source PDF 319
+\origpage{305}%
+maps $f: P_K \rightarrow U$ which satisfy the equivariance condition
+\[f(pa) = a^{-1}f(p), \quad \forall a \in K, \quad p \in P_K \tag{13.8}\]
+and such that
+\[f(P_K) \subset U - S. \tag{13.9}\]
+In view of the decomposition (13.7), condition (13.9) implies that we can write $f$ as
+\[f = (g, r),\]
+where $g: P_K \rightarrow \Gamma$ and $r: P_K \rightarrow K/H$, where each of the components $g$ and $r$ satisfies the equivariance condition (13.8). Since the action of $K$ on $\Gamma$ is trivial, condition (13.8) simply says that $g$ is a $\Gamma$-valued function on $M$. For $r$, condition (13.8) says that $r$ is a section of the bundle associated to the homogeneous space $K/H$. Now a section of this bundle is the same as a reduction of the principal bundle, $P_K$, to an $H$ sub-bundle. Indeed, define the sub-bundle $P_H$ by
+\[P_H^r = r^{-1}(H) = \{p \in P_K \mid r(p) \in H \in K/H\}. \tag{13.10}\]
+Note that $P_K = P_H \times_H K$. This explains why we say that we have reduced the structure group of $P_K$ to $H$. This observation is the starting point of the theory of ‘Cartan connections’. The group $\operatorname{Gau}(P_K)$ acts on all geometric objects, in particular on the space of all smooth sections of the bundle associated to $K/H$, i.e. on the space of all reductions to an $H$ sub-bundle. We will assume that this space is non-empty, and that $\operatorname{Gau}(P_K)$ acts transitively on it. For example, in the case that $H = e$ is the trivial subgroup, this action is always transitive. Indeed, let $r_i$, $i = 1, 2$, be two maps $r_i: P_K \rightarrow K$ satisfying (13.8). If we then define $\tau: P_K \rightarrow K$ by
+\[\tau(p) = r_1(p)r_2(p)^{-1}\]
+then $\tau$ satisfies (13.5) and hence defines an element of $\operatorname{Gau}(P_K)$. Also
+\[r_1(p\tau(p)) = r_2(p)r_1(p)^{-1}r_1(p) = r_2(p)\]
+and so $\psi_\tau$ carries $r_1$ into $r_2$.
+
+Under our assumptions of the existence of a cross section, $r$, and the transitivity of the action of $\operatorname{Gau}(P_K)$, all of the bundles $P_H^r$ are carried into one another by an element of $\operatorname{Gau}(P_K)$. In particular, they define the same abstract principal $H$ bundle which we will denote by $P_H$. From this point of view, the choice of an $f \in \mathscr{B}(U)$ and the decomposition $f = (g, r)$ then determines a specific embedding
+\[r: P_H \rightarrow P_K \tag{13.11}\]
+with $r(P_H) = P_H^r$. If $F$ is any representation space of $K$, it becomes a representation space of $H$ by restriction. Hence $r$ determines a pullback map
+\[r^*: \mathscr{A}^*P_K \rightarrow \mathscr{A}^*P_H, \tag{13.12}\]
+which is consistent with the various geometrical Lagrangians, so that, for example,
+\[\|r^*\omega\|^2(q) = \|\omega\|^2(r(q)), \quad q \in P_H. \tag{13.13}\]
+% Source PDF 320
+\origpage{306}%
+Notice that $r^*$ is one-to-one since $P_K \times_K F = P_H \times_H K \times_K F = P_H \times_H F$. Now let us examine how connections pull back under $r$. Let $h$ denote the Lie algebra of $H$ so that $h$ is a subalgebra of $k$, the Lie algebra of $K$. Let us assume that $h$ has an $H$ invariant vector space complement, $l$ in $k$, so that
+\[k = h + l. \tag{13.14}\]
+It is always possible to choose such a complement if $H$ is compact or semisimple. Now a connection, $A$, on $P_K$ is a $k$-valued one-form on $P_K$ satisfying an equivariance condition
+\[R_b^* A = \operatorname{Ad}_b^* A \tag{13.15}\]
+together with the interior product condition
+\[i(\xi_{P_K})A = \xi, \xi \in k, \tag{13.16}\]
+where $\xi_{P_K}$ is the vector field on $P_K$ coming from the right action of $K$. Now on $r(P_H) = P_H^r$ only the subgroup $H$ acts. The decomposition (13.14) implies that $A$ decomposes as $A = A_H + \theta_l$; i.e., if we restrict to $\xi \in h$, the decomposition (13.14) implies that the restriction of $A$ decomposes as a sum of a connection on $P_H$ and an element of $\mathscr{A}^1(P_H, l)$, the space of one-forms on $M$ with values in the vector bundle over $M$ associated to the principal bundle $P_H$ and the representation, $l$, of $H$. In other words, if $\mathscr{C}(P_K)$ denotes the space of connections on $P_K$ and $\mathscr{C}(P_H)$ the space of connections on $P_H$, the map $r$ defines a pullback map
+\[r^*: \mathscr{C}(P_K) \rightarrow \mathscr{C}(P_H) \times \mathscr{A}^1(P_H, l). \tag{13.17}\]
+For example, if $K = SU(2) \times U(1)$ and $H = U(1)$, a $K$ connection gives rise to a $U(1)$ connection $A_H$ which represents an electromagnetic field together with a one-form with values in a three-dimensional bundle giving the $\mathrm W_{+}$-, $\mathrm W_{-}$-, and $Z_0$-particles. The relation between the curvature of the connection $A$ on $P_K$ at the point $p = r(q)$ and the two components of its pullback under (13.17) is given by
+\[F_A(p) = F_{A_H}(q) + d_{A_H} \theta_l(q) - \frac{1}{2}[\theta_l, \theta_l]. \tag{13.18}\]
+Thus we can write down a geometric Lagrangian $L': \mathscr{C}(P_H) \times \mathscr{A}^1(P_H, l) \rightarrow C^\infty(M)$ such that
+\[L'(r^*(A)) = \|F_A\|^2.\]
+\topic{Proposition 13.1 (Reduction of the principal bundle)}
+
+Let $r$ be a section of the bundle associated to $K/H$. Then $r$ induces a pullback map of the fields:
+\[r^*: \mathscr{C}(P_K) \times \mathscr{A}^*(P_K) \rightarrow \mathscr{C}(P_H) \times \mathscr{A}^*(P_H). \tag{13.19}\]
+For any geometrical Lagrangian, $L$, on $P_K$ there is a Lagrangian, $L'$, on $P_H$ such that
+\[L' \circ r^* = L.\]
+In particular this holds for the $r$ component of a Higgs field $f = (g, r)$.
+
+% Source PDF 321
+\origpage{307}%
+In this way the $\operatorname{Gau}(P_K)$ redundancy inherent in $L$ has been reduced to a $\operatorname{Gau}(P_H)$ redundancy inherent in $L'$.
+
+The ‘mass acquisition’ occurs in Proposition 13.1 as follows. Consider the function
+\[\mathscr{C}(P_K) \times \mathscr{A}^0(U) \rightarrow C^\infty(M)\]
+given by
+\[(A, f) \mapsto \|\dd _A f\|^2.\]
+Suppose that $f$ avoids $S$, so $f \in \mathscr{B}(U)$ can be written as $f = (g, r)$. Then
+\[r^* f = (g, H),\]
+where the second component, $H$, is constant, and $g: M \rightarrow \Gamma$. Thus along the sub-bundle $r(P_H)$ we can identify $\dd f$ with $\dd g: TM \rightarrow T\Gamma$. Since $h$ acts trivially on $T(K/H)_H$, we have
+\[A \cdot f(p) = \theta_l \cdot f \in T(O_{g(m)}),\]
+where $m \in M$ is the image of $p$ under the projection of $P_K$ to $M$ and $O_{g(m)}$ denotes the $K$ orbit through the point $g(m) \in \Gamma$ in $U$. Suppose that $U$ carries a $K$ invariant Riemann metric and that the cross section, $\Gamma$, has been chosen so that the tangent space $T\Gamma_{g(m)}$ and $TO_{g(m)}$ are perpendicular. For example, in the Weinberg--Salam model, $\Gamma$ is a radial ray passing through the ‘north pole’ of the three spheres $O_{g(m)}$ for all $m$. Then the orthogonal decomposition
+\[TU_{g(m)} = T\Gamma_{g(m)} \oplus T(O_{g(m)})_{g(m)}\]
+gives
+\[\|\dd _A f\|^2(p) = \|\dd g(p)\|^2 + \|\theta_l \cdot g(m)\|^2.\]
+Now the action of $K$ gives us an identification of $l$ with the tangent space $T(O_{g(m)})_{g(m)}$ and hence the metric on $T(O_{g(m)})_{g(m)}$ pulls back to a metric on $L$ (depending on the point $g(m)$). Let us denote this metric by $\|\cdot\|_{g(m)}^2$. Then we can write the preceding equation as
+\[\|\dd _A f\|^2(p) = \|\dd g(p)\|^2 + \|\theta_l\|_{g(m)}^2. \tag{13.20}\]
+Let us assume that $h$ and $l$ are perpendicular for the scalar product on $k$. Then substituting into (13.18) gives
+\[\|F_A\|^2 = \|\dd A_H\|^2 + \|\dd \theta_l\|^2 + \dots \tag{13.21}\]
+along $r(P_H)$, where $\dots$ consist of terms cubic or higher in the fields. Let us combine (13.20) with (13.21). Suppose that our original Lagrangian on $P_K$ contains (as a summand) a term of the form
+\[L = \|F_A\|^2 + a \|\dd _A f\|^2 + V(f), \tag{13.22}\]
+where $V$ is some $K$ invariant function defined on $U$. (Here $a$ is some constant.) If we expand (13.22) about zero in $f$ and $A$ (about a flat connection and the zero section of $U$), then the quadratic terms in $A$ decouple as $\dim k$ copies of the Lagrangian for Maxwell's equations. In other words, we get $\dim k$ particles of mass 0 and spin $\pm 1$. But suppose that $V$ takes on a minimum along some non-zero orbit $O_{\min}$, where
+% Source PDF 322
+\origpage{308}%
+$O_{\min} \subset U - S$ and we choose $f_0$ to be a section of $O_{\min}$. According to our assumptions, such an $f_0$ exists, and the group $\operatorname{Gau}(P_K)$ acts transitively on the space of such sections. Let
+\[\|\theta_l\|_0^2 = \|\theta_l\|_{g_0(m)}^2,\]
+where $f_0 = (g_0, r_0)$ so that $g_0$ is the constant function which maps $P_K$ to $O_{\min} \cap \Gamma$. By the transitivity of the $\operatorname{Gau}(P_K)$ action and the invariance of our Lagrangian, we may assume that we have chosen $f_{(0)}$ with $r_0 \equiv H$. If we then write $L = L' \circ r^*$ we find that, ignoring overall constants,
+\[L' = \|\dd \theta_l\|^2 + a \|\theta_l\|_0^2 + \|F_{A_H}\|^2 + \dots \tag{13.23}\]
+The quadratic terms in (13.23) are those of the Maxwell equations in the $A_H$ component but the Proca Lagrangian (positive mass, spin 1) in the $l$ component. To summarize, we have proved Proposition 13.2.
+
+\topic{Proposition 13.2 (Mass acquisition for vector bosons)}
+
+Suppose that we expand (13.22) about a non-zero minimum section under our assumptions as to the existence of the cross section and the action of $\operatorname{Gau}(P_K)$. This then leads to a reduction of the principal bundle as in Proposition 13.1, and the replacement of (13.22) by (13.23) so that the $l$ components of $A$ acquire mass.
+
+Similarly, the additional term in the Lagrangian for the fermions leads to mass acquisition for them as well.
+
+The above describes, in schematic terms, the methodology of the Higgs mechanism. However, the detailed implementation, including a detailed prediction of the mass spectrum and of the generational phenomenon, remains a desired goal.

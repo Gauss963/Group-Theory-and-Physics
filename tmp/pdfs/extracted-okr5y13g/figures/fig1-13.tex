@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+\foreach \x/\v/\col in {0/{A,C,F,H}/FieldTeal,5.8/{B,D,E,G}/ForceRed}{
+\begin{scope}[xshift=\x cm]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.65,0);
+\coordinate (C) at (2.65,2.65);
+\coordinate (D) at (0,2.65);
+\foreach \a/\b in {A/E,B/F,C/G,D/H}\coordinate (\b) at ($(\a)+(1.1,.71)$);
+\draw[profile] (A)--(B)--(C)--(D)--cycle (B)--(F)--(G)--(H)--(D) (C)--(G);
+\draw[construction] (A)--(E)--(H) (E)--(F);
+\foreach \a in \v{\fill[\col] (\a) circle(3.1pt);}
+\end{scope}}
+\end{tikzpicture}

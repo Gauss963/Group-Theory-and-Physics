@@ -1,0 +1,38 @@
+\begin{tikzpicture}[x=.94cm,y=.94cm,edge/.style={BodyBlue,semithick},aux/.style={Guide,dashed,thin},vec/.style={-{Stealth[length=2.3mm]},ForceRed,very thick,shorten >=3pt}]
+\begin{scope}[xshift=0.000cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (1.00,0.35);
+\coordinate (D) at (3.00,0.35);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (1.00,2.35);
+\coordinate (G) at (3.00,2.35);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[vec] (O)--(A);
+\draw[vec] (O)--(B);
+\draw[vec] (O)--(C);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\node[font=\small] at (1.500,-0.70) {(\textit{a}) Tetragonal ($P$)};
+\end{scope}
+\begin{scope}[xshift=5.640cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (1.00,0.35);
+\coordinate (D) at (3.00,0.35);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (1.00,2.35);
+\coordinate (G) at (3.00,2.35);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[aux] (O)--(G) (A)--(E) (B)--(F) (D)--(C);
+\draw[vec] (O)--(A);
+\draw[vec] (O)--(B);
+\draw[vec] (O)--($(O)!.5!(G)$);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\fill[FieldTeal] ($(O)!.5!(G)$) circle(2.6pt);
+\node[font=\small] at (1.500,-0.70) {(\textit{b}) Tetragonal ($I$)};
+\end{scope}
+\end{tikzpicture}

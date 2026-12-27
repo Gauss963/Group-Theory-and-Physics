@@ -1,0 +1,84 @@
+\begin{tikzpicture}[x=.94cm,y=.94cm,edge/.style={BodyBlue,semithick},aux/.style={Guide,dashed,thin},vec/.style={-{Stealth[length=2.3mm]},ForceRed,very thick,shorten >=3pt}]
+\begin{scope}[xshift=0.000cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (0.53,0.85);
+\coordinate (D) at (2.53,0.85);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (0.53,2.85);
+\coordinate (G) at (2.53,2.85);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[vec] (O)--(A);
+\draw[vec] (O)--(B);
+\draw[vec] (O)--(C);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\node[font=\footnotesize] at (1.265,-0.91) {(\textit{a}) Orthorhombic ($P$)};
+\end{scope}
+\begin{scope}[xshift=3.760cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (0.53,0.85);
+\coordinate (D) at (2.53,0.85);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (0.53,2.85);
+\coordinate (G) at (2.53,2.85);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[aux] (O)--(D) (B)--(A) (C)--(G) (E)--(F);
+\draw[vec] (O)--(C);
+\draw[vec] (O)--($(O)!.5!(D)$);
+\draw[vec] (O)--($(A)!.5!(O)+(.0,0)-(.265,.425)$);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\fill[FieldTeal] ($(O)!.5!(D)$) circle(2.6pt);
+\fill[FieldTeal] ($(C)!.5!(G)$) circle(2.6pt);
+\node[font=\footnotesize] at (1.265,-0.91) {(\textit{b}) Orthorhombic ($C$)};
+\end{scope}
+\begin{scope}[xshift=7.520cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (0.53,0.85);
+\coordinate (D) at (2.53,0.85);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (0.53,2.85);
+\coordinate (G) at (2.53,2.85);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[aux] (O)--(G) (A)--(E) (B)--(F) (D)--(C);
+\draw[vec] (O)--(A);
+\draw[vec] (O)--(B);
+\draw[vec] (O)--($(O)!.5!(G)$);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\fill[FieldTeal] ($(O)!.5!(G)$) circle(2.6pt);
+\node[font=\footnotesize] at (1.265,-0.91) {(\textit{c}) Orthorhombic ($I$)};
+\end{scope}
+\begin{scope}[xshift=11.280cm]
+\coordinate (O) at (0.00,0.00);
+\coordinate (A) at (2.00,0.00);
+\coordinate (B) at (0.53,0.85);
+\coordinate (D) at (2.53,0.85);
+\coordinate (C) at (0.00,2.00);
+\coordinate (F) at (2.00,2.00);
+\coordinate (E) at (0.53,2.85);
+\coordinate (G) at (2.53,2.85);
+\draw[edge] (O)--(A)--(D)--(G)--(E)--(C)--cycle (A)--(F)--(C) (F)--(G);
+\draw[aux] (O)--(B)--(D) (B)--(E);
+\draw[aux] (O)--(D) (B)--(A) (C)--(G) (E)--(F);
+\draw[aux] (O)--(F) (A)--(C) (B)--(G) (D)--(E)
+ (O)--(E) (C)--(B) (A)--(G) (F)--(D);
+\draw[vec] (O)--($(O)!.5!(D)$);
+\draw[vec] (O)--($(O)!.5!(F)$);
+\draw[vec] (O)--($(O)!.5!(E)$);
+\foreach \pt in {O,A,B,D,C,F,E,G} \fill[BodyBlue] (\pt) circle(2.25pt);
+\fill[FieldTeal] ($(O)!.5!(D)$) circle(2.6pt);
+\fill[FieldTeal] ($(C)!.5!(G)$) circle(2.6pt);
+\fill[FieldTeal] ($(O)!.5!(F)$) circle(2.6pt);
+\fill[FieldTeal] ($(B)!.5!(G)$) circle(2.6pt);
+\fill[FieldTeal] ($(O)!.5!(E)$) circle(2.6pt);
+\fill[FieldTeal] ($(A)!.5!(G)$) circle(2.6pt);
+\node[font=\footnotesize] at (1.265,-0.91) {(\textit{d}) Orthorhombic ($F$)};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=8.3mm,y=8.3mm,font=\small]
+\foreach \i/\name/\a/\b/\c/\d/\f in {
+  0/H/1/0/0/0/0,1/He/2/0/0/0/0,2/Li/2/1/0/0/0,3/Be/2/2/0/0/0,4/B/2/2/0/1/0,
+  5/C/2/2/1/1/0,6/N/2/2/1/1/1,7/O/2/2/2/1/1,8/F/2/2/2/2/1,9/Ne/2/2/2/2/2}{
+ \pgfmathsetmacro{\xx}{mod(\i,5)*3.75}
+ \pgfmathsetmacro{\yy}{-floor(\i/5)*4}
+ \begin{scope}[shift={(\xx,\yy)}]
+ \node at (0,-.83) {\name};
+ \foreach \x/\y/\n in {0/0/\a,0/1/\b,-1/2/\c,0/2/\d,1/2/\f}{
+  \draw[BodyBlue,semithick,fill=BodyBlue!3] (\x,\y) ++(-.405,-.292) rectangle ++(.81,.584);
+  \ifnum\n>0 \draw[FieldTeal,-{Stealth[length=1.75mm]},thick] (\x-.17,\y-.21)--++(0,.42);\fi
+  \ifnum\n>1 \draw[ForceRed,-{Stealth[length=1.75mm]},thick] (\x+.17,\y+.21)--++(0,-.42);\fi
+ }
+ \end{scope}
+}
+\foreach \x/\l in {-1/x,0/y,1/z} \node[font=\footnotesize] at (\x,2.72) {$2p_{\l}$};
+\node[left] at (-.43,1) {$2s$};
+\node[left] at (-.43,0) {$1s$};
+\end{tikzpicture}

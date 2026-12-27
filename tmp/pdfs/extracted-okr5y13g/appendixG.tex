@@ -1,0 +1,272 @@
+% Source PDF 421
+\chapter{Characters and fixed point formulas for Lie groups}
+\origpage{407}%
+In this appendix we will show how to extend a good bit of the formalism of Chapters 2 and 3 for the case of Lie groups. If $G$ is a Lie group and $M$ is a differentiable manifold, then when we talk of an action of $G$ on $M$ we require that the map $G \times M \rightarrow M$ giving the action be smooth. Similarly, in our definition of a vector bundle over a differentiable manifold we require that $E$ be a differentiable manifold and that the projection, $\pi$, be smooth. The main result of this section will be to derive a formula which generalizes the Frobenius fixed point character formula, (2.3), Chapter~3. Since, as we have already remarked, the character of any infinite-dimensional representation cannot be a function, we must first introduce the class of objects to which our group characters belong. For the representations of interest to us, the characters turn out to be what are known as ‘generalized functions’ or ‘distributions’ and we must begin with the definition and study of certain properties of these objects. It will turn out that a study of the functorial properties of these objects, that is how they behave under smooth maps, together with some standard theorems about smooth maps themselves, will allow us to go quite far in generalizing the results of Section~3.2. We will thus begin this appendix with a rather lengthy detour into the geometrical theory of generalized functions. It should be pointed out that the methods of this appendix are quite different in spirit from those of the bulk of this book in that the notion of orthogonality does not play an important role.
+
+Let $M$ be a smooth manifold. We let $C^\infty(M)$ denote the space of all smooth (i.e. $C^\infty$) functions on $M$. The space $C^\infty(M)$ is a vector space, and it also carries a topology: the topology of uniform convergence together with each finite number of derivatives on each compact subset of $M$. (Here derivatives are relative to some local coordinate system. For any compact subset, $K$, we cover $K$ by a finite number of coordinate charts and require that we have convergence, together with derivatives up to a given order on each set $U \cap K$ for $U$ belonging to the cover. The topology so obtained is seen to be independent of the various choices.)
+
+We let $C_0^\infty(M)$ denote the space of smooth functions with compact support. It also is a vector space, it is a subspace of $C^\infty(M)$. However, we put a stronger topology on $C_0^\infty(M)$ than the one inherited from $C^\infty(M)$. For $u_\alpha$ to converge in $C_0^\infty(M)$ we require, in addition to convergence in $C^\infty(M)$ that there be some fixed compact set, $K$, such that all the $u_\alpha$ have their support lying in $K$.
+
+A \emph{distribution} on $M$ is defined to be a continuous linear function on the space $C_0^\infty(M)$.
+
+% Source PDF 422
+\origpage{408}%
+If $\gamma$ is a distribution, we define its support as follows: a point $x \in M$ does \emph{not} belong to $\text{supp } \gamma$ if there is some neighborhood, $U$, of $x$ such that $\langle \gamma, u \rangle = 0$ for any function, $u$, with $\text{supp } u \subset U$. Here $\langle \gamma, u \rangle$ denotes the value of $\gamma$ on the function $u$. Thus $\text{supp } \gamma$ is a closed set. Suppose that $\gamma$ is a distribution with compact support. Then we can extend $\gamma$ so as to be defined on all of $C^\infty(M)$: choose some smooth function, $\phi$, of compact support such that $\phi = 1$ on some neighborhood of $\text{supp } \gamma$. Then define $\langle \gamma, u \rangle = \langle \gamma, \phi u \rangle$ for any smooth function, $u$. It is easy to see that this definition is independent of the choice of $\phi$.
+
+Let $f: M \rightarrow N$ be a smooth map, where $M$ and $N$ are smooth manifolds. Then $f$ induces a continuous linear map, $f^*$, from $C^\infty(N) \rightarrow C^\infty(M)$ given by
+\[f^*u = u \circ f.\]
+If $\gamma$ is a distribution of compact support on $M$, then we define the distribution, $f_*\gamma$, of compact support on $N$ by the formula
+\[\langle f_*\gamma, u \rangle = \langle \gamma, f^*u \rangle. \tag{G.1}\]
+The map $f_*$ is the adjoint of the map $f^*$. It defines a continuous linear map (relative to the weak topology) of the space of distributions of compact support on $M$ to distributions of compact support on $M$. A smooth map, $f$, is called \emph{proper}, if $f^{-1}(K)$ is compact for any compact subset, $K$, of $N$. If $f$ is proper, then $f^*u$ will have compact support if $u$ has compact support. Then we can use (G.1) to define $f_*\gamma$ for any distribution, $\gamma$. In short, under smooth maps, smooth functions ‘pull back’ and distributions of compact support ‘push forward’. Under proper smooth maps, functions of compact support pull back to have compact support and all distributions push forward.
+
+The maps $f^*$ and $f_*$ are functorial in the sense that if $f_1: M_1 \rightarrow M_2$ and $f_2: M_2 \rightarrow M_3$ are smooth maps, then
+\[(f_2\circ f_1)^*=f_1^*\circ f_2^*\quad\text{and}\quad(f_2\circ f_1)_*=f_{2*}\circ f_{1*}.\tag{G.2}\]
+A particularly nice class of distributions on a manifold, $M$, are the smooth \emph{densities}. We recall that a density, $\rho$, on a manifold is an object which, in terms of any local coordinate chart, $U$, is given by a function, $\rho_U$ and, when we change to some other coordinate chart, $U'$, the transition rule is
+\[\rho_U = \rho_{U'} |\dd\underset{\sim}{y}/\dd\underset{\sim}{x}|\]
+where $\underset{\sim}{y}$ denotes the coordinates on $U'$ and $\underset{\sim}{x}$ the coordinates on $U$ and where $\dd\underset{\sim}{y}/\dd\underset{\sim}{x}$ denotes the Jacobian determinant. This, of course, is how an integrand changes in the change of variables formula for an integral. We say that $\rho$ vanishes at some point if $\rho_U$ vanishes at that point, relative to some, and then hence to any choice of local coordinate chart. Thus we can define the support of a density as the closure of the set of points where it does not vanish. Similarly, we say that a density is smooth if each of the functions $\rho_U$ is smooth, and it suffices to verify this condition for some coordinate cover. If $\rho$ is a smooth density and if $f$ is a smooth function, then $f\rho$ is again a smooth density.
+
+% Source PDF 423
+\origpage{409}%
+The densities are objects that can be integrated over manifolds and thus each smooth density defines a linear functional on $C_0^\infty(M)$ according to the rule
+\[\langle \rho, u \rangle = \int_M u \rho. \tag{G.3}\]
+For this reason we will refer to a distribution as a ‘generalized density’. We will denote the space of smooth densities on $M$ by $C^\infty(\square M)$ and we will denote the space of generalized densities by $C^{-\infty}(\square M)$. If $\rho$ is a density of compact support, then $\rho$ has compact support as a distribution. Conversely, if $\rho$ is smooth and has compact support as a distribution, then $\rho$ has compact support, as can be easily proved. We will denote the space of smooth densities of compact support by $C_0^\infty(\square M)$ and the space of generalized densities of compact support by $C_0^{-\infty}(\square M)$. If $\rho$ is a smooth density of compact support and $u$ is a smooth function, then we can consider (G.3) as making $u$ into a continuous linear function of $\rho$ (where we put the obvious topology on the linear space $C_0^\infty(\square M)$). A \emph{generalized function} is any continuous linear function on $C_0^\infty(\square M)$. We denote the space of generalized functions by $C^{-\infty}(M)$. We can define the support of a generalized function in a manner similar to the definition we gave above of the support of a generalized density. We denote the space of generalized functions of compact support by $C_0^{-\infty}(M)$.
+
+Let $\rho$ be a smooth density on $M$. We claim that $\rho$ can be regarded as a section of a smooth line bundle over $M$. As this point of view will be of importance to us, we pause briefly to explain it.
+
+Let $V$ be a finite-dimensional vector space, with $\dim V = n$. By a volume element of $V$ we mean a rule, $\alpha$, which assigns to each $n$ vectors, $v_1, \dots, v_n$, a number $\alpha(v_1, \dots, v_n)$ and satisfies the condition
+\[\alpha(Av_1, \dots, Av_n) = |\det A| \alpha(v_1, \dots, v_n)\]
+for any linear transformation, $A$. Any volume element, $\alpha$, is clearly determined by its values on a basis, $v_1, \dots, v_n$, and hence the set of all volume elements on $V$ forms a one-dimensional vector space which we shall denote by $\square V$. If $W$ is a subspace of $V$, and $w_1, \dots, w_k$ is a basis of $W$, and $\bar{w}_{k+1}, \dots, \bar{w}_n$ is a basis of $V/W$, then we can find a basis, $w_1, \dots, w_k, w_{k+1}, \dots, w_n$, such that the $w_i$ project onto $\bar{w}_i$ for $i = k+1, \dots, n$. Furthermore, any two such differ by a matrix whose determinant is one. Thus, if $\alpha_W$ is a volume element on $W$ and $\alpha_{V/W}$ is a volume element on $V/W$ then we get a volume element on $V$ by setting
+\[\alpha_V(w_1, \dots, w_n) = \alpha_W(w_1, \dots, w_k) \alpha_{V/W}(\bar{w}_{k+1}, \dots, \bar{w}_n). \tag{G.4}\]
+It is easy to check that $\alpha_V$ satisfies the identity for volume elements for those linear transformations $A$, such that $AW \subset W$, which is the consistency condition necessary for the above equation to make sense. We then extend $\alpha_V$ for all vectors $v_1, \dots, v_n$ by the identity for volume elements. Conversely, if we start with $\alpha_V$ then (G.4) defines $\alpha_W$ and $\alpha_{V/W}$ up to the replacement $\alpha_W \sim \rightarrow c\alpha_W$ and $\alpha_{V/W} \sim \rightarrow c^{-1}\alpha_{V/W}$, where $c$ is any non-zero constant. In short,
+% Source PDF 424
+\origpage{410}%
+if $W$ is a subspace of $V$ then we have the natural identification
+\[\square V = \square W \otimes \square (V/W). \tag{G.5}\]
+Let $M$ be a differentiable manifold and let $TM$ denote its tangent bundle. That is, $TM_x$ is the tangent space to $M$ at $x$ for any $x \in M$. Then $\square (TM)_x$ is a one-dimensional vector space attached to each $x$, and it is easy to see that these vector spaces fit together to form a smooth line bundle over $M$, which we denote by $\square TM$. Let $\rho$ be a smooth section of this line bundle. If $x^1, \dots, x^n$ are local coordinates on a coordinate chart, $U$, of $M$, then we get $n$ vector fields, $(\partial/\partial x^1), \dots, (\partial/\partial x^n)$ on $U$, and we define the function $\rho_U$ by
+\[\rho_U = \rho((\partial/\partial x^1), \dots, (\partial/\partial x^n)).\]
+It is easy to see that the transition law for a density is satisfied, and thus $\rho$ can be regarded as a density on $M$. Conversely, starting with a smooth density, we get a section of $\square TM$. Thus the space of smooth densities can be identified with the space of smooth sections of the line bundle, $\square TM$.
+
+Let $M$ and $N$ be smooth manifolds. A smooth map, $f: M \rightarrow N$ is called a \emph{submersion} if its differential, $\dd f_x: TM_x \rightarrow TN_{f(x)}$ is surjective for all $x \in M$. Then the implicit function theorem guarantees that $f^{-1}(y)$ is a submanifold of $M$ for each $y \in N$. We denote this manifold by $M^y$. Then, for each $x \in M^y$ the map $\dd f_x$ induces an isomorphism
+\[\frac{TM_x}{(TM^y)_x} \sim TN_y,\]
+since the kernel of the map $\dd f_x: TM_x \rightarrow TN_y$ is precisely $(TM^y)_x$. We can now use (G.5) to write
+\[\square TM_x \sim \square TN_{f(x)} \otimes \square TM_x^y.\]
+In this way, a density $\rho$ on $M$ can be written as $\rho = \rho_N \otimes \rho^f$, where $\rho_N$ is a density on $N$ and, for each $y \in M$, we get a density $\rho_y^f$ on $f^{-1}(y)$. If $\rho$ has compact support, then each $\rho_y^f$ has compact support and we can integrate it over $f^{-1}(y)$. In this way, by the process of ‘integration over the fiber’ we pass from a smooth density on $M$ to a smooth density on $N$. Suppose that $(z, y)$ are local coordinates on $M$ with $y$ local coordinates on $N$, so that $f(z, y) = y$, and thus $z$ can be used as local coordinates on each fiber. If $\rho$ is supported in such a neighborhood then we can write
+\[\rho = \rho(z, y) \dd z \dd y\]
+(where, of course, $z = (z_1, \dots, z_k)$, $\dd z = \dd z_1 \cdots \dd z_k$, $\dd y = \dd y_1 \cdots \dd y_l$). Then integration over the fiber assigns to $\rho$ the density
+\[\left( \int \rho(z, y) \dd z \right) \dd y\]
+on $N$. If $u$ is any smooth function on $N$ with support in such a neighborhood, then we can write $f^*u$ as $u(y)$. Then, by (G.1),
+% Source PDF 425
+\origpage{411}%
+\[\begin{aligned}\langle f_*\rho, u \rangle &= \langle \rho, f^*u \rangle \\ &= \int \rho(z, y)u(y)\,\dd z \dd y \\ &= \int \left( \int \rho(z, y)\,\dd z \right) u(y)\,\dd y\end{aligned}\]
+or,
+\[f_*\rho = \int \rho(z, y)\,\dd z.\]
+By applying a partition of unity, we conclude that the same is true for any smooth density of compact support, i.e. that
+
+if $f: M \rightarrow N$ is a smooth submersion and $\rho$ is a smooth density of compact support, then $f_*\rho$ is again a smooth density of compact support and is obtained by integrating $\rho$ over the fibers of the submersion. In particular, $f$ induces a continuous map $f_*: C_0^\infty(\square M) \rightarrow C_0^\infty(\square N)$ and hence, by (G.1), a map of $C^{-\infty}(N) \rightarrow C^{-\infty}(M)$ which we denote by $f^*$, and which extends the map $f^*: C^\infty(N) \rightarrow C^\infty(M)$.
+
+As an example of the pull back of generalized densities, let us consider the case where $N = \mathbb{R}^l$ and we consider the generalized function, $\delta$, on $\mathbb{R}^l$, where
+\[\langle v \dd y, \delta \rangle = v(0)\]
+for any $v \in C^\infty(\mathbb{R}^l)$, where $\dd y$ is Euclidean (Lebesgue) measure. Here we assume that $f: M \rightarrow \mathbb{R}^l$ is a submersion, and let $W = f^{-1}(0)$. Since $f$ is a submersion, $W$ is a submanifold. If $y_1, \dots, y_l$ denote Euclidean coordinates on $\mathbb{R}^l$, then we can find coordinates $z_1, \dots, z_k, y_1, \dots, y_l$, about any point of $W$. If $\rho = u \dd z \dd y$ is a density on $M$ which is supported in a neighborhood where these coordinates are defined, then
+\[\langle \rho, f^*\delta \rangle = \int u(z, 0)\,\dd z.\]
+Suppose that we had introduced some other local coordinate system $z_1, \dots, z_k, x_1, \dots, x_l$, in terms of which $W$ is still given by the equations $x_i = 0$ (locally). Then $\dd z \dd y = |\det(\partial y / \partial x)| \dd z \dd x$. If, in terms of these coordinates, $\rho = w \dd z \dd x$, then we have
+\[w(z, x) = u(z, y(z, x)) |y'(z, x)|,\]
+where we have written $y'$ for the Jacobian determinant $\det(\partial y / \partial x)$. In terms of these coordinates, we have
+\[\langle \rho, f^*\delta \rangle = \int_W w(z, 0) |y'(z, 0)|^{-1} \dd z.\]
+In particular, we can consider the case where $\dim M = l = \dim N$, so that $k = 0$. In this
+% Source PDF 426
+\origpage{412}%
+case $W = f^{-1}(0)$ consists of a discrete set of points. Let $x = (x_1, \dots, x_l)$ denote local coordinates about each of these points, $p$, and let $\delta_p$ be the delta function given by each of these points. Then the above formula becomes.
+\[f^* \delta = \sum_{f(p)=0} |y'(p)|^{-1} \delta_p.\]
+If $k$ is not necessarily zero, we have seen that the local expression for $f^* \delta$ is of the form $s \otimes |\dd x|^{-1}$, where $x = (x_1, \dots, x_k)$ are normal coordinates to $W$; i.e. if we replace $x$ by other normal coordinates, $\bar{x}$, we must replace $s$ by $\bar{s} = s |\det(\partial x / \partial \bar{x})|$. We can give a slightly more invariant interpretation to such an object as follows. Let $W$ be a properly immersed submanifold of $M$. At each point $p \in W$ we have the identification $\square T_p M \approx \square T_p W \otimes \square N_p W$, where $N_p W = T_p M / T_p W$ denotes the normal space to $W$. Suppose that $\sigma$ is a smooth section of the bundle $\square^{-1} N_p W$ along $W$. If $\rho$ is a smooth density of compact support on $M$, then at each point $p$ of $W$ we can write $\rho_p = \rho_{1p} \otimes \rho_{2p}$, where $\rho_{1p} \in \square T_p W$ and $\rho_{2p} \in \square N_p W$. We can multiply $\rho_{2p}$ with $\sigma_p$ to get a number, and so obtain an element of $\square T_p W$. In this way we can multiply $\rho$ and $\sigma$ to obtain a smooth density on $W$ which we can denote by $\rho \sigma$. Since $\rho$ has compact support and $W$ is properly immersed, $\rho \sigma$ has compact support on $W$, and can be integrated. We can therefore define
+\[\langle \sigma, \rho \rangle = \int_W \rho \sigma.\]
+In this way, a smooth section of $\square^{-1}(NW)$ defines a generalized function on $M$ (supported along $W$). Such a generalized function will be called a $\delta$ function along $W$, or a $W - \delta$ function. Thus, if $f: M \rightarrow \mathbb{R}^l$ is a submersion, the generalized function $f^* \delta$ is a $W - \delta$ function, where $W = f^{-1}(0)$ which is given in terms of coordinates, $y$, on $\mathbb{R}^l$ and local normal coordinates, $x$, along $W$ by the local expression
+\[f^* \delta(x, z) = |y'|^{-1} \delta(x) \otimes \dd x^{-1}, \tag{G.6}\]
+where the expression on the right means that when applied to $w(z, x) \dd z \dd x$ it gives $\int |y'(z, 0)|^{-1} w(z, 0) \dd z$.
+
+We have seen how to pull back generalized functions under submersions. Suppose that $X$, $Y$, and $Z$ are smooth manifolds, with $f: X \rightarrow Y$ and $g: Y \rightarrow Z$ both submersions. Then $gf: X \rightarrow Z$ is clearly a submersion, and we clearly have
+\[(gf)^* = f^* g^*\]
+when applied to generalized functions on $Z$. This suggests a way for defining pull backs for certain generalized sections even in the case where $f$ is not necessarily a submersion. Indeed, suppose that $w = hg^*v$ is a generalized function on $Y$, where $v$ is a generalized function on $Z$ and where $h$ is a smooth function on $Y$. Suppose that the map $gf: X \rightarrow Z$ is a submersion (at least on the inverse image of the support of $h$) even though $f$ itself need not be a submersion. Then we would define $f^*w$ as $(f^*h)((gf)^*v)$. One should check that this definition does not depend on the explicit description of the generalized function, $w$, as $w = hg^*v$. This can be done in a number
+% Source PDF 427
+\origpage{413}%
+of ways, the most general being a characterization of $f^*w$ in terms of a limit process. We shall confine attention to $\delta$ functions associated to submanifolds, and in this case we can give an explicit definition of $f^*w$ which does not depend on the local representation. Indeed, let $w$ be a $\delta$ function associated to the submanifold $W = g^{-1}(0)$, where $g: Y \rightarrow \mathbb{R}^l$ is a submersion. Let $f: X \rightarrow Y$ be a smooth map. Then the composite map, $g \circ f$ will have 0 as a regular value (i.e. be a submersion on some neighborhood of $f^{-1}W$) if and only if for each $x \in f^{-1}W$, the image of $\dd f_x: TX_x \rightarrow TY_{f(x)}$ projects surjectively onto $NW_{f(x)} = TY_{f(x)}/TW_{f(x)}$. Under these circumstances we say that the map $f$ is \emph{transversal} to the submanifold $W$, and it is clear that $f^{-1}W$ is a submanifold of codimension $l$ in $X$, and that we have an isomorphism, given by $\dd f_x$, of $N(f^{-1}W)_x$ with $N(W)_{f(x)}$. In particular, we get an isomorphism of $\square N(f^{-1}W)_x$ with $\square W_{f(x)}$. If $w$ is a section of $\square NW$ over $W$, then this isomorphism allows us to define the section $f^*w$ of $\square N(f^{-1})$ by setting $(f^*w)(x) = w(f(x))$, where we have identified $\square N(f^{-1}W)_x$ with $\square NW_{f(x)}$ via the above isomorphism. If $y_1, \dots, y_l$ are local, normal coordinates to $W$, and if $s_1, \dots, s_p, x_1, \dots, x_l$, are local coordinates on $X$ with the $x$s normal coordinates on $f^{-1}w$, then we can write $w$ locally as $w = a \otimes \dd y^{-1}$ in which case the local expression for $f^*w$ is clearly
+\[f^*w = |y'(s, 0)|^{-1} a(f(s, 0)) \delta(x) \otimes \dd x^{-1} \tag{G.7}\]
+where, as usual, $y'$ denotes the Jacobian determinant of the $y$'s with respect to the $x$'s. Notice that our definition of $f^*w$ is consistent with the previous definition of $f^*\delta$. Notice also the definition makes sense for a $\delta$ function associated to any properly immersed submanifold. Finally, observe that if $f: X \rightarrow Y$ and $g: Y \rightarrow Z$ are smooth maps, and if $v$ is any $\delta$ function associated to a submanifold, $S$, of $Z$, and if $g$ is transversal to $S$ and $f$ transversal to $g^{-1}(S)$, then the map $g \circ f$ is transversal to $S$ and the formula
+\[(g \circ f)^*v = f^*g^*v\]
+holds.
+
+Let us now examine the push forward of a $\delta$ function. Of course, we push forward generalized densities and not generalized functions, so we must define the notion of a $\delta$ density. Let $w$ be a $\delta$ function associated with the submanifold, $W$, of $X$, and let $\rho$ be a smooth density on $X$. Then $w\rho$ defines a generalized density on $X$ by the formula
+\[\langle w\rho, u \rangle = \langle u\rho, w \rangle\]
+for any $u \in C_0^\infty(X)$. Such a $w\rho$ is called a $\delta$ density associated with $W$. Notice that at each point, $x$, of $W$, the density $\rho$ defines an element of $\square TX_x = \square TW_x \otimes \square NW_x$, while $w$ defines an element of $\square^{-1}NW_x$. Their product defines an element of $\square TW_x$, and thus $w\rho$ defines a smooth density on $W$ which we shall denote by $\sigma_{w\rho}$. Let $\iota: W \rightarrow X$ denote the immersion of $W$ into $X$, so that $\iota^*u$ denotes the restriction of $u$ to $W$, if $u$ is any smooth function on $X$. Then it is clear from the above definition of the $\delta$ density, $w\rho$, that
+\[\langle w\rho, u \rangle = \langle \sigma_{w\rho}, \iota^*u \rangle = \int_W (\iota^*u) \sigma_{w\rho},\]
+% Source PDF 428
+\origpage{414}%
+for any $u \in C_0^\infty(X)$, thus
+\[w\rho = \iota_*\sigma_{w\rho}. \tag{G.8}\]
+If $f: X \rightarrow Y$ is a proper map, it follows from (G.3) that
+\[f_*(w\rho) = f_*\iota_*\sigma_{w\rho} = (f\iota)_*\sigma_{w\rho}. \tag{G.9}\]
+If the map $f\iota$ is a submersion, then we can conclude that the generalized density $f_*(w\rho)$ is actually smooth. For example, suppose that $f: X \rightarrow Y$ is a submersion and that $W$ intersects each fiber transversally. Then $f\iota$ is a submersion, and we conclude that any $\delta$ density along $W$ pushes forward to a smooth density on $Y$ given by (G.9).
+
+So far we have been considering (generalized) functions and densities. On a product manifold, $Z \times X$, it is convenient to consider objects which transform as functions in one of the variables and as densities in the other, for instance, an object whose local expression would be $k(w, x)\,\dd x$. If $k$ is smooth, we shall call such an object a smooth section of $\square X$ over $Z \times X$. Similarly, one can talk of generalized sections of $\square X$ over $Z \times X$. (A little later on we shall define the notion of generalized section of any vector bundle over a manifold.) If $\kappa$ is such a generalized section, it defines a linear transformation $K: C_0^\infty(X) \rightarrow C^{-\infty}(Z)$ by the formula
+\[\langle Ku, \rho \rangle = \langle \kappa, \rho u \rangle \quad \text{for any } \rho \in C_0^\infty(\square Z)\]
+where $\rho u$ is the obvious smooth section of compact support of $\square Z$ over $Z \times X$. We say that $\kappa$ is the \emph{kernel} of $K$. (The Schwartz kernel theorem, which we shall not need, asserts that any continuous linear map, $K: C_0^\infty(X) \rightarrow C^{-\infty}(Z)$ has a kernel.) If $\kappa$ is smooth, and is given by $\kappa = k\,\dd x$, where $k$ is a smooth function on $Z \times X$ and $\dd x$ a smooth density on $X$, then it is easy to check that $Ku \in C^\infty(Z)$ and is given by
+\[(Ku)(w) = \int_X k(z, x)u(x)\,\dd x.\]
+We can write the same formula in the general case if we interpret integration over $X$ as the push forward $\pi_{Z*}$, where $\pi_Z$ denotes the projection of $Z \times X$ onto $Z$:
+\[Ku = \pi_{Z*}(\kappa u).\]
+Suppose we are given a smooth map $h: Z \rightarrow X$. This defines a continuous linear map $h^*: C_0^\infty(X) \rightarrow C^\infty(Z)$, and we can look for the kernel corresponding to this map. We claim that the kernel exists and is in fact a $\delta$ section of $\square X$ associated to the submanifold of $Z \times X$ consisting of graph $h$. To prove this fact, it is clearly sufficient to verify that $h^*$ is given by such a $\delta$ section when operating on smooth functions $u$ of small support. Let $x_1, \dots, x_l$ be local coordinates on some neighborhood, $U$, of $X$, and let $z_1, \dots, z_k$ be local coordinates on some open subset of $h^{-1}U \subset W$. Then $x_1 - h_1(z_1, \dots, z_k), \dots, x_l - h_l(z_1, \dots, z_k)$ are local normal coordinates to graph $h$. We shall write these coordinates as $x - h(z)$. Then $h^*u(z) = u(h(z))$, which we can write symbolically as
+\[h^*u(z) = \int_X \delta(x - h(z))u(x)\,\dd x,\]
+% Source PDF 429
+\origpage{415}%
+or, more precisely, as
+\[h^*u = \pi_{Z*}u\kappa\]
+where $\kappa$ is the $\delta$ section of $\square X$ associated to graph $h$ whose local expression is given by
+\[\kappa = [(x - h(z))^*\delta]\,\dd x, \tag{G.10}\]
+with $x - h(z)$ the locally defined map of $Z \times X \rightarrow \mathbb{R}^l$.
+
+Suppose that $Z = X$ is compact, and $\kappa = k\,\dd x$ is a smooth kernel. Then $C_0^\infty(X) = C^\infty(X)$, and the map $K: C^\infty(X) \rightarrow C^\infty(X)$ is compact, and has a trace which is easily seen to be given by
+\[\tr  K = \int_X k(x, x)\,\dd x.\]
+We can write this as
+\[\tr  K = \pi_*\Delta^*\kappa, \tag{G.11}\]
+where $\Delta: X \rightarrow X \times X$ is the diagonal map, $\Delta(x) = (x, x)$, and $\pi$ maps $X$ onto a point, $\pi: X \rightarrow \text{pt.}$, so that $\pi_*$ is just integration over $X$. Now the right-hand side of (G.6) might be defined for certain $\kappa$ which are not necessarily smooth, in which case we shall take the right-hand side to be the \emph{definition} of $\tr  K$. The map $\pi_*$ is always well defined since $X$ is compact. The problem is that $\Delta^*$ need not be defined. If $\kappa$ is a $\delta$ section of $\square X$ associated with a submanifold $W$, of $X \times X$, and if the map $\Delta$ is transversal to $W$, then we know that $\Delta^*\kappa$, and hence $\tr  K$ is defined by (G.6). Let us apply this remark to the case where $W = \text{graph } h$ for some map, $h: X \rightarrow X$. What is the condition that $\Delta$ be transversal to graph $h$? A point, $p \in X$ will belong to $\Delta^{-1}$ (graph $h$) if and only if $(p, p) \in \text{graph } h$, i.e. if and only if $h(p) = p$. At such points, the vectors of the form $(\xi, \xi)$, $\xi \in TX_p$ which form the image of $TX_p$ under $\dd\Delta_p$, and the vectors of the form $(\xi, \dd h_p\xi)$, which span the tangent space to graph $h$ at the point $(p, p)$ must span all of the tangent space to $X \times X$. This is easily seen to be equivalent to the condition that the map $(\text{id} - \dd h_p)$ of $TX_p$ into itself be invertible. A fixed point of $h$ satisfying this condition is called a \emph{regular} fixed point. (Notice that a regular fixed point is necessarily isolated.) A map, all of whose fixed points are regular, is called a \emph{Lefschetz} map. We have shown that (G.11) gives a definition of $\tr  h^*$ if $h$ is a Lefschetz map. Let us compute $\tr  h^*$. Since $X$ is compact and the fixed points are isolated, there are only finitely many fixed points. Let $x = (x_1, \dots, x_l)$ be local coordinates about one of the fixed points, $p$, so that $x - h(x)$ gives normal coordinates to graph $h$ near $(p, p)$. Then by (G.10) and (G.7) we see that the local expression for $\Delta^*\kappa$ near each fixed point is
+\[\frac{\delta(x)\,\dd x}{|\det(\text{id} - \dd h_p)|}\]
+so that integrating over $X$ gives
+\[\tr  h^* = \sum_{h(p)=p} \frac{1}{|\det(\text{id} - \dd h_p)|}. \tag{G.12}\]
+% Source PDF 430
+\origpage{416}%
+Now suppose that $G$ is a Lie group which acts on the compact manifold, $X$, so that we are given a smooth map.
+\[f: G \times X \rightarrow X.\]
+We assume that the action is locally transitive, which means
+\[\dd f_{(e,x)}: TG_e \times TX_x \rightarrow TX_x\]
+maps $TG_e \times \{0\}$ surjectively into $TX_x$. From the fact that $f$ defines a group action, it is clear that this implies that
+\[\dd f_{(g,x)}: TG_g \times TX_x \rightarrow TX_{gx}\]
+(where, as usual, we write $gx$ for $f(g,x)$) maps $TG_g \times \{0\}$ surjectively onto $TX_{gx}$.
+
+Consider the submanifold, graph $f \subset G \times X \times X$, consisting of all points of the form $(g, x, f(g, x))$. We define the diagonal map, $\Delta: G \times X \rightarrow G \times X \times X$ by the formula
+\[\Delta(g, x) = (g, x, x)\]
+and observe that the transitivity implies that $\Delta$ is transversal to graph $f$. Thus $\Delta^{-1}$ (graph $f$) is a submanifold, $W$, of $G \times X$ which we shall call the isotropy bundle. As a set
+\[W = \{(g, x) | g \cdot x = x\}.\]
+The tangent space to $W$ at $(g, x) \in W$ consists of those $(\eta, \xi)$ such that $\dd f_{(g,x)}(\eta, \xi) = \xi$. The transitivity implies that for any $\xi$ we can find an $\eta$ such that $\dd f_{(g,x)}\eta = \xi$. Thus $f|_W: W \rightarrow X$ is a submersion.
+
+The map $f^*: C^\infty(X) \rightarrow C^\infty(G \times X)$ has a kernel, $\kappa$, which is a $\delta$ section of $\square X$ along graph $f$. We can form
+\[\Delta^* \kappa\]
+which is a $\delta$ section of $\square X$ along $W$. We can then form
+\[\chi = \tilde{\pi}_{G_*} \Delta^* \kappa; \quad \tilde{\pi}_G(g, x) = g^{-1} \tag{G.13}\]
+which is a well defined generalized function on $G$. We want to think of $\chi$ as the character of the action of $G$ on $C^\infty(X)$, and we now examine in what sense this interpretation is valid. Suppose, for the moment, that $\kappa$ was a smooth kernel, $k(g, x, y)\,\dd y$. (Of course this could never be the case for a kernel arising from $f^*$ unless $X$ was discrete.) Then the right-hand side of (G.8) would be the function $\chi(g) = \int_X k(g^{-1}, x, x)\,\dd x = \tr  K_g$, where $K_g$ is the operator whose kernel is $k_g(x, y)\,\dd y = k(g^{-1}, x, y)\,\dd y$. So in a very formal sense, (G.8) gives the trace of the action of $g$ on $C^\infty(X)$. Of course such a trace will not exist in the ordinary sense, since $C^\infty(X)$ is not finite dimensional (unless $X$ is discrete) and $g$ will not be of trace class (since, for example, $e$ acts as the identity). On the other hand, let $\rho$ be a smooth density of compact support on $G$, and let us evaluate $\langle \chi, \rho \rangle$. Let us write (to conform to standard usage) $\rho = u\,\dd g$, where $u$ is a $C^\infty$ function on $G$ of compact support and $\dd g$ is Haar
+% Source PDF 431
+\origpage{417}%
+measure. Then, if $\kappa$ were a smooth kernel, we could write
+\[\begin{aligned} \langle \chi, u \dd g \rangle &= \int_G \int_X u(g)k(g^{-1}, x, x) \dd x \dd g \\ &= \tr  K_u \end{aligned}\]
+where $K_u: C^\infty(x) \rightarrow C^\infty(x)$ has the kernel
+\[\kappa_u = \left[ \int_G u(g)k(g^{-1}, x, y) \dd g \right] \dd y.\]
+Now in our case the operator $K_u$ is indeed compact; it is given by
+\[(K_u v)(x) = \int_G u(g)v(g^{-1} \cdot x) \dd g \tag{G.14}\]
+and has kernel
+\[\kappa_u = \pi_{X \times X*} (u\kappa),\]
+where
+\[\pi_{X \times X}: G \times X \times X \rightarrow X \times X,\]
+\[\pi_{X \times X}(g, x, y) = (x, y).\]
+The transitivity of $f$ implies that graph $f$ is transversal to the fibers of $\pi_{X \times X}$ and hence, since $u\kappa$ is a $\delta$ section along graph $f$, that $\kappa_u$ is a smooth kernel on $X \times X$ and hence that $K_u$ is compact. (Indeed, the tangent space to graph $f$ at any point consists of all vectors of the form $(\eta, \xi, \dd f\eta + \dd f\xi)$ and transitivity implies that the last two components are arbitrary, which is precisely the transitivity requirement.)
+
+Thus $K_u$ is indeed a compact operator and
+\[\begin{aligned} \langle \chi, u \dd g \rangle &= \pi'_* u \lambda \quad (\text{where } \pi': G \rightarrow \text{pt. so } \pi'_* \text{ is integration over } G) \\ &= \pi'_* \tilde{\pi}_{G*} \Delta^*(u\kappa) \\ &= \pi_* \Delta^*(\pi_{X \times X*} \Delta^*) \quad (\text{where } \pi_* \text{ is integration over } X), \end{aligned}\]
+the interchange of the operators being justified since they act on different variables. We have thus proved:
+
+For each $u \in C_0^\infty(G)$ the operator $K_u$ given by (G.9) is compact and
+\[\langle \chi, u \dd g \rangle = \tr  K_u \tag{G.15}\]
+Now $\chi$ is only a generalized function. We might ask ourselves whether $\chi$ is actually a smooth function near certain points, $g$, of $G$. (A generalized function is smooth near some point if, when acting on all smooth densities supported in some small neighborhood of the point, it coincides with the action of a smooth function.) Since $\Delta^*\kappa$ is a $\delta$ section along $W$, we conclude from the discussion about push forward of $\delta$ sections that $\chi$ will be smooth near $g$ if $\tilde{\pi}_G\iota: W \rightarrow G$ is a submersion on a neighborhood of
+% Source PDF 432
+\origpage{418}%
+$G$, i.e. if $g$ is a regular value for this map, and we can evaluate by applying (G.4). So we must investigate which $g$ are regular values. We claim that $g$ is a regular value for $\tilde{\pi}_G\iota: W \rightarrow G$ if and only if the map
+\[f_{g^{-1}} : X \rightarrow X, \quad f_{g^{-1}}(x) = f(g^{-1}, x) = g^{-1} \cdot x\]
+is a Lefschetz map. Indeed, $g$ is a regular value means that at all points $(g^{-1}, x) \in W$, the tangent space to $W$ maps onto the tangent space to $G$. The tangent space to $W$ consists of all $(\eta, \xi)$ such that
+\[\dd f_{(g^{-1}, x)}(\eta, \xi) = \xi\]
+We can write this equation as
+\[\dd f_{(g^{-1}, x)} \eta = \xi - \dd f_{g^{-1}} \xi.\]
+By transitivity, the left-hand side is all of $TX_x$; hence we can solve this equation for all $\eta$ if and only if the map $\text{id} - \dd f_{g^{-1}}$ is surjective, i.e. an isomorphism. Since this has to hold at all fixed points of $f_{g^{-1}}$, we conclude that $g$ is a regular value if and only if $f_{g^{-1}}$ is Lefschetz. Now (G.9) says that we can evaluate $\lambda$ at such regular $g$ by ordinary integration over the fibre, and this integration has already been carried out in (G.7) with $h$ playing the role of $f_{g^{-1}}$. We conclude:
+
+if $g$ is a point such that $f_{g^{-1}}$ is a Lefschetz map then the generalized function, $\chi$, given by (G.8) is smooth near $g$ and
+\[\chi(g) = \sum_{g \cdot x = x} \frac{1}{|\det(\text{id} - \dd f_{g^{-1}})|}. \tag{G.16}\]
+Formula (G.16) is the analogue of formula (5.1), Chapter~2, when a discrete set is replaced by a compact smooth manifold. We now discuss the analogue of the Frobenius fixed point formula, (G.12). All that is involved in getting such an analogue is a slight extension of the formalism, where we must consider ‘generalized sections’ of vector bundles instead of just generalized functions or generalized densities. We now describe the set up.
+
+Let $s$ be a smooth section of a vector bundle $E \rightarrow M$. Let $E^*$ denote the dual vector bundle (whose fibers are just the dual spaces to the fibers of $E$) and let $E' = E^* \otimes \square TM$ obtained by tensoring $E^*$ with the line bundle of densities. Then $s$ defines a linear functional on $C_0^\infty(E')$, the space of smooth sections of compact support of $E'$. Indeed, if $t \otimes \rho$ is such a section, then $s$ pairs with $t$ to give a function, which we may denote by $\langle s, t \rangle$, and
+\[\langle s, t \otimes \rho \rangle = \int_M \langle s, t \rangle \rho.\]
+A \emph{generalized section} of $E$ is then any continuous linear functional on $C_0^\infty(E')$. If $E \rightarrow M$ is a smooth vector bundle, we get a smooth vector bundle $\Hom (E, E)$ over $M \times M$ whose fiber over $(x, y)$ is $\Hom (E_x, E_y)$. A \emph{kernel} is a generalized section of $\Hom (E, E) \otimes \square TM$, and it is clear that any kernel determines a continuous linear map
+% Source PDF 433
+\origpage{419}%
+of $C_0^\infty(E) \rightarrow C^{-\infty}(E)$, where $C^{-\infty}(E)$ denotes the space of generalized sections of $E$. If $\kappa$ is a smooth kernel and $K$ is the corresponding linear map, then $K$ is again compact, and it is easy to see that $\tr  K$ is now given by
+\[\tr  K = \int_M \tr  k(x, x) \dd x,\]
+where $k(x, x) \in \Hom (E_x, E_x)$ and so its trace is defined. For a general kernel, we do essentially the same thing, replace (G.6) by
+\[\tr  K = \pi_* \tr  \Delta^* \kappa, \tag{G.17}\]
+provided that $\Delta^* \kappa$ is defined. If $\Delta^* \kappa$ is defined, it will be a generalized section of the bundle $\Hom (E, E) \otimes \square TM$ on the diagonal, where $\Hom (E, E)$ is now a bundle over $M$ whose fiber over each point $x$ is $\Hom (E_x, E_x)$. Now $\tr$ is a well defined bundle map from this bundle into the trivial bundle over $M$. If $b: E \rightarrow F$ is a bundle map between two vector bundles over $M$, and $s$ is a generalized section of $E$, then it is clear how to define the generalized section $bs$ of $F$. Since $\tr$ defines a bundle map from $\Hom (E, E) \otimes \square TM$ to $\square TM$, we see that $\tr  \Delta^* \kappa$ is a generalized density on $M$, provided that $\Delta^* \kappa$ is well defined. In particular, suppose that $h$ is an automorphism of the bundle $E$ over $M$, and that the induced map of $M$ into itself, which we shall also denote by $h$, is a Lefschetz map. Then $h$ induces a kernel which is a $\delta$ section, and an operator, $h^*$, where
+\[(h^*s)(x) = r(h(x))^{-1} s(h(x)),\]
+where $r(x): E_x \rightarrow E_{h(x)}$ is the linear map on the fibers given by $h$. We then obtain a formula similar to (G.12) except that the 1 occurring in the numerator must be replaced by $\tr  r(x)^{-1}$. Suppose that the group $G$ acts as a group of automorphisms of $E$ in such a fashion that it acts transitively on $M$. The previous discussion again applies: we define the character of the induced action of $G$ on the sections of $E$ by
+\[\chi = \tilde{\pi}_{G*} \tr  \Delta^* \kappa, \tag{G.18}\]
+where $\kappa$ is the kernel on $G \times M \times M$ corresponding to the induced action of $G$ on sections of $E$. For any smooth function $u$ on $G$ of compact support the operator $K_u$ is compact and
+\[\langle \chi, u \dd g \rangle = \tr  K_u. \tag{G.19}\]
+If $a \in G$ is such that the map $f_{a^{-1}}: M \rightarrow M$ is Lefschetz, then $\chi$ is smooth near $a$ and we have the Frobenius fixed point formula
+\[\chi(g) = \sum_{ax=x} \frac{\tr  a: E_x \rightarrow E_x}{|\det(\text{id} - \dd f_{a^{-1}})|}. \tag{G.20}\]
+Suppose that $M = G/H$, where $H$ is a closed subgroup, and that the vector bundle $E$ comes from a representation of $H$ whose character is $\sigma$. Then, as in the proof of (3.3), Chapter~3, we can write any $x$ as $gH$, and $x$ will be a fixed point of $a$ if $g^{-1}ag \in H$, in which case the numerator is just $\sigma(g^{-1}ag)$. To compute the denominator, we observe
+% Source PDF 434
+\origpage{420}%
+that
+\[f_{a^{-1}} = f_g f_{g^{-1}a^{-1}g} f_g\]
+so that
+\[\det(\text{id} - \dd f_{g^{-1}}) = \det(\text{id} - f_h), \quad \text{where } h = g^{-1}a^{-1}g,\]
+and we are computing $\dd f_h$ acting on $TM_H = TG_e/TH_e$. Let $\xi$ be an element of $TG_e$ and let $(\exp t \xi) \cdot H$ be the curve on $M$ that it generates. Then
+\[h(\exp t \xi) \cdot H = [h(\exp t \xi) h^{-1}] \cdot H = (\exp t [\operatorname{Ad} h \xi]) \cdot H\]
+so, differentiating,
+\[\dd f_h = \operatorname{Ad} h \quad \text{on} \quad TG_e/TH_e.\]
+Substituting into (G.19) gives
+\[\chi(g)=\sum_{\substack{ax=x\\x=gH}}\frac{\sigma(g^{-1}ag)}{|\det(\text{id}-\operatorname{Ad}(g^{-1}a^{-1}g)_{TG_e/TH_e})|}\tag{G.21}\]
+which is the Frobenius formula for induced characters.
+
+Let us now look at the case where $G$ is compact, to see if we can get the Frobenius reciprocity formula for induced characters. Let $\chi$ be the character induced from the representation of $H$ with character, $\sigma$, and let $\psi$ be the character of some irreducible (hence finite-dimensional) representation of $G$, so that $\psi$ is a smooth function on $G$. We can evaluate
+\[\langle \chi, \bar{\psi} \dd g \rangle = \langle \tilde{\pi}_{G*} \tr  \Delta^* \kappa, \bar{\psi} \dd g \rangle = \langle \tr  \Delta^* \kappa, (\tilde{\pi}_{G*} \bar{\psi}) \dd g \rangle,\]
+the last expression being an evaluation in $G \times M$ of a $\delta$ section of $\square M$ along $W$ with a smooth section of $\square G$ to get a number. This last expression has a more transparent meaning if we write it as
+\[\iint \bar{\psi}(g) [\tr  g : E_x \rightarrow E_x] \delta(x - g^{-1} \cdot x) \dd g \dd x.\]
+According to (G.7) we can evaluate the expression as an honest integral over $W$. Now $W$ is fibered over $M$, and so we can evaluate the integral by first integrating over the fibers and then over $M$. The fiber over $x = gH$ is $G_x = gHg^{-1}$, and the integral over the fiber is'
+\[\int \bar{\psi}(a) \sigma(g^{-1}ag) \dd a = \int \bar{\psi}(gag^{-1}) \sigma(a) \dd a = \int_H \bar{\psi}(a) \sigma(a) \dd a,\]
+which is a constant, independent of $x$. Since the total volume of $G$ and of $H$ are both one, we conclude that the volume of $M$ is also one, and conclude that
+\[\langle \chi_\sigma, \bar{\psi} \dd g \rangle_G = \int_H \bar{\psi}|_H(a) \sigma(a) \dd a. \tag{G.22}\]
+The right-hand side is the integer giving the intertwining of the two finite-dimensional representations of $H$; if $\sigma$ is irreducible, it is just the number of times that $\sigma$ occurs in the
+% Source PDF 435
+\origpage{421}%
+restriction of $\psi$ to $H$. We can evaluate the left-hand side by writing it as the trace of the operator $K_{\bar{\psi}}$. In computing this trace, we will get the same answer whether we compute it on $L^2(E)$ or on $C^\infty(E)$. But on $L^2(E)$ we already know that $K_{\bar{\psi}} = (1/d)P_{\psi}$, where $d$ is the dimension of the irreducible representation corresponding to $\psi$, i.e. $d = \psi(e)$, and $P_{\psi}$ is the projection onto the sum of subspaces isomorphic to the $\psi$ representation. Thus $\tr  K_{\bar{\psi}}$ gives precisely the number of times that $\psi$ representations occur in the induced representation. This completes the proof of the Frobenius reciprocity theorem for compact Lie groups.
+
+Let us now return to the more general case where we do not necessarily assume that $G$ is compact, and examine the question of the nature of the singularities of the character, $\chi$. Since $\chi$ is the push forward of a smooth section on $W$, its singularities are certainly no worse than those of the push forward of a measure, which is always a measure. We can ask whether the measure is absolutely continuous relative to Haar measure, i.e. whether the generalized function, $\chi$, is actually locally integrable. For this we use the following criterion due to Dave Schaeffer:
+
+Let $F: X \rightarrow Y$ be a smooth map, and let $A_F \subset X$ be the set of critical points of $f$, i.e. the set of $x$ at which $\dd f_x$ is not surjective. If $A_F$ has measure zero, then for any smooth density $\rho$ on $X$, the generalized density, $F_*\rho$ is an absolutely continuous measure on $Y$. If $A_F$ is not of measure zero, then we can always find a smooth $\rho$ with $F_*\rho$ not absolutely continuous.
+
+The proof is quite easy. Let $C_F = F(A_F)$, and $C_{F,\rho} = F(A_F \cap \text{supp } \rho)$. By Sard's theorem, we know that $C_F$ has measure zero, and so $C_{F,\rho}$ is compact and of measure zero. We know that $\rho$ is smooth on $Y - C_{F,\rho}$ since $F$ is a submersion of $A_F$. To show that $F_*\rho$ is absolutely continuous, it therefore suffices to show that $F_*\rho$ assigns measure zero to $C_{F,\rho}$. But
+\[\begin{aligned} \int_{C_{F,\rho}} F_*\rho &= \int_{F^{-1}(C_{F,\rho})} \rho \\ &= \int_{A_F} \rho + \int_{(X - A_F) \cap F^{-1}(C_{F,\rho})} \rho. \end{aligned}\]
+The first integral vanishes since $A_F$ has measure zero, and the second integral vanishes since $F$ is a submersion on $X \rightarrow A_F$. Conversely, if $A_F$ does not have measure zero then we can find a smooth density such that the first integral is not zero.
+
+Let us apply this criterion to the case of characters on analytic groups. (Actually all Lie groups are analytic. Rather than prove this fact, we simply observe that all the groups that arise as algebraic matrix groups that we shall consider are obviously analytic.) In this case, where $G$ and $H$ are analytic groups, the manifold $W$ is analytic, and so the set of singular points for the projection $\tilde{\pi}_G$ is an analytic subvariety. In this case (assume for simplicity that $W$ is connected) either the set of singular points is a proper analytic subvariety, and hence of measure zero, which will happen if there is at least one regular point, or $\tilde{\pi}_G$ is singular at all points, in which case $\chi$ is concentrated on
+% Source PDF 436
+\origpage{422}%
+a proper subset of $G$. To establish the existence of at least one regular point in a given case, it is convenient to make use of the computation we have already done showing that
+\[\dd f_h = \operatorname{Ad} h \quad \text{on} \quad TG_e/TH_e.\]
+If we write
+\[\operatorname{Ad}(\exp s\eta) = \text{id} + s\operatorname{ad}\eta + O(s^2)\]
+the element $(\exp s\eta, H)$ will be regular if, and only if, $\operatorname{ad}\eta$ on $TG_e/TH_e$ is invertible (since $\text{id} - \dd f_{\exp s\eta}$) $s\operatorname{ad}\eta + O(s^2)$) at least for small values of $s$. Thus,
+
+if there exists an element $\eta$ in $TH_e$ such that $\operatorname{ad}\eta$ is invertible on $TG_e/TH_e$, then $\chi$ is locally integrable.
+
+Let us give an illustration of this remark and of the fixed point formula for characters. Let us take $G = \mathrm{SL}(n, \mathbb{R})$. Now any matrix in $G$ can be written as the product $ODT$, where $O$ is orthogonal, $D$ is diagonal with positive entries, and $T$ is upper triangular with ones on the diagonal. If we let $K = \mathrm{SO}(n)$ and $A$ the group of positive diagonal matrices and $N$ the group of upper triangular matrices, we can rephrase the above matrix decomposition as $G = KAN$. We give the proof of this fact, which is a special case of what is known as the Iwasawa decomposition.
+
+It is clear from linear algebra that any matrix can be written as the sum of an anti-symmetric matrix, a diagonal matrix and an upper triangular matrix with zeros on the diagonal. Exponentiating gives the desired decomposition for matrices close to the identity. To get it globally, we use the following lemma about topological groups.
+
+Let $G$ be a connected topological group with $G_1$ and $G_2$ subgroups with $G_1$ compact and $G_2$ connected. Suppose that there are neighborhoods, $U_1$ in $G_1$ and $U_2$ in $G_2$ such that $U_1 U_2$ is a neighborhood of $e$ in $G$. Then $G = G_1 G_2$.
+
+\medskip\noindent\emph{Proof}\enspace For any $a$ in $G_1$, we can find a neighborhood, $W$, of $e$ in $G_2$, so that $aWa^{-1} \subset U_1 U_2$. Such a $W$ works for all $b$ close to $a$, and thus, since $G_1$ is compact, we can find a $W$ that works for all $a$ in $G_1$. Thus $WG_1 \subset G_1 G_2$, and so
+\[(W \cdot W)G_1 = W(WG_1) \subset WG_1 G_2 \subset G_1 G_2\]
+and so on, so $W^k G_1 \subset G_1 G_2$. Since $G_2$ is connected, the powers of $W$ exhaust all of $G_2$ so that
+\[G_2 G_1 \subset G_1 G_2.\]
+Now
+\[\begin{aligned} G_1(G_1 G_2) &= G_1 G_2 \quad \text{and} \quad G_2(G_1 G_2) \\ &= (G_2 G_1)G_2 \subset G_1 G_2, \quad \text{so } (G_1 G_2)(G_1 G_2) \subset G_1 G_2 \end{aligned}\]
+and $(G_1 G_2)^{-1} = G_2 G_1 \subset G_1 G_2$. Thus $G_1 G_2$ is a subgroup and it is open, since it contains $U_1 U_2$. Since $G$ is connected this implies that $G = G_1 G_2$. Of course, in general this product decomposition is not unique.
+
+% Source PDF 437
+\origpage{423}%
+In the case of $\mathrm{SL}(n, \mathbb{R})$ the product decomposition is easily seen to be unique: if $OAT = e$, then $O$ is both orthogonal and triangular with positive entries along the diagonal and hence $O = e$.
+
+Let us take $H = AN$ so that $G/H$ is compact. For any diagonal matrix $D \in A$ with diagonal entries $\lambda_1, \dots, \lambda_n$, the matrix $\operatorname{Ad}D$ on $TG_e/TH_e$ has eigenvalues $\lambda_j \lambda_i^{-1} (j > i)$. Thus, if all the $\lambda$'s are distinct, the transformation $\text{id} - \operatorname{Ad}D$ is invertible, and so regular elements exist. For example, formula (G.21) applies to $\chi(D)$, where the denominator is $|\prod (1 - \lambda_j \lambda_j^{-1})|$. The formula, in this case, was first given by Gel'fand and Neumark.

@@ -1,0 +1,1162 @@
+% Source PDF 62
+\chapter{Representation theory of finite groups}
+\origpage{48}%
+In this chapter we present the classical theory of representations of finite groups as linear transformations on vector spaces over the complex numbers. As we have seen in Chapter~1, geometrical problems give rise to the study of the representation theory of groups over the real numbers and also over the integers. These kinds of questions are far more subtle than the theory of representations over the complex numbers. However, the complex representation theory has a beautiful structure and a highly developed theory, has an enormous range of applications in mathematics, physics, and chemistry, and is the starting point for any of the other representation theories.
+
+In all that follows in the present chapter, unless otherwise specified, all vector spaces will be finite-dimensional complex vector spaces and all groups will be finite. (In later chapters we will have something to say about infinite-dimensional vector spaces and certain kinds of non-finite groups.)
+
+\section{Definitions, examples, irreducibility}
+
+We recall that a representation of a group $G$ on a vector space $V$ is an action of $G$ on $V$, in which each $a \in G$ acts as a linear transformation: the map
+\[r(a): V \rightarrow V \quad \mathbf v \rightsquigarrow r(a)\mathbf v\]
+is a linear transformation for each $a$. When we denote a representation by $r$, the symbol $r$ is meant to specify the group, $G$, the vector space, $V$, and the particular action of $G$ on $V$. For reasons of convenience, we will frequently write $a\mathbf v$ for the action of $a$ on $\mathbf v$ in the representation $r$, so that
+\[r(a)\mathbf v = a\mathbf v.\]
+If we choose a basis of $V$, then each linear transformation, $r(a)$, has a matrix relative to the basis. We will denote the matrix associated to $r(a)$ by $(r_{ij}(a))$. For example,
+\[(r_{ij}(e)) = (\delta_{ij})\]
+is the identity matrix, where $e$ is the identity element of the group. It is apparent that
+\[(r_{ij}(a^{-1})) = (r_{ij}(a))^{-1}\]
+% Source PDF 63
+\origpage{49}%
+and
+\[r_{ij}(ab) = \sum_k r_{ik}(a) r_{kj}(b).\]
+The matrices $r_{ij}$ depend on the choice of basis for $V$. They are determined by the representation only up to conjugacy.
+
+Let $r$ and $r'$ be representations of the same group, $G$, on vector spaces $V$ and $V'$. We say that $r$ and $r'$ are \emph{similar}, or \emph{equivalent}, and write $r \sim r'$ if there exists a non-singular linear transformation, $T$, mapping $V$ onto $V'$ such that
+\[r'(a)T = Tr(a) \quad \text{for all } a \in G.\]
+In other words, $T$ is a morphism for the group $G$ and is an isomorphism of vector spaces.
+
+Let $r$ be a representation of a group $G$ on a vector space $V$. A subspace $W$ of $V$ is said to be \emph{invariant} if $r(a)W \subset W$ for all $a$ in $G$. This means that for every $\mathbf{w}$ in $W$ and every $a$ in $G$ the vector $r(a)\mathbf{w}$ is again in $W$. Applying $r(a^{-1}) = r(a)^{-1}$ we see that $W$ is invariant if and only if $r(a)W = W$ for all $a$ in $G$. If $W$ is an invariant subspace, then the restriction of $r(a)$ to $W$, i.e. the operator $r(a)$ applied only to elements of $W$, is a linear transformation of $W$ into itself, which we may denote by $r(a)|_W$. Since $r(a)|_W r(b)|_W = (r(a)r(b))|_W = r(ab)|_W$, we see that the map $r|_W$ sending $a \in G$ into $r(a)|_W$ is a representation of $G$ on $W$. It is sometimes called a \emph{subrepresentation} of the representation $r$.
+
+For any $r$, the vector space $V$ itself and the subspace $\{0\}$ are clearly (trivial) invariant subspaces. A representation $r$ is called \emph{irreducible} if these are the only invariant subspaces.
+
+\topic{Examples}
+
+Any representation of $G$ on a one-dimensional complex vector space is automatically irreducible, since there is no room for any subspace between $\{0\}$ and $V$. A linear transformation on a one-dimensional vector space is just multiplication by a complex number. So a linear representation of $G$ on a one-dimensional vector space is a rule which assigns to each $a$ in $G$ a complex number, $\kappa(a)$; i.e. a representation on a one-dimensional vector space is just a complex-valued function, $\kappa$, on the group, subject to the conditions $\kappa(ab) = \kappa(a)\kappa(b)$ and $\kappa(e) = 1$. For any finite group, $a^{\#G} = e$, so $\kappa(a)^{\#G} = 1$. Thus $\kappa(a)$ is a root of unity, whose order is some divisor of $\#G$. Any two linear transformations on a one-dimensional space are equivalent if and only if they are multiplication by the same complex number. Thus the equivalence class of the one-dimensional representation is also completely determined by the function $\kappa$.
+
+For example, consider the group $C_n$, and let $b$ be a generator of $C_n$, i.e. an element whose powers include all elements of $C_n$. Then for each $k$ with $0 \leq k < n$ we can define $\kappa_k$ by
+\[\kappa_k(b) = \exp 2\pi\ii  k/n \quad \text{and hence} \quad \kappa_k(b^s) = \exp 2\pi\ii  s k/n.\]
+These give $n$ distinct irreducible representations of $C_n$. We shall see later on that it follows from the formula
+\[1^2 + 1^2 + \dots + 1^2 = n = \#C_n, \quad n \text{ summands,}\]
+% Source PDF 64
+\origpage{50}%
+that these are all the irreducible representations of $C_n$. (Here the 1's represent the dimension of the irreducible representations, and we are summing the squares of the dimensions.)
+
+Let us prove that if $G$ is a finite \emph{commutative} group, then any finite-dimensional irreducible representation of $G$ over the complex numbers must, in fact, be one dimensional: Choose any $a \in G$. The operator $r(a)$, being a linear transformation on a finite-dimensional complex vector space, has at least one eigenvector $\mathbf{v}$ with eigenvalue $\lambda_a$. (Here is where we use the fact that we are over the complex numbers and that the vector space is finite dimensional.) Let $W_1$ be the subspace consisting of \emph{all} $\mathbf{w}$ satisfying $r(a) = \lambda_a \mathbf{w}$. Then $W_1 \neq \{0\}$ since $\mathbf{v} \in W_1$. We claim that $W_1$ is invariant: that is, if $\mathbf{w} \in W_1$, $r(b)\mathbf{w} \in W_1$ for any $b$ in $G$. The proof is straightforward:
+\[\begin{aligned} r(a)(r(b)\mathbf{w}) &= [r(a)r(b)]\mathbf{w} \\ &= r(ab)\mathbf{w} \\ &= r(ba)\mathbf{w} \quad (\text{here is where we use the commutativity of } G) \\ &= r(b)r(a)\mathbf{w} \\ &= r(b)(\lambda_a \mathbf{w}) = \lambda_a r(b)\mathbf{w}. \end{aligned}\]
+Now choose some other element $c$ in $G$. Inside $W_1$ we can find some eigenvector, $\mathbf{u}$, of $r(c)$, with eigenvalue $\lambda_c$. Let $W_2$ be the subspace of $W_1$ consisting of all vectors $\mathbf{z}$ satisfying $r(c)\mathbf{z} = \lambda_c \mathbf{z}$. Then $W_2$ is a non-zero invariant subspace of $W_1$ and every vector in $W_2$ satisfies
+\[r(a)\mathbf{z} = \lambda_a \mathbf{z} \quad \text{and} \quad r(c)\mathbf{z} = \lambda_c \mathbf{z}.\]
+Continuing this way, using all the group elements, we find a subspace $W \neq \{0\}$ and eigenvalues $\lambda_a$ for every group element $a$ such that every vector $\mathbf{v}$ in $W$ satisfies $r(b)\mathbf{v} = \lambda_b \mathbf{v}$ for every $b$ in $G$. This clearly implies that \emph{any} one-dimensional subspace of $W$ is invariant under $G$. If our original vector space $V$ were irreducible, this one-dimensional subspace would have to be $V$ itself. Thus, any irreducible representation of a commutative group is one dimensional.
+
+If the group $G$ is not commutative, it is rather hard for it to have many one-dimensional representations. In fact, we shall prove later on that if all the irreducible representations of $G$ are one dimensional, then $G$ must be commutative. For the moment, let us indicate partial results in this direction. If $\kappa$ is any function on $G$ which satisfies $\kappa(ab) = \kappa(a)\kappa(b)$, then
+\[\kappa(bab^{-1}a^{-1}) = 1\]
+for any $a$ and $b$ in $G$. Let us use this identity to determine the possible one-dimensional representations of $S_3$. We think of $S_3$ as symmetries of the triangle. If $b$ is a reflection, then $b^2 = e$ so that $\kappa(b)^2 = 1$, i.e.
+\[\kappa(b) = \pm 1 \quad \text{for reflections.}\]
+If $a$ is a rotation and $b$ is a reflection, then $bab^{-1} = a^{-1}$ so $bab^{-1}a^{-1} = a^{-2}$. But every rotation in $S_3$ is of the form $c = a^{-2}$ so
+\[\kappa(c) = 1 \quad \text{for rotations.}\]
+% Source PDF 65
+\origpage{51}%
+Thus there are two possibilities:
+\[\kappa\equiv 1\quad\text{or}\quad\kappa(a)=\sgn(a)=\begin{cases}+1&\text{for rotations}\\-1&\text{for reflections.}\end{cases}\]
+(We shall see later that $\kappa \equiv 1$ and $\kappa(a) = \sgn (a)$ are the only one-dimensional representations of $S_n$ for any $n$.)
+
+The group $S_3$ also has a natural two-dimensional representation. If we think of $S_3$ as symmetries of the triangle, this determines an action of $S_3$ on the plane $\mathbb{R}^2$, i.e. a homomorphism of $S_3$ into $GL(2, \mathbb{R})$. We can think of $GL(2, \mathbb{R})$ as a subgroup of $GL(2, \mathbb{C})$ so the action of $S_3$ as symmetries of the triangle gives rise to a two-dimensional representation of $S_3$. (More generally, the same argument shows that any representation of any group on a real vector space gives rise to a representation of a complex vector space: in terms of a basis, just think of the real matrices $(r_{ij}(a))$ as being complex matrices.) The two-dimensional representation of $S_3$ that we have just constructed is irreducible. Indeed, let $a$ be rotation through $120^\circ$. As a complex matrix $r(a)$ has two distinct eigenvalues, $\omega = \exp(2\pi\ii /3)$ and $\bar{\omega} = \exp(-2\pi\ii /3)$ with corresponding eigenvectors $\mathbf{v}$ and $\bar{\mathbf{v}}$. Since $\omega$ and $\bar{\omega}$ are distinct, the only lines in $\mathbb{C}^2$ which are left invariant by $r(a)$ are the lines through $\mathbf{v}$ and through $\bar{\mathbf{v}}$. Any non-trivial invariant subspace of $\mathbb{C}^2$ would have to be one dimensional and hence coincide with one of these lines. If $b$ is a reflection, then $bab^{-1} = a^{-1}$, and hence $r(a)r(b^{-1})\mathbf{v} = r(b^{-1})r(a^{-1})\mathbf{v} = r(b^{-1})(\bar{\omega}\mathbf{v}) = \bar{\omega}r(b^{-1})\mathbf{v}$. In other words, $r(b)$ or $r(b^{-1})$ interchanges the lines through $\mathbf{v}$ and through $\bar{\mathbf{v}}$. Hence, neither of these lines can be invariant under $S_3$.
+
+As we shall prove later, it follows from the equation
+\[\underbrace{1^2+1^2+2^2}_{\substack{\text{(the sum of the squares}\\\text{of the dimensions)}}}=6=\#S_3\]
+that the three representations, the two one-dimensional ones and the two-dimensional one, are, up to equivalence, the only irreducible representations of $S_3$.
+
+In the preceding chapter we described two inequivalent real representations of $S_4$, both three dimensional -- the representation $r_T$ of $S_4$ as all symmetries of the tetrahedron, and the representation $r_O$ of $S_4$ as all rotational symmetries of the cube. Each of these gives rise to a complex three-dimensional representation, and the proof given in Chapter~1 still works to prove that these two representations are not equivalent over the complex numbers. It is not hard to show directly, and will follow from machinery to be developed later, that these representations are both irreducible.
+
+To discover a two-dimensional representation of $S_4$, we note that there is a homomorphism from $S_4$ to $S_3$. One way of defining it is as follows: think of $S_4$ as the rotational symmetries of the cube. There are three lines which pass through the centers of opposite faces; if the cube is the one with the vertices $(\pm 1, \pm 1, \pm 1)$, then these lines are the coordinate axes. Any symmetry of the cube must permute these three lines. This gives a homomorphism $\phi$ from $S_4$ to $S_3$. We have already constructed a two-dimensional representation, $r$, of $S_3$. Then $r \circ \phi$, sending each $a$ in $S_4$ to $r(\phi(a))$, is an
+% Source PDF 66
+\origpage{52}%
+irreducible two-dimensional representation of $S_4$. We also have the two one-dimensional representations given by $\kappa \equiv 1$ and $\kappa(a) = \sgn (a)$. From
+\[3^2 + 3^2 + 2^2 + 1^2 + 1^2 = 24 = \#S_4\]
+we will be able to conclude that these are all the irreducible representations of $S_4$.
+
+\section{Complete reducibility}
+
+Let $r^1$ and $r^2$ be representations of the group $G$ on the vector spaces $V_1$ and $V_2$. We obtain a representation of $G$ on their direct sum, $V_1 \oplus V_2$ by setting
+\[r(a)(\mathbf{v}_1 + \mathbf{v}_2) = r^1(a)\mathbf{v}_1 + r^2(a)\mathbf{v}_2 \quad \mathbf{v}_1 \in V_1, \mathbf{v}_2 \in V_2\]
+for all $a \in G$. We denote the representation by $r^1 \oplus r^2$. With respect to a direct sum basis, the matrices of $r^1 \oplus r^2$ clearly have the form
+\[\begin{pmatrix} (r_{ij}^1(a)) & (0) \\ (0) & (r_{kl}^2(a)) \end{pmatrix}.\]
+Let $r$ be a representation of $G$ on $V$ and suppose that there is an invariant subspace, $W$, of $V$. Then, by restricting each $r(a)$ to a linear transformation on $W$, we obtain a representation of $G$ on $W$, which we have denoted by $r|_W$. We claim that there always exists a complementary subspace, $W'$, invariant under $G$, so that $r \sim r_W \oplus r_{W'}$. To prove this claim, we assume that there is an Hermitian scalar product $(\,,\,)$ defined on $V$ which is \emph{invariant} under $G$, i.e. a scalar product satisfying $(r(a)\mathbf{u}, r(a)\mathbf{v}) = (\mathbf{u}, \mathbf{v})$ for all $\mathbf{u}$ and $\mathbf{v}$ in $V$ and all $a \in G$. Then let $W'$ be the subspace orthogonal to $W$ with respect to this scalar product. We claim that $W'$ is invariant. Indeed, if $\mathbf{u} \in W'$, then $(r(a)\mathbf{u}, \mathbf{v}) = (\mathbf{u}, r(a^{-1})\mathbf{v})$. Taking $\mathbf{v}$ in $W$ shows that $r(a)\mathbf{u} \in W'$, which proves that $W'$ is invariant. Thus, the existence of an invariant complement follows from the existence of an invariant scalar product. But we can always construct an invariant scalar product by the process of 'averaging over the group', as follows: we can always choose some positive definite scalar product, $(\,,\,)_0$, on $V$, which need not be invariant. (Just choose some basis for $V$ and declare it to be orthonormal.) We then define $(\,,\,)$ by averaging over the group:
+\[(\mathbf{u}, \mathbf{v}) = (1/\#G) \sum_{b \in G} (r(b)\mathbf{u}, r(b)\mathbf{v})_0.\]
+then
+\[\begin{aligned} (r(a)\mathbf{u}, r(a)\mathbf{v}) &= (1/\#G) \sum_{b \in G} (r(ba)\mathbf{u}, r(ba)\mathbf{v})_0 \\ &= (1/\#G) \sum_{c \in G} (r(c)\mathbf u, r(c)\mathbf v)_0 = (\mathbf{u}, \mathbf{v}) \end{aligned}\]
+since, as $b$ ranges over the group, so does $c = ba$. This proves the existence of the invariant scalar product. Notice that we have used the fact that the group is finite since we summed over all group elements.
+
+This property of representations of finite groups is known as \emph{complete reducibility}. It need not hold for representations of infinite groups. For instance, the map $t \rightsquigarrow \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$
+% Source PDF 67
+\origpage{53}%
+is a representation of the additive group $\mathbb{R}$ by $2 \times 2$ matrices. The subspace $y = 0$ is invariant but has no invariant complement.
+
+Recall that a representation $r$ of $G$ on $V$ is said to be \emph{irreducible} if there are no non-trivial subspaces invariant under $G$: every representation can be written as a direct sum of irreducibles. Suppose $r$ is not irreducible. Then there is at least one proper invariant subspace, $W$. If there is more than one proper invariant subspace, we choose $W$ to have the smallest possible dimension, so that it must be irreducible. The complement, $W'$, has strictly smaller dimension than $V$. Either $W'$ is irreducible, or we may again identify an irreducible subspace and take its complement. We continue the process. Eventually the complement will be irreducible, and we have then expressed $r$ as a direct sum of irreducible representations.
+
+Suppose that $V$ is a vector space with a given positive definite scalar product, $(\,,\,)$. A representation of $G$ on $V$ is said to be \emph{unitary} if $(\,,\,)$ is invariant under $G$. We can summarize the results of this section as saying that every unitary (finite-dimensional) representation of any group is completely reducible, and $V$ can be decomposed into a direct sum of irreducible subspaces. We also proved that an arbitrary finite-dimensional representation by a finite group is equivalent to a unitary representation, and hence has the same complete reducibility properties.
+
+As an example of a reducible representation, we construct the three-dimensional 'permutation representation' of $S_3$. We let $S_3$ act on the basis elements
+\[\begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}, \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}, \quad \text{and} \quad \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}\]
+of $\mathbb{R}^3$ as a three-element set. Thus, for example, the permutation (123) carries
+\[\begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} \text{ into } \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}, \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix} \text{ into } \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}, \text{ and } \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix} \text{ into } \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix};\]
+so it is represented by
+\[\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}.\]
+Similarly, (23) is represented by
+\[\begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}.\]
+Clearly, the subspace $W$ spanned by
+\[\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\]
+% Source PDF 68
+\origpage{54}%
+is invariant under all six $3 \times 3$ matrices in this representation, and on this subspace we have the identity representation of $S_3$. To find another invariant subspace, we note that every $3 \times 3$ matrix in the representation belongs to $O(3)$ and hence preserves the ordinary Euclidean scalar product. Therefore the subspace $W'$ orthogonal to
+\[\begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}\]
+is also invariant. A convenient orthonormal basis for $\mathbb{R}^3$ is
+\[\mathbf{e}_1 = \frac{1}{3^{1/2}} \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix}, \mathbf{e}_2 = \frac{1}{2^{1/2}} \begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix}, \mathbf{e}_3 = \frac{1}{6^{1/2}} \begin{pmatrix} -1 \\ 2 \\ -1 \end{pmatrix}.\]
+Here $\mathbf{e}_1$ spans $W$, while $\mathbf{e}_2$ and $\mathbf{e}_3$ span $W'$. With respect to this basis, each $3 \times 3$ matrix is reduced to a $1 \times 1$ matrix and a $2 \times 2$ matrix. For example, the matrix which represents (123) is
+{\small\setlength{\arraycolsep}{3pt}\renewcommand{\arraystretch}{1.6}\[\begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} \\ \frac{1}{2^{1/2}} & 0 & -\frac{1}{2^{1/2}} \\ -\frac{1}{6^{1/2}} & \frac{2}{6^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} \begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix} \begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \\ \frac{1}{3^{1/2}} & 0 & \frac{2}{6^{1/2}} \\ \frac{1}{3^{1/2}} & -\frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} = \left(\begin{array}{c|cc} 1 & 0 & 0 \\ \hline 0 & -\frac{1}{2} & -\frac{3^{1/2}}{2} \\ 0 & \frac{3^{1/2}}{2} & -\frac{1}{2} \end{array}\right)\]}
+while the matrix which represents (23) is
+{\small\setlength{\arraycolsep}{3pt}\renewcommand{\arraystretch}{1.6}\[\begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} \\ \frac{1}{2^{1/2}} & 0 & -\frac{1}{2^{1/2}} \\ -\frac{1}{6^{1/2}} & \frac{2}{6^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix} \begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \\ \frac{1}{3^{1/2}} & 0 & \frac{2}{6^{1/2}} \\ \frac{1}{3^{1/2}} & -\frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} = \left(\begin{array}{c|cc} 1 & 0 & 0 \\ \hline 0 & \frac{1}{2} & -\frac{3^{1/2}}{2} \\ 0 & -\frac{3^{1/2}}{2} & -\frac{1}{2} \end{array}\right)\]}
+and the matrix which represents (12) is
+{\small\setlength{\arraycolsep}{3pt}\renewcommand{\arraystretch}{1.6}\[\begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} & \frac{1}{3^{1/2}} \\ \frac{1}{2^{1/2}} & 0 & -\frac{1}{2^{1/2}} \\ -\frac{1}{6^{1/2}} & \frac{2}{6^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} \begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} \begin{pmatrix} \frac{1}{3^{1/2}} & \frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \\ \frac{1}{3^{1/2}} & 0 & \frac{2}{6^{1/2}} \\ \frac{1}{3^{1/2}} & -\frac{1}{2^{1/2}} & -\frac{1}{6^{1/2}} \end{pmatrix} = \left(\begin{array}{c|cc} 1 & 0 & 0 \\ \hline 0 & \frac{1}{2} & \frac{3^{1/2}}{2} \\ 0 & \frac{3^{1/2}}{2} & -\frac{1}{2} \end{array}\right)\]}
+We have explicitly decomposed the three-dimensional permutation representation into the direct sum of the one-dimensional identity representation (on the subspace spanned by $\mathbf{e}_1$) and a two-dimensional irreducible representation on the subspace spanned by $\mathbf{e}_2$
+% Source PDF 69
+\origpage{55}%
+and $\mathbf e_3$. In fact, with the choice of basis which we made, the two-dimensional representation matrices are exactly the ones which would have been obtained by regarding $S_3$ as the symmetry group of the equilateral triangle and writing down the usual $2 \times 2$ matrices to represent these rotations and reflections of the plane.
+
+\section{Schur's lemma}
+
+Let $V_1$ and $V_2$ be vector spaces. The space $\Hom (V_1, V_2)$ denotes the (vector) space of all linear maps from $V_1$ to $V_2$. Suppose that we have a representation $r_1$ of a group $G$ on $V_1$ and another representation, $r_2$, of $G$ on $V_2$. We let $\Hom _G(V_1, V_2)$ denote the space of linear $G$ morphisms from $V_1$ to $V_2$. Thus, $\Hom _G(V_1, V_2) \subset \Hom (V_1, V_2)$ consists of those linear maps $T$ which satisfy $r_2(a)T = Tr_1(a)$ for all $a$ in $G$. We can now state the main result.
+
+\topic{Schur's lemma}
+
+Let $r^1$ and $r^2$ be irreducible representations of the group $G$ on the vector spaces $V_1$ and $V_2$. Let $T$ be an element of $\Hom _G(V_1, V_2)$, i.e. $T$ is a linear map from $V_1$ to $V_2$ such that
+\[r^2(a)T = Tr^1(a) \quad \text{for all } a \in G.\]
+then
+
+(i) If $r^1 \not\sim r^2$, then $T = 0$, and
+
+(ii) If $r^1 = r^2$ (so that $V_1 = V_2$), then $T$ is a scalar operator i.e. $T = cI$ for some scalar $c$, where $I$ is the identity operator.
+
+\medskip\noindent\emph{Proof}\enspace The subspace, $\ker T$, of $V_1$ is invariant, and, hence, since $V_1$ is irreducible, the only alternatives are $\ker T = V_1$ or $\ker T = \{0\}$. In the first case, $T = 0$, and there is nothing further to prove. If $\ker T = \{0\}$, then $T(V_1)$ is a non-trivial invariant subspace of $V_2$, hence coincides with $V_2$, showing that $T$ is an isomorphism. This establishes (i). If $V_1 = V_2$, we can apply (i) to the operator $T - cI$. Since we are over the complex numbers, the operator $T$ has at least one eigenvalue. Taking $c$ to be this eigenvalue, the operator $T - cI$ is singular, and hence must be zero, by (i). This establishes (ii).
+
+The group $G$ acts on $\Hom (V_1, V_2)$ by sending $S \in \Hom (V_1, V_2)$ into $r^2(a)Sr^1(a)^{-1}$. It is easy to check that this defines a linear representation of $G$ on $\Hom (V_1, V_2)$ which we shall denote by $\Hom (r^1, r^2)$. Thus
+\[[\Hom (r^1, r^2)](a)S = r^2(a)Sr^1(a)^{-1}.\]
+An element $T$ in $\Hom (V_1, V_2)$ belongs to $\Hom _G(V_1, V_2)$, i.e. is a $G$ morphism if and only if $r^2(a)Tr^1(a)^{-1} = T$, that is
+\[[\Hom (r^1, r^2)](a)T = T\]
+for all $a \in G$.
+
+We now combine Schur's lemma with the method of averaging over the group:
+% Source PDF 70
+\origpage{56}%
+\topic{Proposition 3.1}
+
+Let $r^1$ and $r^2$ be irreducible representations of $G$ on $V_1$ and $V_2$. Let $S_0$ be any element of $\Hom (V_1, V_2)$ and set
+\[\begin{aligned} S &= (1/\#G) \sum_{a \in G} r^2(a) S_0 r^1(a)^{-1} \\ &= (1/\#G) \sum_{a \in G} [\Hom (r^1, r^2)](a) S_0. \end{aligned}\]
+Then
+
+(i) If $r^1 \not\sim r^2$, then $S = 0$.
+
+(ii) If $r^1 = r^2$ (so that $V_1 = V_2$), then $S = cI$, where $c = (1/n) \tr  S_0$ with $n = \dim V_1$.
+
+\medskip\noindent\emph{Proof}\enspace The element, $S$, is invariant, and hence (i) follows from part (i) of Schur's lemma, while (ii) follows from part (ii) of Schur's lemma except for the evaluation of the constant. To evaluate $c$, observe that $\tr  S = \tr  S_0$. But $\tr  cI = nc$, finishing the proof of (ii).
+
+If we write out the assertions of Proposition 3.1 in matrix form, we obtain the so-called orthogonality relations for the matrix elements: choose bases in $V_1$ and $V_2$ so that $r^1(a)$ has the matrix representation, $(r_{ij}^1(a))$ and $r^2(a)$ has the matrix representation $(r_{kl}^2(a))$. Suppose that $S_0$ has the matrix representation $(s_{jk})$. Then the matrix of $S$ has, as its entries,
+\[(1/\#G) \sum_{\substack{a\in G\\l,i}} r_{kl}^2(a) s_{li} r_{ij}^1(a^{-1}).\]
+In case $r^1 \not\sim r^2$, this expression is to vanish identically, no matter what the values of the $s_{li}$ actually are. In other words, the coefficients of the $s_{li}$ must vanish identically. Thus,
+\[\text{if } r^1 \not\sim r^2, \text{ then } (1/\#G) \sum_{a \in G} r_{kl}^2(a) r_{ij}^1(a^{-1}) = 0 \text{ for all } k, l, i, j. \tag{3.1}\]
+In case $r^1 = r^2$, let us denote the matrices by $r_{ij}$ so that (ii) of Proposition 3.1 says that
+\[(1/\#G) \sum_{l,i} \sum_{a \in G} r_{kl}(a) s_{li} r_{ij}(a^{-1}) = (1/n) (\sum s_{ii}) \delta_{kj}.\]
+Comparing the coefficients of $s_{li}$ on both sides, we get
+\[(1/\#G) \sum_{a \in G} r_{kl}(a) r_{ij}(a^{-1}) = (1/n) \delta_{li} \delta_{kj} = \begin{cases}(1/n)&\text{if }l=i,k=j\\0&\text{otherwise.}\end{cases} \tag{3.2}\]
+Equations (3.1) and (3.2) take on a somewhat more pleasant form if we restrict attention to unitary representations, for which
+\[r_{ij}(a^{-1}) = \overline{r_{ji}(a)}.\]
+For any two functions, $f_1$ and $f_2$ on $G$, let us define their scalar product by the formula
+\[(f_1, f_2) = (1/\#G) \sum_{a \in G} f_1(a) \overline{f_2(a)}.\]
+Then, if we assume that we have chosen bases so that the matrices $(r_{ij}^1)$ and $(r_{kl}^2)$ are
+% Source PDF 71
+\origpage{57}%
+\begin{table}[htbp]
+\centering\caption{}\label{tab:5}
+\setlength{\tabcolsep}{12pt}
+\begin{tabular}{lccc}\toprule
+Element & Identity & Sign & Two-dimensional \\\midrule\addlinespace[5pt]
+$e$ & 1 & 1 & $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$ \\\addlinespace[8pt]
+(123) & 1 & 1 & $\begin{pmatrix} -\frac{1}{2} & -\frac{3^{1/2}}{2} \\ \frac{3^{1/2}}{2} & -\frac{1}{2} \end{pmatrix}$ \\\addlinespace[8pt]
+(132) & 1 & 1 & $\begin{pmatrix} -\frac{1}{2} & \frac{3^{1/2}}{2} \\ -\frac{3^{1/2}}{2} & -\frac{1}{2} \end{pmatrix}$ \\\addlinespace[8pt]
+(12) & 1 & $-1$ & $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ \\\addlinespace[8pt]
+(13) & 1 & $-1$ & $\begin{pmatrix} -\frac{1}{2} & \frac{3^{1/2}}{2} \\ \frac{3^{1/2}}{2} & \frac{1}{2} \end{pmatrix}$ \\\addlinespace[8pt]
+(23) & 1 & $-1$ & $\begin{pmatrix} -\frac{1}{2} & -\frac{3^{1/2}}{2} \\ -\frac{3^{1/2}}{2} & \frac{1}{2} \end{pmatrix}$ \\
+\bottomrule\end{tabular}
+\end{table}
+unitary, we can write (3.1) as:
+\[\text{If } r^1 \not\sim r^2, \text{ then } (r_{kl}^2, r_{ji}^1) = 0 \text{ for all } i, j, k \text{ and } l. \tag{3.3}\]
+In other words, matrix entries from two inequivalent representations are orthogonal. We can write (3.2) as
+\[(r_{kl}^2, r_{ij}^1) = (1/n)\delta_{ki}\delta_{lj} \tag{3.4}\]
+so that distinct matrix entries from the same irreducible unitary representation are orthogonal, and each matrix entry has length $1/n^{1/2}$.
+
+As an explicit example of these orthogonality relations, we write out the three representations of $S_3$: the identity representation, the 'sign' representation with $+1$ for even permutations, $-1$ for odd, and the $2 \times 2$ representations as rotations and reflections of an equilateral triangle (see Table~5).
+
+% Source PDF 72
+\origpage{58}%
+You can check that the identity and sign representations are orthogonal to the entries in each position of the $2 \times 2$ matrices, and that these matrix entries are orthogonal to one another.
+
+\section{Characters and their orthogonality relations}
+
+Let $r$ be a representation of the group $G$ on the vector space $V$. The dimension of $V$ is called the \emph{degree} of the representation, $r$. The \emph{character} of the representation $r$ is the function $\chi^r$ defined on $G$ by the formula
+\[\chi^r(a) = \tr  r(a) = \sum_i r_{ii}(a). \tag{4.1}\]
+If we take $a = e$, so that $r(e)$ is the identity operator, whose trace is $\dim V$, we see that
+\[\chi^r(e) = \dim V. \tag{4.2}\]
+For any two linear transformations we have $\tr  AB = \tr  BA$; so, if $B$ is non-singular, $\tr  BAB^{-1} = \tr  A$. Thus,
+\[\chi(bab^{-1}) = \chi(a) \tag{4.3}\]
+if $\chi$ is the character of any representation. In other words, $\chi$ is a function which is constant on conjugacy classes. Such a function is called a \emph{central} function.
+
+For any representation $r$, we can introduce a Hermitian scalar product which is invariant under $r(a)$ for all $a \in G$. This means that if we take adjoints with respect to this scalar product, we have $r(a)^* = r(a^{-1})$. But $\tr  r(a)^*$ is the complex conjugate of $\tr  r(a)$, so
+\[\chi(a^{-1}) = \overline{\chi(a)}. \tag{4.4}\]
+Let $r^1$ and $r^2$ be representations of $G$. Then it follows from the matrix form of $r^1 \oplus r^2$ that
+\[\chi^{r^1 \oplus r^2} = \chi^{r^1} + \chi^{r^2}. \tag{4.5}\]
+The character $\chi^1$ of the representation $r^1$ is given by
+\[\chi^1 = \sum_i r_{ii}^1\]
+and similarly for the character $\chi^2$ of $r^2$. It now follows from (3.3) and (3.2) that
+\[\text{if } r^1 \not\sim r^2, \text{ then } (\chi^1, \chi^2) = 0, \tag{4.6}\]
+and
+\[(\chi, \chi) = 1, \text{ if } \chi \text{ is the character of an irreducible representation.} \tag{4.7}\]
+Now let $r$ be a representation of $G$ on a vector space, $V$, which is not necessarily irreducible, and let
+\[r = r^1 \oplus \dots \oplus r^k\]
+be a decomposition of $r$ into irreducible representations. Let $\phi$ be the character of $r$, and
+% Source PDF 73
+\origpage{59}%
+let $\chi_i$ be the character of $r^i$, so that
+\[\phi = \chi_1 + \cdots + \chi_k.\]
+Let $s$ be some particular irreducible representation of $G$ and let $\chi$ be its character. Then
+\[(\phi, \chi) = (\chi_1, \chi) + \cdots + (\chi_k, \chi).\]
+The terms on the right are all zero or one, according as $r^i \not\sim r$ or $r^i \sim r$. Thus,
+
+\[\parbox{.82\linewidth}{$(\phi, \chi)$ is the number of terms in the decomposition of $r$ which are isomorphic to $s$. In particular, this number does not depend on the particular choice of decomposition.}\tag{4.8}\]
+
+From (4.8) it follows that \emph{two representations with the same character are equivalent}. Indeed, by taking scalar products with the characters of all the irreducible representations, we can determine how many times each irreducible occurs in a decomposition of the given representation.
+
+Notice that any character $\phi$ can be written as
+\[\phi = m_1 \chi_1 + \cdots + m_p \chi_p,\]
+where the $\chi_i$ are orthogonal characters and the $m_i$ are non-negative integers. It follows that
+\[(\phi, \phi) = m_1^2 + \cdots + m_p^2 \tag{4.9}\]
+and, in particular,
+
+\[\phi\text{ is irreducible if and only if }(\phi,\phi)=1.\]
+
+Let $\phi$ be the character of a representation of $G$ on a vector space $W$, and let $\chi$ be the character of an irreducible representation of $G$ on the vector space $V$. If we decompose
+\[W = W_1 \oplus \cdots \oplus W_k\]
+into irreducibles, we see that
+\[\Hom _G(W, V) = \Hom _G(W_1, V) \oplus \cdots \oplus \Hom _G(W_k, V).\]
+By Schur's lemma, each of these spaces is either one dimensional or zero dimensional according to whether the representation of $G$ on $W_i$ is or is not equivalent to the representation of $G$ on $V$. Combining this with (4.8) we see that
+\[(\phi, \chi) = \dim \Hom _G(W, V). \tag{4.10}\]
+Now let $r_u$ and $r_v$ be representations of $G$ on $U$ and $V$. We do not assume that $r_u$ and $r_v$ are irreducible. We wish to compute $\dim \Hom _G(U, V)$.
+
+Let us first consider a special case. Suppose $U = V = W \oplus W$, where $W$ is irreducible. We can write any vector in $U$ as $(\mathbf{w}_1, \mathbf{w}_2)$, where $\mathbf{w}_1$ and $\mathbf{w}_2$ are in $W$. Thus, for any $T \in \Hom (V, V)$ we have
+\[T(\mathbf{w}_1, \mathbf{w}_2) = (T_{11}\mathbf{w}_1 + T_{12}\mathbf{w}_2, T_{21}\mathbf{w}_1 + T_{22}\mathbf{w}_2)\]
+% Source PDF 74
+\origpage{60}%
+where $T_{ij} \in \Hom (W, W)$. So
+\[\begin{aligned} T^\circ r_{W \oplus W}(a)(\mathbf{w}_1, \mathbf{w}_2) &= T(r_W(a)\mathbf{w}_1, r_W(a)\mathbf{w}_2) \\ &= (T_{11}r_W(a)\mathbf{w}_1 + T_{12}r_W(a)\mathbf{w}_2, T_{21}r_W(a)\mathbf{w}_1 + T_{22}r_W(a)\mathbf{w}_2) \end{aligned}\]
+while
+\[\begin{aligned} r_{W \oplus W}(a)T(\mathbf{w}_1, \mathbf{w}_2) &= (r_W(a)(T_{11}\mathbf{w}_1 + T_{12}\mathbf{w}_2), r_W(a)(T_{21}\mathbf{w}_1 + T_{22}\mathbf{w}_2)) \\ &= (r_W(a)T_{11}\mathbf{w}_1 + r_W(a)T_{12}\mathbf{w}_2, r_W(a)T_{21}\mathbf{w}_1 + r_W(a)T_{22}\mathbf{w}_2). \end{aligned}\]
+So $T \in \Hom _G(V, V)$ if and only if each $T_{ij} \in \Hom _G(W, W)$. By Schur's lemma, each $T_{ij}$ ranges over a one-dimensional space, hence $\dim \Hom _G(W \oplus W, W \oplus W) = 4 = 2 \times 2$. For any representation, we may make the decomposition
+\[U = (U_1 \oplus \cdots \oplus U_{p_1}) \oplus (U_{p_1+1} \oplus \cdots \oplus U_{p_1+p_2}) \oplus \cdots (\cdots U_{p_1+\cdots+p_k})\]
+where the first $p_1$ spaces are all equivalent to the irreducible representation $W_1$, the next $p_2$ spaces are all equivalent to the irreducible representation $W_2$ etc., and $W_1, \dots, W_k$ are \emph{inequivalent} irreducible representations of $G$. We may make the same decomposition
+\[V = (V_1 \oplus \cdots \oplus V_{q_1}) \oplus (V_{q_1+1} \oplus \cdots \oplus V_{q_1+q_2}) \oplus \cdots\]
+for $V$. By Schur's lemma, any $T \in \Hom _G(U, V)$ when applied to any $\mathbf{u} \in U_1 \oplus \cdots \oplus U_{p_1}$ must give $T\mathbf{u}$ lying in $V_1 \oplus \cdots \oplus V_{q_1}$. Then the same argument as in the special case shows that
+\[\dim \Hom _G(U, V) = p_1q_1 + p_2q_2 + \cdots + p_kq_k. \tag{4.11}\]
+In particular, if $U = V$,
+\[\dim \Hom _G(V, V) = p_1^2 + \cdots + p_k^2,\]
+where $p_i$ is the number of times that the $i$th irreducible representation occurs in $V$.
+
+\section{Action on function spaces}
+
+Suppose that we are given an action of the group $G$ on the set $M$. Let $\mathscr{F}(M)$ denote the vector space of all complex-valued functions on $M$. Define an action of $G$ on $\mathscr{F}(M)$ by
+\[(af)(x) = f(a^{-1}x).\]
+Put another way, we define $af$ by
+\[af = f \circ a^{-1},\]
+where, on the right, we are considering the element $a^{-1}$ as a transformation of $M$ into itself. To verify that this is indeed a group action, observe that
+\[bf = f \circ b^{-1}\]
+\[\text{so } a(bf) = (bf) \circ a^{-1} = (f \circ b^{-1}) \circ a^{-1} = f \circ (b^{-1} \circ a^{-1}) = f \circ (ab)^{-1} = (ab)f.\]
+% Source PDF 75
+\origpage{61}%
+We denote the representation defined by this action of $G$ on $\mathscr{F}(M)$ by $r^M$. So we may write
+\[(af)(x) = [r^M(a)f](x) = f(a^{-1}x).\]
+The representation $r^M$ is not irreducible, unless $M$ consists of a single element, because the constant functions on $M$ always form a one-dimensional invariant subspace, on which $G$ acts by the trivial (identity) representation.
+
+As an illustration, we construct representations of $D_4$ by letting the group act on the space of functions on the vertices of the square. As a convenient notation, we denote each function by a diagram showing its value on each vertex. Thus, for example,
+\[\input{figures/vertex-f}\]
+is the function with $f(1) = 1$, $f(2) = -1$, $f(3) = 0$, $f(4) = -1$. Then the action of a group element on a function may be determined simply by letting the element act on the diagram which represents the function. For example, if $a$ is a $90^\circ$ counterclockwise rotation, then the rotated diagram
+\[\input{figures/vertex-af}\]
+correctly describes $af$. The diagram shows that $af(2) = +1$; and we check that $af(2) = f(a^{-1}2) = f(1) = +1$.
+
+The space of functions on the vertices of the square is clearly four dimensional. One invariant subspace is spanned by
+\[\input{figures/vertex-constant}\]
+the constant function; this gives rise to the trivial representation. Another invariant subspace is spanned by
+\[\input{figures/vertex-alternating}\]
+Clearly this gives rise to a representation in which the identity, the $180^\circ$ rotation in the plane of the page, and rotations about the diagonals are represented by $+1$, while the $90^\circ$ and $270^\circ$ rotations and the rotations about lines parallel to the sides of the square are represented by $-1$. Finally, there is a two-dimensional invariant subspace, spanned by
+\[f_1=\input{figures/vertex-f1}\quad\text{and}\quad f_2=\input{figures/vertex-f2}\]
+The $90^\circ$ rotation carries $f_1$ into $f_2$, $f_2$ into $-f_1$, and so is represented by $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$.
+
+% Source PDF 76
+\origpage{62}%
+Similarly, the reflection about the principal diagonal carries $f_1$ into $f_2, f_2$ into $f_1$, and is represented by $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Thus, we obtain the two-dimensional representation of $D_4$. Thus the four-dimensional space of functions in the vertices of the square breaks up into two one-dimensional and one two-dimensional representations.
+
+There are two one-dimensional representations of $D_4$ which are \emph{not} obtained by this procedure. One is the representation in which $+1$ is assigned to the four elements in the $C_4$ subgroup, $-1$ to the other four elements. The last is a representation in which $+1$ is assigned to the elements of the $D_2$ subgroup: the identity, and the $180^\circ$ rotations about the $x, y$ and $z$ axes, while $-1$ is assigned to the $90^\circ$ and $270^\circ$ rotations and the $180^\circ$ rotations about the diagonals. In the next section we shall see that when we let a group act on functions on the group itself, the resulting representation contains \emph{all} irreducible representations in its decomposition.
+
+Suppose that $M$ decomposes into orbits under the action of $G$:
+\[M = M_1 \cup \dots \cup M_k.\]
+Then we have a corresponding decomposition
+\[r^M = r^{M_1} \oplus \dots \oplus r^{M_k}.\]
+Indeed, we can identify $r^{M_i}$ with the subrepresentation of $r^M$ given by the action of $G$ on functions which vanish outside of $M_i$. Any function on $M$ can be written uniquely as $f = f_1 + \dots + f_k$, where each $f_j$ vanishes outside of $M_i$. Let us compute the character of the representation $r^M$. For this purpose we introduce a convenient basis into the space $\mathbb{C}^M$: Let $\delta_x$ be the function on $M$ defined by
+\[\delta_x(y) = \begin{cases} 1 & \text{if } y = x \\ 0 & \text{if } y \neq x \end{cases}.\]
+Then
+\[(a\delta_x)(y) = \delta_x(a^{-1}y) = \begin{cases} 1 & \text{if } a^{-1}y = x, \text{ i.e. } y = ax \\ 0 & \text{if } a^{-1}y \neq x, \text{ i.e. } y \neq ax \end{cases}\]
+so that
+\[a\delta_x = \delta_{ax}.\]
+The functions $\delta_x$ are clearly independent and they span $\mathscr{F}(M)$ since any function, $f$, can be written as $f = \sum_{x \in M} f(x)\delta_x$. For this basis, the diagonal elements of $r^M(a)$ will be one or zero according as $ax = x$ or $ax \neq x$. Thus
+\[\begin{aligned} \chi^M(a) &= \sum_{ax=x} 1 = \#(\text{fixed points of } a) \\ &= \#FP(a). \end{aligned} \tag{5.1}\]
+This formula is the prototype of all character formulas. In fact, all the character formulas that we shall present will, in a sense, be generalizations of (5.1) in one form or another. We shall return to this point later.
+
+Suppose that $G$ acts on the two finite sets $M$ and $N$. We wish to study the space
+% Source PDF 77
+\origpage{63}%
+$\Hom (\mathscr{F}(M), \mathscr{F}(N))$ and the action of $G$ on it. Notice that
+\[\begin{aligned}\dim \Hom (\mathscr{F}(M), \mathscr{F}(N)) &= \dim \mathscr{F}(M) \times \dim \mathscr{F}(N) \\ &= (\#M) \cdot (\#N) \\ &= \#(N \times M) \\ &= \dim \mathscr{F}(N \times M).\end{aligned}\]
+We claim that there is a natural isomorphism between $\mathscr{F}(N \times M)$ and $\Hom(\mathscr{F}(M),\!\mathscr{F}(N))$. Indeed, given any function $K$ on $N \times M$ define the operator $T_K: \mathscr{F}(M) \to \mathscr{F}(N)$ by
+\[(T_K f)(y) = \sum_{x \in M} K(y, x) f(x).\]
+The map sending $K$ into $T_K$ is one-to-one; indeed, for any $u \in M$
+\[(T_K \delta_u)(y) = K(y, u)\]
+so if $T_K = 0$, then $K(y, u) = 0$ for all $y$ and $u$, i.e. $K = 0$. Since $\mathscr{F}(N \times M)$ and $\Hom (\mathscr{F}(M), \mathscr{F}(N))$ have the same dimension, we conclude that the map sending $K$ to $T_K$ is an isomorphism of vector spaces.
+
+The group $G$ acts on both $\Hom (\mathscr{F}(M), \mathscr{F}(N))$ and on $\mathscr{F}(N \times M)$. We claim that the isomorphism just described is a $G$ morphism, i.e. that the representations of $G$ on these two spaces are equivalent. Indeed, letting $r^{\Hom }$ denote the representation of $G$ on $\Hom (\mathscr{F}(M), \mathscr{F}(N))$, we have
+\[r^{\Hom }(a) T_K = r^N(a) T_K r^M(a)^{-1}.\]
+Now
+\[r^M(a)^{-1} f(x) = f(ax)\]
+so
+\[(T_K r^M(a)^{-1} f)(y) = \sum K(y, x) f(ax)\]
+and
+\[\begin{aligned}(r^{\Hom }(a) T_K f)(y) &= \sum K(a^{-1} y, x) f(ax) \\ &= \sum K(a^{-1} y, a^{-1} x) f(x).\end{aligned}\]
+But
+\[(r^{N \times M}(a) K)(y, x) = K(a^{-1} y, a^{-1} x)\]
+So
+\[r^{\Hom }(a) T_K = T_{r^{N \times M}(a)K}\]
+which was to be proved.
+
+Now $\Hom _G(\mathscr{F}(M), \mathscr{F}(N))$ is the space of elements in $\Hom (\mathscr{F}(M), \mathscr{F}(N))$ which satisfy
+\[r^{\Hom }(a) T = T\]
+for all $a \in G$. If $T = T_K$, the preceding equation shows that
+\[K(a^{-1} y, a^{-1} x) = K(y, x)\]
+% Source PDF 78
+\origpage{64}%
+for all $a \in G$. In other words, the function $K$ must be constant on orbits of $G$ on $N \times M$. Thus
+\[\dim \Hom _G(\mathscr{F}(M), \mathscr{F}(N)) = \# \text{ of } G \text{ orbits on } N \times M. \tag{5.2}\]
+In particular, on taking $M = N$ we see that
+\[\begin{aligned} \dim \Hom _G(\mathscr{F}(M), \mathscr{F}(M)) &= \# \text{ of } G \text{ orbits on } M \times M \\ &= p_1^2 + \cdots + p_k^2 \end{aligned} \tag{5.3}\]
+where $p_i$ is the number of times that the $i$th irreducible representation of $G$ occurs in $\mathscr{F}(M)$.
+
+\topic{Example}
+
+Consider the group $S_n$ acting on the $n$-element set $M = \{1, \dots, n\}$. On $M \times M$ there are two orbits
+\[\{(x, y) | x \neq y\} \quad \text{and} \quad \{(x, x)\}.\]
+Indeed, if $x \neq y$ and $z \neq w$ we can find a permutation $\sigma$ such that $\sigma(x) = z$ and $\sigma(y) = w$. Thus, the set $\{(x, y) | x \neq y\}$ is a single orbit in $M \times M$. Similarly the set $\{(x, x)\}$ is a single orbit. Thus,
+\[\dim \Hom _G(\mathscr{F}(M), \mathscr{F}(M)) = 2 = p_1^2 + \cdots + p_k^2\]
+so $k = 2$ and $p_1 = p_2 = 1$. Thus, $\mathscr{F}(M)$ is the direct sum of two irreducible representations. We already know one of them -- the trivial one-dimensional representation, corresponding to the constant functions. The other must then be $n - 1$ dimensional. Thus
+\[\input{figures/orbit-splitting}\]
+\section{The regular representation}
+
+We apply the results of the preceding section to the special case where $M = G$ and $G$ acts on itself by left multiplication. The corresponding representation, $r^G$, of $G$ on $\mathscr{F}(G)$ is called the \emph{regular} representation. It is defined by $[r^G(a)f](b) = f(a^{-1}b)$. We have
+\[\#G = \dim \mathscr{F}(G) = \sum p_i n_i\]
+where $p_i$ is the number of times that the $i$th irreducible representation occurs in $\mathscr{F}(G)$, while $n_i$ is the dimension of the $i$th irreducible representation. Also
+\[\begin{aligned} \dim \Hom _G(\mathscr{F}(G), \mathscr{F}(G)) &= \sum p_i^2 \\ &= \# \text{ of } G \text{ orbits on } G \times G. \end{aligned}\]
+% Source PDF 79
+\origpage{65}%
+We compute the number of orbits as follows: we can always act on $(a, b)$ by $a^{-1}$ to get $(e, a^{-1}b)$. Thus, each orbit of $G$ in $G \times G$ contains a point of the form $(e, c)$. But this is the only element of this form in its orbit, since multiplying by $d$ sends $(e, c)$ into $(d, dc)$. Thus each orbit contains a unique representative of the form $(e, c)$, and hence the number of orbits is equal to $\#G$. Thus
+\[\#G = \sum p_i^2.\]
+Since $\sum p_i^2 = \sum p_i n_i$ we are led to guess that $p_i = n_i$, i.e. that each irreducible representation, $W$, occurs in $\mathscr{F}(G)$ with a multiplicity equal to its dimension, i.e. that
+\[\dim \Hom _G(W, \mathscr{F}(G)) = \dim W. \tag{6.1}\]
+We shall prove this fact by constructing an isomorphism between $W^*$, the dual space of $W$, and $\Hom _G(W, \mathscr{F}(G))$. To each $l \in W^*$ and to each ${\mathbf w} \in W$ we assign the function $f_{\mathbf w}^l$ on $G$ defined by
+\[f_{\mathbf w}^l(a) = \langle r(a^{-1}){\mathbf w}, l \rangle.\]
+Here $r(a^{-1}){\mathbf w} \in W$ and $l \in W^*$, and $\langle \mathbf v, l \rangle$ denotes the value of the linear function $l \in W^*$ at the element $\mathbf v$ of $V$. For fixed $l$ the map sending ${\mathbf w}$ into $f_{\mathbf w}^l$ is a map from $W$ to $\mathscr{F}(G)$. Thus each $l \in V^*$ defines an element of $\Hom (W, \mathscr{F}(G))$. We must show that this element lies in $\Hom _G(W, \mathscr{F}(G))$, i.e. that
+\[f_{r(b){\mathbf w}}^l = r^G(b)f_{\mathbf w}^l\]
+or that
+\[f_{r(b){\mathbf w}}^l(a) = f_{\mathbf w}^l(b^{-1}a) \quad \text{for all } a, b \in G.\]
+But
+\[\begin{aligned} f_{r(b){\mathbf w}}^l(a) &= \langle r(a)^{-1}r(b){\mathbf w}, l \rangle \\ &= \langle r(a^{-1}b){\mathbf w}, l \rangle \\ &= \langle r(b^{-1}a)^{-1}{\mathbf w}, l \rangle \\ &= f_{\mathbf w}^l(b^{-1}a) \end{aligned}\]
+as required.
+
+Furthermore, $f_{\mathbf w}^l(e) = \langle {\mathbf w}, l \rangle$ cannot be zero for all ${\mathbf w}$ unless $l = 0$. Thus the map of $W^*$ into $\Hom _G(W, \mathscr{F}(G))$ that we have defined is injective. It follows that
+\[p_i = \dim \Hom _G(W, \mathscr{F}(G)) \geq \dim W^* = n_i.\]
+But it now follows from the two equations
+\[\#G = \sum p_i n_i = \sum p_i^2\]
+that we must have $p_i = n_i$ so (6.1) holds. Thus
+\[\#G = \sum n_i^2. \tag{6.2}\]
+Equations (6.1) and (6.2) have the following useful corollary. Suppose that we have found inequivalent irreducible representations $(r_1, W_1) \cdots (r_k, W_k)$ of $G$, with $\dim W_i = n_i$, such that $\sum_i^d n_i^2 = \#G$. Then it follows from (6.2) that there can be no other irreducible representation (i.e. ones not equivalent to the ones we already have). In
+% Source PDF 80
+\origpage{66}%
+other words, we have found, up to equivalence, all the irreducible representations of $G$. This justifies the conclusions that we drew in the examples of Section~1.
+
+We can extract some further useful information from the proof of (6.1), but for this we must introduce some new notions. Let $G$ and $H$ be groups. Their direct product $G \times H$ consists of all pairs $(a, b)$ with the multiplication law
+\[(a, b)(c, d) = (ac, bd).\]
+Suppose that $(r, U)$ is a representation of $G$ and $(s, V)$ is a representation of $H$. We can form the tensor product, $U \otimes V$, of the two vector spaces $U$ and $V$\footnote{See Appendix~B for a summary and presentation of the basic facts about tensor products.}. Recall from the theory of tensor products that if $A \in \Hom (U, U)$ and $B \in \Hom (V, V)$, then there is a unique transformation $A \otimes B$ on $U \otimes V$ such that
+\[(A \otimes B)(\mathbf{u} \otimes \mathbf{v}) = A\mathbf{u} \otimes B\mathbf{v}.\]
+Also
+\[\tr (A \otimes B) = (\tr  A) \cdot (\tr  B).\]
+Furthermore, if $C \in \Hom (U, U)$ and $D \in \Hom (V, V)$, then
+\[(A \otimes B)(C \otimes D) = AC \otimes BD.\]
+This shows that we get a representation $r \otimes s$ of $G \times H$ on $U \otimes V$ by setting
+\[(r \otimes s)(a, b) = r(a) \otimes s(b),\]
+and that
+\[\chi^{r \otimes s}(a, b) = \chi^r(a) \chi^s(b).\]
+If $(\,,\,)_{G \times H}$ denotes the scalar product on $G \times H$, and $\|\,\|_{G \times H}$ the corresponding norm, then
+\[\begin{aligned} \| \chi^{r \otimes s} \|_{G \times H}^2 &= (\chi^{r \otimes s}, \chi^{r \otimes s})_{G \times H} \\ &= \frac{1}{\#(G \times H)} \sum_{\substack{a \in G\\b \in H}} \chi^{r \otimes s}(a, b) \overline{\chi^{r \otimes s}(a, b)} \\ &= \frac{1}{\#G} \cdot \frac{1}{\#H} \left( \sum_{a \in G} \chi^r(a) \overline{\chi^r(a)} \right) \left( \sum_{b \in H} \chi^s(b) \overline{\chi^s(b)} \right) \\ &= \| \chi^r \|_G^2 \| \chi^s \|_H^2. \end{aligned}\]
+In particular, if $\| \chi^r \|_G^2 = \| \chi^s \|_H^2 = 1$, then $\| \chi^{r \otimes s} \|_{G \times H}^2 = 1$. Thus,
+
+\begin{quote}If $r$ is an irreducible representation of $G$ and $s$ is an irreducible representation of $H$, then $r \otimes s$ is an irreducible representation of $G \times H$.\end{quote}
+
+Let $r$ be a representation of $G$ on $W$. We can construct a representation $\hat{r}$ of $G$ on the dual space $W^*$ by defining
+\[\hat{r}(a)l = r(a)^{*-1}l.\]
+
+% Source PDF 81
+\origpage{67}%
+This is a representation because
+\[\begin{aligned}
+ r(ab)^{*-1} &= (r(a)r(b))^{*-1} \\
+ &= (r(b)^*r(a)^*)^{-1} \\
+ &= r(a)^{*-1}r(b)^{*-1} \\
+ &= \hat{r}(a)\hat{r}(b).
+ \end{aligned}\]
+We thus get a representation of $G \times G$ on $W \otimes W^*$. If the representation of $G$ on $W$ is irreducible, then so is the representation of $G \times G$ on $W \otimes W^*$.
+
+Now let us go back to the proof of (6.1). We have seen how to attach a function $f_{\mathbf w}^l$ on $G$ to each pair $(\mathbf{w}, l)$ with $\mathbf{w} \in W$ and $l \in W^*$. Since $f_{\mathbf w}^l$ depends linearly on $\mathbf{w}$ for $l$ fixed, and linearly on $l$ for $\mathbf{w}$ fixed, we have thus defined a map
+\[\begin{aligned}
+ W \otimes W^* &\rightarrow \mathscr{F}(G) \\
+ \mathbf{w} \otimes l &\rightsquigarrow f_{\mathbf w}^l.
+ \end{aligned}\]
+Now the group $G \times G$ acts on $G$ by right and left multiplication:
+\[(a, b)c = acb^{-1}\]
+and hence we get a corresponding representation $\hat{r}^G$ on $\mathscr{F}(G)$
+\[[\hat{r}^G(a, b)f](c) = f(a^{-1}cb).\]
+Notice that
+\[\begin{aligned}
+ f_{r(a)\mathbf{w}}^{\hat{r}(b)l}(c) &= \langle r(c)^{-1}r(a)\mathbf{w}, r(b)^{*-1}l \rangle \\
+ &= \langle r(b)^{-1}r(c)^{-1}r(a)\mathbf{w}, l \rangle \\
+ &= \langle r(a^{-1}cb)^{-1}\mathbf{w}, l \rangle \\
+ &= f_{\mathbf w}^l(a^{-1}cb).
+ \end{aligned}\]
+In other words, the map from $W \otimes W^*$ to $\mathscr{F}(G)$ is a morphism for the action of $G \times G$.
+
+Now decompose $\mathscr{F}(G)$ into irreducibles under the action of $G \times G$: For each irreducible representation $W_i$ of $G$, we know that $W_i \otimes W_i^*$ occurs as an irreducible component under $G \times G$ on $\mathscr{F}(G)$. Under $G$, the space $W_i \otimes W_i^*$ decomposes into a direct sum of $n_i$ copies of $W_i$. In particular, no $W_i \otimes W_i^*$ has any component in common with $W_j \otimes W_j^*$ for $i \neq j$. A \emph{fortiori}, $W_i \otimes W_i^*$ and $W_j \otimes W_j^*$ are inequivalent as irreducible representations of $G \times G$. Thus $W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^*$ occurs as a summand of $\mathscr{F}(G)$, where $W_1, \dots, W_k$ are all the irreducible representations of $G$. But the dimension of this summand is $\sum n_i^2 = \dim \mathscr{F}(G)$. Thus
+\[\mathscr{F}(G) = W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^*\]
+gives the decomposition of $\mathscr{F}(G)$ into irreducibles of $G \times G$, where each summand occurs once.
+
+Thus
+\[\dim\Hom_{G\times G}(\mathscr F(G),\mathscr F(G))=\underbrace{1^2+\cdots+1^2}_{k\text{ times}}=k.\]
+We know that this dimension must equal the number of orbits of $G \times G$ acting on
+% Source PDF 82
+\origpage{68}%
+$G \times G$ by the rule
+\[(a, b)(c, d) = (acb^{-1}, adb^{-1}).\]
+As before, we can always find an element of the form $(e, d)$ on any orbit. But now $(a, b)(e, d) = (ab^{-1}, adb^{-1})$ will have the same form if $b = a$. Thus $(e, d)$ and $(e, ada^{-1})$ lie on the same orbit, and hence
+
+\begin{quote}the number of orbits of $G \times G$ on $G \times G$ is equal to the number of conjugacy classes of $G$.\end{quote}
+
+Thus $\dim \Hom _{G \times G}(\mathscr{F}(G), \mathscr{F}(G)) = k = \#$ of conjugacy classes.
+
+We have proved that
+
+\[\parbox{.8\linewidth}{the number of distinct irreducible representations is equal to the number of conjugacy classes.}\tag{6.3}\]
+
+Let $C$ denote the space of functions which are constant on conjugacy classes, and let $\chi_1, \dots, \chi_k$ be the distinct irreducible characters. We already know that the functions $\chi_i \in C$ are mutually orthogonal and have length one. Since $k = \#$ of conjugacy classes $= \dim C$, they form an orthonormal basis of $C$. Any $f \in C$ can be expanded in terms of the basis $\chi_1, \dots, \chi_p$:
+\[f = (f, \chi_1)\chi_1 + \dots + (f, \chi_p)\chi_p.\]
+Let us apply this formula to the function $f_j$, which equals one on the $j$th conjugacy class and vanishes on all the others. Then $(f, \chi_i) = (\#C_j/\#G)\overline{\chi_i(j)}$, where $\#C_j$ is the number of elements in the $j$th conjugacy class, $C_j$, and $\chi_i(j)$ is the value of $\chi_i$ on any element of this class. Substituting into the above formula and evaluating at a point in the $j$th conjugacy class, $C_j$, we get
+\[1 = (\#C_j/\#G)(\chi_1(j)\overline{\chi_1(j)} + \dots + \chi_p(j)\overline{\chi_p(j)}). \tag{6.4}\]
+Evaluating at a different conjugacy class gives
+\[0 = \chi_1(k)\overline{\chi_1(j)} + \dots + \chi_p(k)\overline{\chi_p(j)} \quad \text{if } j \neq k. \tag{6.5}\]
+There is one further useful piece of information that we can extract from the above analysis. We have proved that for any irreducible $W$, the map of $W \otimes W^* \rightarrow \mathscr{F}(G)$ sending $\mathbf u \otimes l \rightarrow f_{\mathbf u}^l \in \mathscr{F}(G)$ is injective. This means that the transpose of this map is surjective. Let us write down what this transpose is. Let us use the trace on $W \otimes W^* = \Hom (W, W)$ to identify any $A \in W \otimes W^*$ with a linear function on $\Hom (W, W)$. So we think of $A$ as the linear function which assigns to every $B$ the number $\tr AB$. For each function $f$ on $\mathscr{F}(G)$, and for a representation, $\rho$, of $G$ on $W$, let us define $\hat{\rho}(f) \in \Hom (W, W)$ by
+\[\hat{\rho}(f)\mathbf u = \sum_{a \in G} f(a)\rho(a)\mathbf u\]
+or, more symbolically,
+\[\hat{\rho}(f) = \sum_{a \in G} f(a)\rho(a).\]
+% Source PDF 83
+\origpage{69}%
+Then
+\[\begin{aligned} \tr  \hat{\rho}(f)(\mathbf u \otimes l) &= \sum f(a) \tr  \rho(a)(\mathbf u \otimes l) \\ &= \sum f(a) \langle a\mathbf u, l \rangle \\ &= \sum f(a) f_{\mathbf u}^l(a^{-1}). \end{aligned}\]
+We may identify $\mathscr{F}(G)$ with $\mathscr{F}(G)^*$ if we consider $h \in \mathscr{F}(G)$ as a linear function on $\mathscr{F}(G)$ sending $f$ into $\sum f(a) h(a^{-1})$. Then the above equation says
+
+$\hat{\rho}: \mathscr{F}(G) \rightarrow W \otimes W^*$ is the transpose of the map $W \otimes W^* \rightarrow \mathscr{F}(G)$
+
+which we know to be injective. But this means that $\hat{\rho}$ is surjective. But the image of $\hat{\rho}$ consists of linear combinations of the $\rho(a)$. We have thus proved the important
+
+\[\parbox{.85\linewidth}{if $(\rho, W)$ is an irreducible representation, then the $\rho(a)$, $a \in G$ span all of $\Hom (W, W)$.}\tag{6.6}\]
+
+In fact, we have proved more: let $W_1, \dots, W_k$ be any family of inequivalent irreducible representations. Then the map of $W_1 \otimes W_1^* \oplus \dots \oplus W_k \otimes W_k^* \rightarrow \mathscr{F}(G)$ is injective, so the transpose is surjective. This means that
+
+\[\parbox{.85\linewidth}{given $T_1 \in \Hom (W_1, W_1), T_2 \in \Hom (W_2, W_2), \dots, T_k \in \Hom (W_k, W_k)$, there is an $f \in \mathscr{F}(G)$ such that}\tag{6.7}\]
+\[\hat{\rho}_1(f) = T_1, \dots, \hat{\rho}_k(f) = T_k.\]
+\section{Character tables}
+
+Let $\chi_1, \dots, \chi_p$ be the distinct irreducible characters of the group $G$, and let $C_1, \dots, C_p$ denote the distinct conjugacy classes. We denote by $\chi_i(j)$ the (constant) value of the character $\chi_i$ on any element of the conjugacy class $C_j$. Then
+\[(\chi_i, \chi_k) = (1/\#G) \sum_{a \in G} \chi_i(a) \overline{\chi_k(a)} = (1/\#G) \sum_{j=1}^p (\#C_j) \chi_i(j) \overline{\chi_k(j)}.\]
+We can thus write the orthogonality relations (4.6) and (4.7) as
+\[(\#C_1) \chi_i(1) \overline{\chi_k(1)} + \dots + (\#C_p) \chi_i(p) \overline{\chi_k(p)} = \begin{cases} \#G & \text{if } i = k \\ 0 & \text{if } i \neq k. \end{cases} \tag{7.1}\]
+We can write the orthogonality relations (6.4) and (6.5) as
+\[(\#C_j) [\chi_1(j) \overline{\chi_1(l)} + \dots + \chi_p(j) \overline{\chi_p(l)}] = \begin{cases} \#G & \text{if } j = l \\ 0 & j \neq l. \end{cases} \tag{7.2}\]
+Equations (7.1) and (7.2) can be summarized in the form of a table. We label the columns by the conjugacy classes, indicating, alongside $C_j$, the number of its elements $\#C_j$. We label the rows by the characters $\chi_i$, and place the value $\chi_i(j)$ in the $i, j$ position. Then (7.1)
+% Source PDF 84
+\origpage{70}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:6}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lccc}\toprule
+$6S_3$ & $1C_1$ & $3C_2$ & $2C_3$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $2$ & $0$ & $-1$ \\
+$\chi_3$ & $1$ & $-1$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+says that the ‘scalar product’ of two distinct rows is zero, and of a row with itself is $\#G$, provided that we weight the $j$th column by $\#C_j$. Similarly, (7.2) says the same thing about the scalar product of the columns, again weighting the columns by $\#C_j$. The table so obtained is called the character table of the group. In a sense, it contains all the information about the representations of the group. The first conjugacy class, $C_1$, is usually taken to be the one-element conjugacy class [e]. Thus, the elements of the first column consist of the values $\chi_i(e) = n_i$, the degree of the $i$th irreducible representation. The character $\chi_1$ is usually taken to be the trivial representation, so that the entries of the first row are all ones.
+
+As a first illustration, let us work out the character table for the symmetric group $S_4$. In the case, $\#S_3 = 6$. There are three conjugacy classes: $C_1 = e$ with $\#C_1 = 1$; $C_2$, consisting of all two cycles (reflections), with $\#C_2 = 3$; and $C_3$, consisting of all three cycles (rotations through $120^\circ$ or $240^\circ$), with $\#C_3 = 2$. We let $\chi_1$ be the trivial representation. For our second representation, we take the representation of $S_3$ on the plane, coming from the action of $S_3$ as symmetries of an equilateral triangle. We have seen that this representation is irreducible. The degree of this representation is two. The elements of $C_2$ act as reflections about a line, and so have trace zero. Thus $\chi_2(2) = 0$. The elements of $C_3$ act as rotations through angle $\pm 2\pi/3$, and hence have trace $2\cos(2\pi/3) = -1$. Thus the entries of the second row are 2, 0, -1. Since $1^2 + 2^2 = 5$, we know from (6.2) that the one remaining is one dimensional and is, of course, the sign representation. Thus $\chi_3(1) = 1$, $\chi_3(2) = -1$ and $\chi_3(3) = 1$. The character table is as in Table~6.
+
+Equation (7.1) for $i = k$ says
+\[1^2 + 3 \cdot 1^2 + 2 \cdot 1^2 = 6\]
+\[2^2 + 3 \cdot 0^2 + 2(-1)^2 = 6\]
+and
+\[1^2 + 3 \cdot (-1)^2 + 2 \cdot 1^2 = 6.\]
+For $i = 1$ and $k = 3$, equation (7.1) says
+\[1 \cdot 1 + 3 \cdot 1 \cdot (-1) + 2 \cdot 1 \cdot 1 = 0.\]
+Equation (7.2) for $j = l = 1$ reduces to (6.2). This is true for any character table. For $j = 2, l = 3$ it says
+\[3[1 \cdot 1 + 0 \cdot (-1) + (-1) \cdot 1] = 0.\]
+% Source PDF 85
+\origpage{71}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:7}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lccccc}\toprule
+$nC_n$ & $1[e]$ & $1[a]$ & $1[a^2]$ & $\cdots$ & $1[a^{n-1}]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $\cdots$ & $1$ \\
+$\chi_2$ & $1$ & $\varepsilon$ & $\varepsilon^2$ & $\cdots$ & $\varepsilon^{n-1}$ \\
+$\chi_3$ & $1$ & $\varepsilon^2$ & $\varepsilon^4$ & $\cdots$ & $\varepsilon^{2(n-1)}$ \\
+$\vdots$ & $\vdots$ & $\vdots$ & $\vdots$ & $\ddots$ & $\vdots$ \\
+$\chi_n$ & $1$ & $\varepsilon^{n-1}$ & $\varepsilon^{2(n-1)}$ & $\cdots$ & $\varepsilon^{(n-1)^2}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+For $j = l = 2$, and $j = l = 3$ (7.2) says, respectively,
+\[3[1^2 + 0^2 + (-1)^2] = 6\]
+and
+\[2[1^2 + (-1)^2 + 1^2] = 6.\]
+Notice that all the entries of the character table for $S_3$ happen to be integers. This is not true for the general finite group, but happens to be true for all the symmetric groups. We will discuss the representations of the general symmetric group, $S_n$, in the next section and in Appendix~C.
+
+The purpose of this section is to derive the character table for many interesting groups. We begin with some general remarks. Suppose that the group $G$ is Abelian. Then each element makes up its own conjugacy class, so that there are $\#G$ conjugacy classes in all. Then (6.2) and (6.3) imply that all the $n_i = 1$, so that all irreducible representations of $G$ are one dimensional. Conversely, suppose that all the $n_i = 1$. Then (6.2) can hold only if $k = \#G$. This means that there are $\#G$ distinct conjugacy classes. Thus, each conjugacy class contains exactly one element, i.e. $G$ is Abelian. We have thus proved
+
+\[\parbox{.85\linewidth}{$G$ is Abelian if and only if all its irreducible representations are one dimensional.}\tag{7.3}\]
+
+We can now write down the character table for the cyclic group $C_n$. Let $a$ be a generator for $C_n$, so that the conjugacy classes are the various $[a^{j-1}]$, $j = 1, 2, \dots, n$. Let $\varepsilon$ be a primitive $n$th root of unity. Then the characters $\chi_i$, determined by $\chi_i(a) = \varepsilon^{i-1}$, $i = 1, 2, \dots, n$, are all distinct, and thus give all the characters. The character table of $C_n$ is thus given by Table~7.
+
+Before proceeding further, we record the following useful fact:
+
+\[\parbox{.85\linewidth}{Suppose that the group $G$ has a commutative subgroup $H$. Then any irreducible representation of $G$ has degree at most $\#G/\#H$.}\tag{7.4}\]
+
+\medskip\noindent\emph{Proof}\enspace Let $r$ be an irreducible representation of $G$ on the vector space $V$. Then $r_H$, the restriction of $r$ to $H$, gives a representation of the Abelian group $H$ on $V$. Let $W$
+% Source PDF 86
+\origpage{72}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:8}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lcccc}\toprule
+$12T$ & $[e]$ & $4[r_3]$ & $4[r_3^2]$ & $3[r^2]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $1$ & $\varepsilon$ & $\varepsilon^2$ & $1$ \\
+$\chi_3$ & $1$ & $\varepsilon^2$ & $\varepsilon$ & $1$ \\
+$\chi_4$ & $3$ & $0$ & $0$ & $-1$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip$\varepsilon=\exp 2\pi\ii/3$
+\end{table}
+be an irreducible subspace of $V$ under $H$, so that $W$ is one dimensional by (7.3). The space spanned by all the $r(a)W,\ a \in G$, is clearly invariant and hence must be all of $V$. Let $G_W$ be the subgroup of $G$ which stabilizes $W$, i.e. $G_W = \{a \in G : r(a)W \subset W\}$. Then the number of distinct subspaces, among the $r(a)W$, is given by $\#(G/G_W)$, and therefore the maximal number of linearly independent such subspaces is at most this amount. Since $H \subset G_W$, we conclude (7.4).
+
+Let us now compute the character table of the group $T$. This group is of order 12, and has a three-dimensional representation as the symmetries of the tetrahedron. The trace of any rotation through angle $\phi$ in $\mathbb{R}^3$ (or $\mathbb{C}^3$) is $1 + 2 \cos \phi$. Thus, for this three-dimensional representation we have
+\[\chi(e) = 3, \quad \chi(R_{120^\circ}) = \chi(R_{240^\circ}) = 0 \quad \text{and} \quad \chi(R_{180^\circ}) = -1.\]
+Thus
+\[(\#G) \| \chi \|^2 = 9 + 3 \cdot 1 = 12\]
+since there are three rotations through $180^\circ$ and four each through $120^\circ$ and $240^\circ$. We see that this three-dimensional representation is irreducible. Since the sum of squares of the degrees of all irreducible representations is 12, and $3^2 = 9$, there must also be three one-dimensional representations. These can be found as follows: let $H$ be the subgroup of $T$ consisting of the identity and the rotations through $180^\circ$. Then $H$ is a normal subgroup and hence any representation of the quotient group, $T/H$, lifts to a representation of $T$. But $T/H$ is just the cycle group $C_3$, which has three one-dimensional representations. Thus the character table of $T$ is given by Table~8.
+
+For the group $O$, observe again that the subgroup $H$ consisting of the identity and the $180^\circ$ rotations is a normal subgroup. This time, the quotient group is $S_3$, whose character table we have already computed. The representations of the quotient group $S_3$ give rise to two one-dimensional representations and one two-dimensional representation. Since $24 - 6 = 18$, and there are five conjugacy classes altogether, we conclude that there are also two three-dimensional representations. One of these is the representation of $O$ as the group of symmetries of the cube in three-space. The other is the representation of $O$ as the group $T_d$ on three-space. The character table of $O$ is thus given as in Table~9. Notice that all the entries in the table are integers. This is because $O \sim S_4$.
+% Source PDF 87
+\origpage{73}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:9}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lccccc}\toprule
+$24O$ & $[e]$ & $6[r_4]$ & $3[r_4^2]$ & $8[r_3]$ & $6[r_2]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $2$ & $0$ & $2$ & $-1$ & $0$ \\
+$\chi_3$ & $1$ & $-1$ & $1$ & $1$ & $-1$ \\
+$\chi_4$ & $3$ & $1$ & $-1$ & $0$ & $-1$ \\
+$\chi_5$ & $3$ & $-1$ & $-1$ & $0$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:10}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lcccc}\toprule
+$4D_2$ & $[e]$ & $[r_x]$ & $[r_y]$ & $[r_z]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $1$ & $1$ & $-1$ & $-1$ \\
+$\chi_3$ & $1$ & $-1$ & $1$ & $-1$ \\
+$\chi_4$ & $1$ & $-1$ & $-1$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:11}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lccccc}\toprule
+$8D_4$ & $[e]$ & $2[r_4]$ & $[r_4^2]$ & $2[r_2+]$ & $2[r_2\times]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $1$ & $1$ & $1$ & $-1$ & $-1$ \\
+$\chi_3$ & $1$ & $-1$ & $1$ & $-1$ & $1$ \\
+$\chi_4$ & $1$ & $-1$ & $1$ & $1$ & $-1$ \\
+$\chi_5$ & $2$ & $0$ & $-2$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+To complete our discussion of character tables for the crystallographic rotation groups, we need only consider the dihedral groups $D_2, D_4$ and $D_6$.
+
+$D_2$ is Abelian: it has four elements, four conjugacy classes, and four one-dimensional representations. In each representation, other than the trivial representation, one of the $180^\circ$ rotations is represented by $+1$, the other two by $-1$. The character table is therefore as in Table~10.
+
+We have worked out the irreducible representations of $D_4$ in Section~2.5; there are four one-dimensional representations and one two-dimensional representation. The characters of the two-dimensional representation may be found from the traces of the $2 \times 2$ matrices which describe rotation and reflection symmetries of the square: 0 for the $90^\circ$ and $270^\circ$ rotations and for all the reflections, 2 for the identity, $-2$ for the $180^\circ$ rotation. The complete character table is therefore as in Table~11.
+% Source PDF 88
+\origpage{74}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:12}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{lcccccc}\toprule
+$12D_6$ & $[e]$ & $2[r_6]$ & $2[r_6^2]$ & $[r_6^3]$ & $3[r_2]\text{ (solid line)}$ & $3[r_2]\text{ (broken line)}$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $1$ & $1$ & $1$ & $1$ & $-1$ & $-1$ \\
+$\chi_3$ & $1$ & $-1$ & $1$ & $-1$ & $1$ & $-1$ \\
+$\chi_4$ & $1$ & $-1$ & $1$ & $-1$ & $-1$ & $1$ \\
+$\chi_5$ & $2$ & $1$ & $-1$ & $-2$ & $0$ & $0$ \\
+$\chi_6$ & $2$ & $-1$ & $-1$ & $2$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-1}
+  \caption{}\label{fig:2.1}
+\end{figure}
+Note that representation $\chi_2$ has $+1$ for elements of the normal subgroup $C_4$, while $\chi_3$ and $\chi_4$ has $+1$ for elements of the two non-conjugate normal subgroups $D_2$.
+
+For $D_6$ there are four one-dimensional representations and \emph{two} two-dimensional representations (note that $4 \cdot 1^2 + 2 \cdot 2^2 = 12$). As with $D_4$, we may obtain the one-dimensional representations other than the trivial one by assigning $+1$ to each of the three normal subgroups of index 2: $C_6$ (rotations in plane of page), $D_3$ ($0^\circ$, $120^\circ$, and $240^\circ$ rotations in plane of page and $180^\circ$ rotations about solid lines in Fig.~2.1), $D_3$ ($0^\circ$, $120^\circ$, and $240^\circ$ rotations in plane of page and $180^\circ$ rotations about broken lines in Fig.~2.1). One two-dimensional representation with character $\chi_5$ is obviously obtained by writing down the $2 \times 2$ rotation and reflection matrices. The character of this representation is 0 for reflection, $2 \cos \phi$ for rotations. The other two-dimensional representation is difficult to discover by inspection (we shall construct it in the next chapter) but its character $\chi_6$ is easily written down by orthogonality. The complete character table is shown in Table~12.
+
+We have now computed the character tables for all the groups in the first column of Table~4. The groups in the third column are isomorphic as abstract groups to those in the first column, so we have their character tables as well. The groups in the second column are all direct products of the groups in the first column with $Z_2$. We get their character tables as a result of the following:
+% Source PDF 89
+\origpage{75}%
+\begin{table}[htbp]
+\centering
+\caption{}\label{tab:13}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{lcccccc}\toprule
+$12D_{3\mathrm d}$ & $[e]$ & $2[r_3]$ & $3[r_2]$ & $[-I]$ & $2[s_6]$ & $3[\tau_{\mathrm d}]$ \\
+\midrule
+$\chi_1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$\chi_2$ & $2$ & $-1$ & $0$ & $2$ & $-1$ & $0$ \\
+$\chi_3$ & $1$ & $1$ & $-1$ & $1$ & $1$ & $-1$ \\
+$\chi_4$ & $1$ & $1$ & $1$ & $-1$ & $-1$ & $-1$ \\
+$\chi_5$ & $2$ & $-1$ & $0$ & $-2$ & $1$ & $0$ \\
+$\chi_6$ & $1$ & $1$ & $-1$ & $-1$ & $-1$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\topic{Proposition 7.1}
+
+Let $r^1$ and $r^2$ be irreducible representations of the groups $G_1$ and $G_2$ on the vector spaces $V_1$ and $V_2$. Then the representation $r^1 \otimes r^2$ of $G_1 \times G_2$ on $V_1 \otimes V_2$ given by
+\[(r^1 \otimes r^2)_{(g_1, g_2)}(v_1 \otimes v_2) = r_{g_1}^1 v_1 \otimes r_{g_2}^2 v_2,\]
+is irreducible and has character $\chi^1(g_1)\chi^2(g_2)$, where $\chi^i$ is the character of $r^i$ on $G_i$. Furthermore, every irreducible representation of $G_1 \times G_2$ is such a tensor product.
+
+We have already proved the first two assertions. The last follows from the fact that the sums of the squares of the degrees of these representations equals $\#(G_1 \times G_2)$ and hence these are all the irreducibles.
+
+Thus the character tables for the groups in the second column of Table~4 are obtained by ‘doubling’ the character table for the corresponding group in the first column. For instance, the character table for $D_{3d}$ is given by Table~13, where the upper left-hand corner is the character table for $D_3$.
+
+The character tables are useful in the explicit computation of the reduction of a reducible representation into its irreducible components. If $\phi$ is the character of the representation then, letting $\phi(k)$ denote the value of $\phi$ on any element in the $k$th conjugacy class, we have
+\[(\phi, \chi_i) = (1/\#G)(\#C_1 \phi(1) \overline{\chi_i(1)} + \cdots + \#C_p \phi(p) \overline{\chi_i(p)}),\]
+and the values of the $\chi_i(j)$ can be read from the table. We shall make use of this technique in the study of molecular vibrations in the next chapter.
+
+As an application, we determine the reduction of the representation of $D_6$ obtained by letting it act on the space of functions on the vectors of a hexagon. The character $\phi$ of this six-dimensional representation is easily determined from (5.1): it is six for the identity, which has six fixed points, two for the three $180^\circ$ rotations about axes through opposite vertices, zero for all other elements. Using the character table for
+% Source PDF 90
+\origpage{76}%
+$D_6$ we find:
+\[\begin{aligned}(\phi, \chi_1) &= \frac{1}{12}(6 \cdot 1 + 3 \cdot 2 \cdot 1) = 1 \\(\phi, \chi_2) &= \frac{1}{12}(6 \cdot 1 + 3 \cdot 2(-1)) = 0 \\(\phi, \chi_3) &= \frac{1}{12}(6 \cdot 1 + 3 \cdot 2 \cdot 1) = 1 \\(\phi, \chi_4) &= \frac{1}{12}(6 \cdot 1 + 3 \cdot 2(-1)) = 0 \\(\phi, \chi_5) &= \frac{1}{12}(6 \cdot 2) = 1 \\(\phi, \chi_6) &= \frac{1}{12}(6 \cdot 2) = 1.\end{aligned}\]
+So each of the two-dimensional representations occurs once, the trivial representation occurs once, and the representation with character $\chi_3$ occurs once. The invariant subspace for the representation with character $\chi_3$ is clearly spanned by the function represented by the diagram
+\[\input{figures/hexagon-function},\]
+which is carried into itself by $120^\circ$ and $240^\circ$ rotations and by $180^\circ$ rotations about axes through opposite vertices, but into its negative by the other six group elements.
+
+\section{The representations of the symmetric group}
+
+In this section we show how the methods of Section~2.4 and 2.5 allows us to determine, at least in principle, all the irreducible representations of the symmetric group $S_n$. We insert this material here since it depends only on the theory developed in this chapter. We shall need these results for physical and mathematical applications in Chapter~5, and the reader might prefer to postpone reading this section until then.
+
+The symmetric group $S_n$ is the group of all permutations, that is of all one-to-one transformations of the set $\{1, \dots, n\}$ of $n$ elements. There are various convenient notations for writing an element $s$ of $S_n$. One is to write it out as
+\[\begin{pmatrix} 1 & 2 & 3 & \cdots & n \\ s(1) & s(2) & s(3) & \cdots & s(n) \end{pmatrix}.\]
+Thus
+\[\begin{pmatrix} 12345 \\ 53124 \end{pmatrix}\]
+is the element of $S_5$ which sends 1 to 5 and 2 to 3, etc. Another convenient notation is the ‘cycle notation’. We start with any number, write its image to the right, and keep going until a cycle is completed. We then pick some number not in the first cycle, write its image to its right, and continue until a second cycle is completed. This procedure is repeated until the entire permutation has been described. Thus the above
+% Source PDF 91
+\origpage{77}%
+element of $S_5$ would be written as
+\[(15423)\]
+since 1 goes to 5, 5 goes to 4, etc. Similarly the element
+\[\binom{12345}{31254}\]
+would be written in terms of two cycles as
+\[(132)(45).\]
+It is the product of (45) with (132).
+
+Let $s = (132)(45)$ and let $t$ be some other element of $S_5$. Then
+\[(tst^{-1})(t(1)) = t(s(1)) = t(3),\]
+\[(tst^{-1})(t(3)) = t(s(3)) = t(2), \text{ etc.}\]
+The general rule is that $tst^{-1}(t(i)) = t(s(i))$, so we may write $tst^{-1}$ in terms of cycles as
+\[tst^{-1} = (t(1)t(3)t(2))(t(4)t(5)).\]
+The same argument shows that, in general, for a permutations $s \in S_n$ which is written in cycle form, the element $tst^{-1}$ is obtained by replacing each integer $i$ in the cycle form of $s$ by $t(i)$. Conversely, if $s_1$ and $s_2$ have the same cycle structure, so that there is a permutation $t$ relating the entry $i$ in $s_1$ to $t(i)$ in $s_2$, then $s_2 = ts_1t^{-1}$. Thus, two elements of $S_n$ are conjugate if and only if they have the same cycle structure. Thus, for example, the five conjugacy classes of $S_4$ are
+\[\begin{aligned} \{e\} \\ \{(ab)\} &= \{(12), (13), (14), (23), (24), (34)\} \\ \{(ab)(cd)\} &= \{(12)(34), (13)(24), (14)(23)\} \\ \{(abc)\} &= \{(123), (124), (132), (134), (142), (143), (234), (243)\} \\ \{(abcd)\} &= \{(1234), (1243), (1324), (1342), (1423), (1432)\}. \end{aligned}\]
+Notice that any \emph{cyclic} permutation of the entries of a cycle does not change the permutation: (123) and (231) are the same permutation, as follows from the definition of cycle. Also, interchanging two disjoint cycles gives the same permutation. (12)(34) and (34)(12) are the same. A conjugacy class of $S_n$ is thus determined by $[\nu_1, \dots, \nu_n]$, where $\nu_1$ is the number of one-cycles, $\nu_2$ is the number of two-cycles, etc. Of course, the $\nu$'s are constrained by
+\[\nu_1 + 2\nu_2 + \dots + n\nu_n = n.\]
+The number of elements in a conjugacy class is given by $\#S_n/\#H$, where $H$ is the isotropy subgroup of some element $s$ in the conjugacy class, i.e. $H = \{t | tst^{-1} = s\}$. Suppose $s$ has the cycle structure $[\nu_1, \dots, \nu_n]$. Then $t$ cannot interchange entries coming from cycles of different length. Within the set of cycles of a fixed length, $t$ can act as a cyclic permutation within each cycle and can permute cycles as a whole. Thus,
+% Source PDF 92
+\origpage{78}%
+considering the cycles of different length independently, we see that
+\[\#H = 1^{\nu_1} \nu_1! 2^{\nu_2} \nu_2! 3^{\nu_3} \nu_3! \cdots n^{\nu_n} \nu_n!\]
+where, for example, $3^{\nu_3}$ is present because there are three cyclic permutations within each of the $\nu_3$ three-cycles and $\nu_3!$ is present because there are $\nu_3!$ permutations of these three-cycles among themselves. Thus,
+\[\begin{array}{@{}l@{}}\text{the number of elements}\\\text{in the conjugacy class}\\\text{given by }[\nu_1,\dots,\nu_n]\end{array}=\frac{n!}{1^{\nu_1}\nu_1!\,2^{\nu_2}\nu_2!\cdots n^{\nu_n}\nu_n!}.\]
+So, for $S_4$
+\[\#\{e\} = \#[4, 0, 0, 0] = \frac{4!}{4!} = 1\]
+\[\#\{(a, b)\} = \#[2, 1, 0, 0] = \frac{4!}{2 \cdot 2!} = 6\]
+\[\#\{(a, b)(c, d)\} = \#[0, 2, 0, 0] = \frac{4!}{2^2 \cdot 2!} = 3\]
+\[\#\{(abc)\} = \#[1, 0, 1, 0] = \frac{4!}{3} = 8\]
+\[\#\{(abcd)\} = \#[0, 0, 0, 1] = \frac{4!}{4} = 6.\]
+We can also set
+\[\begin{aligned} \lambda_1 &= \nu_1 + \nu_2 + \cdots + \nu_n \\ \lambda_2 &= \nu_2 + \nu_3 + \cdots + \nu_n \\ \vdots & \\ \lambda_n &= \nu_n \end{aligned}\]
+Thus $\lambda_1 \geq \lambda_2 \cdots \geq \lambda_n$, and it follows from
+\[\nu_1 + 2\nu_2 + \cdots + n\nu_n = n\]
+that
+\[\lambda_1 + \cdots + \lambda_n = n.\]
+For example, the permutation $(1)(23)(45)(678) \in S_8$ has $\lambda_1 = 4$, $\lambda_2 = 3$, $\lambda_3 = 1$. The set $\lambda = (\lambda_1, \dots, \lambda_n)$ is called a partition of $n$. It is conveniently represented by a \emph{Young diagram}.
+
+We draw the diagram as an array of boxes with $\lambda_1$ boxes in the first row, $\lambda_2$ boxes in the second row, etc. For example, if $n = 7$ then $\lambda = (3, 2, 1, 1)$ is drawn as
+\[\input{figures/young-78-1}\]
+% Source PDF 93
+\origpage{79}%
+and similarly $(5,2) = (5,2,0,0)$ (we usually drop the zeros) is
+\[\input{figures/young-79-1}\]
+
+Given $\lambda = (\lambda_1, \dots, \lambda_n)$ with $\lambda_i \geq \lambda_{i+1}$ and $\lambda_1 + \dots + \lambda_n = n$, we recover $\nu_i$ by setting
+\[\nu_i = \lambda_i - \lambda_{i+1}.\]
+For example, the first diagram corresponds to $\nu_1 = 1, \nu_2 = 1, \nu_3 = 0, \nu_4 = 1$; the second to $\nu_1 = 3, \nu_2 = 2$. Clearly $\nu_1 + 2\nu_2 + \dots + n\nu_n = n$. Thus the number of conjugacy classes of $S_n$, which is the same as the number of inequivalent irreducible representations of $S_n$, is the same as the number of Young diagrams. Our task is to attach a distinct irreducible representation on each Young diagram.
+
+From now on we consider a fixed $n$. We put a partial order on the diagrams by saying that $\lambda \geq \mu$ if, for all $i$, the total number of boxes in the first $i$ rows of $\lambda$ is no less than the total number of boxes in the first $i$ rows of $\mu$; i.e. if
+\[\begin{aligned} \lambda_1 &\geq \mu_1 \\ \lambda_1 + \lambda_2 &\geq \mu_1 + \mu_2 \\ \lambda_1 + \lambda_2 + \lambda_3 &\geq \mu_1 + \mu_2 + \mu_3, \text{ etc.} \end{aligned}\]
+For example, the partial ordering (down is decreasing) for $S_6$ is given by:
+\[\input{figures/partitions-six}\]
+
+By a Young \emph{tabloid} corresponding to the diagram $\lambda = (\lambda_1, \dots, \lambda_n)$ we mean a decomposition of the set $\{1, \dots, n\}$ into a union of disjoint sets where the first set
+% Source PDF 94
+\origpage{80}%
+contains $\lambda_1$ elements, the second set contains $\lambda_2$ elements, etc. Thus
+\[\{3, 5, 2\} \{1, 7\} \{4\} \{6\} \quad \text{or} \quad \left\{\,\input{figures/young-80-1}\,\right\}\]
+is a Young tabloid corresponding to the Young diagram $(3, 2, 1, 1)$. The individual subsets are unordered so
+\[\{2, 3, 5\} \{7, 1\} \{4\} \{6\} \quad \text{or} \quad \left\{\,\input{figures/young-80-2}\,\right\}\]
+is the same tabloid. However, the order of the subsets is important,
+\[\{3, 5, 2\} \{1, 7\} \{6\} \{4\} \quad \text{or} \quad \left\{\,\input{figures/young-80-3}\,\right\}\]
+is a different tabloid. We can think of a tabloid as a way of putting the number $\{1, 2, \dots, n\}$ into the boxes of a Young diagram, where the order of numbers within each row does not matter.
+
+We let $M_\lambda$ denote the set of all tabloids corresponding to a Young diagram $\lambda$. If $\{t\}$ is a fixed tabloid corresponding to $\lambda$, the isotropy group of $\{t\}$ is clearly isomorphic to $S_{\lambda_1} \times S_{\lambda_2} \times \dots \times S_{\lambda_p}$, the subgroup which permutes elements within each row of the diagram. Since $S_n$ acts transitively on $M_\lambda$, we see that
+\[\#M_\lambda = \frac{n!}{\lambda_1! \dots \lambda_p!}.\]
+Since $S_n$ acts on the set $M_\lambda$, we get a representation of $S_n$ on $\mathscr{F}(M_\lambda)$. For example, $M_{(n)}$ contains only one element,
+\[\{1,\dots,n\}\quad\text{or}\quad\bigl\{\input{figures/young-80-4}\bigr\}.\]
+All permutations carry this tabloid into itself, so the representation of $S_n$ on $\mathscr{F}(M_{(n)})$ is the trivial representation. An element of the set $M_{(n-1,1)}$ is of the form $\{1, \dots, \hat{k}, \dots, n\} \cup \{k\}$, where the symbol $\hat{k}$ means that $k$ is \emph{missing}. So $M_{(n-1,1)}$ can be identified with the set $\{1, \dots, n\}$, where $k \in \{1, \dots, n\}$ corresponds to the missing $\{k\}$. For example, if $n = 3$ there are three tabloids, $\{23\}$, $\{1\}$; $\{13\}$, $\{2\}$; and $\{12\}$, $\{3\}$, which may be identified with $1, 2$, and $3$, respectively. We have seen that $S_n$, acting on $M_{(n-1,1)} \times M_{(n-1,1)}$, has two orbits, so that
+\[\mathscr{F}(M_{(n-1,1)}) = \mathbb{C} \oplus F_{(n-1,1)},\]
+% Source PDF 95
+\origpage{81}%
+where $F_{n-1,1}$ is an irreducible space of dimension $n-1$. Notice that the first component, the constant functions, is just $\mathscr{F}(M_{(n)})$.
+
+The set $M_{(n-2,2)}$ ($n > 3$) can be identified with the space of all two-element subsets of $\{1, \dots, n\}$, where we look at the entries in the second subset, so that $\{1, \dots, \hat{k}, \dots, \hat{l}, \dots, n\}$, $\{k, l\}$ is identified with $\{k, l\}$. For example, if $n=5$, $M_{(n-2,2)}$ has ten elements. The element $\{3, 4, 5\}$, $\{1, 2\}$ is associated with $\{1, 2\}$, the element $\{2, 4, 5\}$, $\{1, 3\}$ with $\{1, 3\}$, and so on. A pair of two-element subsets may have either zero, one or two elements in common. Thus, $S_n$ has three orbits when acting on $M_{(n-2,2)} \times M_{(n-2,2)}$, and so $\mathscr{F}(M_{(n-2,2)})$ breaks up into three irreducible components. We claim that two of these components are $\mathscr{F}(M_{(n)})$ and $\mathscr{F}(M_{(n-1,1)})$. Indeed, we now describe a map from $\mathscr{F}(M_{(n-1,1)})$ to $\mathscr{F}(M_{(n-2,2)})$ which commutes with the action of $S_n$ and is injective: we must find a map, $T$, which goes from functions, $f$, on $\{1, \dots, n\}$ to functions on two-element subsets. Take $T$ to be given by
+\[(Tf)(\{a, b\}) = f(a) + f(b).\]
+It is clear that $T$ commutes with the action of $S_n$. Also $T$ (constant) = constant and $T\delta_a$ is not a constant (and, in particular, not zero). Thus $T$ is not zero when restricted to each of the irreducible components of $\mathscr{F}(M_{(n-1,1)})$ and hence is injective. Thus
+\[\mathscr{F}(M_{(n-2,2)})=\underbrace{\mathbb C}_{1}+\underbrace{T(F_{(n-1,1)})}_{n-1}+\underbrace{F_{(n-2,2)}}_{n(n-3)/2}.\]
+The dimension of $F_{(n-2,2)}$ is obtained by subtracting:
+\[\dim F_{(n-2,2)} = \frac{n!}{(n-2)!2!} - n = \frac{n(n-3)}{2}.\]
+We wish to prove the following: to each $\lambda$ there corresponds a unique ‘new’ irreducible subrepresentation $F_\lambda$ of $\mathscr{F}(M_\lambda)$. The space $\mathscr{F}(M_\lambda)$ decomposes into a direct sum of irreducible subrepresentations isomorphic to certain of the $F_\mu$ with $\mu \geq \lambda$ (and these may occur with multiplicity) together with the one unique new subrepresentation $F_\lambda$. Thus each Young diagram determines an irreducible representation of $S_n$.
+
+By a Young tableau corresponding to $\lambda$ we mean an assignment of the numbers $\{1, \dots, n\}$ to each of the boxes of $\lambda$, one number to each box. In a tableau, the order in each row matters. Thus
+\[\input{figures/young-81-1}\]
+is a $(3, 2, 1, 1)$ tableau. Each tableau gives rise to a tabloid, by letting the entries in the first row belong to the first set, the entries of the second row correspond to the second set, etc. Two different tableaux, which differ by a permutation of the entries
+% Source PDF 96
+\origpage{82}%
+of their rows, give rise to the same tabloid. If $t$ is a tableau, the corresponding tabloid will be denoted by $\{t\}$. Thus if $t$ is the above tableau, then $\{t\} = \{3, 5, 2\} \{1, 7\} \{4\} \{6\}$.
+
+We now describe the $F_\lambda$. Let $t$ be a tableau. Let $C_t$ denote the subgroup of $S_n$ consisting of those $\pi$ which permute the numbers in the various columns of $t$ among themselves. Thus, if
+\[t = \input{figures/young-82-1}\]
+then
+\[C_t = S_{\{3,1,4,6\}} \times S_{\{5,7\}}\]
+where $S_{\{3,1,4,6\}}$ are the permutations of $\{3, 1, 4, 6\}$, etc. Let
+\[e_t = \sum_{\pi \in C_t} \sgn (\pi) \delta_{\pi\{t\}}.\]
+Notice that the $e_t$ depends on $t$ and not just the tabloid $\{t\}$
+
+As an example we construct the $e_t$ for the case of $S_3$, with the Young diagram
+\[\input{figures/young-82-2}.\]
+
+There are three tabloids in this case,
+\[\begin{aligned}
+\{2,3\}\{1\}&\quad\text{(associated with 1)}\\
+\{1,3\}\{2\}&\quad\text{(associated with 2)}\\
+\text{and}\qquad\{1,2\}\{3\}&\quad\text{(associated with 3)}
+\end{aligned}\]
+and the space $\mathscr{F}(M_{(2,1)})$ is spanned by $\delta_1, \delta_2, \delta_3$. A typical tableau is
+\[t = \input{figures/young-82-3}.\]
+The subgroup $C_t$ consists of the identity, whose sign is $+1$, and the permutation (13), whose sign is $-1$. We must determine what tabloid results from the action of each element of $C_t$ on the tableau $t$. Clearly the identity gives the tabloid $\{1, 2\}, \{3\}$, while (13) to converts $t$ to
+\[\input{figures/young-82-4},\]
+which corresponds to the tabloid $\{2, 3\}, \{1\}$. Hence
+\[e_t = \delta_3 - \delta_1.\]
+If we start with a different tableau, say
+\[t' = \input{figures/young-82-5},\]
+% Source PDF 97
+\origpage{83}%
+then $C_{t'}$ consists of the identity and (32), and $e_{t'} = \delta_2 - \delta_3$. Since the space spanned by $\delta_1, \delta_2$ and $\delta_3$ has a one-dimensional irreducible subspace spanned by the constant function $\delta_1 + \delta_2 + \delta_3$, the elements $e_t$ and $e_{t'}$ which we have constructed span the complementary two-dimensional subspace $F_\lambda$. There are four other tableaux for which we could construct $e_t$; they would just lead to linear combinations of what we have already found.
+
+Since $\sigma \delta_{\{t\}} = \delta_{\sigma\{t\}}$, we have
+\[\sigma e_t = \sum_{\pi \in C_t} \sgn (\pi) \delta_{\sigma \pi\{t\}}.\]
+We can write this as
+\[\sigma e_t = \sum_{\pi \in C_t} \operatorname{sign}(\sigma \pi \sigma^{-1}) \delta_{\sigma \pi \sigma^{-1} \sigma\{t\}}.\]
+But $C_{\sigma t} = \sigma C_t \sigma^{-1}$ so we can write the last sum as
+\[\sum_{\rho \in C_{\sigma t}} \sgn (\rho) \delta_{\rho\{\sigma t\}} = e_{\sigma t}.\]
+We conclude that
+\[\sigma e_t = e_{\sigma t}.\]
+Thus the space spanned by the $e_t$ is invariant under $S_n$. We define this space to be $F_\lambda$. Thus
+\[F_\lambda = \{\text{linear span of all the } e_t\}.\]
+Consider, for example, the action of $\sigma = (23)$ on each of the two elements $e_t$ and $e_{t'}$ which we constructed earlier. For
+\[t = \input{figures/young-83-1}, \quad e_t = \delta_3 - \delta_1,\]
+while for
+\[t' = \input{figures/young-83-2}, \quad e_{t'} = \delta_2 - \delta_3.\]
+Now $\sigma e_t = e_{\sigma t}$, where $\sigma t = \input{figures/young-83-3}$. We find $e_{\sigma t} = \delta_2 - \delta_1 = e_{t'} + e_t$.
+
+Also, $\sigma e_{t'} = e_{\sigma t'}$ where $\sigma t' = \input{figures/young-83-4}$, so we have $e_{\sigma t'} = \delta_3 - \delta_2 = -e_{t'}$.
+
+Thus, relative to the basis $\{e_t, e_{t'}\}$, (23) is represented by the matrix $\begin{pmatrix} 1 & 0 \\ 1 & -1 \end{pmatrix}$.
+
+Continuing in this manner, we can construct the entire two-dimensional representation of $S_3$.
+
+As another example, if $\lambda = (1, 1, \dots, 1)$, then $C_t = S_n$ and, up to sign, there is only
+% Source PDF 98
+\origpage{84}%
+one $e_t$ and it is
+\[e_t = \sum_{\pi \in S_n} \sgn (\pi) \delta_{\pi t}\]
+where we may take
+\[t = \input{figures/young-84-1}\]
+The representation in this case is the one-dimensional sign representation. Also in this case $S_{\{t\}} = \{e\}$, so we may identify $M = S_n/S_{\{t\}}$ with $S_n$ and thus $\mathscr{F}(M)$ with $\mathscr{F}(S_n)$. We know that the regular representation contains any irreducible representation with multiplicity equal to its dimension and hence contains $F_{(1, \dots, 1)}$ once. Also $(1, \dots, 1)$ is the last diagram on our list. This supports the contention of the theorem.
+
+We now prove the following results about the Young tableaux and the representations of $S_n$.
+
+(1) Let $\lambda$ and $\mu$ be diagrams and let $t$ be a $\lambda$ tableau and $s$ be a $\mu$ tableau. Suppose that for every $i$, the numbers from the $i$th row of $s$ belong to different columns of $t$. Then $\lambda \geq \mu$.
+
+\medskip\noindent\emph{Proof}\enspace The numbers in the first row of $s$ all lie in different columns of $t$. Hence, $\lambda$ has at least $\mu_1$ columns (i.e. $\lambda_1 \geq \mu_1$). Suppose $\lambda_1 = \mu_1$. The numbers in the second row of $s$ all lie in different columns of $t$. We see that $\lambda_1 + \lambda_2 \geq \mu_1 + \mu_2$, etc. QED.
+
+(2) With the same notations as in (1), suppose that
+\[\sum_{\pi \in C_t} \sgn (\pi) \delta_{\pi\{s\}} \neq 0.\]
+Then $\lambda \geq \mu$, and if $\lambda = \mu$ then
+\[\sum_{\pi \in C_t} \sgn (\pi) \delta_{\pi\{s\}} = \pm e_t = \sum_{\pi \in C_t} \sgn (\sigma \pi) \delta_{\pi\{t\}},\]
+where $\sigma \in C_t$ and $\{s\} = \sigma\{t\}$.
+
+\medskip\noindent\emph{Proof}\enspace Let
+\[A_t = \sum_{\pi \in C_t} \sgn (\pi) \pi\]
+as an operator, so that, for example,
+\[A_t \delta_{\{t\}} = \sum_{\pi \in C_t} \sgn (\pi) \delta_{\pi\{t\}} = e_t.\]
+% Source PDF 99
+\origpage{85}%
+Thus we can rewrite (2) as saying that
+\[A_t \delta_{\{s\}} = 0 \quad \text{if} \quad \mu \not\leq \lambda\]
+and if $\mu = \lambda$ then
+\[A_t \delta_{\{s\}} = \begin{cases} 0 & \text{if } \{s\} \neq \sigma\{t\} \text{ for some } \sigma \in C_t \\ \sgn (\sigma)e_t & \text{if } \{s\} = \sigma\{t\} \text{ for } \sigma \in C_t. \end{cases}\]
+Suppose that
+\[A_t \delta_{\{s\}} \neq 0.\]
+Under this hypothesis, we claim that two numbers $x$ and $y$ which lie in the same row of $s$ cannot lie in the same column of $t$. For to say that $x$ and $y$ lie in the same row of $s$ implies that $(xy)\{s\} = \{s\}$. If $x$ and $y$ lie in the same column of $t$, then $(xy) \in C_t$, and, since $\sgn (xy) = -1$, we could have
+\[A_t = \sum_{\pi \in C_t} \sgn (\pi)\pi = \sum_{\pi \in C_t} \sgn (\pi \cdot (xy))\pi \cdot (xy) = - \sum \sgn (\pi)\pi(xy) = - A_t(xy).\]
+Thus
+\[A_t \delta_{\{s\}} = - A_t(xy)\delta_{\{s\}} = - A_t \delta_{(xy)\{s\}} = - A_t \delta_{\{s\}}\]
+contradicting the assumption that $A_t \delta_{\{s\}} \neq 0$.
+
+This implies that $\lambda \geq \mu$. If $\lambda = \mu$, all numbers in the first row of $s$ occur in different columns of $t$. So we can find some $\pi \in C_t$ such that $\pi t$ has the same first row as $s$. All elements of the second row of $s$ occur in different columns of $\pi t$ and below the first row. So we can find a $\pi' \in C_{\pi t} = C_t$, leaving the numbers in the first row of $s$ fixed with $\pi'\pi t$ having the same first two rows, as $s$, etc. This shows that $\{s\} = \{\sigma t\}$ for some $\sigma \in C_t$. But then $A_t \delta_{\{s\}} = \sgn (\sigma)e_t$. Thus we have proved (2). We conclude that for any $\{s\}$ whatsoever in $M_\lambda$, we have
+\[A_t\delta_{\{s\}}=\begin{cases}
+e_t&\text{if }\{s\}=\sigma\{t\},\quad\sgn(\sigma)=1\\
+0&\text{if }\{s\}\ne\sigma\{t\}\\
+-e_t&\text{if }\{s\}=\sigma\{t\},\quad\sgn(\sigma)=-1.
+\end{cases}\]
+Now every $f \in \mathscr{F}(M_\lambda)$ is a linear combination of the $\delta_{\{s\}}$ as $\{s\}$ ranges over the $\lambda$ tabloids. Hence (3).
+
+(3) For any $f \in \mathscr{F}(M_\lambda)$,
+\[A_t f = c_f e_t\]
+where $c_f$ is a scalar, i.e. $A_t f$ is a multiple of $e_t$ for any $f$.
+
+Let us put a scalar product $(\,,\,)$ on $\mathscr{F}(M_\lambda)$ by taking the $\delta_{\{t\}}$ as an orthonormal basis. This is clearly $S_n$ invariant. Now for any $u, v \in \mathscr{F}(M_\lambda)$,
+\[\begin{aligned} (A_t u, v) &= \sum_{\pi \in C_t} (\sgn (\pi)\pi u, v) \\ &= \sum_{\pi \in C_t} (u, \sgn (\pi^{-1})\pi^{-1}v), \text{ since } \sgn (\pi) = \sgn (\pi^{-1}) \end{aligned}\]
+% Source PDF 100
+\origpage{86}%
+\[\begin{aligned} &= \sum_{\pi \in C_t} (u, \sgn (\pi)\pi v) \\ &= (u, A_t v). \end{aligned}\]
+(4) Let $U$ be an invariant subspace of $\mathscr{F}(M_\lambda)$. Then either $U \supset F_\lambda$ or $U \subset F_\lambda^\perp$. In particular, $F_\lambda$ is irreducible.
+
+\medskip\noindent\emph{Proof}\enspace Let $u \in U$ and let $t$ be a $\lambda$ tableau. Then $A_t u$ is a multiple of $e_t$. If for some $t$ and $u$ this multiple is not zero, then $A_t u \in U$ and $A_t u = c_u e_t$, and since $F_\lambda$ is generated by the $\sigma e_t$ as $\sigma \in S_n$, we see that $F_\lambda \subset U$. If these multiples are zero for all $t$ and $u$, then $0 = (A_t u, \delta_{\{t\}}) = (u, A_t \delta_{\{t\}}) = (u, e_t)$ for all $u$ and $t$, so $U \subset F_\lambda^\perp$.
+
+(5) Let $T: \mathscr{F}(M_\lambda) \rightarrow \mathscr{F}(M_\mu)$ be any element of $\Hom _{S_n}(\mathscr{F}(M_\lambda), \mathscr{F}(M_\mu))$. Suppose that $F_\lambda \not\subset \ker T$. Then $\lambda \geq \mu$. If $\lambda = \mu$, then the restriction of $T$ to $F_\lambda$ is a scalar multiple of the identity.
+
+\medskip\noindent\emph{Proof}\enspace By (4), $\ker T \subset F_\lambda^\perp$. Let $t$ be any $\lambda$ tableau. Then $0 \neq T e_t = T A_t \delta_{\{t\}} = A_t T \delta_{\{t\}}$. But $T \delta_{\{t\}} \in \mathscr{F}(M_\mu)$ is some combination of $\delta_{\{s\}}$ for $\mu$ tabloids $\{s\}$ and $A_t \delta_{\{s\}} = 0$ unless $\lambda \geq \mu$. The second part follows from Schur's lemma and (2), since $A_t F_\lambda(M_\lambda) \subset F_\lambda$.
+
+(6) $\Hom _{S_n}(F_\lambda, F_\mu) = 0$ unless $\lambda = \mu$. In particular, since the number of diagrams = the number of partitions = the number of conjugacy classes of $S_n$, the $F_\lambda$ are exactly all the irreducible representations of $S_n$.
+
+\medskip\noindent\emph{Proof}\enspace Any $T \in \Hom _{S_n}(F_\lambda, F_\mu)$ can be extended to an element of $\Hom _{S_n}(\mathscr{F}(M_\lambda), \mathscr{F}(M_\mu))$ by setting it equal to zero on $F_\lambda^\perp$. By (5) this shows that if $T \neq 0$, then $\lambda \geq \mu$. Since $F_\lambda$ and $F_\mu$ are irreducible, by Schur's lemma, if $T \neq 0$ then $T$ is invertible and working with $T^{-1}$ shows that $\mu \geq \lambda$, hence $\lambda = \mu$.
+
+If we now decompose $\mathscr{F}(M_\mu)$ into irreducibles, we see that the only possible irreducible components, by (5), are the $F$ with $\lambda \geq \mu$. This completes the proof of our assertions.
+
+As an example of the procedure just described, we construct all the irreducible representations of $S_4$.
+
+The first Young diagram is
+\[\lambda=(4)=\input{figures/young-86-1}.\]
+In this case, there is only one tabloid, $\{1, 2, 3, 4\}$, and we denote the unit function on this tabloid by $\delta$. To construct a basis, we choose any tableau,
+\[t=\input{figures/young-86-2}.\]
+The subgroup $C_t$ consists only of the identity, and so
+\[e_t = \delta.\]
+Since $\sigma\{t\} = \{t\}$ for any $\sigma \in S_4$, we have $\sigma e_t = e_{\sigma t} = e_t$: we have constructed the trivial one-dimensional identity representation.
+
+% Source PDF 101
+\origpage{87}%
+The next Young diagram in order is (3, 1) or
+\[\input{figures/young-87-1}.\]
+
+There are four tabloids, $\{2, 3, 4\}\{1\}$, $\{1, 3, 4\}\{2\}$, $\{1, 2, 4\}\{3\}$, and $\{1, 2, 3\}\{4\}$. We denote the basis elements of the space of functions on these tabloids by $\delta_1, \delta_2, \delta_3, \delta_4$. To construct a basis for the new irreducible representation of $S_4$ corresponding to this diagram, we choose three tableaux:
+\[t_1 = \input{figures/young-87-2}; \quad e_{t_1} = \delta_1 - \delta_2\]
+\[t_2 = \input{figures/young-87-3}; \quad e_{t_2} = \delta_1 - \delta_3\]
+\[t_3 = \input{figures/young-87-4}; \quad e_{t_3} = \delta_1 - \delta_4.\]
+Clearly $\{e_{t_1}, e_{t_2}, e_{t_3}\}$ forms a basis for a three-dimensional invariant subspace of $\mathscr{F}(M_{(3,1)})$. The other invariant subspace is one dimensional, spanned by $\delta_1 + \delta_2 + \delta_3 + \delta_4$; on it we obtain the identity representation which we have already found.
+
+The next Young diagram is (2, 2) or
+\[\input{figures/young-87-5}.\]
+
+Now there are six tabloids, which we label by the numbers in the second row. Thus, for example, $\delta_{12}$ is the function which is one on $\{3, 4\}\{1, 2\}$ but zero on other tabloids such as $\{2, 4\}\{1, 3\}$. To construct a new two-dimensional irreducible representation on an invariant subspace $F_{(2,2)}$ of the six-dimensional space spanned by $\delta_{12}, \delta_{13}, \delta_{14}, \delta_{23}, \delta_{24}, \delta_{34}$, we choose two tableaux:
+\[t_1 = \input{figures/young-87-6}; \quad e_{t_1} = \delta_{12} - \delta_{23} - \delta_{14} + \delta_{34}\]
+\[t_2 = \input{figures/young-87-7}; \quad e_{t_2} = \delta_{12} - \delta_{24} - \delta_{13} + \delta_{34}.\]
+Other tableaux would lead to linear combinations of these two basis elements: for example
+\[t_3 = \input{figures/young-87-8}; \quad e_{t_3} = \delta_{13} - \delta_{23} - \delta_{14} + \delta_{24} = e_{t_1} - e_{t_2}\]
+In the six-dimensional space $\mathscr{F}(M_{(2,2)})$ there are two other invariant subspaces, corresponding to the one-dimensional and three-dimensional representations that we have already found.
+
+% Source PDF 102
+\origpage{88}%
+The next Young diagram is $(2, 1, 1)$ or
+\[\input{figures/young-88-1}.\]
+
+Corresponding to this diagram are 12 tabloids, which we may label by the next-to-lowest and lowest rows. For example, $\delta_{1,2}$ is the function which is one on the tabloid $\{3, 4\}\{1\}\{2\}$, zero on all other tabloids such as $\{3, 4\}\{2\}\{1\}$ or $\{1, 4\}\{2\}\{3\}$.
+
+Again, to construct a new irreducible representation, this time a three-dimensional one, we choose three tableaux:
+\[t_1 = \input{figures/young-88-2} : \quad e_{t_1} = \delta_{1,2} - \delta_{2,1} + \delta_{3,1} - \delta_{1,3} + \delta_{2,3} - \delta_{3,2}\]
+\[t_2 = \input{figures/young-88-3} : \quad e_{t_2} = \delta_{1,2} - \delta_{2,1} + \delta_{4,1} - \delta_{1,4} + \delta_{2,4} - \delta_{4,2}\]
+\[t_3 = \input{figures/young-88-4} : \quad e_{t_3} = \delta_{1,3} - \delta_{3,1} + \delta_{4,1} - \delta_{1,4} + \delta_{3,4} - \delta_{4,3}.\]
+The elements $e_{t_1}, e_{t_2}$ and $e_{t_3}$ form a basis for a three-dimensional representation which is \emph{not} equivalent to the one which arose from the diagram
+\[\input{figures/young-88-5}.\]
+
+An easy demonstration of this fact is to calculate the character of $\sigma = (34)$. In this representation
+\[\sigma e_{t_1} = e_{\sigma t_1} = e_{t_2}\]
+\[\sigma e_{t_2} = e_{\sigma t_2} = e_{t_1}\]
+\[\sigma e_{t_3} = e_{\sigma t_3} = -e_{t_3}\]
+so the character of $\sigma$ is $-1$. In the representation from
+\[\input{figures/young-88-6}\]
+
+we had
+\[\sigma e_{t_1} = e_{\sigma t_1} = e_{t_1}\]
+\[\sigma e_{t_2} = e_{\sigma t_2} = e_{t_3}\]
+\[\sigma e_{t_3} = e_{\sigma t_3} = e_{t_2}\]
+so the character of $\sigma$ was $+1$.
+
+% Source PDF 103
+\origpage{89}%
+Of course, the other representations which we constructed from earlier Young diagrams also occur on the 12-dimensional space which we are now considering: the one- and two-dimensional ones once, and the three-dimensional one twice.
+
+The final Young diagram is
+\[(1,1,1,1)\quad\text{or}\quad\input{figures/young-89-1}.\]
+Corresponding to this diagram are 24 tabloids, and the representation on the space $\mathscr{F}_{(1,1,1,1)}$ is the regular representation. The new representation is the one-dimensional sign representation; each of the other representations also occurs, with a multiplicity equal to its dimension.
+
+This example shows that it is useful to know the dimension of the new irreducible representation of $S_n$ associated with a given Young diagram, so that we will know when we have found enough independent elements $e_i$ to span the representation space. It would also be useful to be able to calculate characters without having to choose a basis explicitly. We now state without proof two useful computational recipes which achieve these goals. Proofs will be given in Appendix~C.
+
+\topic{The hook formula for dimensions}
+
+At any position in a Young diagram, we define its \emph{hook length} to be the sum of the number of positions to its right plus the number of positions below it plus one. For example, we have placed the hook length in the corresponding position below:
+\[\input{figures/young-89-2}.\]
+Then,
+\[\dim F^\lambda = \frac{n!}{\prod (\text{all hook lengths in } \lambda)}.\]
+For example, we may compute the dimensions of the representations of $S_4$ as follows (the number in each box is the hook length):
+\[\input{figures/young-89-3}\qquad \dim F_{(4)} = \frac{4!}{4!} = 1\]
+\[\input{figures/young-89-4}\qquad \dim F_{(3,1)} = \frac{4!}{4 \cdot 2 \cdot 1 \cdot 1} = 3\]
+\[\input{figures/young-89-5}\qquad \dim F_{(2,2)} = \frac{4!}{3 \cdot 2 \cdot 2} = 2\]
+% Source PDF 104
+\origpage{90}%
+\[\input{figures/young-90-1}\qquad \dim F_{(2,1,1)} = \frac{4!}{4 \cdot 2 \cdot 1 \cdot 1} = 3\]
+\[\input{figures/young-90-2}\qquad \dim F_{(1,1,1,1)} = \frac{4!}{4!} = 1.\]
+For $S_8$ the hook lengths of the entries of $(4,3,1)$ and $\dim F_{(4,3,1)}$ are
+\[\input{figures/young-90-3}\qquad \dim F_{(4,3,1)} = \frac{8!}{6 \cdot 4 \cdot 4 \cdot 3 \cdot 2} = 70.\]
+\topic{The Murnaghan--Nakayama rule}
+
+This is a rule for calculating a single entry in the character table of $S_n$; that is, for evaluating $\chi^\lambda$ on the conjugacy class having cycle structure corresponding to the partition $\mu = (\mu_1, \mu_2, \dots)$, where $\mu_1 \geq \mu_2 \geq \dots \geq \mu_p$ and $\mu_1 + \dots + \mu_p = n$.
+
+A \emph{skew hook} is a connected part of the rim of a diagram which can be removed so that the remaining boxes form a (smaller) diagram. Thus
+\[\input{figures/young-90-4}\qquad\input{figures/young-90-5}\]
+
+show the only two skew 4-hooks in $(4,4,3)$. If a skew hook starts on the $i$th row and ends on the $j$th row, then $i - j = l$ is called the leg length of the skew hook. Thus, the leg length of the skew hooks are 1 and 2, respectively.
+
+To find the value of $\chi^\lambda$ on $\mu = (\mu_1, \dots, \mu_p)$, proceed as follows: draw all possible ways of removing a skew $\mu_1$ hook from $\lambda$ so as to obtain a diagram $\lambda'$. Then
+\[\chi^\lambda(\mu) = \sum (-1)^l \chi^{\lambda'}(\bar{\mu})\]
+where
+\[\bar{\mu} = (\mu_2, \mu_3, \dots, \mu_p),\]
+and $l$ is the leg length of the skew hook. For example, if $\lambda = (5, 4, 4)$ and $\mu = (5, 4, 3, 1)$, then
+\[\input{figures/young-90-6}\qquad\text{and}\qquad\input{figures/young-90-7}\]
+% Source PDF 105
+\origpage{91}%
+are the only skew 5-hooks so
+\[\chi^{(5,4,4)}(5, 4, 3, 1) = \chi^{3,3,2}(4, 3, 1) - \chi^{5,3}(4, 3, 1).\]
+Applying the rule again we see that
+\[\input{figures/young-91-1}\qquad\input{figures/young-91-2}\]
+
+are the only skew 4-hooks in $(3, 3, 2)$ so
+\[\chi^{3,3,2}(4, 3, 1) = \chi^{2,1,1}(3, 1) - \chi^{3,1}(3, 1)\]
+and
+\[\input{figures/young-91-3}\]
+
+is the only skew 4-hook in $(5, 3)$ so
+\[\chi^{5,3}(4, 3, 1) = \chi^{2,2}(3, 1).\]
+Now there is no skew 3-hook in $(2, 1, 1)$ (since
+\[\input{figures/young-91-4}\]
+
+does not yield an admissible diagram as it has 0 boxes in the first two rows) and similarly there is no skew 3-hook in $(3, 1)$. Therefore
+\[\chi^{2,1,1}(3, 1) = 0 = \chi^{3,1}(3, 1).\]
+As
+\[\input{figures/young-91-5}\]
+
+is the only skew 3-hook in $(2, 2)$ we see that
+\[\chi^{2,2}(3, 1) = -\chi^1(1)\]
+and
+\[\chi^1(1) = 1.\]
+So finally
+\[\chi^{(5,4,4)}(5, 4, 3, 1) = -1\]
+by repeated application of the Murnaghan--Nakayama rule.
+
+Since there is no skew 8-hook in $(5, 4, 4)$, we conclude that $\chi^{(5,4,4)}$ vanishes on any conjugate class containing an 8-cycle.
+% Source PDF 106
+\origpage{92}%
+\clearpage
+\begin{table}[!htbp]
+\centering\caption{$n=3$}\label{tab:14}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{12pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Conjugacy class}\\
+ & $1$ & $3$ & $2$ \\
+ & $(1,1,1)$ & $(2,1)$ & $(3)$ \\
+\midrule
+Partition & & & \\
+$(3)$ & $1$ & $1$ & $1$ \\
+$(2,1)$ & $2$ & $0$ & $-1$ \\
+$(1,1,1)$ & $1$ & $-1$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering\caption{$n=4$}\label{tab:15}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{11pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{Conjugacy class}\\
+ & $1$ & $6$ & $8$ & $3$ & $6$ \\
+ & $(1,1,1,1)$ & $(2,1,1)$ & $(3,1)$ & $(2,2)$ & $(4)$ \\
+\midrule
+Partition & & & & & \\
+$(4)$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$(3,1)$ & $3$ & $1$ & $0$ & $-1$ & $-1$ \\
+$(2,2)$ & $2$ & $0$ & $-1$ & $2$ & $0$ \\
+$(2,1,1)$ & $3$ & $-1$ & $0$ & $-1$ & $1$ \\
+$(1,1,1,1)$ & $1$ & $-1$ & $1$ & $1$ & $-1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering\caption{$n=5$}\label{tab:16}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{7}{c}{Conjugacy class}\\
+ & $1$ & $10$ & $20$ & $15$ & $30$ & $20$ & $24$ \\
+ & $(1,1,1,1,1)$ & $(2,1,1,1)$ & $(3,1,1)$ & $(2,2,1)$ & $(4,1)$ & $(3,2)$ & $(5)$ \\
+\midrule
+Partition & & & & & & & \\
+$(5)$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$(4,1)$ & $4$ & $2$ & $1$ & $0$ & $0$ & $-1$ & $-1$ \\
+$(3,2)$ & $5$ & $1$ & $-1$ & $1$ & $-1$ & $1$ & $0$ \\
+$(3,1,1)$ & $6$ & $0$ & $0$ & $-2$ & $0$ & $0$ & $1$ \\
+$(2,2,1)$ & $5$ & $-1$ & $-1$ & $1$ & $1$ & $-1$ & $0$ \\
+$(2,1,1,1)$ & $4$ & $-2$ & $1$ & $0$ & $0$ & $1$ & $-1$ \\
+$(1,1,1,1,1)$ & $1$ & $-1$ & $1$ & $1$ & $-1$ & $-1$ & $1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+We list the character tables for $S_n$ for low $n$ in Tables 14--17. The reader can check any of the entries against the Murnaghan--Nakayama rule. Each irreducible representation $F_\lambda$ is described by a partition $\lambda$. Each conjugacy class is described by its cycle structure. The number of elements is given above the cycle structure. The dimension of each $F_\lambda$ is the character of the identity.
+% Source PDF 107
+\origpage{93}%
+\begin{table}[!htbp]
+\centering\caption{$n=6$}\label{tab:17}
+\small
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{11}{c}{Conjugacy class}\\
+ & $1$ & $15$ & $40$ & $45$ & $90$ & $120$ & $144$ & $15$ & $90$ & $40$ & $120$ \\
+ & $(1^6)$ & $(2,1^4)$ & $(3,1^3)$ & $(2,2,1,1)$ & $(4,1,1)$ & $(3,2,1)$ & $(5,1)$ & $(2,2,2)$ & $(4,2)$ & $(3,3)$ & $(6)$ \\
+\midrule
+Partition & & & & & & & & & & & \\
+$(6)$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ & $1$ \\
+$(5,1)$ & $5$ & $3$ & $2$ & $1$ & $1$ & $0$ & $0$ & $-1$ & $-1$ & $-1$ & $-1$ \\
+$(4,2)$ & $9$ & $3$ & $0$ & $1$ & $-1$ & $0$ & $-1$ & $3$ & $1$ & $0$ & $0$ \\
+$(4,1,1)$ & $10$ & $2$ & $1$ & $-2$ & $0$ & $-1$ & $0$ & $-2$ & $0$ & $1$ & $1$ \\
+$(3^2,3)$ & $5$ & $1$ & $-1$ & $1$ & $-1$ & $1$ & $0$ & $-3$ & $-1$ & $2$ & $0$ \\
+$(3,2,1)$ & $16$ & $0$ & $-2$ & $0$ & $0$ & $0$ & $1$ & $0$ & $0$ & $-2$ & $0$ \\
+$(2,2,2)$ & $5$ & $-1$ & $-1$ & $1$ & $1$ & $-1$ & $0$ & $3$ & $-1$ & $2$ & $0$ \\
+$(3,1,1,1)$ & $10$ & $-2$ & $1$ & $-2$ & $0$ & $1$ & $0$ & $2$ & $0$ & $1$ & $-1$ \\
+$(2,2,1,1)$ & $9$ & $-3$ & $0$ & $1$ & $1$ & $0$ & $-1$ & $-3$ & $1$ & $0$ & $0$ \\
+$(2,1^4)$ & $5$ & $-3$ & $2$ & $1$ & $-1$ & $0$ & $0$ & $1$ & $-1$ & $-1$ & $1$ \\
+$(1^6)$ & $1$ & $-1$ & $1$ & $1$ & $-1$ & $-1$ & $1$ & $-1$ & $1$ & $1$ & $-1$ \\
+\bottomrule
+\end{tabular}
+\end{table}

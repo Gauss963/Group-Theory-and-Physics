@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\small]
+\foreach \x/\k/\first/\rad/\panel in {0/4/45/1.48/a,7.23/6/0/1.91/b}{
+\begin{scope}[xshift=\x cm]
+\pgfmathtruncatemacro{\last}{\k-1}
+\foreach \j in {0,...,\last}{
+  \draw[construction] (180*\j/\k:2.61)--(180*\j/\k+180:2.61);
+  \draw[profile] (\first+360*\j/\k:\rad)--({\first+360*(\j+1)/\k}:\rad);}
+\foreach \j in {0,...,\last}
+  \node[text=AngleInk,fill=white,inner sep=0pt] at (\first+360*\j/\k:\rad) {$\otimes$};
+\node at (0,-2.99) {$(\panel)$\quad $C_{\k\mathrm v}$ symmetry};
+\end{scope}}
+\end{tikzpicture}

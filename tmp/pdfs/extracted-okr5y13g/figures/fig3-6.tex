@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \x/\l in {0/a,5.3/b}{
+ \foreach \i/\a in {1/90,2/210,3/330}
+  \fill[BodyBlue] (\x,0)++(\a:1.46) circle(2.5pt) node[above left=1pt,black] {\i};
+ \node at (\x,-1.62) {$(\l)$};
+}
+\draw[ForceRed,thick,->] (0,1.46)--++(38:.95);
+\draw[ForceRed,thick,->] (5.3,0)++(210:1.46)--++(225:.86);
+\end{tikzpicture}

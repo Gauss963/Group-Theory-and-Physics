@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\node (xi) at (0,0) {$\Xi^0$};
+\node[left] at (xi.west) {$\Omega^-\to$};
+\node[right] at (xi.east) {$+\pi^-$};
+\node (la) at (1.6,-1) {$\Lambda^0$};
+\node[right] at (la.east) {$+\pi^0$};
+\node (p) at (3.5,-2) {$p+\pi^-.$};
+\draw[direction] (xi.south)|-(la.west);
+\draw[direction] (la.south)|-(p.west);
+\node[inner sep=0pt,overlay] at (current bounding box.north) {\hypertarget{graph.omega-decay}{}};
+\end{tikzpicture}

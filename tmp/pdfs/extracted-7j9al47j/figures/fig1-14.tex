@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth,font=\small]
+\foreach \x/\y/\k/\first/\r/\labeltext/\panel in
+ {0/0/6/0/1.71/S^6/a,6.8/0/4/45/1.5/C_{4\mathrm h}/b,
+  0/-5.47/4/45/1.5/S^4/c,6.8/-5.47/3/90/1.33/C_{3\mathrm h}/d}{
+\begin{scope}[shift={(\x,\y)}]
+\pgfmathtruncatemacro{\last}{\k-1}
+\foreach \i in {0,...,\last}{
+  \pgfmathsetmacro{\t}{\first+360*\i/\k}
+  \coordinate (V\i) at (\t:\r);
+  \draw[profile] (V\i)--({\t+360/\k}:\r);
+  \draw[ForceRed,thick,->] (V\i)--++({\t+90-180/\k}:.85);
+}
+\foreach \i in {0,...,\last}{
+  \ifnum\k=6
+    \draw[FieldTeal,fill=white,semithick] (V\i) circle(5pt);
+    \fill[FieldTeal] (V\i) circle(2.6pt);
+  \else
+    \ifdim\x pt=0pt
+      \ifodd\i
+        \node[text=AngleInk,fill=white,inner sep=0pt] at (V\i) {$\otimes$};
+      \else
+        \draw[FieldTeal,fill=white,semithick] (V\i) circle(5pt);
+        \fill[FieldTeal] (V\i) circle(2.6pt);
+      \fi
+    \else
+      \fill[BodyBlue] (V\i) circle(2.4pt);
+    \fi
+  \fi
+}
+\node at (2.48,.05) {$\labeltext$};
+\node at (0,-2.47) {$(\panel)$};
+\end{scope}}
+\end{tikzpicture}
