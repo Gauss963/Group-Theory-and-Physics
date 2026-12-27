@@ -876,31 +876,31 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 ) (book.aux (cover.aux))
 \openout1 = `book.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 80.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 82.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 8
-0.
+2.
  (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 82.
+LaTeX Font Info:    ... okay on input line 82.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -936,11 +936,11 @@ LaTeX Font Info:    ... okay on input line 80.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 80.
-Package microtype Info: Applying patch `item' on input line 80.
-Package microtype Info: Applying patch `toc' on input line 80.
-Package microtype Info: Applying patch `eqnum' on input line 80.
-Package microtype Info: Applying patch `footnote' on input line 80.
+LaTeX Info: Redefining \microtypecontext on input line 82.
+Package microtype Info: Applying patch `item' on input line 82.
+Package microtype Info: Applying patch `toc' on input line 82.
+Package microtype Info: Applying patch `eqnum' on input line 82.
+Package microtype Info: Applying patch `footnote' on input line 82.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -958,7 +958,7 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 80.
+Package hyperref Info: Link coloring OFF on input line 82.
  (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -969,14 +969,14 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count358
 )
-LaTeX Info: Redefining \ref on input line 80.
-LaTeX Info: Redefining \pageref on input line 80.
-LaTeX Info: Redefining \nameref on input line 80.
+LaTeX Info: Redefining \ref on input line 82.
+LaTeX Info: Redefining \pageref on input line 82.
+LaTeX Info: Redefining \nameref on input line 82.
  (book.out) (book.out)
 \@outlinefile=\write4
 \openout4 = `book.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 82.
+Package hyperref Info: Option `pageanchor' set `false' on input line 84.
 \openout2 = `cover.aux'.
 
  (cover.tex
@@ -1008,7 +1008,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 
 ]
-Package hyperref Info: Option `pageanchor' set `true' on input line 85.
+Package hyperref Info: Option `pageanchor' set `true' on input line 87.
  (publication
 
 Package fontspec Warning: \addfontfeature(s) ignored on line 6; it cannot be
@@ -1218,8 +1218,73 @@ Chapter 4.
 (figures/fig4-16) (figures/oscillator-splitting) [197] [198] [199] [200]
 [201] [202] [203] [204] (figures/fig4-17) [205] [206] [207] [208] [209]
 [210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221]
-[222] [223] [224] [225] [226] [227] [228]) [229] (book.aux (cover.aux))
-Package rerunfilecheck Info: File `book.out' has not changed.
-(rerunfilecheck)             Checksum: F006B0652A8917114D7A37BE5EC09246;10779.
- )
-Output written on book.xdv (244 pages, 5974752 bytes).
+[222] [223] [224] [225] [226] [227] [228]) (chapter5 [229]
+Chapter 5.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <17.28> on input line 2.
+[230
+
+] [231] [232] [233] [234] [235] (figures/young-252-1) (figures/young-253-1) (fi
+gures/young-253-2) (figures/young-253-2) (figures/young-253-2)
+(figures/young-253-3) (figures/young-253-3) (figures/young-253-3)
+(figures/young-253-4) (figures/young-253-5) (figures/young-253-6)
+(figures/young-253-7) (figures/young-253-8) [236] (figures/young-253-9)
+(figures/young-253-9) (figures/young-253-9) (figures/young-253-10)
+(figures/young-253-10) (figures/young-253-10) (figures/young-253-11)
+(figures/young-253-11) (figures/young-253-11) (figures/young-254-1)
+(figures/young-254-2) (figures/young-254-3) (figures/young-254-4)
+(figures/young-254-5) (figures/young-254-6) (figures/young-254-7)
+(figures/young-254-8) [237] (figures/young-255-1) (figures/young-255-2)
+[238] (figures/young-256-1) (figures/young-257-1) [239] (figures/young-257-2)
+(figures/young-257-3) (figures/young-258-1) (figures/young-258-2) [240]
+(figures/young-258-3) (figures/young-258-4) (figures/young-258-5)
+(figures/young-258-6) (figures/young-258-7) (figures/young-258-8)
+(figures/young-258-9) (figures/young-258-10) (figures/young-258-11)
+(figures/young-258-12) (figures/young-258-13) [241] [242] [243] [244] [245]
+(figures/young-264-1) (figures/young-264-2) (figures/young-264-3)
+(figures/young-264-4) [246] [247] [248] [249] [250] [251] (figures/young-270-1)
+(figures/young-270-2) (figures/young-270-3) (figures/young-271-1)
+(figures/young-271-2) (figures/young-271-3) [252] (figures/young-271-4)
+(figures/young-271-5) (figures/young-271-6) (figures/fig5-1)
+(figures/young-272-1) (figures/young-272-2) (figures/young-272-3)
+(figures/fig5-2) [253] (figures/young-273-1) (figures/young-273-2)
+(figures/young-273-3) (figures/young-273-4) (figures/young-273-5)
+(figures/young-273-6) (figures/fig5-3) [254] (figures/young-274-1)
+(figures/young-274-2) (figures/young-274-3) (figures/young-274-4)
+(figures/young-274-5) (figures/young-274-6) (figures/young-274-7)
+(figures/young-274-8) (figures/fig5-4) [255] (figures/fig5-5) (figures/fig5-6)
+[256] [257] [258] [259] (figures/associated-production) (figures/fig5-7)
+[260] [261] (figures/fig5-8) (figures/fig5-9) [262] [263] [264]
+(figures/fig5-10) (figures/fig5-11) [265] (figures/fig5-12) (figures/fig5-13)
+(figures/fig5-14) [266] (figures/fig5-15) (figures/fig5-16) [267]
+(figures/fig5-17) [268] (figures/omega-decay) (figures/young-289-1)
+(figures/young-289-2) [269] (figures/young-289-3) (figures/young-289-4)
+(figures/fig5-18) (figures/fig5-19) (figures/fig5-20) [270] [271]
+(figures/young-291-6) (figures/young-291-7) (figures/young-291-8)
+(figures/young-291-9) (figures/young-291-10) (figures/young-291-11)
+(figures/young-291-12) (figures/young-291-13) (figures/young-291-14)
+(figures/young-291-15) (figures/young-291-16) (figures/young-291-17)
+(figures/young-291-18) (figures/young-291-19) (figures/young-291-20)
+(figures/young-291-21) (figures/young-291-22) (figures/young-291-23)
+(figures/young-291-24) (figures/young-291-25) (figures/young-291-26)
+(figures/young-291-27) (figures/young-291-28) (figures/young-291-1)
+(figures/young-291-2) (figures/young-291-3) (figures/young-291-4)
+(figures/young-291-5) (figures/young-292-2) (figures/young-292-3)
+(figures/young-292-1) [272] (figures/young-292-4) (figures/young-292-5)
+(figures/young-292-6) [273] (figures/young-293-1) (figures/young-293-2)
+(figures/young-294-6) (figures/young-294-7) (figures/young-294-8)
+(figures/young-294-9) (figures/young-294-10) (figures/young-294-11)
+(figures/young-294-12) (figures/young-294-13) (figures/young-294-14) [274]
+(figures/young-294-1) (figures/young-294-2) (figures/young-294-3)
+(figures/young-294-4) (figures/young-294-5) (figures/young-294-15)
+(figures/young-294-16) (figures/young-294-17) (figures/young-294-18)
+(figures/young-294-19) (figures/young-295-10) [275] (figures/young-295-1)
+(figures/young-295-2) (figures/young-295-3) (figures/young-295-4)
+(figures/young-295-5) (figures/young-295-6) (figures/young-295-7)
+(figures/young-295-8) (figures/young-295-9) (figures/young-296-1)
+(figures/young-296-2) [276] [277] (figures/young-297-1) (figures/young-298-1)
+(figures/young-298-2) [278] [279] [280] [281] [282] [283] [284] [285] [286])
+[287])
+! Emergency stop
+*** (job aborted, no legal \end found)
+Output written on book.xdv (302 pages, 7529860 bytes).

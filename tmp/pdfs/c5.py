@@ -97,3 +97,36 @@ after(1026,tile(303,'-/-','',.78)+'.')
 line(1030,display('='+tile(303,'--/-','',.8)+'+'+tile(303,'-/-/-','',.8))+r'\[8+1.\]')
 for i in [291,294,296,297,298,299,300,301,302,303,304]:
  pages[i]=pages[i].replace('[htbp]','[!tbp]')
+line(1063,display('F^'+sub(305,'--/-')+r'\otimes F^'+sub(305,'--/-')+'=F^'+sub(305,'---')+r'\oplus F^'+sub(305,'--/-')+r'\oplus F^'+sub(305,'-/-/-')+'.'))
+after(1068,tile(306,'---'))
+line(1126,display(tile(308,'--/-','',.8)+r'\otimes '+tile(308,'--/-','',.8)+'='+tile(308,'---','',.8)+r'\otimes '+tile(308,'--/-','',.8)+'+'+tile(308,'-/-/-','',.8)))
+line(1111,lambda t:r'\[\begin{aligned} &'+t[2:-2].replace(r'+ \alpha',r'\\&\qquad + \alpha',1)+r'\end{aligned}\]')
+for j in [1168,1170,1176]:
+ line(j,lambda t:r'\[\begin{aligned} &'+t[2:-2].replace(r'+ \text',r'\\&\qquad + \text')+r'\end{aligned}\]')
+line(1178,lambda t:t.replace(r'\langle ','').replace(r'z \rangle','z').replace(r'\otimes (\mu_a',r'\otimes (\\&\quad \mu_a').replace(r'- \mu_b\uparrow',r'\\&\qquad - \mu_b\uparrow'))
+for j in [1077,1078,1079,1085,1102,1104,1105,1106,1107,1110,1128,1132,1141,1142,1178,1180]:
+ i=next(i for i in pages if i>=306 and raw.splitlines()[j-1][:30] in pages[i]) if j!=1178 else 310
+ if j==1178:edit(310,(r'\begin{aligned} \mu_3',r'\begin{aligned} \bm{\mu}_3'))
+ else:line(j,lambda l:l.replace(r'\mu',r'\bm{\mu}',2 if j==1078 else 1))
+block(1150,1154,display(tile(309,'ab/c')+r'\text{ type: }\Sigma^0,\Lambda^0='+tile(309,'ud/s')+r'\text{ and }'+tile(309,'us/d')))
+block(1157,1165,display(r'\begin{aligned}aab\text{ type: }\quad p&='+tile(309,'uu/d')+r',& n&='+tile(309,'ud/d')+r',&\Sigma^+&='+tile(309,'uu/s')+r'\\[5pt]\Xi^0&='+tile(309,'us/s')+r',&\Xi^-&='+tile(309,'ds/s')+r',&\Xi^-&='+tile(309,'dd/s')+r'\end{aligned}'))
+line(1200,display(r'\Lambda^0='+tile(311,'ud/s')))
+line(1218,lambda t:t.replace(r'\frac{4}{3}',r'\frac{4}{9}').replace(r'is $\frac{1}{3}', r'is $\frac{1}{9}'))
+after(1220,tile(312,'---'))
+after(1222,tile(312,'--/-'))
+for n in range(305,311):
+ pages[n]=re.sub(r'(?:\\square){2}',lambda m:tile(n,'--/-','',.47),pages[n])
+edit(306,('$B$',r'$\mathbf{B}$'))
+edit(312,(r'V = \mathbb{C}^3',r'V\,(= \mathbb{C}^3)'))
+edit(313,('3·4/9',r'$3\cdot 4/9$'))
+edit(316,(r'\mathbf{D}_{A^s}',r'\mathbf{D}_A s'))
+edit(317,(r'\[L(\phi)',r'\[\mathbf{L}(\phi)'),(r'\text{dvol}',r'\dd\mathrm{vol}'))
+edit(318,(r'\e^{i',r'\e^{\ii '),(' dvol',r'\,\dd\mathrm{vol}'))
+edit(320,(r'\theta_i',r'\theta_l'),(r'W_{+-}$, $W_{--}$',r'\mathrm W_{+}$-, $\mathrm W_{-}$-'),(r'Ad_b',r'\operatorname{Ad}_b'))
+edit(322,('F_{AH}','F_{A_H}'))
+for i in range(313,323):
+ s=pages[i].replace(r'\mathcal',r'\mathscr').replace(r'\text{Gau}',r'\operatorname{Gau}').replace('$Gau(',r'$\operatorname{Gau}(')
+ s=re.sub(r"(?<!\w)'([A-Za-z ]+)'",r'‘\1’',s)
+ for x in ['electron-positron','electron-proton','quark-anti','muon-anti']:s=s.replace(x,x.replace('-','--'))
+ if i>=317:s=re.sub(r'(?<![a-zA-Z\\])d(?=_A|\\theta|[fgA](?![a-zA-Z]))',lambda m:r'\dd ',s)
+ pages[i]=s

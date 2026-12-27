@@ -1,0 +1,88 @@
+% S. Sternberg, Group Theory and Physics (1994).
+% Compile with Tectonic. All figures are included from the source tree.
+\documentclass[12pt,a4paper,twoside,openany]{book}
+\errorcontextlines=60
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[no-math]{fontspec}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm,mathrsfs}
+\usepackage{microtype,graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns,shapes,positioning,angles,decorations.pathreplacing,quotes,3d,intersections}
+\usepackage{caption,float,array,booktabs,tabularx,multirow,longtable}
+\usepackage{enumitem,needspace,multicol,titlesec}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Group Theory and Physics},pdfauthor={S. Sternberg}}
+\definecolor{BodyBlue}{HTML}{145580}
+\definecolor{ForceRed}{HTML}{B33C18}
+\definecolor{FieldTeal}{HTML}{00736D}
+\definecolor{Guide}{HTML}{586778}
+\definecolor{AngleInk}{HTML}{713B82}
+\tikzset{profile/.style={BodyBlue,line width=.92pt},
+ direction/.style={FieldTeal,semithick,-{Stealth}},
+ construction/.style={Guide,thin,dashed},
+ dot/.style={circle,fill,inner sep=1.7pt}}
+\pgfmathsetseed{1977}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=2pt,parsep=0pt,topsep=6pt}
+\raggedbottom
+\let\cleardoublepage\clearpage
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+\newcommand{\runningtitle}[2]{\expandafter\def\csname head#1\endcsname{#2}}
+\renewcommand{\sectionmark}[1]{\ifcsname head\thesection\endcsname
+  \markright{\thesection\enspace\csname head\thesection\endcsname}%
+  \else\markright{\thesection\enspace #1}\fi}
+\runningtitle{5.8}{Irreducible finite-dimensional representations of $Sl(d,\mathbb{C})$}
+\runningtitle{5.1}{Tensor representations of $Gl(V)$}
+\runningtitle{3.6}{Representative operators and selection rules}
+\runningtitle{3.9}{Wigner's classification}
+\runningtitle{3.11}{The Mackey theorems}
+\runningtitle{1.2}{Homomorphisms}
+\titleformat{\chapter}[display]
+  {\normalfont\centering\bfseries}
+  {\huge\thechapter}{.7em}
+  {\titlerule\vspace{.95em}\Large\MakeUppercase}
+  [\vspace{.95em}\titlerule]
+\titlespacing*{\chapter}{0pt}{5pt}{35pt}
+\titleformat{\section}[block]
+  {\normalfont\large\bfseries\centering}{\thesection}{.6em}{}
+\titleformat{\subsection}[block]
+  {\normalfont\normalsize\bfseries}{\thesubsection}{.6em}{}
+\counterwithout{table}{chapter}
+\renewcommand{\figurename}{Fig.}
+\captionsetup{font=small,labelsep=period}
+\captionsetup[figure]{labelsep=space}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.1em}}
+\makeatother
+\newcommand{\sprod}{\mathbin{\ooalign{$\bigcirc$\cr\hfil\raise.14ex\hbox{$\scriptscriptstyle\mathrm{s}$}\hfil\cr}}}
+\newcommand{\dd}{\text{\normalfont d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\vect}[1]{\mathbf{#1}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\sgn}{sgn}
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}}
+\newcommand{\blankleaf}{\clearpage\thispagestyle{empty}\null\clearpage}
+\newcommand{\frontchapter}[1]{\chapter*{#1}\markboth{#1}{#1}\addcontentsline{toc}{chapter}{#1}}
+\makeatletter
+\newcommand{\topic}[1]{\par\Needspace{4\baselineskip}\medskip\noindent\textbf{#1}\par\nopagebreak\@afterindentfalse\@afterheading}
+\makeatother
+\begin{document}
+\mainmatter
+\appendix
+\setcounter{chapter}{0}
+\setcounter{table}{46}
+\input{appendixA}
+\end{document}
