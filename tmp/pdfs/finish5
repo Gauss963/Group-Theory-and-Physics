@@ -1,0 +1,5 @@
+for n in pages:
+ s=pages[n].replace(r'\mathcal{F}',r'\mathscr{F}')
+ s=re.sub(r'(?m)^\\(chapter|section)\{(.*)\}$',lambda m:'\\'+m[1]+'{'+re.sub(r'\$(.*?)\$',lambda z:r'\texorpdfstring{'+z[0]+'}{'+z[1].replace(r'\Hom','Hom').replace(r'\mathbb C','C').replace(r'\lambda','λ').replace('_','').replace('{','').replace('}','')+'}',m[2])+'}',s)
+ pages[n]=s
+save()

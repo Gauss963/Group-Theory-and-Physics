@@ -1048,8 +1048,12 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (figures/fig4-5) (figures/fig4-6) (figures/fig4-7) [26] [27] (figures/fig4-8)
 [28] (figures/fig4-9) (figures/fig4-10) [29] [30] [31] [32] (figures/nitrogen)
 [33] (figures/fig4-11) [34] (figures/fig4-12) (figures/fig4-13)
-(figures/fig4-14) [35] [36] (figures/fig4-15) [37]) [38] (part-4.aux)
+(figures/fig4-14) [35] [36] (figures/fig4-15) [37] (figures/fig4-16)
+(figures/oscillator-splitting) [38] [39] [40] [41] [42] [43] [44] [45]
+(figures/fig4-17) [46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56]
+[57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67] [68] [69]) [70]
+(part-4.aux)
 Package rerunfilecheck Info: File `part-4.out' has not changed.
-(rerunfilecheck)             Checksum: 859EFAF8CD9331CEB3323B3B711D2C84;1677.
+(rerunfilecheck)             Checksum: CCC6A9F8AD35B57D80642753F3D4C177;2464.
  )
-Output written on part-4.xdv (38 pages, 958420 bytes).
+Output written on part-4.xdv (70 pages, 1546636 bytes).

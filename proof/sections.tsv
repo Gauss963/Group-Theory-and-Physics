@@ -32,3 +32,15 @@ section	title	chapter	scan	folio	pdf	file	line
 3.10	Parity	3	164	150	155	chapter3.tex	1290
 3.11	The Mackey theorems on induced representations, with applications to the symmetric group	3	175	161	164	chapter3.tex	1500
 3.12	Exchange forces and induced representations	3	182	168	171	chapter3.tex	1644
+4	Compact groups and Lie groups	4	186	172	175	chapter4.tex	2
+4.1	Haar measure	4	187	173	176	chapter4.tex	29
+4.2	The Peter–Weyl theorem	4	191	177	180	chapter4.tex	140
+4.3	The irreducible representations of SU(2)	4	195	181	183	chapter4.tex	243
+4.4	The irreducible representations of SO(3) and spherical harmonics	4	199	185	186	chapter4.tex	325
+4.5	The hydrogen atom	4	204	190	191	chapter4.tex	451
+4.6	The periodic table	4	212	198	199	chapter4.tex	611
+4.7	The shell model of the nucleus	4	222	208	209	chapter4.tex	814
+4.8	The Clebsch–Gordan coefficients and isospin	4	227	213	212	chapter4.tex	913
+4.9	Relativistic wave equations	4	239	225	225	chapter4.tex	1182
+4.10	Lie algebras	4	248	234	234	chapter4.tex	1405
+4.11	Representations of su(2)	4	252	238	238	chapter4.tex	1520

@@ -44,8 +44,49 @@ line(792,r'\[V_2 \otimes V_{1/2} = V_{5/2} \oplus V_{3/2}\]')
 for n in (221,222):pages[n]=pages[n].replace(r'\wedge^',r'\Lambda^')
 tabraw(842,852,31,opts=r'\setlength{\tabcolsep}{14pt}')
 tabraw(854,870,32,opts=r'\setlength{\tabcolsep}{16pt}')
+edit(203,('SO(2) ={}$rotations','SO(2) ={}$ rotations'))
+line(889,r'''\begin{table}[htbp]\centering\caption{}\label{tab:33}
+\input{figures/oscillator-splitting}
+\end{table}''')
+edit(227,('2ij',r'2\ii j'))
+edit(228,(r'\end{pmatrix}.\]',r'\end{pmatrix}.\bigg)\]'),('u-v',r'u\leftarrow v'),(r'V_{\frac{1}{2}} \oplus',r'V_{\frac{3}{2}} \oplus'))
+edit(229,(r'equivalent to $V_{\frac{1}',r'equivalent to $V_{\frac{3}'))
+edit(230,(r'e^{3/2}(',r'e_{3/2}^{3/2}('),(r'$e^{1/2}',r'$e_{3/2}^{1/2}'),(r'= e^{1/2}',r'= e_{1/2}^{1/2}'),(r' + a b^2 (p',r'\\ &\quad + a b^2 (p'))
+edit(232,('acting\n\non','acting on'),(' i &',r' \ii &'),('-i ',r'-\ii '))
+edit(233,(r' &= A(',r' = A('),(r' p) &: ',r' p) : '),(r'\begin{aligned} \sigma(\pi^+ p \rightarrow \pi^+ p) :',r'\begin{aligned} &\sigma(\pi^+ p \rightarrow \pi^+ p) :'))
+for i in range(227,234):
+ pages[i]=re.sub(r'\\frac{(\d)}{(\d)}',r'\\tfrac{\1}{\2}',pages[i])
+edit(234,(r'\pi \pi^-',r'p \pi^-'),('Clebsch-Gordan','Clebsch--Gordan'))
+line(1030,lambda t:t.replace(r'_{\frac{1}',r'_{\frac{3}'))
+edit(235,('2is',r'2\ii s'),(' 2s',' $2s$'))
+edit(236,(r'\sum_{r_1}',r'\sum'),(r'\sum_r',r'\sum'))
+for i in range(234,237):pages[i]=re.sub(r'\\frac{(\d)}{(\d)}',r'\\tfrac{\1}{\2}',pages[i])
+import cg
+edit(237,("$y'$","$y^r$"))
+block(1172,1173,r'''\[\begin{array}{ccccc}
+ & & J & J & \cdots\\ & & M & M & \cdots\\[2pt]\cline{1-2}
+ m_1 & m_2 \\ m_1 & m_2 \\ \vdots & \vdots
+\end{array}\]''')
+for i in range(239,253):
+ pages[i]=re.sub(r'(?<![\\A-Za-z])d(?=\\mu|p_\d|\\\||\^4|x\\|\*\\omega|g[.,= ]|g\\|t\}|\}\{dt)',lambda m:r'\dd ',pages[i])
+ if i<=248:
+  pages[i]=re.sub(r'(?<![\\a-zA-Z])i(?=p\b|p_|P_|\\theta|x_|\} \\gamma)',lambda m:r'\ii ',pages[i])
+edit(241,(r'\dd *',r'\dd{*}'))
+for j in [1318,1320,1322]:
+ line(j,lambda t:t.replace(r'\begin{pmatrix} m & 0 \\ 0 & m \end{pmatrix} A^*',r'\left(A\begin{pmatrix} m & 0 \\ 0 & m \end{pmatrix} A^*\right)'))
+edit(246,('& -b &',r'& -\bar b &'))
+edit(247,(r'\quad (9.29)_+',r'\tag*{(9.29)$_+$}'),('$E_+$',r'$E_{\frac12}$'))
+edit(249,('x_{ln}','x_{1n}'))
+edit(250,(r'Y(\exp tX)',r'Y(\exp -tX)'))
+for i in (253,257,258):
+ pages[i]=re.sub(r'(?<![\\a-zA-Z_])i(?=[XYBDLA( /}\\])',lambda m:r'\ii ',pages[i])
+edit(253,('direct computation shows that the following','direct computations shows that the following'))
+line(1540,lambda t:r'\[\parbox{.76\linewidth}{'+t.replace(' (11.3)','')+r'}\tag{11.3}\]')
+edit(256,('e^{t/2}',r'\e^{t/2}'),('e^{-t/2}',r'\e^{-t/2}'))
+edit(257,(r'\Delta_{s^2}',r'\Delta_{S^2}'))
+edit(258,(r'\ii \hbar',r'\ii h'))
 for i in list(pages):
- if i>225:del pages[i]
+ if i>259:del pages[i]
 for n in pages:
  pages[n]=pages[n].replace(r'\mathcal{F}',r'\mathscr{F}')
 save()

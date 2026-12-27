@@ -1111,14 +1111,14 @@ Package fontspec Warning: \addfontfeature(s) ignored on line 31; it cannot be
 
 ] [4
 
-]) (book.toc)
+]) (book.toc [5
+
+
+])
 \tf@toc=\write5
 \openout5 = `book.toc'.
 
- [5
-
-
-] [6] [7
+ [6] [7
 
 
 ] (preface [8
@@ -1204,8 +1204,22 @@ Chapter 3.
 [140] [141] [142] [143] (figures/fig3-14) [144] [145] [146] [147] [148]
 [149] [150] [151] [152] [153] (figures/young-166-1) (figures/young-166-2)
 [154] [155] (figures/young-168-1) (figures/young-168-2) [156] [157] [158])
-[159] (book.aux (cover.aux))
+(chapter4 [159]
+Chapter 4.
+[160
+
+] [161] [162] [163] [164] [165] [166] [167] [168] [169] [170] [171]
+[172] [173] [174] [175] (figures/fig4-1) [176] [177] [178] [179]
+(figures/fig4-2) [180] [181] (figures/fig4-3) (figures/fig4-4) [182] [183]
+[184] (figures/fig4-5) (figures/fig4-6) (figures/fig4-7) [185] [186]
+(figures/fig4-8) [187] (figures/fig4-9) (figures/fig4-10) [188] [189] [190]
+[191] (figures/nitrogen) [192] (figures/fig4-11) [193] (figures/fig4-12)
+(figures/fig4-13) (figures/fig4-14) [194] [195] (figures/fig4-15) [196]
+(figures/fig4-16) (figures/oscillator-splitting) [197] [198] [199] [200]
+[201] [202] [203] [204] (figures/fig4-17) [205] [206] [207] [208] [209]
+[210] [211] [212] [213] [214] [215] [216] [217] [218] [219] [220] [221]
+[222] [223] [224] [225] [226] [227] [228]) [229] (book.aux (cover.aux))
 Package rerunfilecheck Info: File `book.out' has not changed.
-(rerunfilecheck)             Checksum: F3DA09D71E8B1A4A410A9F7119FE2AB4;8306.
+(rerunfilecheck)             Checksum: F006B0652A8917114D7A37BE5EC09246;10779.
  )
-Output written on book.xdv (174 pages, 4415984 bytes).
+Output written on book.xdv (244 pages, 5974752 bytes).

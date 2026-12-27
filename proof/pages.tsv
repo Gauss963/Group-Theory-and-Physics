@@ -184,3 +184,77 @@ scan	folio	title	section	anchor_pdf	first_pdf	last_pdf	file	line	tags	drawings	a
 183	169	Molecular vibrations and homogeneous vector bundles	3.12	171	171	172	chapter3.tex	1660	12.1		588.0
 184	170	Molecular vibrations and homogeneous vector bundles	3.12	172	172	173	chapter3.tex	1690	12.2,12.3,12.4,12.5,12.6		509.7
 185	171	Molecular vibrations and homogeneous vector bundles	3.12	173	173	174	chapter3.tex	1718	12.7,12.8,12.9		460.0
+186	172	Compact groups and Lie groups	4	175	175	175	chapter4.tex	1			220.3
+187	173	Compact groups and Lie groups	4.1	175	175	176	chapter4.tex	13			676.6
+188	174	Compact groups and Lie groups	4.1	176	176	177	chapter4.tex	36			583.0
+189	175	Compact groups and Lie groups	4.1	177	177	178	chapter4.tex	56			502.5
+190	176	Compact groups and Lie groups	4.1	178	178	179	chapter4.tex	87			478.9
+191	177	Compact groups and Lie groups	4.2	179	179	180	chapter4.tex	114			437.5
+192	178	Compact groups and Lie groups	4.2	180	180	181	chapter4.tex	143	2.1,2.2,2.3		389.0
+193	179	Compact groups and Lie groups	4.2	181	181	182	chapter4.tex	173			366.8
+194	180	Compact groups and Lie groups	4.2	182	182	183	chapter4.tex	208			225.8
+195	181	Compact groups and Lie groups	4.3	183	183	184	chapter4.tex	235	2.4,3.1,3.2		140.6
+196	182	Compact groups and Lie groups	4.3	184	184	184	chapter4.tex	254	3.3,3.4		97.3
+197	183	Compact groups and Lie groups	4.3	184	184	185	chapter4.tex	281			690.7
+198	184	Compact groups and Lie groups	4.3	185	185	186	chapter4.tex	302	3.5,3.6		652.0
+199	185	Compact groups and Lie groups	4.4	186	186	187	chapter4.tex	323			487.1
+200	186	Compact groups and Lie groups	4.4	187	187	188	chapter4.tex	352	4.1,4.2		431.9
+201	187	Compact groups and Lie groups	4.4	188	188	189	chapter4.tex	382	4.3,4.4		388.2
+202	188	Compact groups and Lie groups	4.4	189	189	190	chapter4.tex	408	4.5,4.6,4.7,4.8		286.2
+203	189	Compact groups and Lie groups	4.4	190	190	190	chapter4.tex	431	4.9,4.10		197.0
+204	190	Compact groups and Lie groups	4.5	190	190	191	chapter4.tex	449	5.1,5.2,5.3,5.4		771.0
+205	191	Compact groups and Lie groups	4.5	191	191	193	chapter4.tex	468	5.5	Fig. 4.1	668.1
+206	192	Compact groups and Lie groups	4.5	193	193	193	chapter4.tex	480	5.6,5.7,5.8		158.2
+207	193	Compact groups and Lie groups	4.5	194	194	194	chapter4.tex	508	5.9,5.10,5.11,5.12		82.8
+208	194	Compact groups and Lie groups	4.5	194	194	195	chapter4.tex	533	5.13,5.14		677.6
+209	195	Compact groups and Lie groups	4.5	195	195	196	chapter4.tex	557	5.15	Table 30	620.1
+210	196	Compact groups and Lie groups	4.5	196	196	197	chapter4.tex	583		Fig. 4.2,Fig. 4.3	519.8
+211	197	Compact groups and Lie groups	4.5	197	197	198	chapter4.tex	600		Fig. 4.4	541.5
+212	198	Compact groups and Lie groups	4.6	197	197	199	chapter4.tex	607	6.1,6.2		640.2
+213	199	Compact groups and Lie groups	4.6	199	199	200	chapter4.tex	621	6.3	Fig. 4.5	596.8
+214	200	Compact groups and Lie groups	4.6	200	200	201	chapter4.tex	640		Fig. 4.6,Fig. 4.7	285.1
+215	201	Compact groups and Lie groups	4.6	200	200	202	chapter4.tex	654			662.8
+216	202	Compact groups and Lie groups	4.6	202	202	203	chapter4.tex	679		Fig. 4.8	554.2
+217	203	Compact groups and Lie groups	4.6	203	203	204	chapter4.tex	690		Fig. 4.9,Fig. 4.10	509.2
+218	204	Compact groups and Lie groups	4.6	203	203	205	chapter4.tex	703			682.6
+219	205	Compact groups and Lie groups	4.6	205	205	206	chapter4.tex	722			637.9
+220	206	Compact groups and Lie groups	4.6	206	206	207	chapter4.tex	745			555.1
+221	207	Compact groups and Lie groups	4.6	207	207	208	chapter4.tex	778		nitrogen,Fig. 4.11	486.6
+222	208	Compact groups and Lie groups	4.7	208	208	209	chapter4.tex	802			299.5
+223	209	Compact groups and Lie groups	4.7	209	209	210	chapter4.tex	825		Fig. 4.12	433.2
+224	210	Compact groups and Lie groups	4.7	209	209	211	chapter4.tex	838		Fig. 4.13,Fig. 4.14	727.7
+225	211	Compact groups and Lie groups	4.7	211	211	212	chapter4.tex	851		Fig. 4.15,Table 31,Table 32	479.2
+226	212	Compact groups and Lie groups	4.7	212	212	213	chapter4.tex	894		Fig. 4.16	457.1
+227	213	Compact groups and Lie groups	4.8	212	212	214	chapter4.tex	905		Table 33,oscillator-splitting	564.0
+228	214	Compact groups and Lie groups	4.8	214	214	215	chapter4.tex	920			514.6
+229	215	Compact groups and Lie groups	4.8	215	215	216	chapter4.tex	938			520.7
+230	216	Compact groups and Lie groups	4.8	216	216	217	chapter4.tex	956			478.2
+231	217	Compact groups and Lie groups	4.8	217	217	218	chapter4.tex	976			452.3
+232	218	Compact groups and Lie groups	4.8	218	218	219	chapter4.tex	1000			381.0
+233	219	Compact groups and Lie groups	4.8	219	219	220	chapter4.tex	1017			335.1
+234	220	Compact groups and Lie groups	4.8	220	220	221	chapter4.tex	1038		Fig. 4.17	280.9
+235	221	Compact groups and Lie groups	4.8	221	221	222	chapter4.tex	1056			291.1
+236	222	Compact groups and Lie groups	4.8	222	222	223	chapter4.tex	1071			208.9
+237	223	Compact groups and Lie groups	4.8	223	223	223	chapter4.tex	1091		Table 34,Table 35	161.2
+238	224	Compact groups and Lie groups	4.8	223	223	225	chapter4.tex	1135		Table 36,Table 37	767.2
+239	225	Compact groups and Lie groups	4.9	225	225	226	chapter4.tex	1180	9.1,9.2,9.3		178.5
+240	226	Compact groups and Lie groups	4.9	226	226	227	chapter4.tex	1204	9.4,9.5,9.6,9.7,9.8,9.9,9.10,9.11		143.5
+241	227	Compact groups and Lie groups	4.9	227	227	227	chapter4.tex	1229	9.12,9.13,9.14		121.0
+242	228	Compact groups and Lie groups	4.9	228	228	228	chapter4.tex	1253	9.15,9.16,9.17		82.8
+243	229	Compact groups and Lie groups	4.9	229	229	229	chapter4.tex	1276	9.18		82.8
+244	230	Compact groups and Lie groups	4.9	229	229	230	chapter4.tex	1296	9.19,9.20,9.21,9.22,9.23,9.24		716.6
+245	231	Compact groups and Lie groups	4.9	230	230	231	chapter4.tex	1321	9.25,9.26,9.27		684.8
+246	232	Compact groups and Lie groups	4.9	231	231	232	chapter4.tex	1343	9.28		599.8
+247	233	Compact groups and Lie groups	4.9	232	232	233	chapter4.tex	1363	9.29_+		505.3
+248	234	Compact groups and Lie groups	4.10	233	233	234	chapter4.tex	1393	9.29,10.1,10.2,10.3		476.7
+249	235	Compact groups and Lie groups	4.10	234	234	235	chapter4.tex	1421	10.4		467.4
+250	236	Compact groups and Lie groups	4.10	235	235	236	chapter4.tex	1451	10.5,10.6		444.6
+251	237	Compact groups and Lie groups	4.10	236	236	237	chapter4.tex	1478	10.7,10.8,10.9,10.10,10.11,10.12		414.0
+252	238	Compact groups and Lie groups	4.11	237	237	238	chapter4.tex	1502			353.0
+253	239	Compact groups and Lie groups	4.11	238	238	239	chapter4.tex	1524	11.1,11.2		255.7
+254	240	Compact groups and Lie groups	4.11	239	239	240	chapter4.tex	1543	11.3,11.4		169.5
+255	241	Compact groups and Lie groups	4.11	240	240	240	chapter4.tex	1562			111.7
+256	242	Compact groups and Lie groups	4.11	240	240	241	chapter4.tex	1586			771.0
+257	243	Compact groups and Lie groups	4.11	241	241	242	chapter4.tex	1615			729.7
+258	244	Compact groups and Lie groups	4.11	242	242	243	chapter4.tex	1643			707.2
+259	245	Compact groups and Lie groups	4.11	243	243	244	chapter4.tex	1668			698.7
