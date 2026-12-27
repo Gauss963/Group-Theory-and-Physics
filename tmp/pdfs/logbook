@@ -1,8 +1,8 @@
 note: Running TeX ...
 note: Running xdvipdfmx ...
-note: Writing `build/book.log` (39.3291015625 KiB)
-note: Writing `build/book.aux` (10.537109375 KiB)
-note: Writing `build/book.out` (4.603515625 KiB)
-note: Writing `build/book.pdf` (548.306640625 KiB)
+note: Writing `build/book.out` (8.111328125 KiB)
 note: Writing `build/cover.aux` (798 B)
-note: Writing `build/book.toc` (1.8974609375 KiB)
+note: Writing `build/book.toc` (3.2158203125 KiB)
+note: Writing `build/book.pdf` (862.6025390625 KiB)
+note: Writing `build/book.log` (40.1435546875 KiB)
+note: Writing `build/book.aux` (17.326171875 KiB)

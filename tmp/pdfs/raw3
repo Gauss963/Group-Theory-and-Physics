@@ -1,0 +1,78 @@
+108 omitting title MOLECULAR VIBRATIONS AND HOMOGENEOUS VECTOR BUNDLES
+109 Diagram 311 50 666 77 
+109 Caption 450 86 527 104 Fig.~3.1
+110 Caption 95 58 201 75 Table~18.
+110 Table 93 85 904 380 \begin{tabular}{ccc}
+Eigenvalue & Eigenvector & Mode \\
+111 Caption 460 939 539 958 Fig.~3.2
+112 Caption 456 292 534 309 Fig.~3.3
+113 Image 103 61 886 306 
+113 Caption 455 306 534 324 Fig.~3.4
+114 Image 236 767 766 930 
+114 Caption 451 940 536 959 Fig.~3.5
+115 Diagram 245 788 732 924 
+115 Caption 446 937 525 956 Fig.~3.6
+116 Caption 228 56 593 76 Table~19. Character table of $T_d$
+116 Table 228 87 755 248 \begin{tabular}{cccccc}
+$24T_d$ & $[e]$ & $8[r_3]$ & $3
+117 Caption 453 937 532 956 Fig.~3.7
+118 Image 152 45 835 301 
+118 Caption 455 308 534 326 Fig.~3.8
+121 Image 405 49 580 251 
+121 Caption 449 263 528 280 Fig.~3.9
+124 Section-Header The Frobenius reciprocity theorem
+129 Footnote 124 876 877 960 * The relation with the definition of tensor product gi
+129 Footnote * The relation with the definition of tensor product given i
+139 Diagram 193 50 775 287 
+139 Caption 470 300 500 320 (a)
+139 Diagram 226 335 775 567 
+139 Caption 470 580 500 600 (b)
+139 Diagram 305 635 640 850 
+139 Caption 470 865 500 885 (c)
+139 Caption 430 895 530 920 Fig.~3.10
+140 Caption 146 58 258 76 Table~20.
+140 Table 144 85 845 208 \begin{tabular}{cccc}
+Group & Number of eigenvalues & I
+150 Section-Header Examples
+152 Image 177 54 811 252 
+152 Caption 452 271 540 289 Fig.~3.11
+153 Caption 342 60 449 78 Table~21.
+153 Table 342 89 652 248 \begin{tabular}{ccccc}
+& $e$ & $R_1$ & $R_2$ & $R_3$ \\
+153 Section-Header \textbf{Example~The irreducible representation of $D_4$}
+153 Diagram 338 881 655 929 
+153 Caption 458 941 548 959 Fig.~3.12
+154 Caption 341 60 447 77 Table~22.
+154 Table 341 91 652 195 \begin{tabular}{ccccc}
+& $\chi_0$ & $\chi_1$ & $\chi_2$
+155 Caption 397 61 504 79 Table~23.
+155 Table 397 92 587 197 \begin{tabular}{ccc}
+$e$ & $\alpha_1$ \\
+$\rho_1$ & 1 &
+155 Caption 397 234 504 252 Table~24.
+155 Table 397 264 925 375 \begin{tabular}{ccc}
+$R_1$ & $\alpha_1$ \\
+3 & -1 & 1 \
+156 Caption 404 62 511 80 Table~25.
+156 Table 404 90 593 195 \begin{tabular}{ccc}
+& $R_1$ & $\alpha_1$ \\
+1 & 1 & 1 
+156 Caption 29 275 137 293 Table~26.
+156 Table 29 303 967 515 \begin{tabular}{cccccc}
+& $e$ & $R_1, R_3$ & $R_2$ & $\
+158 Image 297 670 686 932 
+158 Caption 452 940 544 959 Fig.~3.13
+159 Caption 219 59 326 77 Table~27.
+159 Table 219 87 687 470 \begin{tabular}{cc}
+Orbit & Representative point \\
+$m^
+161 Caption 167 59 274 77 Table~28.
+161 Table 167 87 820 459 \begin{tabular}{ccc}
+Orbit & Representative point & Lit
+169 Caption 21 55 131 73 Table~29.
+169 Table 21 82 967 363 \begin{tabular}{ccc}
+& For $m^2 > 0$ & For $m^2 = 0$ \\
+169 Image 373 811 612 928 
+169 Caption 449 936 541 954 Fig.~3.14
+175 Section-Header Summary of the relation between the \emph{Pin} groups and the discrete
+3 through 185

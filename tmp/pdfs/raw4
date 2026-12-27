@@ -1,0 +1,63 @@
+186 omitting title COMPACT GROUPS AND LIE GROUPS
+193 Section-Header Peter--Weyl theorem
+199 Section-Header Lemma 4.1
+205 Diagram 208 49 770 634 
+205 Caption 444 645 521 664 Fig.~4.1
+209 Caption 147 63 261 81 Table~30.
+209 Table 147 91 832 468 \begin{tabular}{ccc}
+$n$ & $l$ & $R_{n,l}$ \\
+1 & 0 & $
+210 Diagram 246 46 753 288 
+210 Caption 456 296 534 314 \textbf{Fig.~4.2}
+210 Diagram 229 661 766 931 
+210 Caption 456 937 534 955 \textbf{Fig.~4.3}
+211 Figure 41 214 954 931 
+211 Caption 454 938 533 957 Fig.~4.4
+213 Diagram 243 680 745 928 
+213 Caption 451 938 530 957 Fig.~4.5
+214 Diagram 149 50 854 767 
+214 Caption 458 781 534 795 Fig.~4.6
+216 Diagram 154 44 848 374 
+216 Caption 461 386 541 403 Fig.~4.8
+217 Figure 150 46 843 376 
+217 Caption 454 386 533 403 Fig.~4.9
+217 Figure 253 455 736 650 
+217 Caption 450 659 541 677 Fig.~4.10
+221 Caption 444 939 533 958 Fig.~4.11
+223 Figure 159 49 811 467 
+223 Caption 443 477 534 495 Fig.~4.12
+224 Figure 292 51 709 259 
+224 Caption 455 269 547 287 Fig.~4.13
+224 Figure 166 331 828 484 
+224 Caption 455 500 547 517 Fig.~4.14
+225 Figure 338 49 647 258 
+225 Caption 447 269 539 287 Fig.~4.15
+225 Caption 228 311 336 330 Table~31.
+225 Table 226 338 755 481 \begin{tabular}{ccc}
+Level & Energy & Dimension of eige
+225 Caption 272 510 387 528 Table~32.
+225 Table 272 537 707 756 \begin{tabular}{cc}
+Degeneracy of $k$th level & Total n
+226 Diagram 108 246 897 932 
+226 Caption 454 941 544 960 Fig.~4.16
+227 Caption 52 57 167 75 Table~33.
+227 Table 52 85 926 457 
+234 Figure 171 52 823 310 
+234 Caption 443 320 534 337 Fig.~4.17
+237 Caption 28 58 260 80 Table~34. $j_1 = j_2 = \frac{1}{2}$
+237 Table 28 87 714 255 \begin{tabular}{ccccccc}
+&  & $J$ & 1 & 1 & 0 & 1 \\
+
+ 
+237 Caption 26 279 286 302 Table~35. $j_1 = 1, j_2 = \frac{1}{2}$
+237 Table 28 309 963 523 \begin{tabular}{ccccccccc}
+&  & $J$ & $3/2$ & $3/2$ & $
+237 Section-Header Clebsch--Gordan coefficients
+238 Caption 27 57 260 78 Table~36. $j_1 = j_2 = 1$
+238 Table 27 85 967 364 \begin{tabular}{ccccccccccc}
+&  & $J$ & 2 & 2 & 1 & 2 &
+238 Caption 27 410 292 434 Table~37. $j_1 = \frac{3}{2}, j_2 = \frac{1}{2}$
+238 Table 27 440 967 704 \begin{tabular}{ccccccccccc}
+&  & $J$ & 2 & 2 & 1 & 2 &
+256 Section-Header \textbf{Proposition 11.1}
+4 through 259

@@ -3,106 +3,184 @@ scan	folio	title	section	anchor_pdf	first_pdf	last_pdf	file	line	tags	drawings	a
 2	ii	Blank		4	4	4	publication.tex	9			0
 3	iii	Title		5	5	5	publication.tex	11		press-shield	70.9
 4	iv	Copyright		6	6	6	publication.tex	36			70.9
-5	v	Contents		7	7	7	main.tex				0
-6	vi	Contents		7	7	7	main.tex				0
-7	vii	Contents		7	7	7	main.tex				0
-8	viii	Blank		8	8	8	main.tex				0
-9	ix	Preface		9	9	9	preface.tex	2			176.1
-10	x	Preface		9	9	10	preface.tex	39			676.4
-11	xi	Preface		10	10	11	preface.tex	89			655.5
-12	xii	Preface		11	11	12	preface.tex	140			591.1
-13	xiii	Preface		12	12	13	preface.tex	189		preface-signature	591.1
-14	xiv	Blank		14	14	14	main.tex				0
-15	1	Basic definitions and examples	1.1	15	15	15	chapter1.tex	1			220.3
-16	2	Basic definitions and examples	1.1	15	15	16	chapter1.tex	24			720.5
-17	3	Basic definitions and examples	1.1	16	16	17	chapter1.tex	51			659.9
-18	4	Basic definitions and examples	1.1	17	17	18	chapter1.tex	69		Table 1,Table 2	599.6
-19	5	Basic definitions and examples	1.1	18	18	19	chapter1.tex	108		Fig. 1.1	337.0
-20	6	Basic definitions and examples	1.2	19	19	20	chapter1.tex	130		Fig. 1.2	276.6
-21	7	Basic definitions and examples	1.2	20	20	21	chapter1.tex	155			263.9
-22	8	Basic definitions and examples	1.2	21	21	22	chapter1.tex	175			168.0
-23	9	Basic definitions and examples	1.2	22	22	23	chapter1.tex	199			150.0
-24	10	Basic definitions and examples	1.2	23	23	24	chapter1.tex	223			198.5
-25	11	Basic definitions and examples	1.2	24	24	24	chapter1.tex	247			197.8
-26	12	Basic definitions and examples	1.3	25	25	25	chapter1.tex	270			82.8
-27	13	Basic definitions and examples	1.3	25	25	26	chapter1.tex	295		Fig. 1.3	727.7
-28	14	Basic definitions and examples	1.4	26	26	27	chapter1.tex	313			726.5
-29	15	Basic definitions and examples	1.4	27	27	28	chapter1.tex	330			663.1
-30	16	Basic definitions and examples	1.5	28	28	29	chapter1.tex	367		Fig. 1.4	582.9
-31	17	Basic definitions and examples	1.5	29	29	30	chapter1.tex	385			547.9
-32	18	Basic definitions and examples	1.5	30	30	32	chapter1.tex	398		Fig. 1.5,Fig. 1.6	467.7
-33	19	Basic definitions and examples	1.5	32	32	33	chapter1.tex	415		Fig. 1.7	100.3
-34	20	Basic definitions and examples	1.5	33	33	34	chapter1.tex	416		Fig. 1.7 (cont.)	142.1
-35	21	Basic definitions and examples	1.6	34	34	35	chapter1.tex	422	6.1	Fig. 1.8	140.6
-36	22	Basic definitions and examples	1.6	35	35	36	chapter1.tex	439		Fig. 1.9	253.9
-37	23	Basic definitions and examples	1.6	36	36	37	chapter1.tex	456		Fig. 1.10	241.7
-38	24	Basic definitions and examples	1.7	36	36	37	chapter1.tex	463			689.6
-39	25	Basic definitions and examples	1.7	38	38	39	chapter1.tex	487	*	projections,restrictions,fibres	82.8
-40	26	Basic definitions and examples	1.7	39	39	39	chapter1.tex	511			111.7
-41	27	Basic definitions and examples	1.8	39	39	40	chapter1.tex	535			738.7
-42	28	Basic definitions and examples	1.8	40	40	41	chapter1.tex	561			660.1
-43	29	Basic definitions and examples	1.8	41	41	42	chapter1.tex	592			551.4
-44	30	Basic definitions and examples	1.8	42	42	43	chapter1.tex	619		Fig. 1.11	682.6
-45	31	Basic definitions and examples	1.8	43	43	44	chapter1.tex	628		Table 3	398.1
-46	32	Basic definitions and examples	1.8	44	44	45	chapter1.tex	651			314.0
-47	33	Basic definitions and examples	1.9	45	45	46	chapter1.tex	672			270.6
-48	34	Basic definitions and examples	1.9	46	46	47	chapter1.tex	687		Fig. 1.12,Fig. 1.13	169.5
-49	35	Basic definitions and examples	1.9	47	47	48	chapter1.tex	713			160.0
-50	36	Basic definitions and examples	1.9	48	48	48	chapter1.tex	737			111.7
-51	37	Basic definitions and examples	1.9	48	48	49	chapter1.tex	756		Fig. 1.14	733.8
-52	38	Basic definitions and examples	1.9	49	49	50	chapter1.tex	770		Fig. 1.15	698.5
-53	39	Basic definitions and examples	1.9	50	50	51	chapter1.tex	789		Fig. 1.16,Fig. 1.17,Fig. 1.18	641.0
-54	40	Basic definitions and examples	1.9	50	50	52	chapter1.tex	804		Table 4	771.0
-55	41	Basic definitions and examples	1.9	52	52	54	chapter1.tex	838			386.2
-56	42	Basic definitions and examples	1.9	54	54	55	chapter1.tex	845		Fig. 1.19	95.2
-57	43	Basic definitions and examples	1.10	55	55	56	chapter1.tex	849		Fig. 1.19 (cont.)	117.4
-58	44	Basic definitions and examples	1.10	56	56	57	chapter1.tex	855		Fig. 1.19 (cont.)	117.4
-59	45	Basic definitions and examples	1.10	57	57	58	chapter1.tex	857			239.7
-60	46	Basic definitions and examples	1.10	58	58	58	chapter1.tex	876			140.6
-61	47	Basic definitions and examples	1.10	58	58	59	chapter1.tex	885			732.9
-62	48	Representation theory of finite groups	2.1	60	60	60	chapter2.tex	1			242.2
-63	49	Representation theory of finite groups	2.1	60	60	61	chapter2.tex	18			737.8
-64	50	Representation theory of finite groups	2.1	61	61	62	chapter2.tex	40			669.9
-65	51	Representation theory of finite groups	2.1	62	62	63	chapter2.tex	56			614.8
-66	52	Representation theory of finite groups	2.2	63	63	64	chapter2.tex	71			525.9
-67	53	Representation theory of finite groups	2.2	64	64	65	chapter2.tex	90			488.2
-68	54	Representation theory of finite groups	2.2	65	65	66	chapter2.tex	108			433.4
-69	55	Representation theory of finite groups	2.3	66	66	67	chapter2.tex	121			314.3
-70	56	Representation theory of finite groups	2.3	67	67	68	chapter2.tex	148	3.1,3.2		246.2
-71	57	Representation theory of finite groups	2.3	68	68	68	chapter2.tex	175	3.3,3.4	Table 5	226.9
-72	58	Representation theory of finite groups	2.4	68	68	69	chapter2.tex	198	4.1,4.2,4.3,4.4,4.5,4.6,4.7		715.9
-73	59	Representation theory of finite groups	2.4	69	69	70	chapter2.tex	225	4.8,4.9,4.10		667.9
-74	60	Representation theory of finite groups	2.5	70	70	71	chapter2.tex	255	4.11		666.0
-75	61	Representation theory of finite groups	2.5	71	71	72	chapter2.tex	280		vertex-f,vertex-af,vertex-constant,vertex-alternating,vertex-f1,vertex-f2	591.2
-76	62	Representation theory of finite groups	2.5	72	72	73	chapter2.tex	300	5.1		490.1
-77	63	Representation theory of finite groups	2.5	73	73	74	chapter2.tex	321			466.0
-78	64	Representation theory of finite groups	2.6	74	74	75	chapter2.tex	349	5.2,5.3	orbit-splitting	420.2
-79	65	Representation theory of finite groups	2.6	75	75	76	chapter2.tex	371	6.1,6.2		275.6
-80	66	Representation theory of finite groups	2.6	76	76	77	chapter2.tex	394			223.9
-81	67	Representation theory of finite groups	2.6	77	77	78	chapter2.tex	419			163.0
-82	68	Representation theory of finite groups	2.6	78	78	78	chapter2.tex	455	6.3,6.4,6.5		129.5
-83	69	Representation theory of finite groups	2.7	79	79	79	chapter2.tex	479	6.6,6.7,7.1,7.2		82.8
-84	70	Representation theory of finite groups	2.7	79	79	80	chapter2.tex	504		Table 6	742.1
-85	71	Representation theory of finite groups	2.7	80	80	81	chapter2.tex	533	7.3,7.4	Table 7	671.7
-86	72	Representation theory of finite groups	2.7	81	81	82	chapter2.tex	568		Table 8	592.4
-87	73	Representation theory of finite groups	2.7	82	82	83	chapter2.tex	595		Table 9,Table 10,Table 11	517.5
-88	74	Representation theory of finite groups	2.7	83	83	84	chapter2.tex	649		Table 12,Fig. 2.1	445.3
-89	75	Representation theory of finite groups	2.7	84	84	85	chapter2.tex	677		Table 13	319.1
-90	76	Representation theory of finite groups	2.8	85	85	86	chapter2.tex	711		hexagon-function	222.3
-91	77	Representation theory of finite groups	2.8	86	86	87	chapter2.tex	728			187.4
-92	78	Representation theory of finite groups	2.8	87	87	87	chapter2.tex	748		young-78-1	140.6
-93	79	Representation theory of finite groups	2.8	88	88	88	chapter2.tex	770		young-79-1,partitions-six	82.8
-94	80	Representation theory of finite groups	2.8	88	88	89	chapter2.tex	785		young-80-1,young-80-2,young-80-3,young-80-4	664.5
-95	81	Representation theory of finite groups	2.8	89	89	90	chapter2.tex	801		young-81-1	625.5
-96	82	Representation theory of finite groups	2.8	90	90	91	chapter2.tex	816		young-82-1,young-82-2,young-82-3,young-82-4,young-82-5	519.6
-97	83	Representation theory of finite groups	2.8	91	91	92	chapter2.tex	845		young-83-1,young-83-2,young-83-3,young-83-4	516.5
-98	84	Representation theory of finite groups	2.8	92	92	93	chapter2.tex	872		young-84-1	391.0
-99	85	Representation theory of finite groups	2.8	93	93	94	chapter2.tex	896			269.9
-100	86	Representation theory of finite groups	2.8	94	94	95	chapter2.tex	924		young-86-1,young-86-2	225.2
-101	87	Representation theory of finite groups	2.8	95	95	95	chapter2.tex	951		young-87-1,young-87-2,young-87-3,young-87-4,young-87-5,young-87-6,young-87-7,young-87-8	99.7
-102	88	Representation theory of finite groups	2.8	95	95	96	chapter2.tex	972		young-88-1,young-88-2,young-88-3,young-88-4,young-88-5,young-88-6	749.5
-103	89	Representation theory of finite groups	2.8	96	96	97	chapter2.tex	999		young-89-1,young-89-2,young-89-3,young-89-4,young-89-5	728.6
-104	90	Representation theory of finite groups	2.8	97	97	98	chapter2.tex	1019		young-90-1,young-90-2,young-90-3,young-90-4,young-90-5,young-90-6,young-90-7	657.1
-105	91	Representation theory of finite groups	2.8	98	98	99	chapter2.tex	1040		young-91-1,young-91-2,young-91-3,young-91-4,young-91-5	555.5
-106	92	Representation theory of finite groups	2.8	99	99	100	chapter2.tex	1071		Table 14,Table 15,Table 16	490.8
-107	93	Representation theory of finite groups	2.8	100	100	101	chapter2.tex	1135		Table 17	771.0
+5	v	Contents		7	7	8	main.tex				0
+6	vi	Contents		8	8	8	main.tex				0
+7	vii	Contents		8	8	8	main.tex				0
+8	viii	Blank		9	9	9	main.tex				0
+9	ix	Preface		10	10	10	preface.tex	2			176.1
+10	x	Preface		10	10	11	preface.tex	39			676.4
+11	xi	Preface		11	11	12	preface.tex	89			655.5
+12	xii	Preface		12	12	13	preface.tex	140			591.1
+13	xiii	Preface		13	13	14	preface.tex	189		preface-signature	591.1
+14	xiv	Blank		15	15	15	main.tex				0
+15	1	Basic definitions and examples	1.1	16	16	16	chapter1.tex	1			220.3
+16	2	Basic definitions and examples	1.1	16	16	17	chapter1.tex	24			720.5
+17	3	Basic definitions and examples	1.1	17	17	18	chapter1.tex	51			659.9
+18	4	Basic definitions and examples	1.1	18	18	19	chapter1.tex	69		Table 1,Table 2	599.6
+19	5	Basic definitions and examples	1.1	19	19	20	chapter1.tex	108		Fig. 1.1	337.0
+20	6	Basic definitions and examples	1.2	20	20	21	chapter1.tex	130		Fig. 1.2	276.6
+21	7	Basic definitions and examples	1.2	21	21	22	chapter1.tex	155			263.9
+22	8	Basic definitions and examples	1.2	22	22	23	chapter1.tex	175			168.0
+23	9	Basic definitions and examples	1.2	23	23	24	chapter1.tex	199			150.0
+24	10	Basic definitions and examples	1.2	24	24	25	chapter1.tex	223			198.5
+25	11	Basic definitions and examples	1.2	25	25	25	chapter1.tex	247			197.8
+26	12	Basic definitions and examples	1.3	26	26	26	chapter1.tex	270			82.8
+27	13	Basic definitions and examples	1.3	26	26	27	chapter1.tex	295		Fig. 1.3	727.7
+28	14	Basic definitions and examples	1.4	27	27	28	chapter1.tex	313			726.5
+29	15	Basic definitions and examples	1.4	28	28	29	chapter1.tex	330			663.1
+30	16	Basic definitions and examples	1.5	29	29	30	chapter1.tex	367		Fig. 1.4	582.9
+31	17	Basic definitions and examples	1.5	30	30	31	chapter1.tex	385			547.9
+32	18	Basic definitions and examples	1.5	31	31	33	chapter1.tex	398		Fig. 1.5,Fig. 1.6	467.7
+33	19	Basic definitions and examples	1.5	33	33	34	chapter1.tex	415		Fig. 1.7	100.3
+34	20	Basic definitions and examples	1.5	34	34	35	chapter1.tex	416		Fig. 1.7 (cont.)	142.1
+35	21	Basic definitions and examples	1.6	35	35	36	chapter1.tex	422	6.1	Fig. 1.8	140.6
+36	22	Basic definitions and examples	1.6	36	36	37	chapter1.tex	439		Fig. 1.9	253.9
+37	23	Basic definitions and examples	1.6	37	37	38	chapter1.tex	456		Fig. 1.10	241.7
+38	24	Basic definitions and examples	1.7	37	37	38	chapter1.tex	463			689.6
+39	25	Basic definitions and examples	1.7	39	39	40	chapter1.tex	487	*	projections,restrictions,fibres	82.8
+40	26	Basic definitions and examples	1.7	40	40	40	chapter1.tex	511			111.7
+41	27	Basic definitions and examples	1.8	40	40	41	chapter1.tex	535			738.7
+42	28	Basic definitions and examples	1.8	41	41	42	chapter1.tex	561			660.1
+43	29	Basic definitions and examples	1.8	42	42	43	chapter1.tex	592			551.4
+44	30	Basic definitions and examples	1.8	43	43	44	chapter1.tex	619		Fig. 1.11	682.6
+45	31	Basic definitions and examples	1.8	44	44	45	chapter1.tex	628		Table 3	398.1
+46	32	Basic definitions and examples	1.8	45	45	46	chapter1.tex	651			314.0
+47	33	Basic definitions and examples	1.9	46	46	47	chapter1.tex	672			270.6
+48	34	Basic definitions and examples	1.9	47	47	48	chapter1.tex	687		Fig. 1.12,Fig. 1.13	169.5
+49	35	Basic definitions and examples	1.9	48	48	49	chapter1.tex	713			160.0
+50	36	Basic definitions and examples	1.9	49	49	49	chapter1.tex	737			111.7
+51	37	Basic definitions and examples	1.9	49	49	50	chapter1.tex	756		Fig. 1.14	733.8
+52	38	Basic definitions and examples	1.9	50	50	51	chapter1.tex	770		Fig. 1.15	698.5
+53	39	Basic definitions and examples	1.9	51	51	52	chapter1.tex	789		Fig. 1.16,Fig. 1.17,Fig. 1.18	641.0
+54	40	Basic definitions and examples	1.9	51	51	53	chapter1.tex	804		Table 4	771.0
+55	41	Basic definitions and examples	1.9	53	53	55	chapter1.tex	838			386.2
+56	42	Basic definitions and examples	1.9	55	55	56	chapter1.tex	845		Fig. 1.19	95.2
+57	43	Basic definitions and examples	1.10	56	56	57	chapter1.tex	849		Fig. 1.19 (cont.)	117.4
+58	44	Basic definitions and examples	1.10	57	57	58	chapter1.tex	855		Fig. 1.19 (cont.)	117.4
+59	45	Basic definitions and examples	1.10	58	58	59	chapter1.tex	857			239.7
+60	46	Basic definitions and examples	1.10	59	59	59	chapter1.tex	876			140.6
+61	47	Basic definitions and examples	1.10	59	59	60	chapter1.tex	885			732.9
+62	48	Representation theory of finite groups	2.1	61	61	61	chapter2.tex	1			242.2
+63	49	Representation theory of finite groups	2.1	61	61	62	chapter2.tex	18			737.8
+64	50	Representation theory of finite groups	2.1	62	62	63	chapter2.tex	40			669.9
+65	51	Representation theory of finite groups	2.1	63	63	64	chapter2.tex	56			614.8
+66	52	Representation theory of finite groups	2.2	64	64	65	chapter2.tex	71			525.9
+67	53	Representation theory of finite groups	2.2	65	65	66	chapter2.tex	90			488.2
+68	54	Representation theory of finite groups	2.2	66	66	67	chapter2.tex	108			433.4
+69	55	Representation theory of finite groups	2.3	67	67	68	chapter2.tex	121			314.3
+70	56	Representation theory of finite groups	2.3	68	68	69	chapter2.tex	148	3.1,3.2		246.2
+71	57	Representation theory of finite groups	2.3	69	69	69	chapter2.tex	175	3.3,3.4	Table 5	226.9
+72	58	Representation theory of finite groups	2.4	69	69	70	chapter2.tex	198	4.1,4.2,4.3,4.4,4.5,4.6,4.7		715.9
+73	59	Representation theory of finite groups	2.4	70	70	71	chapter2.tex	225	4.8,4.9,4.10		667.9
+74	60	Representation theory of finite groups	2.5	71	71	72	chapter2.tex	255	4.11		666.0
+75	61	Representation theory of finite groups	2.5	72	72	73	chapter2.tex	280		vertex-f,vertex-af,vertex-constant,vertex-alternating,vertex-f1,vertex-f2	591.2
+76	62	Representation theory of finite groups	2.5	73	73	74	chapter2.tex	300	5.1		490.1
+77	63	Representation theory of finite groups	2.5	74	74	75	chapter2.tex	321			466.0
+78	64	Representation theory of finite groups	2.6	75	75	76	chapter2.tex	349	5.2,5.3	orbit-splitting	420.2
+79	65	Representation theory of finite groups	2.6	76	76	77	chapter2.tex	371	6.1,6.2		275.6
+80	66	Representation theory of finite groups	2.6	77	77	78	chapter2.tex	394			223.9
+81	67	Representation theory of finite groups	2.6	78	78	79	chapter2.tex	419			163.0
+82	68	Representation theory of finite groups	2.6	79	79	79	chapter2.tex	455	6.3,6.4,6.5		129.5
+83	69	Representation theory of finite groups	2.7	80	80	80	chapter2.tex	479	6.6,6.7,7.1,7.2		82.8
+84	70	Representation theory of finite groups	2.7	80	80	81	chapter2.tex	504		Table 6	742.1
+85	71	Representation theory of finite groups	2.7	81	81	82	chapter2.tex	533	7.3,7.4	Table 7	671.7
+86	72	Representation theory of finite groups	2.7	82	82	83	chapter2.tex	568		Table 8	592.4
+87	73	Representation theory of finite groups	2.7	83	83	84	chapter2.tex	595		Table 9,Table 10,Table 11	517.5
+88	74	Representation theory of finite groups	2.7	84	84	85	chapter2.tex	649		Table 12,Fig. 2.1	445.3
+89	75	Representation theory of finite groups	2.7	85	85	86	chapter2.tex	677		Table 13	319.1
+90	76	Representation theory of finite groups	2.8	86	86	87	chapter2.tex	711		hexagon-function	222.3
+91	77	Representation theory of finite groups	2.8	87	87	88	chapter2.tex	728			187.4
+92	78	Representation theory of finite groups	2.8	88	88	88	chapter2.tex	748		young-78-1	140.6
+93	79	Representation theory of finite groups	2.8	89	89	89	chapter2.tex	770		young-79-1,partitions-six	82.8
+94	80	Representation theory of finite groups	2.8	89	89	90	chapter2.tex	785		young-80-1,young-80-2,young-80-3,young-80-4	664.5
+95	81	Representation theory of finite groups	2.8	90	90	91	chapter2.tex	801		young-81-1	625.5
+96	82	Representation theory of finite groups	2.8	91	91	92	chapter2.tex	816		young-82-1,young-82-2,young-82-3,young-82-4,young-82-5	519.6
+97	83	Representation theory of finite groups	2.8	92	92	93	chapter2.tex	845		young-83-1,young-83-2,young-83-3,young-83-4	516.5
+98	84	Representation theory of finite groups	2.8	93	93	94	chapter2.tex	872		young-84-1	391.0
+99	85	Representation theory of finite groups	2.8	94	94	95	chapter2.tex	896			269.9
+100	86	Representation theory of finite groups	2.8	95	95	96	chapter2.tex	924		young-86-1,young-86-2	225.2
+101	87	Representation theory of finite groups	2.8	96	96	96	chapter2.tex	951		young-87-1,young-87-2,young-87-3,young-87-4,young-87-5,young-87-6,young-87-7,young-87-8	99.7
+102	88	Representation theory of finite groups	2.8	96	96	97	chapter2.tex	972		young-88-1,young-88-2,young-88-3,young-88-4,young-88-5,young-88-6	749.5
+103	89	Representation theory of finite groups	2.8	97	97	98	chapter2.tex	999		young-89-1,young-89-2,young-89-3,young-89-4,young-89-5	728.6
+104	90	Representation theory of finite groups	2.8	98	98	99	chapter2.tex	1019		young-90-1,young-90-2,young-90-3,young-90-4,young-90-5,young-90-6,young-90-7	657.1
+105	91	Representation theory of finite groups	2.8	99	99	100	chapter2.tex	1040		young-91-1,young-91-2,young-91-3,young-91-4,young-91-5	555.5
+106	92	Representation theory of finite groups	2.8	100	100	101	chapter2.tex	1071		Table 14,Table 15,Table 16	490.8
+107	93	Representation theory of finite groups	2.8	101	101	102	chapter2.tex	1135		Table 17	771.0
+108	94	Molecular vibrations and homogeneous vector bundles	3.1	103	103	103	chapter3.tex	1			242.2
+109	95	Molecular vibrations and homogeneous vector bundles	3.1	103	103	104	chapter3.tex	15		Fig. 3.1	638.6
+110	96	Molecular vibrations and homogeneous vector bundles	3.1	104	104	105	chapter3.tex	36		Table 18	525.4
+111	97	Molecular vibrations and homogeneous vector bundles	3.2	105	105	106	chapter3.tex	60		Fig. 3.2	461.4
+112	98	Molecular vibrations and homogeneous vector bundles	3.2	106	106	107	chapter3.tex	79		Fig. 3.3	182.0
+113	99	Molecular vibrations and homogeneous vector bundles	3.2	107	107	108	chapter3.tex	94		Fig. 3.4,three-displacements	360.8
+114	100	Molecular vibrations and homogeneous vector bundles	3.2	108	108	109	chapter3.tex	115	2.1	Fig. 3.5	366.3
+115	101	Molecular vibrations and homogeneous vector bundles	3.2	109	109	110	chapter3.tex	142	2.2	Fig. 3.6	155.1
+116	102	Molecular vibrations and homogeneous vector bundles	3.2	110	110	111	chapter3.tex	163	2.3,2.4	Table 19	154.8
+117	103	Molecular vibrations and homogeneous vector bundles	3.2	111	111	112	chapter3.tex	191		Fig. 3.7	294.5
+118	104	Molecular vibrations and homogeneous vector bundles	3.3	111	111	113	chapter3.tex	212		Fig. 3.8	709.0
+119	105	Molecular vibrations and homogeneous vector bundles	3.3	113	113	114	chapter3.tex	229	3.1_r,3.1_χ		399.0
+120	106	Molecular vibrations and homogeneous vector bundles	3.3	114	114	115	chapter3.tex	253	3.2		354.8
+121	107	Molecular vibrations and homogeneous vector bundles	3.3	115	115	116	chapter3.tex	276		Fig. 3.9	301.9
+122	108	Molecular vibrations and homogeneous vector bundles	3.3	116	116	117	chapter3.tex	301	3.3		295.6
+123	109	Molecular vibrations and homogeneous vector bundles	3.3	117	117	118	chapter3.tex	319	3.4,3.5,3.6		190.8
+124	110	Molecular vibrations and homogeneous vector bundles	3.3	118	118	119	chapter3.tex	346			176.9
+125	111	Molecular vibrations and homogeneous vector bundles	3.3	119	119	119	chapter3.tex	369	3.7	reciprocity	97.3
+126	112	Molecular vibrations and homogeneous vector bundles	3.4	119	119	120	chapter3.tex	394	3.8,3.9		756.6
+127	113	Molecular vibrations and homogeneous vector bundles	3.4	120	120	121	chapter3.tex	422	4.1		690.6
+128	114	Molecular vibrations and homogeneous vector bundles	3.4	121	121	122	chapter3.tex	445			612.3
+129	115	Molecular vibrations and homogeneous vector bundles	3.5	122	122	123	chapter3.tex	460			545.1
+130	116	Molecular vibrations and homogeneous vector bundles	3.6	123	123	124	chapter3.tex	485			465.9
+131	117	Molecular vibrations and homogeneous vector bundles	3.6	124	124	125	chapter3.tex	501			431.5
+132	118	Molecular vibrations and homogeneous vector bundles	3.6	125	125	126	chapter3.tex	516			381.2
+133	119	Molecular vibrations and homogeneous vector bundles	3.6	126	126	127	chapter3.tex	537	6.1		286.6
+134	120	Molecular vibrations and homogeneous vector bundles	3.6	127	127	128	chapter3.tex	562	6.2,6.3		222.3
+135	121	Molecular vibrations and homogeneous vector bundles	3.6	128	128	129	chapter3.tex	588	6.4,6.5,6.6		214.3
+136	122	Molecular vibrations and homogeneous vector bundles	3.6	129	129	129	chapter3.tex	603	6.7		126.2
+137	123	Molecular vibrations and homogeneous vector bundles	3.6	129	129	130	chapter3.tex	618			747.3
+138	124	Molecular vibrations and homogeneous vector bundles	3.6	130	130	132	chapter3.tex	641			686.8
+139	125	Molecular vibrations and homogeneous vector bundles	3.6	132	132	132	chapter3.tex	660		Fig. 3.10	120.8
+140	126	Molecular vibrations and homogeneous vector bundles	3.6	133	133	133	chapter3.tex	667		Table 20	70.9
+141	127	Molecular vibrations and homogeneous vector bundles	3.6	133	133	134	chapter3.tex	697			653.6
+142	128	Molecular vibrations and homogeneous vector bundles	3.6	134	134	135	chapter3.tex	720	6.8,6.9,6.10		588.0
+143	129	Molecular vibrations and homogeneous vector bundles	3.7	135	135	136	chapter3.tex	743	6.11,6.12		575.5
+144	130	Molecular vibrations and homogeneous vector bundles	3.7	136	136	137	chapter3.tex	758			491.2
+145	131	Molecular vibrations and homogeneous vector bundles	3.7	137	137	138	chapter3.tex	784			431.6
+146	132	Molecular vibrations and homogeneous vector bundles	3.7	138	138	139	chapter3.tex	806	7.1		389.8
+147	133	Molecular vibrations and homogeneous vector bundles	3.7	139	139	140	chapter3.tex	824	7.2		353.6
+148	134	Molecular vibrations and homogeneous vector bundles	3.7	140	140	141	chapter3.tex	839	7.3		294.3
+149	135	Molecular vibrations and homogeneous vector bundles	3.8	141	141	142	chapter3.tex	858	8.1		198.4
+150	136	Molecular vibrations and homogeneous vector bundles	3.8	142	142	142	chapter3.tex	885	8.2,8.3		97.3
+151	137	Molecular vibrations and homogeneous vector bundles	3.8	142	142	143	chapter3.tex	910	8.4		701.3
+152	138	Molecular vibrations and homogeneous vector bundles	3.8	143	143	144	chapter3.tex	935		Fig. 3.11	627.3
+153	139	Molecular vibrations and homogeneous vector bundles	3.8	144	144	145	chapter3.tex	960		Table 21,Fig. 3.12	559.7
+154	140	Molecular vibrations and homogeneous vector bundles	3.8	145	145	146	chapter3.tex	997		Table 22	325.2
+155	141	Molecular vibrations and homogeneous vector bundles	3.8	146	146	147	chapter3.tex	1035	8.5	Table 23,Table 24	265.6
+156	142	Molecular vibrations and homogeneous vector bundles	3.8	147	147	147	chapter3.tex	1077	8.6,8.7,8.8,8.9	Table 25,Table 26	223.1
+157	143	Molecular vibrations and homogeneous vector bundles	3.9	147	147	148	chapter3.tex	1118	9.1,9.2,9.3		771.0
+158	144	Molecular vibrations and homogeneous vector bundles	3.9	148	148	149	chapter3.tex	1141		Fig. 3.13	727.7
+159	145	Molecular vibrations and homogeneous vector bundles	3.9	149	149	150	chapter3.tex	1165		Table 27	463.3
+160	146	Molecular vibrations and homogeneous vector bundles	3.9	150	150	151	chapter3.tex	1196			626.3
+161	147	Molecular vibrations and homogeneous vector bundles	3.9	151	151	152	chapter3.tex	1219		Table 28	560.4
+162	148	Molecular vibrations and homogeneous vector bundles	3.9	152	152	153	chapter3.tex	1250			517.1
+163	149	Molecular vibrations and homogeneous vector bundles	3.9	153	153	154	chapter3.tex	1263			444.0
+164	150	Molecular vibrations and homogeneous vector bundles	3.10	154	154	155	chapter3.tex	1274			357.3
+165	151	Molecular vibrations and homogeneous vector bundles	3.10	155	155	156	chapter3.tex	1293	10.1		274.9
+166	152	Molecular vibrations and homogeneous vector bundles	3.10	156	156	157	chapter3.tex	1321	10.2,10.3a,10.3b		194.1
+167	153	Molecular vibrations and homogeneous vector bundles	3.10	157	157	157	chapter3.tex	1345	10.4a,10.4b		164.9
+168	154	Molecular vibrations and homogeneous vector bundles	3.10	158	158	158	chapter3.tex	1361	10.5a,10.5b,10.6b,10.6a		88.8
+169	155	Molecular vibrations and homogeneous vector bundles	3.10	158	158	159	chapter3.tex	1380		Table 29,Fig. 3.14	726.4
+170	156	Molecular vibrations and homogeneous vector bundles	3.10	159	159	160	chapter3.tex	1404			512.6
+171	157	Molecular vibrations and homogeneous vector bundles	3.10	160	160	161	chapter3.tex	1419			602.9
+172	158	Molecular vibrations and homogeneous vector bundles	3.10	161	161	162	chapter3.tex	1433			554.3
+173	159	Molecular vibrations and homogeneous vector bundles	3.10	162	162	163	chapter3.tex	1444			485.1
+174	160	Molecular vibrations and homogeneous vector bundles	3.10	163	163	164	chapter3.tex	1462			412.3
+175	161	Molecular vibrations and homogeneous vector bundles	3.11	164	164	165	chapter3.tex	1488	11.1,11.2,11.3		241.6
+176	162	Molecular vibrations and homogeneous vector bundles	3.11	165	165	166	chapter3.tex	1510	11.4,11.5,11.6		135.6
+177	163	Molecular vibrations and homogeneous vector bundles	3.11	166	166	166	chapter3.tex	1534	11.7,11.8		131.8
+178	164	Molecular vibrations and homogeneous vector bundles	3.11	167	167	167	chapter3.tex	1554	11.9,11.10,11.11		82.8
+179	165	Molecular vibrations and homogeneous vector bundles	3.11	167	167	168	chapter3.tex	1582			718.4
+180	166	Molecular vibrations and homogeneous vector bundles	3.11	168	168	169	chapter3.tex	1598	11.12,11.13,11.14	young-166-1,young-166-2	697.0
+181	167	Molecular vibrations and homogeneous vector bundles	3.11	169	169	170	chapter3.tex	1617	11.15,11.16,11.17		657.9
+182	168	Molecular vibrations and homogeneous vector bundles	3.12	170	170	171	chapter3.tex	1634	11.18	young-168-1,young-168-2	617.6
+183	169	Molecular vibrations and homogeneous vector bundles	3.12	171	171	172	chapter3.tex	1660	12.1		588.0
+184	170	Molecular vibrations and homogeneous vector bundles	3.12	172	172	173	chapter3.tex	1690	12.2,12.3,12.4,12.5,12.6		509.7
+185	171	Molecular vibrations and homogeneous vector bundles	3.12	173	173	174	chapter3.tex	1718	12.7,12.8,12.9		460.0

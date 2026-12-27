@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth,font=\small]
+\draw[->,Guide,thick] (0,0)--(8.1,0) node[right] {$N$};
+\draw[->,Guide,thick] (0,0)--(0,5.1) node[above] {$E$};
+\foreach \x/\y in {1.37/3.83,2.09/3.44,2.81/3.28,3.53/3.07,4.25/3.08,4.97/2.25,5.69/2.13,6.41/1.97}
+ \fill[BodyBlue] (\x,\y) circle(3pt);
+\foreach \x/\y in {1.73/2.84,2.45/2.55,3.17/2.5,3.89/2.39,4.61/1.81,5.33/1.6,6.05/1.43}
+ \draw[ForceRed,thick] (\x,\y) circle(2.6pt);
+\fill[BodyBlue] (.55,1.07) circle(3pt) node[right=4pt,black] {$N$ even};
+\draw[ForceRed,thick] (.55,.5) circle(2.6pt) node[right=4pt,black] {$N$ odd};
+\draw[->,Guide,thick] (4.25,.65) node[below,black] {$N=r$}--(4.25,1.76);
+\end{tikzpicture}

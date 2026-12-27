@@ -876,31 +876,31 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 ) (book.aux (cover.aux))
 \openout1 = `book.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 76.
-LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 7
-6.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 80.
+LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 8
+0.
  (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 76.
-LaTeX Font Info:    ... okay on input line 76.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -936,11 +936,11 @@ LaTeX Font Info:    ... okay on input line 76.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 76.
-Package microtype Info: Applying patch `item' on input line 76.
-Package microtype Info: Applying patch `toc' on input line 76.
-Package microtype Info: Applying patch `eqnum' on input line 76.
-Package microtype Info: Applying patch `footnote' on input line 76.
+LaTeX Info: Redefining \microtypecontext on input line 80.
+Package microtype Info: Applying patch `item' on input line 80.
+Package microtype Info: Applying patch `toc' on input line 80.
+Package microtype Info: Applying patch `eqnum' on input line 80.
+Package microtype Info: Applying patch `footnote' on input line 80.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -958,7 +958,7 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 76.
+Package hyperref Info: Link coloring OFF on input line 80.
  (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -969,14 +969,14 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count358
 )
-LaTeX Info: Redefining \ref on input line 76.
-LaTeX Info: Redefining \pageref on input line 76.
-LaTeX Info: Redefining \nameref on input line 76.
+LaTeX Info: Redefining \ref on input line 80.
+LaTeX Info: Redefining \pageref on input line 80.
+LaTeX Info: Redefining \nameref on input line 80.
  (book.out) (book.out)
 \@outlinefile=\write4
 \openout4 = `book.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 78.
+Package hyperref Info: Option `pageanchor' set `false' on input line 82.
 \openout2 = `cover.aux'.
 
  (cover.tex
@@ -1008,7 +1008,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 
 ]
-Package hyperref Info: Option `pageanchor' set `true' on input line 81.
+Package hyperref Info: Option `pageanchor' set `true' on input line 85.
  (publication
 
 Package fontspec Warning: \addfontfeature(s) ignored on line 6; it cannot be
@@ -1118,14 +1118,14 @@ Package fontspec Warning: \addfontfeature(s) ignored on line 31; it cannot be
  [5
 
 
-] [6
+] [6] [7
 
 
-] (preface [7
+] (preface [8
 
 
-] [8] [9] [10]
-(figures/preface-signature)) [11] [12
+] [9] [10] [11]
+(figures/preface-signature)) [12] [13
 
 
 ] (chapter1
@@ -1185,10 +1185,27 @@ Chapter 2.
 (figures/young-90-3) [83] (figures/young-90-4) (figures/young-90-5)
 (figures/young-90-6) (figures/young-90-7) (figures/young-91-1)
 (figures/young-91-2) (figures/young-91-3) (figures/young-91-4) [84]
-(figures/young-91-5) [85]) [86
+(figures/young-91-5) [85]) (chapter3 [86
 
-] [87] (book.aux (cover.aux))
+] [87]
+Chapter 3.
+(figures/fig3-1) [88
+
+] [89] (figures/fig3-2) (figures/fig3-3) [90] [91]
+(figures/fig3-4) (figures/three-displacements) [92] (figures/fig3-5) [93]
+(figures/fig3-6) [94] [95] (figures/fig3-7) (figures/fig3-8) [96] [97] [98]
+[99] (figures/fig3-9) [100] [101] [102] (figures/reciprocity) [103] [104]
+[105] [106] [107] [108] [109] [110] [111] [112] [113] [114] [115]
+(figures/fig3-10) [116] [117] [118
+
+] [119] [120] [121] [122] [123] [124]
+[125] [126] [127] (figures/fig3-11) [128] [129] (figures/fig3-12) [130]
+[131] [132] [133] (figures/fig3-13) [134] [135] [136] [137] [138] [139]
+[140] [141] [142] [143] (figures/fig3-14) [144] [145] [146] [147] [148]
+[149] [150] [151] [152] [153] (figures/young-166-1) (figures/young-166-2)
+[154] [155] (figures/young-168-1) (figures/young-168-2) [156] [157] [158])
+[159] (book.aux (cover.aux))
 Package rerunfilecheck Info: File `book.out' has not changed.
-(rerunfilecheck)             Checksum: FD6AF17EB258C1F401378EF9DF48B8E2;4714.
+(rerunfilecheck)             Checksum: F3DA09D71E8B1A4A410A9F7119FE2AB4;8306.
  )
-Output written on book.xdv (101 pages, 2759880 bytes).
+Output written on book.xdv (174 pages, 4415984 bytes).

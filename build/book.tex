@@ -37,6 +37,9 @@
 \renewcommand{\sectionmark}[1]{\ifcsname head\thesection\endcsname
   \markright{\thesection\enspace\csname head\thesection\endcsname}%
   \else\markright{\thesection\enspace #1}\fi}
+\runningtitle{3.6}{Representative operators and selection rules}
+\runningtitle{3.9}{Wigner's classification}
+\runningtitle{3.11}{The Mackey theorems}
 \runningtitle{1.2}{Homomorphisms}
 \titleformat{\chapter}[display]
   {\normalfont\centering\bfseries}
@@ -55,6 +58,7 @@
 \makeatletter
 \renewcommand*\l@section{\@dottedtocline{1}{1.5em}{3.1em}}
 \makeatother
+\newcommand{\sprod}{\mathbin{\ooalign{$\bigcirc$\cr\hfil\raise.14ex\hbox{$\scriptscriptstyle\mathrm{s}$}\hfil\cr}}}
 \newcommand{\dd}{\text{\normalfont d}}
 \newcommand{\ii}{\mathrm{i}}
 \newcommand{\e}{\mathrm{e}}
@@ -97,4 +101,5 @@
 \mainmatter
 \input{chapter1}
 \input{chapter2}
+\input{chapter3}
 \end{document}

@@ -1,0 +1,114 @@
+% Source PDF 368
+\chapter{Wigner's theorem on quantum mechanical symmetries}
+\origpage{354}%
+In this appendix we present a proof of Wigner's theorem concerning quantum mechanical symmetry operators. We follow Bargmann's exposition of Wigner's original proof. We restate the problem here. A quantum mechanical state is a projection, $P$, onto a one-dimensional subspace. If $\varphi$ is a unit vector in $\mathcal{H}$, then $P_\varphi$ denotes the projection onto the one-dimensional space spanned by $\varphi$. If $P$ and $Q$ are states, we define their transition probability $P \cdot Q$ by
+\[P \cdot Q = \tr  PQ.\]
+A \emph{quantum mechanical map}, $T$, from the states of a Hilbert space $\mathcal{H}$ to the states of a Hilbert space $\mathcal{H}'$ is a map which assigns, to each state $P$ of $\mathcal{H}$, a state $TP$ of $\mathcal{H}'$ so that
+\[(TP) \cdot (TQ) = P \cdot Q \quad (\text{D.1})\]
+for any pair of states, $P$ and $Q$ of $\mathcal{H}$. Then Wigner's theorem says:
+
+Let $T$ be a quantum mechanical map from the states of $\mathcal{H}$ to the states of $\mathcal{H}'$. Then there exists a map, $U$, from vectors of $\mathcal{H}$ to vectors of $\mathcal{H}'$ such that
+\[P_{U\varphi} = TP_\varphi, \quad (\text{D.2})\]
+\[U(\xi + \eta) = U\xi + U\eta \quad \text{for any } \xi, \eta \in \mathcal{H}, \quad (\text{D.3})\]
+\[\langle U\xi, U\eta \rangle = \kappa(\langle \xi, \eta \rangle) \quad (\text{D.4})\]
+where either $\kappa(\lambda) = \lambda$ or $\kappa(\lambda) = \bar{\lambda}$ for all complex numbers $\lambda$, and
+\[U\lambda\xi = \kappa(\lambda)U\xi \quad \text{for the same function, } \kappa. \quad (\text{D.5})\]
+If $\dim \mathcal{H} > 1$ then the alternative $\kappa(\lambda) = \lambda$ or $\kappa(\lambda) = \bar{\lambda}$ is determined by $T$, indeed the expression
+\[\Delta(P_1, P_2, P_3) = \langle \varphi_1, \varphi_2 \rangle \langle \varphi_2, \varphi_3 \rangle \langle \varphi_3, \varphi_1 \rangle\]
+where $P_i = P_{\varphi_i}$ and $\|\varphi_i\| = 1$ does not depend on the choice of the unit vectors $\varphi_1$ and we have
+\[\Delta(TP_1, TP_2, TP_3) = \kappa(\Delta(P_1, P_2, P_3)). \quad (\text{D.6})\]
+If $\dim \mathcal{H} > 1$ we can find three states $P_1, P_2, P_3$ for which $\Delta(P_1, P_2, P_3)$ is not real
+% Source PDF 369
+\origpage{355}%
+so that (D.6) determines $\kappa$. Finally, given any unit vector, $\varphi \in \mathcal{H}$, and any unit vector $\varphi' \in \mathcal{H}'$ with
+\[P_{\varphi'} = TP_{\varphi}\]
+we can always choose $U$ so that
+\[U\varphi = \varphi'.\]
+Having made such a choice, $U$ is then completely determined. In particular, $U$ is determined by $T$ up to multiplication by a complex scalar of absolute value 1.
+
+In particular, if we assume that $T$ is, in addition, a bijection of the states of $\mathcal{H}$ onto the states of $\mathcal{H}'$ we conclude that in the theorem the map $U$ is either unitary or anti-unitary according as $\kappa(\lambda) = \lambda$ or $\kappa(\lambda) = \bar{\lambda}$. We thus get the version of Wigner's theorem that we stated in Section~3.6.
+
+\emph{Proof.} The fact that $\Delta$ is independent of the choice of representatives is pretty clear: changing representatives means multiplying each $\varphi_i$ by some $\alpha_i$ with $|\alpha_i| = 1$, and each $\alpha_i$ occurs along with its complex conjugate as a factor in the definition of $\Delta$, and hence $\Delta$ is unchanged. If $\dim \mathcal{H} \geq 2$, let $\varphi$ and $\psi$ be orthogonal unit vectors and set $\varphi_1 = \varphi$, $\varphi_2 = (\varphi - \psi)/2^{\frac{1}{2}}$, and $\varphi_3 = (\varphi + (1 - i)\psi)/3^{\frac{1}{2}}$. The corresponding value of $\Delta$ is $i/6$ as follows from a straightforward computation. Thus, if $\dim \mathcal{H} > 1$ we can find a complex value of $\Delta$ so that $\kappa$ is determined by $T$. If $\dim \mathcal{H} = 1$, then any map $U$ chosen as indicated clearly works. This shows that $\kappa$ is not determined in the one-dimensional case, and that there is no problem with proving the theorem for this case.
+
+We must therefore show that $U$ exists and is uniquely determined by the choice of $U\varphi$ under the assumption that $\dim \mathcal{H} \geq 2$. We adopt the following notation. For any vector, $\xi \in \mathcal{H}$, the requirements (D.2) and (D.5) show that $U\xi$ is determined up to scalar multiple by a complex number of absolute value 1. We let $\xi'$ be any one of these candidates for $U\xi$. Thus, if
+\[\xi = \|\xi\|\varphi\]
+then $\xi'$ denotes any vector of length $\|\xi\|$ in the line determined by $TP_{\varphi}$. Thus, for instance, we have the equality
+\[|\langle \xi', \eta' \rangle| = |\langle \xi, \eta \rangle| \tag{D.7}\]
+for any pair of vectors $\xi$ and $\eta$.
+
+Let $\varphi_1, \dots, \varphi_m$ be an orthonormal set of vectors in $\mathcal{H}$. Then it follows from (D.1) that $\varphi'_1, \dots, \varphi'_m$ is an orthonormal set in $\mathcal{H}'$. Suppose that
+\[\xi = \sum \beta_p \varphi_p.\]
+We claim that
+\[\xi' = \sum \beta'_p \varphi'_p \quad \text{with} \quad |\beta'_p| = |\beta_p|. \tag{D.8}\]
+Indeed, take $\beta'_p = \langle \xi', \varphi'_p \rangle$. Then it follows from (D.1) that $|\beta'_p| = |\beta_p|$, and it also
+% Source PDF 370
+\origpage{356}%
+follows from (D.1) that
+\[\begin{aligned}
+ \|\xi' - \sum \beta'_p \varphi'_p\|^2 &= \|\xi'\|^2 - \sum |\langle \xi', \varphi'_p \rangle|^2 \\
+ &= \|\xi\|^2 - \sum |\langle \xi, \varphi_p \rangle|^2 \\
+ &= \|\xi - \sum \langle \xi, \varphi_p \rangle \varphi_p\|^2 \\
+ &= \|\xi - \sum \beta_p \varphi_p\|^2 \\
+ &= 0.
+ \end{aligned}\]
+We now proceed to the construction of $U$. Let $C = \varphi^\perp$ be the subspace of $\mathcal{H}$ consisting of all vectors orthogonal to $\varphi$. Let $\eta$ be any vector in $C$, and let $\zeta = \varphi + \eta$. It follows that from (D.8) that every $\zeta'$ is of the form $\zeta' = \alpha' \varphi' + \eta'$ with $|\alpha| = 1$, and with
+\[\langle \varphi', \eta' \rangle = 0 \quad \text{and} \quad \|\eta'\| = \|\eta\|.\]
+There is thus a unique $\zeta'$ with $\alpha' = 1$, i.e. a unique $\zeta'$ of the form
+\[\zeta' = \varphi' + \eta'.\]
+This defines a \emph{unique} $\eta'$ for each $\eta \in C$. We thus set
+\[U\eta = \text{the above } \eta' \quad \text{for } \eta \in C,\]
+and so we have some map $U$ defined on $C$. Our strategy is to first show that $U$ satisfies all the requirements of the theorem for vectors in $C$, and then to extend $U$ to all of $\mathcal{H}$ and show that it fulfils the requirements of the theorem.
+
+Let $\xi$ and $\eta$ be vectors in $C$. We know from (D.1) that
+\[|\langle U\xi, U\eta \rangle| = |\langle \xi, \eta \rangle|.\]
+We also know that
+\[|1 + \langle U\xi, U\eta \rangle|^2 = |\langle \varphi' + U\xi, \varphi' + U\eta \rangle|^2 = |\langle \varphi + \xi, \varphi + \eta \rangle|^2 = |1 + \langle \xi, \eta \rangle|^2.\]
+Now for any complex number, $\beta$, we have $|1 + \beta|^2 = 1 + |\beta|^2 + 2 \operatorname{Re} \beta$. It thus follows from the two preceding equations that
+\[\operatorname{Re} \langle U\xi, U\eta \rangle = \operatorname{Re} \langle \xi, \eta \rangle \quad \text{for all } \xi, \eta \text{ in } C.\]
+For any vector $\xi \in C$ we know that both $\lambda U\xi$ and $U(\lambda\xi)$ lie in the same line and have the same length. They thus differ by some complex number of absolute value 1, and we can write
+\[U(\lambda\xi) = \theta_\xi(\lambda) U\xi\]
+where
+\[|\theta_\xi(\lambda)| = |\lambda|, \quad \operatorname{Re} \theta_\xi(\lambda) = \operatorname{Re} \lambda\]
+and thus
+\[\theta_\xi(\lambda) = \lambda \quad \text{if } \lambda \text{ is real.}\]
+We now propose to show that for any two vectors, $\xi$ and $\eta$ in $C$, that $\theta_\xi = \theta_\eta$, that
+% Source PDF 371
+\origpage{357}%
+$\langle U\xi, U\eta \rangle = \theta_\xi(\langle \xi, \eta \rangle)$ and that $U(\xi + \eta) = U\xi + U\eta$. These assertions all involve just two vectors at a time. We can thus restrict attention to a subspace of $C$ of dimension (at most) 2. Let $\psi_1$ and $\psi_2$ be two orthonormal vectors in $C$, and let $C'$ be the subspace spanned by these two vectors. (In case $\mathcal{H}$ is two dimensional, so that $C$ is one dimensional, let $C'$ denote all of $C$, which is now spanned by a single unit vector, $\psi_1$.) Suppose that $\xi = \beta_1\psi_1 + \beta_2\psi_2$ (where we suppress the $\psi_2$ term if $\dim \mathcal{H} = 1$ in this and in all that follows). Then $U\xi = \beta_1'U\psi_1 + \beta_2'U\psi_2$ with $|\beta_1'| = |\beta_1|$ and $|\beta_2'| = |\beta_2|$. Suppose that $\beta_1 \neq 0$. Then
+\[\langle \beta_1\psi_1, \overline{\beta_1}^{-1}\psi_1 \rangle = \langle \xi, \overline{\beta_1}^{-1}\psi_1 \rangle = \beta_1^{-1}\beta_1 = 1\]
+is real, and so $\langle U\xi, U\overline{\beta_1}^{-1}\psi_1 \rangle = \theta_{\psi_1}(\beta_1)\overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})}$ but $U(\overline{\beta_1}^{-1}\psi_1) = \theta_{\psi_1}(\overline{\beta_1}^{-1})U\psi_1$ and so we conclude that
+\[\overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})} \cdot \beta_1' = \overline{\theta_{\psi_1}(\overline{\beta_1}^{-1})} \theta_{\psi_1}(\beta_1)\]
+implying that
+\[\beta_1' = \theta_{\psi_1}(\beta_1),\]
+and this equation clearly holds also if $\beta_1 = 0$. Similarly,
+\[\beta_2' = \theta_{\psi_2}(\beta_2).\]
+If we take $\xi = \psi_1 + \psi_2$ we have $U(\psi_1 + \psi_2) = \psi_1' + \psi_2'$, while
+\[U(\beta\xi) = \theta_\xi(\beta)U(\xi) = \theta_\xi(\beta)(\psi_1' + \psi_2') = \theta_{\psi_1}(\beta)\psi_1' + \theta_{\psi_2}(\beta)\psi_2'\]
+which proves that
+\[\theta_{\psi_1}(\beta) = \theta_{\psi_2}(\beta)\]
+for all $\beta$. Thus, setting $\theta(\beta) = \theta_{\psi_1}(\beta)$ we have
+\[U(\beta_1\psi_1 + \beta_2\psi_2) = \theta(\beta_1)\psi_1 + \theta(\beta_2)\psi_2.\]
+If we take $\beta = i$, then $|\theta(\beta)| = |i| = 1$ and $\text{Re } \theta(i) = \text{Re } i = 0$, so that
+\[\text{either } \theta(i) = i \quad \text{or} \quad \theta(i) = -i.\]
+Now $\text{Re } \theta(\overline{\beta})\theta(\lambda) = \text{Re } \langle U\lambda\psi_1, U\beta\psi_1 \rangle = \text{Re } \langle \lambda\psi_1, \beta\psi_1 \rangle = \text{Re } \overline{\beta}\lambda$. But $\text{Re } \overline{i}\lambda = \text{Im } \lambda$ so we conclude that
+\[\text{either } \theta(\lambda) = \lambda \text{ for all } \lambda\]
+\[\text{or } \theta(\lambda) = \overline{\lambda} \text{ for all } \lambda\]
+For either of these possibilities we have $\theta(\alpha + \beta) = \theta(\alpha) + \theta(\beta)$, $\theta(\alpha\beta) = \theta(\alpha)\theta(\beta)$ and $\theta(\overline{\alpha}) = \overline{\theta(\alpha)}$. If we write
+\[\xi = \alpha_1\psi_1 + \alpha_2\psi_2 \quad \text{and} \quad \eta = \beta_1\psi_1 + \beta_2\psi_2\]
+then
+\[U\xi = \theta(\alpha_1)\psi_1' + \theta(\alpha_2)\psi_2' \quad \text{and} \quad U\eta = \theta(\beta_1)\psi_1' + \theta(\beta_2)\psi_2'\]
+and it follows that
+\[U(\xi + \eta) = U\xi + U\eta, \quad U\lambda\xi = \theta(\lambda)U\xi\]
+% Source PDF 372
+\origpage{358}%
+and
+\[\langle U\xi, U\eta \rangle = \theta(\alpha_1)\overline{\theta(\beta_1)} + \theta(\alpha_2)\overline{\theta(\beta_2)} = \theta(\alpha_1\bar{\beta}_1 + \alpha_2\bar{\beta}_2) = \theta(\langle \xi, \eta \rangle).\]
+We have thus verified (D.2)--(D.5) with $\kappa = \theta$ for vectors in $C'$ and hence for all vectors in $C$.
+
+We have already seen that the map $U$ was specified by
+\[U(\varphi + \xi) = U\varphi + U\xi = \varphi' + U\xi \quad \text{with} \quad P_{U(\varphi + \xi)} = TP_{\varphi + \xi},\]
+where $\xi \in C$. The most general vector in $\mathcal{H}$ can be written as
+\[\alpha\varphi + \eta \quad \text{with} \quad n \in C.\]
+If $\alpha \neq 0$, set $\xi = (\alpha^{-1}\eta)$ and
+\[U(\alpha\xi + \eta) = U[\alpha(\varphi + \xi)] = \kappa(\alpha)(\varphi' + U\xi), \quad \text{where } k = \theta.\]
+We now have defined $U$ for all vectors in $\mathcal{H}$. Equations (D.2), (D.3) and (D.5) clearly hold, and (D.4) is easily verified. This completes the proof of Wigner's theorem.

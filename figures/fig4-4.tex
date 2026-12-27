@@ -1,0 +1,61 @@
+% Sodium. Coordinates follow the energy scale of the printed diagram.
+\begin{tikzpicture}[x=.026cm,y=-.026cm,font=\small,
+ level/.style={line width=1.15pt,line cap=round},
+ spectrumlabel/.style={inner sep=1.1pt,fill=white,font=\footnotesize},
+ transition/.style={line width=.55pt,Guide},
+ sodium/.style={line width=.95pt,orange!75!black}]
+\draw[Guide] (80,942)--(80,263)--(567,263)--(567,942);
+\foreach \y/\p in {263/5.12,282/5.0,402/4.0,526/3.0,637/2.1,645/2.0,765/1.0,887/0}{
+  \pgfmathsetmacro{\shiftlabel}{(\y==637?1.8:(\y==645?-1.8:0))}
+  \draw[Guide] (86,\y)--(80,\y) node[left,yshift=\shiftlabel pt,black,inner sep=2pt,font=\footnotesize] {\p};
+}
+\node[rotate=90] at (32,585) {Potential, V};
+\node[rotate=90] at (595,587) {Wave number $\nu$, $\mathrm{cm}^{-1}$};
+\foreach \n in {1,...,45}{
+ \pgfmathsetmacro{\y}{263+15.08889*\n}
+ \draw[Guide] (567,\y)--(561,\y);
+ \ifnum\numexpr\n/5*5\relax=\n\relax
+  \draw[Guide] (567,\y)--(556,\y) node[left,font=\footnotesize,black] {\n\,000};
+ \fi
+}
+\foreach \x/\sym/\sub/\orb/\bottom/\col in {
+  132/S/{1/2}/s/887/BodyBlue,219/P/{3/2}/p_1/637/FieldTeal,306/P/{1/2}/p_2/637/FieldTeal,
+  393/D/{5/2\,3/2}/d/454/AngleInk,479/F/{7/2\,5/2}/f/374/ForceRed}{
+ \node at (\x,229) {$^{2}\!\sym_{\sub}$};
+ \node[\col] at (\x,251) {$\orb$};
+ \draw[\col!65,thin] (\x,263)--(\x,\bottom);
+}
+\draw[Guide,dashed] (80,637)--(184,637);
+\foreach \x/\col/\ys in {
+132/BodyBlue/{276,279,283,287,293,298,308,323,347,394,504},
+219/FieldTeal/{266,269,272,275,278,281,284,287,292,297,304,315,333,368,438},
+306/FieldTeal/{266,269,272,275,278,281,284,287,292,297,304,315,333,368,438},
+393/AngleInk/{275,278,281,285,288,292,298,304,317,336,374,454},
+479/ForceRed/{336,374}}{
+  \foreach \y in \ys \draw[level,\col] (\x-16,\y)--(\x+16,\y);
+}
+\draw[level,BodyBlue] (116,887)--(306,887);
+\draw[level,FieldTeal] (184,637)--(253,637) (272,637)--(341,637);
+\foreach \x/\y/\v in {116/295/9s,116/308/8s,116/323/7s,116/347/6s,116/394/5s,116/504/4s,116/887/3s,203/302/8p_1,203/317/7p_1,203/333/6p_1,203/368/5p_1,176/637/3p_1}
+ \node[left,spectrumlabel] at (\x,\y) {$\v$};
+\foreach \x/\y/\v in {235/438/4p_1,322/302/8p_2,322/317/7p_2,322/333/6p_2,322/368/5p_2,324/438/4p_2,409/304/7d,409/318/6d,409/336/5d,409/374/4d,409/454/3d,495/336/5f,495/374/4f}
+ \node[right,spectrumlabel] at (\x,\y) {$\v$};
+\node[below,spectrumlabel] at (331,637) {$3p_2$};
+\draw[sodium] (167,887)--(219,637) (167,887)--(306,637);
+\foreach \xa/\ya/\xb/\yb/\pos/\txt in {
+132/887/216/368/.28/2852.83,150/887/219/438/.42/3302.34,
+306/887/409/454/.29/3427.1,
+132/504/184/637/.5/11404.2,132/504/272/637/.28/11382.4,
+132/394/202/637/.26/6160.73,132/394/291/637/.17/6154.21,
+139/347/219/637/.105/5153.65,139/347/306/637/.195/3149.09,
+132/504/219/438/.51/22057,148/504/298/438/.68/22084,
+132/887/298/368/.70/2853.03,150/887/298/438/.81/3302.94,
+219/637/377/336/.81/4982.87,306/637/377/336/.55/4978.61,
+237/637/393/374/.32/5688.22,253/637/393/454/.39/8194.82,
+322/637/393/374/.27/5682.67,341/637/393/454/.32/8183.30,
+401/454/471/336/.57/12677.6,409/454/479/374/.42/18459.5}{
+ \draw[transition] (\xa,\ya)--node[spectrumlabel,pos=\pos,sloped,font=\scriptsize] {\txt} (\xb,\yb);
+}
+\path (167,887)--node[spectrumlabel,sloped,pos=.24,font=\scriptsize] {$D_2$ 5889.963} (219,637)
+ (167,887)--node[spectrumlabel,sloped,pos=.5,font=\scriptsize] {$D_1$ 5895.930} (306,637);
+\end{tikzpicture}

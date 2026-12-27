@@ -1,0 +1,16 @@
+#!/bin/zsh
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+c=$1
+if [[ ! -f $Q/c$c.py ]]; then echo 'from base import *' >$Q/c$c.py;fi
+cat >>$Q/c$c.py
+cp $Q/c$c.py $Q/c$c-run.py
+echo "for i in list(pages):
+ if i>$2:del pages[i]" >> $Q/c$c-run.py
+if [[ -f $Q/finish$c ]];then cat $Q/finish$c >>$Q/c$c-run.py;else echo 'save()' >>$Q/c$c-run.py;fi
+$P $Q/c$c-run.py
+$P $Q/targets.py
+$P tools/chapter.py $c >$Q/log$c 2>&1 || { tail -17 $Q/log$c;exit 1; }
+grep -iE 'warning|error' $Q/log$c|sort -u|head -18
+$P -c "import fitz;print(len(fitz.open('build/part-$c.pdf')),'pages')"

@@ -1,4 +1,4 @@
-\contentsline {chapter}{Preface}{vii}{chapter*.2}%
+\contentsline {chapter}{Preface}{viii}{chapter*.2}%
 \contentsline {chapter}{\numberline {1}Basic definitions and examples}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Groups: definition and examples}{1}{section.1.1}%
 \contentsline {section}{\numberline {1.2}Homomorphisms: the relation between $SL(2,\mathbb C)$ and the Lorentz group}{5}{section.1.2}%
@@ -19,3 +19,16 @@
 \contentsline {section}{\numberline {2.6}The regular representation}{61}{section.2.6}%
 \contentsline {section}{\numberline {2.7}Character tables}{65}{section.2.7}%
 \contentsline {section}{\numberline {2.8}The representations of the symmetric group}{71}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Molecular vibrations and homogeneous vector bundles}{88}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Small oscillations and group theory}{88}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Molecular displacements and vector bundles}{91}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Induced representations}{98}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Principal bundles}{105}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Tensor products}{107}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Representative operators and quantum mechanical selection rules}{108}{section.3.6}%
+\contentsline {section}{\numberline {3.7}The semiclassical theory of radiation}{121}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Semidirect products and their representations}{126}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Wigner's classification of the irreducible representation of the Poincaré group}{133}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Parity}{140}{section.3.10}%
+\contentsline {section}{\numberline {3.11}The Mackey theorems on induced representations, with applications to the symmetric group}{149}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Exchange forces and induced representations}{156}{section.3.12}%

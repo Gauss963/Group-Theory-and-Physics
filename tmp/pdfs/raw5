@@ -1,0 +1,114 @@
+260 omitting title THE IRREDUCIBLE REPRESENTATIONS OF $SU(n)$
+267 Diagram 386 421 595 493 
+267 Diagram 369 577 681 650 
+267 Diagram 55 700 940 771 
+267 Diagram 146 826 833 925 
+268 Diagram 400 198 625 270 
+271 Diagram 420 703 571 773 
+272 Table 424 131 574 201 \begin{tabular}{cccc}
+$\mathbf{v}_1$ & $\mathbf{v}_2$ &
+272 Table 439 294 593 364 \begin{tabular}{cccc}
+$\mathbf{v}_1$ & $\mathbf{v}_1$ &
+272 Table 309 567 664 669 \begin{tabular}{cccccccc}
+$\mathbf{v}_1$ & $\mathbf{v}_
+285 Caption 160 49 267 66 Table~38.
+285 Table 159 76 811 343 \begin{tabular}{ccccc}
+Weight vector & $\mathbf{m}$ & $
+286 Figure 224 50 773 248 
+286 Caption 452 262 531 282 Fig.~5.1
+286 Caption 170 315 278 336 Table~39.
+286 Table 170 343 823 610 \begin{tabular}{ccccc}
+Weight vector & $\mathbf{m}$ & $
+286 Figure 181 720 779 930 
+286 Caption 455 942 537 963 Fig.~5.2
+287 Caption 161 46 268 65 Table~40.
+287 Table 158 75 811 523 \begin{tabular}{ccccc}
+Weight vector & $\mathbf{m}$ & $
+287 Figure 154 595 796 933 
+287 Caption 439 943 521 963 Fig.~5.3
+288 Caption 178 47 284 65 Table~41.
+288 Table 175 73 829 643 \begin{tabular}{ccccc}
+Weight vector & $\mathbf{m}$ & $
+288 Figure 219 704 767 926 
+288 Caption 454 943 534 962 Fig.~5.4
+289 Figure 225 53 746 342 
+289 Caption 450 352 524 371 Fig.~5.5
+289 Figure 198 405 780 700 
+289 Caption 455 711 534 729 Fig.~5.6
+290 Section-Header \textbf{Classification by interaction: hadrons and leptons}
+290 Section-Header \textbf{Classification by end product of decays: mesons and baryons}
+290 Chemical-Block \[\pi^+ \rightarrow \mu^+ + \nu\]
+\[\hookrightarrow e^+ + \n
+290 Section-Header \textbf{Electric charge}
+290 Section-Header \textbf{Classification by mass and spin}
+291 Caption 78 47 294 64 Table~42. \emph{Hadrons}
+291 Table 78 73 889 277 \begin{tabular}{cccccccc}
+&  & \emph{I} & \emph{I\texts
+291 Caption 210 313 417 333 Table~43. \emph{Leptons}
+291 Table 210 342 770 504 \begin{tabular}{ccccc}
+& \emph{J} & \emph{Q} & Mass (Me
+291 Section-Header Classification by statistics: fermions and bosons
+291 Section-Header Classification by isospin
+292 TRUNCATED: \quad \quad \quad \quad \quad \quad \quad \quad 
+292 Chemical-Block \[\gamma \rightarrow e^+ + e^-\]
+292 Chemical-Block \[\begin{gathered} \pi^- + p \rightarrow K^0 + \Lambda^0 \\ 
+293 Image 141 50 839 234 
+293 Caption 457 245 536 263 Fig.~5.7
+293 Chemical-Block \[\pi^- + p \rightarrow \Lambda^0 + K^0\]
+293 Chemical-Block \[\Xi^- \rightarrow \Lambda^0 + \pi^- \text{ or } \Xi^0 \rig
+293 Chemical-Block \[\begin{aligned} p + \pi^- \\ \Lambda^0 \rightarrow \quad \
+294 Caption 126 48 403 67 Table~44. \emph{Baryons $B = 1$}
+294 Table 125 75 875 312 \begin{tabular}{cccccccc}
+& $S$ & $I$ & $I_3$ & $Q$ & $
+294 Chemical-Block \[\begin{array}{ccccccc}
+ K^0 + p & \rightarrow & K^+ + n & 
+294 Chemical-Block \[\begin{array}{ccccccc}
+ K^0 + n & \not\rightarrow & K^- + 
+294 Chemical-Block \[\begin{array}{ccc}
+ p + n & \rightarrow & p + \Lambda^0 + 
+296 Diagram 277 45 712 210 
+296 Caption 457 222 537 240 Fig.~5.8
+296 Diagram 202 298 797 561 
+296 Caption 473 568 553 586 Fig.~5.9
+296 Chemical-Block \[p + n \rightarrow p + \pi^0 + K^0.\]
+297 Caption 119 47 393 64 Table~45. Mesons $B = 0$
+297 Table 119 74 869 313 \begin{tabular}{cccccccc}
+& $S$ & $I$ & $I_3$ & $Q$ & $
+298 Section-Header (i) Resonances in scattering experiments
+298 Figure 259 547 729 720 
+298 Caption 450 725 542 743 Fig.~5.10
+298 Diagram 329 809 661 906 
+298 Caption 450 916 541 935 Fig.~5.11
+299 Section-Header \textbf{(ii) Detection by energy momentum correlations}
+299 Chemical-Block \[A \rightarrow B + D + E,\]
+299 Chemical-Block \[A \rightarrow B + C \quad | \quad \rightarrow D + E\]
+299 Figure 347 843 651 932 
+299 Caption 445 941 536 960 Fig.~5.12
+300 Figure 322 49 677 172 
+300 Caption 451 184 543 202 Fig.~5.13
+300 Figure 194 252 809 426 
+300 Caption 444 438 536 457 Fig.~5.14
+301 Figure 208 48 778 205 
+301 Caption 442 219 533 237 Fig.~5.15
+301 Figure 197 299 776 492 
+301 Caption 448 502 540 520 Fig.~5.16
+302 Figure 151 49 847 284 
+302 Caption 452 296 542 313 Fig.~5.17
+302 Chemical-Block \[\begin{array}{ccc}
+ \Omega^- & \rightarrow & \Xi^0 + \pi^-
+303 Caption 122 54 235 72 Table~46.
+303 Table 120 82 869 290 \begin{tabular}{ccccccccc}
+Name of quark & Symbol & J &
+303 Diagram 488 606 546 640 
+304 Diagram 168 47 817 240 
+304 Caption 447 252 539 270 Fig.~5.18
+304 Diagram 283 314 713 466 
+304 Caption 451 481 542 500 Fig.~5.19
+304 Diagram 125 526 870 767 
+304 Caption 447 779 539 797 Fig.~5.20
+306 Image 444 154 552 178 
+312 Image 441 304 555 329 
+312 Image 456 368 531 416 
+320 Section-Header Proposition 13.1 (Reduction of the principal bundle)
+322 Section-Header \textbf{Proposition 13.2 (Mass acquisition for vector bosons)}
+5 through 322

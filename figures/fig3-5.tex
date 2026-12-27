@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Stealth]
+\foreach \x/\y/\a/\i/\p in {0/2/69/2/left,2/2/-26/1/above,0/0/232/3/left,2/0/-90/4/right,
+ 5.5/2/64/2/left,7.5/2/0/1/above,5.5/0/159/3/below,7.5/0/-38/4/above}{
+ \draw[ForceRed,thick,->] (\x,\y)--++(\a:.84);
+ \fill[BodyBlue] (\x,\y) circle(2.5pt) node[\p=2pt,black] {\i};
+}
+\node at (1,-1.23) {$(a)$};
+\node at (6.5,-1.23) {$(b)$};
+\end{tikzpicture}

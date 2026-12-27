@@ -1,21 +1,34 @@
 section	title	chapter	scan	folio	pdf	file	line
-1	Basic definitions and examples	1	15	1	15	chapter1.tex	2
-1.1	Groups: definition and examples	1	15	1	15	chapter1.tex	4
-1.2	Homomorphisms: the relation between SL(2,C) and the Lorentz group	1	20	6	19	chapter1.tex	139
-1.3	The action of a group on a set	1	26	12	25	chapter1.tex	288
-1.4	Conjugation and conjugacy classes	1	28	14	27	chapter1.tex	327
-1.5	Applications to crystallography	1	30	16	28	chapter1.tex	369
-1.6	The topology of SU(2) and SO(3)	1	35	21	34	chapter1.tex	424
-1.7	Morphisms	1	38	24	37	chapter1.tex	472
-1.8	The classification of the finite subgroups of SO(3)	1	41	27	40	chapter1.tex	551
-1.9	The classification of the finite subgroups of O(3)	1	47	33	45	chapter1.tex	682
-1.10	The icosahedral group and the fullerenes	1	57	43	57	chapter1.tex	850
-2	Representation theory of finite groups	2	62	48	60	chapter2.tex	2
-2.1	Definitions, examples, irreducibility	2	62	48	60	chapter2.tex	8
-2.2	Complete reducibility	2	66	52	63	chapter2.tex	77
-2.3	Schur's lemma	2	69	55	66	chapter2.tex	125
-2.4	Characters and their orthogonality relations	2	72	58	69	chapter2.tex	202
-2.5	Action on function spaces	2	74	60	71	chapter2.tex	271
-2.6	The regular representation	2	78	64	75	chapter2.tex	365
-2.7	Character tables	2	83	69	79	chapter2.tex	495
-2.8	The representations of the symmetric group	2	90	76	85	chapter2.tex	719
+1	Basic definitions and examples	1	15	1	16	chapter1.tex	2
+1.1	Groups: definition and examples	1	15	1	16	chapter1.tex	4
+1.2	Homomorphisms: the relation between SL(2,C) and the Lorentz group	1	20	6	20	chapter1.tex	139
+1.3	The action of a group on a set	1	26	12	26	chapter1.tex	288
+1.4	Conjugation and conjugacy classes	1	28	14	28	chapter1.tex	327
+1.5	Applications to crystallography	1	30	16	29	chapter1.tex	369
+1.6	The topology of SU(2) and SO(3)	1	35	21	35	chapter1.tex	424
+1.7	Morphisms	1	38	24	38	chapter1.tex	472
+1.8	The classification of the finite subgroups of SO(3)	1	41	27	41	chapter1.tex	551
+1.9	The classification of the finite subgroups of O(3)	1	47	33	46	chapter1.tex	682
+1.10	The icosahedral group and the fullerenes	1	57	43	58	chapter1.tex	850
+2	Representation theory of finite groups	2	62	48	61	chapter2.tex	2
+2.1	Definitions, examples, irreducibility	2	62	48	61	chapter2.tex	8
+2.2	Complete reducibility	2	66	52	64	chapter2.tex	77
+2.3	Schur's lemma	2	69	55	67	chapter2.tex	125
+2.4	Characters and their orthogonality relations	2	72	58	70	chapter2.tex	202
+2.5	Action on function spaces	2	74	60	72	chapter2.tex	271
+2.6	The regular representation	2	78	64	76	chapter2.tex	365
+2.7	Character tables	2	83	69	80	chapter2.tex	495
+2.8	The representations of the symmetric group	2	90	76	86	chapter2.tex	719
+3	Molecular vibrations and homogeneous vector bundles	3	108	94	103	chapter3.tex	2
+3.1	Small oscillations and group theory	3	108	94	103	chapter3.tex	6
+3.2	Molecular displacements and vector bundles	3	111	97	106	chapter3.tex	72
+3.3	Induced representations	3	118	104	113	chapter3.tex	226
+3.4	Principal bundles	3	126	112	120	chapter3.tex	418
+3.5	Tensor products	3	129	115	122	chapter3.tex	462
+3.6	Representative operators and quantum mechanical selection rules	3	130	116	123	chapter3.tex	491
+3.7	The semiclassical theory of radiation	3	143	129	136	chapter3.tex	753
+3.8	Semidirect products and their representations	3	149	135	141	chapter3.tex	860
+3.9	Wigner's classification of the irreducible representation of the Poincaré group	3	157	143	148	chapter3.tex	1120
+3.10	Parity	3	164	150	155	chapter3.tex	1290
+3.11	The Mackey theorems on induced representations, with applications to the symmetric group	3	175	161	164	chapter3.tex	1500
+3.12	Exchange forces and induced representations	3	182	168	171	chapter3.tex	1644

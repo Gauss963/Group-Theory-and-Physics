@@ -53,7 +53,8 @@ for c in parts:
    show.append([n,(key+' ' if key not in ('reading','index') else '')+title])
    secs.append([key,title,c,n,n-14,p,f,j])
   body[n][2]=title0
-  for v in re.findall(r'\\tag\{([^}]+)\}',s):
+  for v in re.findall(r'\\tag\*?\{([^}]+)\}',s):
+   v=v.replace('$','').replace(r'\chi','χ').replace('(','').replace(')','')
    p=next(am)[1];eq.append([v,key,n,n-14,p,f,j]);tags[n].append([v,p])
   for v in re.findall(r'\\label\{tab:([^}]+)\}',s):
    p=loc['tab:'+v];tables.append([v,n,n-14,p,f,j]);gfx[n].append(['Table '+v,p])

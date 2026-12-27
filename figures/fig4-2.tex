@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=2.6cm,y=1cm,level/.style={line width=1.5pt,line cap=round},font=\small]
+\foreach \x/\y/\t/\c in {0/0/1s/BodyBlue,0/3.25/2s/BodyBlue,0/4.5/3s/BodyBlue,0/5.36/4s/BodyBlue,0/5.98/5s/BodyBlue,0/6.52/6s/BodyBlue,1/3.56/2p/FieldTeal,1/4.72/3p/FieldTeal,1/5.54/4p/FieldTeal,1/6.28/5p/FieldTeal,2/5.36/3d/AngleInk,2/5.98/4d/AngleInk,2/6.52/5d/AngleInk,3/6.52/4f/ForceRed}{
+ \draw[level,\c] (\x-.18,\y)--(\x+.18,\y);
+ \node[left] at (\x-.18,\y) {$\t$};
+}
+\end{tikzpicture}

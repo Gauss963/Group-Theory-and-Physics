@@ -1,0 +1,512 @@
+% Source PDF 341
+\chapter{Integral geometry and the representations of the symmetric group}
+\origpage{327}%
+Integral geometry, as formulated by Gel'fand, deals with the following situation. Let $X$ and $Y$ be spaces, and let $Z$ be a subset of $X \times Y$. We wish to think of $Z$ as describing an 'incidence relation'. For example, we might take $X$ to be the ordinary three-dimensional Euclidean space, and $Y$ to be the space of all lines in $X$. We can then let $Z$ consist of all pairs $(x, l)$ such that $x \in l$. Thus, in this case, the subset $Z$ describes the incidence relation 'the point $x$ lies on the line $l$'. Let $\pi: Z \rightarrow X$ denote the (restriction to $Z$ of) projection onto the first factor, so $\pi(x, l) = x$, and, similarly, let $\rho: Z \rightarrow Y$ denote projection onto the second factor. So we have the diagram
+
+Thus, for example, the set $\pi(\rho^{-1}(y))$ for $y \in Y$ consists of 'all $x$ that are incident to $y$'. In our example, if $y$ is a line, then $\pi(\rho^{-1}(y))$ consists of all points $x$ lying on the line $y$. Let $f$ be a (continuous) function on $X$. Then its pull back, $\pi^*f$ is a function on $Z$ given by $\pi^*f(x, y) = f(x)$. Suppose that we are given a notion of 'integral' or 'measure' on each of the sets $\rho^{-1}(y)$. (For instance, in our example one would use the ordinary one-dimensional (Lebesgue or Riemann) integral on each line that derives from the Euclidean geometry of $X$.) Then we can integrate the function $\pi^*f$ over each fiber $\rho^{-1}(y)$ to obtain a function $Rf$ on $Y$. In the example, $R$ is known as the \emph{Radon transform}, first studied by Radon in 1917. It assigns to each function on Euclidean three-space a function on the space of lines given by integrating each function over the line. The problem of recovering $f$ from $Rf$ is the central issue in X-ray tomography.
+
+In this appendix we shall be concerned with the case that $X$ and $Y$ are \emph{finite sets} and the measure that we use is the 'counting measure' that assigns weight 1 to each point. Thus
+\[(Rf)(y) = \sum_{x|(x,y) \in Z} f(x)\]
+Following a remarkable paper of James (1977) we shall see that many of the basic
+% Source PDF 342
+\origpage{328}%
+facts about the representations of the symmetric group can be derived from a careful study of the various Radon transforms associated to incidence relations between the various spaces $M_\lambda$ where $\lambda$ is a Young diagram. To see what is involved, let us examine the representations of $S_4$. Let us take
+\[Y = M_{\square \square \square \square} = M_{(4)}\]
+so $Y$ is a one-point set and
+\[X = M_{\square \square \square} = M_{(3,1)}.\]
+Let us take $Z$ to be the trivial incidence relation, so all points $(x, y)$ belong to $Z$. The $R$ is just the operator
+\[Rf(y) = \sum f(x).\]
+We have seen in Sections 2.5 and 2.8 that the representation of $S_4$ on $F_{(3,1)}$ is exactly the kernel of $R$. In fact we proved the corresponding fact for all $S_n$. Next let us take
+\[X = M_{(2,2)} \quad \text{and} \quad Y = M_{(3,1)}.\]
+A point, $x$, of $M_{(2,2)}$ is a tabloid
+\[x = \begin{cases} a & b \\ c & d \end{cases}\]
+and a point $y$ of $M_{(3,1)}$ is a tabloid
+\[y = \begin{cases} e & f & g \\ h & & \end{cases}.\]
+Let us say that $x$ and $y$ are incident if $h = c$ or $h = d$; in other words, if the set on the second row of $y$ is a subset of the set of the second row of $x$. In all of this appendix we shall use the shorthand $t$ for the function $\delta_t$. Thus
+\[R \left\{ \begin{array}{cc} a & b \\ c & d \end{array} \right\} = \left\{ \begin{array}{ccc} a & b & c \\ d & & \end{array} \right\} + \left\{ \begin{array}{ccc} a & b & d \\ c & & \end{array} \right\}.\]
+In particular, $R$ carries constants into constants, and the above equation shows that the image of $R$ contains non-constant elements. Since $R$ is an $S_4$ morphism, the image of $R$ must be an invariant subspace of $\mathcal{F}(M_{(3,1)})$ and hence all of $\mathcal{F}(M_{(3,1)})$.
+
+Since $\mathcal{F}(M_{(2,2)})$ is six dimensional and $\mathcal{F}(M_{(3,1)})$ is four dimensional, we conclude that $\ker R$ is an invariant two-dimensional subspace of $\mathcal{F}(M_{(2,2)})$ and hence must coincide with $F_{(2,2)}$. (It is instructive to check directly from the definitions that the elements $e_t$, which span $F_{(2,2)}$, for tableaux of type $(2,2)$ do indeed lie in $\ker R$.)
+
+Next we will consider the 12-dimensional space
+\[\mathcal{F}(M_{(2,1,1)}).\]
+Let us first take
+\[X = M_{(2,1,1)} \quad \text{and} \quad Y = M_{(2,2)}.\]
+% Source PDF 343
+\origpage{329}%
+Declare the elements
+\[Rf \left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} \quad \text{and} \quad \left\{ \begin{array}{cc} a & b \\ c & d \end{array} \right\}\]
+to be incident. In other words, $x$ and $y$ are incident if their top rows define the same subset of $\{1, 2, 3, 4\}$. Thus
+\[\left( \left\{ \begin{array}{cc} a & b \\ c & d \end{array} \right\} \right) = f \left( \left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} \right) + f \left( \left\{ \begin{array}{cc} a & b \\ d & \\ c & \end{array} \right\} \right).\]
+Applied to $\delta$ functions (remember we are writing $x$ for $\delta_x$) we have
+\[R \left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} = \left\{ \begin{array}{cc} a & b \\ c & d \end{array} \right\}\]
+so the map $R$ is surjective. Thus $\ker R$ is an invariant six-dimensional subspace of $\mathcal{F}(M_{(2,1,1)})$. The elements
+\[\left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} - \left\{ \begin{array}{cc} a & b \\ d & \\ c & \end{array} \right\}\]
+clearly lie in $\ker R$ and are linearly independent for the various choices of the subset $a, b$. There are six such choices so these elements span $\ker R$. Now take
+\[Y' = M_{(3,1)}\]
+and declare the elements
+\[\left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} \quad \text{of} \quad M_{(2,1,1)} \quad \text{and} \quad \left\{ \begin{array}{ccc} a & b & c \\ d & \end{array} \right\} \quad \text{of} \quad M_{(3,1)}\]
+to be incident. In other words, $x$ and $y'$ are incident if they have the same last rows. Let $R'$ denote the corresponding Radon transform. Then
+\[R' \left( \left\{ \begin{array}{cc} a & b \\ c & \\ d & \end{array} \right\} - \left\{ \begin{array}{cc} a & b \\ d & \\ c & \end{array} \right\} \right) = \left\{ \begin{array}{ccc} a & b & c \\ d & \end{array} \right\} - \left\{ \begin{array}{ccc} a & b & d \\ c & \end{array} \right\} = e_{cab} \in F_{(3,1)}.\]
+Thus $R'(\ker R) = F_{(3,1)}$ and hence $\ker R \cap \ker R'$ is an invariant three-dimensional subspace of $\mathcal{F}(M_{(2,1,1)})$. It is easy to check directly from the definitions that the elements $e_t$, where $t \in M_{(2,1,1)}$ lie in the intersection of the two kernels and hence that
+\[\mathcal{F}_{(2,1,1)} = \ker R \cap \ker R'.\]
+One of the main results of James's analysis is that the irreducible subspaces $F_\lambda \subset \mathcal{F}(M_\lambda)$ can be characterized as the intersection of kernels of Radon transforms -- this for the general symmetric group $S_n$. In all of what follows we will be following James (1977) very closely, except for minor rearrangements and changes in notation.
+% Source PDF 344
+\origpage{330}%
+\section{Partition pairs}
+
+In analyzing the various Radon transforms we will be considering various intermediate spaces between $F_\lambda$ and $\mathcal{F}(M_\lambda)$. For this purpose it will be convenient to make a change in notation. By a partition, $\lambda$, of $n$ we mean a sequence of non-negative integers, $\lambda_1, \dots, \lambda_n$ which add up to $n$: $\lambda_1 + \dots + \lambda_n = n$. We drop the requirement that $\lambda_1 \geq \lambda_2 \geq \dots \geq \lambda_n$. We shall sometimes write a partition $\lambda$ as before as a Young diagram consisting of rows of boxes. Thus the Young diagram corresponding to the partition $(2,5,3)$ of 10 would be written as
+
+A Young tableau corresponding to a given diagram consists of placing the numbers from 1 to $n$ in the corresponding positions. Thus
+\[\begin{array}{ccccc} 5 & 2 & & & \\ 3 & 9 & 1 & 6 & 4 \\ & 10 & 7 & & \end{array}\]
+is a Young tableau corresponding to the above diagram. If $t$ is a Young tableau, the corresponding tabloid $\{t\}$ is the partition of $1, \dots, n$ into subsets given by the entries of the rows of $t$. The space of all tabloids for a given diagram $\lambda$ will be denoted by $M_\lambda$. All of this is as in Chapter~2 except that we have dropped the non-increasing requirement on $\lambda$. In order to avoid having to draw large parentheses we shall also denote the tabloid corresponding to a given tableau by underlining the rows in the tableau. Thus
+\[\begin{array}{ccccc} 5 & 2 & & & \\ 3 & 9 & 1 & 6 & 4 \\ & 10 & 7 & & \end{array}\]
+denotes the partition of $1, \dots, 10$ into three subsets $\{5, 2\}$, $\{3, 9, 1, 6, 4\}$ and $\{10, 7\}$. We shall use this same symbol to denote the associated delta function in $\mathcal{F}(M_\lambda)$. Let $\mu$ and $v$ be partitions which agree at all positions except the $i$th and $(i+1)$st and suppose that $v_i > \mu_i$ so that $v_{i+1} < \mu_{i+1}$. Let $x \in M_\mu$ so that $x$ is a partition of $\{1, \dots, n\}$ into subsets $x_1 \cup \dots \cup x_p$ of sizes $\mu_1, \dots, \mu_p$, and let $y \in M_v$. In particular, $x_{i+1}$ is a subset of size $\mu_{i+1}$ and $y_{i+1}$ is a subset of size $v_{i+1}$. We will now define the ‘incidence relation’ i.e. the subset $Z_{\mu, v} \subset M_\mu \times M_v$ by
+\[(x, y) \in Z_{\mu, v} \quad \text{if and only if} \quad x_j = y_j \quad \text{for } j \neq i \quad \text{or} \quad i+1 \quad \text{and} \quad y_{i+1} \subset x_{i+1}.\]
+We let $R_{\mu, v}: \mathcal{F}(M_\mu) \rightarrow \mathcal{F}(M_v)$ denote the corresponding Radon transform. These will be the Radon transforms which we shall be using. In order to analyze the structure of these Radon transforms it is convenient to introduce the notion of a partition pair. By this we mean a pair $(\lambda', \lambda)$, where $\lambda$ is a partition of $n$ (with $\lambda_1 \neq 0$) and $\lambda'$ is
+% Source PDF 345
+\origpage{331}%
+a partition of some $n' \leq n$ such that.
+\[\lambda'_i \leq \lambda_i\]
+and
+\[\lambda'_i \geq \lambda'_{i+1} \quad \text{for all } i.\]
+If we draw our partition $\lambda$ as rows of boxes or X's we can draw a partition pair by enclosing a boundary around the first $\lambda'_i$ boxes or X's in each row. Thus
+\[\begin{array}{ccccc} X & X & X & X \\ X & X & X & \\ X & X & X & \\ X & X & X & \end{array}\]
+is how we would draw the partition pair $((4, 2, 1, 1); (4, 3, 2, 2))$. We will be proving theorems by a kind of induction on partition pairs. For this purpose it will be convenient to introduce the following two operators $a$ and $r$ on the space of all partition pairs. Let $c$ be the largest number such that for all $i < c$ $\lambda'_i = \lambda_i$. Assume that $c > 1$ and that $\lambda' \neq \lambda$. The operator $a$ acts on $\lambda'$ by changing $\lambda'_c$ into $\lambda'_c + 1$ (unless $\lambda'_{c-1} = \lambda'_c$ in which case we would not get a partition pair -- in this case we let the operator $a$ send $(\lambda', \lambda)$ into $(0, 0)$). The operator $r$ acts on $\lambda$ by changing $\lambda_c$ to $\lambda'_c$ and $\lambda_{c-1}$ to $\lambda_{c-1} + \lambda_c - \lambda'_c$. Intuitively speaking, $a$ encloses an additional node on the $c$th row, while $r$ moves all the unenclosed nodes from the $c$th row to the $(c-1)$st row. So $a((3, 1); (3, 3)) = ((3, 2); (3, 3))$ and $r((3, 1); (3, 3)) = ((3, 1); (5, 1))$;
+\[\begin{array}{ccccc} X & X & X & \xrightarrow{a} X & X & X \\ X & X & X & \rightarrow & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & & & & X & X \\ & &\]
+% Source PDF 346
+\origpage{332}%
+It is clear that the end results of the sequence of $r$ and $a$ operations when applied to any $(\lambda', \lambda)$ gives a set of $(\mu', \mu)$ with $\mu \geq \lambda$.
+
+Let $(\lambda', \lambda)$ be a partition pair and let $t$ be a $\lambda$ tableau. The group $C_t^{\lambda', \lambda}$ is the subgroup of $S_n$ consisting of those permutations which do not move the numbers of $t$ which lie outside of the positions corresponding to $\lambda'$ and permute the numbers lying in the same column of $\lambda'$. Thus if
+\[t = \frac{1}{4} \quad \frac{2}{5} \quad \frac{3}{6} \quad \text{and} \quad \lambda' = (3, 1)\]
+then
+\[C_t^{\lambda', \lambda} = S_{\{1,4\}} = \{e, (14)\}\]
+while if $\lambda' = (3, 2)$ then
+\[C_t^{\lambda', \lambda} = S_{\{1,4\}} \times S_{\{2,5\}} = \{e, (14), (25), (14)(25)\}.\]
+We let $e_t^{\lambda', \lambda} \in \mathcal{F}(M_\lambda)$ be defined by
+\[e_t^{\lambda', \lambda} = \sum_{\sigma \in C_t^{\lambda', \lambda}} (\sgn  \sigma) \sigma_{\underline{t}}.\]
+It is easy to check that $\pi e_t^{\lambda', \lambda} = e_{\pi t}^{\lambda', \lambda}$ for any $\pi = S_n$. We let $F_{\lambda', \lambda} \subset \mathcal{F}(M_\lambda)$ denote the space spanned by the $e_t^{\lambda', \lambda}$ as $t$ ranges over all tableaux. When $\lambda' = 0$ then $F_{0, \lambda} = \mathcal{F}(M_\lambda)$. When $\lambda' = \lambda$ (so that the $\lambda_i$ are non-increasing: we say that $\lambda$ is a \emph{proper} partition or diagram) then the space $F_{\lambda, \lambda}$ is just the space $F_\lambda$ that gives the irreducible representations of $S_n$. So the spaces $F_{\lambda', \lambda}$ are intermediate between $\mathcal{F}(M_\lambda)$ and $F_\lambda$.
+
+If $\mu'_i \leq \mu''_i$ (for all $i$) then it is easy to see that $C_t^{\mu', \mu} \subset C_t^{\mu'', \mu}$ and hence that $e_t^{\mu'', \mu}$ is a linear combination of some $e_s^{\mu', \mu}$. Thus $F_{\mu', \mu} \subset F_{\mu', \mu}$.
+
+Let $(\mu', \mu)$ be a partition pair and $(\mu', v) = r(\mu', \mu)$ so that $v$ differs from $\mu$ only in the $(c-1)$st and $c$th rows. We can therefore form the Radon transform $R = R_{\mu, v}: \mathcal{F}(M_\mu) \rightarrow \mathcal{F}(M_v)$. Recall that $F_{\mu', \mu}$ is a subspace of $\mathcal{F}(M_\mu)$, that $F_{a(\mu', \mu)} \subset F_{\mu', \mu}$ and that $F_{r(\mu', \mu)}$ is a subspace of $\mathcal{F}(M_v)$. We claim that
+\[R(F_{\mu', \mu}) = F_{r(\mu', \mu)}\]
+and
+\[R(F_{a(\mu', \mu)}) = 0.\]
+\emph{Proof} Let $t$ be any $\mu$ tableau and let $E_t$ be the element of the group algebra defined by
+\[E_t = \sum_{\sigma \in C_t^{\mu', \mu}} (\sgn  \sigma) \sigma\]
+so that
+\[E_t \underline{t} = e_t^{\mu', \mu}.\]
+Now
+\[R \underline{t} = \sum \underline{s}\]
+where the sum extends over various tabloids obtained by leaving a subset of the $c$th row of size $\mu'_c$ on the $c$th row and moving the rest up to the $(c-1)$st row. One of
+% Source PDF 347
+\origpage{333}%
+these tabloids comes from leaving the first $\mu'_c$ elements on the $c$th row. Let $z$ denote the $v$ tableau obtained by moving the last $\mu_c - \mu'_c$ numbers up to the $(c - 1)$st row, so that $\underline{z}$ is the above described tabloid. None of the permutations in $C_t^{\mu', \mu}$ affect any of the numbers we have moved so that
+\[E_t(\underline{z}) = e_z^{\mu', v}\]
+For each of the other $\underline{s}$ that arise in the sum for $R_t$ we have moved at least one number $x$ lying among the first $\mu'_t$. Let $y$ be the number immediately above $x$ in $t$. Then the transposition $(xy)$ lies in $C_t^{\mu', \mu}$ and $(xy)\underline{s} = \underline{s}$ since $x$ and $y$ lie in the same row of $\underline{s}$. But $(1 - (xy))$ is a factor of $E_t$ and hence
+\[E_{\underline{s}} = 0.\]
+Thus, since $R$ commutes with the action of $S_m$, $RE_t\underline{t} = E_tR\underline{t} = E_t(\underline{z})$ so
+\[Re_t^{\mu', \mu} = e_z^{\mu', v}.\]
+As $t$ ranges over all tableaux of $\mu$, the tableau $z$ ranges over all $v$ tableaux, proving that
+\[R(F_{\mu', \mu}) = F_{r(\mu', \mu)} = F_{\mu', v}.\]
+Now $a(\mu', \mu)$ has one more node enclosed on the $c$th row. Hence if $t'$ is any tableau and $E_{t'}^{a(\mu', \mu)} = E'$ is the corresponding group algebra element, we have $E's = 0$ for all $\underline{s}$ occurring in the expression for $R\underline{t}$ for any $\underline{t}$ since we must have moved at least one element $x$ up to the $(c - 1)$st row where $x$ was enclosed in $t'$. This shows that
+\[RF_{a(\mu', \mu)} = 0.\]
+We shall, in fact, prove that the sequence
+\[0 \rightarrow F_{a(\mu', \mu)} \rightarrow F_{\mu', \mu} \xrightarrow{R} F_{r(\mu', \mu)} \rightarrow 0 \tag{C.1}\]
+is exact. We shall do so by constructing a basis for each of these spaces and counting dimensions. In fact, we shall construct the basis of $F_{\mu', \mu}$ and prove that (C.1) is exact at the same time, by an induction procedure starting from the fact that $F_{0, \mu} = \mathcal{F}(M_\mu)$ and that the $e_t^{0, \mu} = \{t\}$ form a basis of $\mathcal{F}(M_\mu)$ provided that we have chosen one tableau $t$ for each tabloid $\{t\}$. So we must devise a convenient procedure (for our proof) for selecting one tableau for each tabloid. For this purpose it will be convenient to have a slightly different description of the tabloids. Recall that a tabloid is a partition of the set $\{1, \dots, n\}$ into subsets of size $\mu_1, \dots, \mu_n$. Thus a tabloid can be thought of as a function from $1, \dots, n$ to the labels of the subsets telling to which subset a particular number corresponds. Thus the function
+\[g(1) = 2, \quad g(2) = 1, \quad g(3) = 1, \quad g(4) = 2\]
+is the same as the tabloid
+\[\left\{ \begin{array}{cc} 2 & 3 \\ 1 & 4 \end{array} \right\}\]
+% Source PDF 348
+\origpage{334}%
+since 1 and 4 belong to the second subset and 2 and 3 to the first. We can write such a function by writing the value $g(i)$ over the integer $i$, so
+\[\begin{array}{cccc} 2 & 1 & 1 & 2 \\ 1 & 2 & 3 & 4 \end{array}\]
+or, since the numbers in the second row are always in increasing order, we do not need to write them at all. So the above tabloid can be written simply as
+\[\begin{array}{cccc} 2 & 1 & 1 & 2. \end{array}\]
+It is clear that any tabloid corresponding to the partition $(2, 2)$ can be written as a sequence of two 1's and two 2's. Thus, for example, the sequence 1122 is the same as the tabloid $\left\{ \begin{array}{cc} 1 & 2 \\ 3 & 4 \end{array} \right\}$. More generally, a sequence of integers of length $n$ will be called a $\mu$ sequence if it contains $\mu_1$ 1's, $\mu_2$ 2's, $\mu_3$ 3's, etc. From the above discussion it is clear that the set of $\mu$ sequences is the same as the set of $\mu$ tabloids. Thus, for example, the sequence $3 \ 1 \ 2 \ 2 \ 4 \ 1 \ 1 \ 2$ corresponds to the tabloid
+\[\left\{ \begin{array}{ccc} 2 & 6 & 7 \\ 3 & 4 & 8 \\ 1 & & \\ 5 & & \end{array} \right\}.\]
+We now describe a procedure for assigning a tableau to each $\mu$ sequence. We call a number occurring in a given $\mu$ sequence 'good' or 'bad' according to the following rules:
+\begin{description}
+\item (i) All 1's are good.
+
+\item (ii) An $i + 1$ is 'good' if the number of preceding good $i$'s is greater than the number of preceding good $(i + 1)$'s. Thus listing the quality of each element below it in the sequence listed above we get
+\end{description}
+\[\begin{array}{ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\]
+% Source PDF 349
+\origpage{335}%
+Here is another example:
+\begin{tabular}{ccccccccccccccc}
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 \\
+
+3 & 2 & 1 & 1 & 3 & 2 & 1 & 4 & 2 & 4 & 3 & 4 & 3 & 1 & 2 \\
+
+b & b & g & g & b & g & g & b & g & b & g & g & g & g & g \\
+
+3 & 4 & 7 & 14 & 6 & 9 & 15 & 2 & 11 & 13 & 5 & 1 &  &  \\
+
+12 &  & 10 & 8 &  &  &  &  &  &  &  &  &  &  \\
+\end{tabular}
+
+There are four good 1's, three good 2's, two good 3's and one good 4. Notice that the numbers in the enclosed region are all increasing from left to right and from top down. (The numbers outside decrease from left to right in rows.) A moment's reflection shows that this is true in general. For any $\lambda$ sequence, let $\lambda''_1 = \lambda''_1(s) = \lambda_1$ denote the number of good 1's, let $\lambda''_2 = \lambda''_2(s)$ denote the number of good 2's, etc. Then $\lambda''_1 \geq \lambda''_2 \geq \lambda''_3 \dots$ (by the defining properties of good and bad) and the tableau we construct from $s$ increases from left to right and down columns in the enclosed region of the partition pair $(\lambda'', \lambda)$. (For example, if the second position in the third row is enclosed, it is filled by the second good 3. This means that an earlier number is placed to the left of it since it is the \emph{second} good 3. It also means, by the defining property of \emph{good}, that the second good 2 must have occurred earlier, so the number immediately above must also be smaller. It is clear that the same argument works for the $k$th good $i$, proving our contention.)
+
+Let $S(\lambda', \lambda)$ denote the set of $\lambda$ sequences with \emph{at least} $\lambda'_i$ good $i$'s i.e. $\lambda''_i(s) \geq \lambda'_i$. Let $T(\lambda', \lambda)$ denote the corresponding set of tableaux. Thus every $t \in T(\lambda', \lambda)$ is 'standard inside $\lambda''$, i.e. increasing from left to right and from top down in the enclosed region given by $\lambda'$.
+
+Our main task is to prove that the $\{e_n, t \in T(\lambda', \lambda)\}$ form a basis of $F_{\lambda', \lambda}$. The proof splits into two parts. By use of a partial order on tabloids, it will be relatively easy to show that the $e_t$ are linearly independent. A much more delicate combinatorial argument, followed by an induction, will show that they actually span.
+
+We order the $\lambda$ tabloids as follows. We say that $\underline{t} < \underline{t'}$ if the number 1 occurs in a later row of $\underline{t}$ than of $\underline{t'}$. If 1 occurs in the same row of both, then $\underline{t} < \underline{t'}$ if the number 2 occurs in a later row of $\underline{t}$ than of $\underline{t'}$. If 2 occurs in the same row of both then we look at 3, etc. Of course if every number from 1 to $n$ occurs in the same row of $\underline{t}$ and of $\underline{t'}$ then $\underline{t} = \underline{t'}$.
+
+Let $\underline{t} \in T(\lambda', \lambda)$. Let $\sigma \in C_t^{\lambda', \lambda}$. Then outside of $\lambda'$, all the entries of $\sigma \underline{t}$ agree with the entries of $\underline{t}$. If $\sigma \neq e$, then at least one column of $\sigma \underline{t}$ is not increasing from top down, so $\sigma \underline{t} < \underline{t}$. Thus all the tabloids $\underline{S}$ which enter into the expression for $e_t^{\lambda', \lambda}$ are $< t$ (except for $\underline{t}$ itself).
+
+This implies that all the $e_t^{\lambda', \lambda}(t \in T(\lambda', \lambda))$ are linearly independent. Indeed, suppose that there were some linear relation
+\[\sum a_\alpha e_{t_\alpha}^{\lambda', \lambda} = 0 \quad t_\alpha \in T(\lambda', \lambda).\]
+% Source PDF 350
+\origpage{336}%
+Let $\underline{t}_{\alpha_0}$ be the last $\underline{t}_{\alpha}$ that occurs in the above equation. Then all the tabloids $\underline{s}$ that enter into the equation are $<\underline{t}_{\alpha_0}$. The above equation can thus not hold unless $a_{\alpha_0} = 0$. Continuing we find that all the $a_{\alpha} = 0$.
+
+The set $S(0, \lambda)$ consists of all sequences and $C_t^{0, \lambda} = \{e\}$ so $e_t = \underline{t}$. Thus the $e_t^{0, \lambda}$ span $F_{0, \lambda}$. Suppose we know that the $e_t^{\lambda', \lambda}$ span $F_{\lambda', \lambda}$ for $t \in T(\lambda', \lambda)$. In the sequence
+\[0 \rightarrow F_{a(\lambda', \lambda)} \rightarrow F_{\lambda', \lambda} \xrightarrow{R} F_{r(\lambda', \lambda)} \rightarrow 0. \quad (\text{C.1})\]
+We have already verified that $Re_t^{\lambda', \lambda} = e_z^{r(\lambda', \lambda)}$, where $z$ is obtained from $t$ by moving all the unenclosed numbers in the $c$th row of $t$ to the $(c-1)$st row, where $c$ is the first row which is not entirely enclosed. We will have proved that the $e_z^{r(\lambda', \lambda)}$ span and that the sequence is exact provided we can prove the following lemma.
+
+\topic{Lemma}
+
+The following gives a one-to-one correspondence between $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ and $S(r(\lambda', \lambda))$: change all bad $c$'s to $(c-1)$s.
+
+Since we know that the $e_t^{0, \lambda}$ span, we can use the lemma inductively to conclude that $e_t^{\lambda', \lambda}$ span $F_{\lambda', \lambda}$ for all $(\lambda', \lambda)$ and that the sequence $0 \rightarrow F_{a(\lambda', \lambda)} \rightarrow F_{\lambda', \lambda} \rightarrow F_{r(\lambda', \lambda)} \rightarrow 0$ is exact. Indeed, we know that $R$ is surjective and $F_{a(\lambda', \lambda)} \subset \ker R$. We know that the $e_t^{\mu, \mu}$ are linearly independent. Hence
+\[\begin{aligned} \dim F_{r(\lambda', \lambda)} + \dim F_{a(\lambda', \lambda)} &\leq \dim F_{\lambda', \lambda} \\ &\quad \vee \quad \vee \quad \parallel \\ \#S(r(\lambda', \lambda)) + \#S(a(\lambda', \lambda)) &= \#S(\lambda', \lambda). \end{aligned}\]
+Our induction hypothesis is that we have equality on the right-hand column and the lemma asserts that we have equality on the bottom row. Hence all the inequalities must be equalities, proving simultaneously that (C.1) is exact and that the $e_t^{a(\lambda', \lambda)}$ and $e_t^{r(\lambda', \lambda)}$ span their respective spaces.
+
+Before proving the lemma, let us illustrate how the procedure works for the case of $(2, 2)$ tabloids. Here are the $(2, 2)$ sequences listed in order and the corresponding tableaux:
+\begin{tabular}{ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc}
+& 2 & 2 & 1 & 1 &  & 3 & 4 &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\end{tabular}
+% Source PDF 351
+\origpage{337}%
+The first element belongs to $S(2, 0; 2, 2) - S(2, 1; 2, 2)$ and under $R = R_{(2,0;2,2),(4,0)}$ we have
+\[R(e_{3,4}^{(2,0)(2,2)}) = R\left(\left\{\begin{array}{cc} 3 & 4 \\ 2 & 1 \end{array}\right\}\right) = \{1 \ 2 \ 3 \ 4\} = \{3 \ 4 \ 2 \ 1\}\]
+spans the image, while the $e_t^{\lambda',\lambda}$ with $\lambda' = (2, 1)$, $\lambda = (2, 2)$ lie in the kernel. We know the kernel is five dimensional and that the five elements $e_t^{\lambda',\lambda}$ are linearly independent. Hence they form a basis for $F_{((2,1);(2,2))}$. Now look at the next sequence
+\[0 \rightarrow F_{((2,2);(2,2))} \rightarrow F_{((2,1);(2,2))} \xrightarrow{R} F_{((3,1);(3,1))} \rightarrow 0.\]
+We know that
+\[Re_{3,1}^{\lambda',\lambda} = e_{2,4,1} \quad Re_{4,1}^{\lambda',\lambda} = e_{2,3,1} \quad Re_{2,3}^{\lambda',\lambda} = e_{1,4,3}.\]
+On the right-hand side of these equations we have written $e_t$ for $e_t^{(3,1)(3,1)}$. The elements $e_t$ occurring on the right-hand side are linearly independent, and hence span the three-dimensional space $F_{((3,1);(3,1))}$. If we take $\lambda'' = (2, 2)$ then we know that the $e_t^{\lambda'',\lambda}$ lie in the kernel and are linearly independent for the last two $t$'s in our list. This proves that the sequence is exact and that we have constructed a basis of $F_{((2,2);(2,2))}$.
+
+Again, before proving the lemma, let us derive some of its consequences. First of all, since we can get to $F_\lambda$ by a sequence of operations of type $a$, we conclude that
+\[F_\lambda \text{ is an intersection of } \ker R \text{ for suitable } R\text{'s.} \quad (C.2)\]
+Secondly, the basis we have constructed shows that the set of all $\lambda$ sequences all of whose entries are good give a basis of $F_\lambda = F_{\lambda,\lambda}$. Now the tableau corresponding to such a sequence is standard, i.e. is increasing from left to right in rows and down columns. Conversely, it follows from the definitions that given any such standard tableau, the corresponding sequence has all of its elements good. Thus,
+\[\text{the elements } e_t, t \text{ standard, form a basis of } F_\lambda. \quad (C.3)\]
+Let $u$ lie in $F_\lambda$ and suppose that $u$ is an integer combination of tabloids. Let $t$ be the last tabloid that occurs in the expression for $u$, so that $u = at +$ expressions involving earlier tabloids, and where $a$ is an integer. From (C.3) we know that $u$ can be written as a linear combination of the $e_s$, where $s$ is standard. Suppose that we have ordered the $e_s$ according to the order of the standard tabloids, $s$. Let $t'$ be the last standard tabloid that occurs in the expression of $u$ as a linear combination of the $e_s$. So $u = a'e_t +$ a linear combination of $e_s$ with $t'$ later than $s$. We claim that $t'$ is later than all the other tabloids that occur in the right-hand side of this last expression. Indeed, for any standard tableau, $s$, the last tabloid that occurs in $e_s$ is clearly $s$. Thus $t'$ is later than all the other tabloids occurring in $e_t$, and certainly later than all the tabloids occurring in the earlier $e_s$. But this implies that $t' = t$ and hence $a' = a$. Subtracting off $ae_t$ from $u$, we get an element $v$ in $F_\lambda$ which is an integral combination of tabloids, and involves only earlier tabloids than those in the expression for $u$. Proceeding in this way we see that
+
+any $u$ in $F_\lambda$ which is an integer combination of tabloids is an integer combination of the basis elements of (C.3).
+% Source PDF 352
+\origpage{338}%
+Now for any $\pi \in S_n$, we have $\pi e_i = e_{\pi\ii }$ and so is an integer combination of tabloids. Hence
+
+in the basis given by (C.3) all of the matrix entries of $\rho_\lambda(\pi)$ are (C.4) integers for all $\pi \in S_n$.
+
+From this follows the remarkable fact that
+
+all the entries in the character table of $S_n$ are integers. (C.5)
+
+\section{Proof of the main combinatorial lemma}
+
+We recall the setup. We are considering a partition pair $(\lambda', \lambda)$ and $c$ is an integer such that $\lambda'_i = \lambda_i$ for all $i < c$ while $\lambda'_c < \lambda_c$. The set $S(\lambda', \lambda)$ is the set of all $\lambda$ sequences with at least $\lambda'_1$ good 1's, $\lambda'_2$ good 2's etc. In particular, if $s \in S(\lambda', \lambda)$ all of the $(c-1)$'s in $s$ are good. A sequence belonging to $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ has exactly $\lambda'_c$ good $c$'s and $\lambda_c - \lambda'_c$ bad $c$'s. We change each such sequence into a $\mu$ sequence where $r(\lambda', \lambda) = (\mu', \mu)$, by changing all the bad $c$'s to $(c-1)$'s and leaving all the remaining entries untouched. This defines a map from $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ into $S(0, \mu) -$ the set of $\mu$ sequences. The assertion of the lemma is that this defines a one-to-one map between $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ and $S(r(\lambda', \lambda))$. The first thing that must be proved is that the image actually lies in $S(r(\lambda', \lambda))$. Since we have not changed anything outside of the $(c-1)$st and $c$th rows, what we must show is that the modified sequence has at least $\lambda_{c-1}$ good $(c-1)$'s and that the remaining $\lambda'_c$ $c$'s are all good.
+
+Consider what happens when we change a bad $c$ to a $c-1$, one at a time from the right. Such a change does not affect the quality of any good $c$. Indeed, if the $c-1$ that is produced is bad, then the quality of no later $c-1$ is changed, and so neither is the quality of any $c$. If the $c-1$ produced is good, some later $c-1$ might become bad, but the total number of good $(c-1)$'s before each position does not decrease. Thus, after changing all the bad $c$'s to $(c-1)$'s the remaining $c$'s will be all good. Also, the total number of good $(c-1)$'s is at least equal to $\lambda'_{c-1}$. This proves that we do get a map from $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ to $S(r(\lambda', \lambda))$.
+
+We now prove that the map is one-to-one. Replace all the $(c-1)$'s by left-hand parentheses and all the $c$'s by right-hand parentheses. Thus, the sequence
+\[1 \ 1 \ 2 \ 1 \ 3 \ 3 \ 1 \ 2 \ 4 \ 2 \ 3 \ 2 \ 1\]
+where $c = 3$ becomes
+\[1 \ 1 \ (1))1(4( \ ))1.\]
+All that matters are the parentheses, so we can simplify the above to
+\[( \ ))(( \ ))(\]
+Write $p = \lambda_c - \lambda'_c$ and $q = \lambda_{c-1} + \lambda_c - 2\lambda'_c$, so that $p = 1$ and $q = 3$ in our example. We can write this as
+\[\pi_0)\pi_1(\pi_2(\pi_3\]
+% Source PDF 353
+\origpage{339}%
+where the $\pi$'s are (possibly empty, possibly nested) closed parentheses systems. Under the map, this configuration is changed to
+\[\pi_0(\pi_1(\pi_2(\pi_3,\]
+that is, the one extra ) at the beginning has been changed to a ( . In general, the initial configuration will have a certain number, $\lambda'_c$, of closed parentheses systems, $p$ right hand, ), parentheses followed by $q - p$ left hand, (, parentheses. It will look like
+\[\pi_0(\pi_1) \cdots \pi_{p-1}(\pi_p(\pi_{p+1}(\pi_{p+2} \cdots (\pi_q\]
+where the $\pi_j$ are (possibly empty) closed parentheses systems. Our mapping changes this to
+\[\pi_0(\pi_1(\cdots \pi_{p-1}(\pi_p(\pi_{p+1}(\cdots (\pi_q\]
+We now have a candidate for the inverse map from $S(r(\lambda', \lambda))$ to $S(\lambda', \lambda) - S(a(\lambda', \lambda))$. Change the first $p$ extra left-hand parentheses to right-hand parentheses; i.e. change the $(c - 1)$'s at these positions in the sequence to $c$'s. This is clearly an inverse map.
+
+What must be checked is that all the $(c - 1)$'s are good. Since no position other than the $(c - 1)$st and $c$th is affected, we then clearly get an element of $S(\lambda', \lambda) - S(a(\lambda', \lambda))$. Since all $l$'s are good we may assume that $c > 2$.
+
+Consider an element $s$ in $S(r(\lambda', \lambda))$ and mark the positions corresponding to the first extra $p$ left-hand parenthesis. In our example
+\[1 \ 1 \ 2 \ 1 \ 3 \ \overset{\vee}{2} \ 1 \ 2 \ 4 \ 2 \ 3 \ 2 \ 1\]
+\topic{\textbf{Sublemma}}
+
+At any position $x$ in $s \in S(r(\lambda', \lambda))$ the number of unmarked $(c - 1)$'s before $x$ is $\leq$ the number of good $(c - 1)$'s before $x$. The inequality is strict if $x$ is a bad $c - 1$, which is unmarked.
+
+\emph{Proof} Suppose that $x$ is a marked $c - 1$. The number of unmarked $(c - 1)$'s before $x$ equals the number of $c$'s before $x$ by our procedure of marking. And this is $\leq$ the number of good $(c - 1)$'s before $x$ since all the $c$'s are good. This proves the lemma for the case when $x$ is a marked $c - 1$, and the same proof works if we take $x$ to be one stop past the end of the sequence, i.e. the proof shows that the total number of unmarked $(c - 1)$'s is $\leq$ the total number of good $(c - 1)$'s. Now start at the end of the sequence and work back. The only problem that can arise is when $x$ is both a good and a marked $c - 1$. But we know the lemma to be true when $x$ is a marked $c - 1$. Applying the sublemma to the position immediately after an unmarked bad $c - 1$ gives the strict inequality.
+
+We can now prove the main lemma, i.e. prove that the sequence $s^*$ obtained from $s$ by changing all the marked $(c - 1)$'s to $c$'s has the property that all the remaining (unmarked) $(c - 1)$'s are good. Since $s$ belongs to $S(r(\lambda', \lambda))$ we know that $s$ contains at most $p = \lambda_c - \lambda'_c$ bad $(c - 1)$'s. So for any $c - 1$ in $s$ the number of preceding good $(c - 2)$'s is $>$ (the number of preceding $(c - 1)$'s $- p$. Thus every $c - 1$ in $s^*$ after the $p$th marked $c - 1$ in $S^*$ is good, since we have removed $p$ of the $(c - 1)$'s and changed them
+% Source PDF 354
+\origpage{340}%
+to $c$'s. If a term $x$ in $s^*$ is a $c-1$ that occurs before the $p$th marked $c-1$, then $x$ was an unmarked $c-1$ in $s$. Thus the number of $(c-1)$'s before $x$, in $s^*$ = the number of unmarked $(c-1)$'s in $s$ before $x \leq$ the number of good $(c-1)$'s before $x$ by the sublemma $\leq$ the number of good $(c-2)$'s before $x$, with strict inequality if $x$ is a bad unmarked $c-1$. Thus the good unmarked $(c-1)$'s remain good, and all the bad $(c-1)$'s in $s$ have either been changed to $c$'s or have become good because some preceding good $c-1$ has been changed to a $c$. This completes the proof of the lemma, and with it the proof of the main theorem. We now know that the $e_t^{\lambda', \lambda}$ span $F_{\lambda', \lambda}$ and that the sequence
+\[0 \rightarrow F_{a(\lambda', \lambda)} \rightarrow F_{\lambda', \lambda} \xrightarrow{R} F_{r(\lambda', \lambda)} \rightarrow 0\]
+is exact, with all the consequences of this fact.
+
+\section{The Littlewood--Richardson rule and Young's rule}
+
+We now show how the preceding methods give proofs of two important formulas in the representation theory of $S_n$. Let $F_\mu$ be an irreducible module for $S_m$ and $F_v$ an irreducible module for $S_n$. Then $F_\mu \otimes F_v$ is an irreducible representation space for $S_m \times S_n$ which we can regard as a subgroup of the group $S_{m+n}$ in the obvious way. We can thus form the representation of $S_{m+n}$ induced from the representation $F_\mu \otimes F_v$ of $S_m \times S_n$. The Littlewood--Richardson rule tells how to decompose this induced representation into irreducibles.
+
+Consider the space $E_n$ of formal integer combinations of proper diagrams associated to $n$, i.e. all expressions of the form $\sum a_v v$. (If we think of $v$ as labeling $F_v$, then the expression $\sum a_v v$ with all the $a_v \geq 0$ labels the most general representation $S_n$. We can then think of $E_n$ as the 'Grothendieck ring' or the ring of all 'virtual representations' of $S_n$.) Let $(\lambda', \lambda)$ be a partition pair, where $\lambda$ is a partition of some integer $k$. We shall associate an operator $O_{\lambda', \lambda}: E_n \rightarrow E_{n+k}$ to $(\lambda', \lambda)$. Extending by linearity, it suffices to define $O_{\lambda', \lambda} v$. We do so as follows. Think of $\lambda$ as consisting of $\lambda_1$ 1's, $\lambda_2$ 2's, etc. Apply the following steps:
+
+(1) Start at $i=1$. Suppose we have added all the $(i-1)$'s to $v$. Add all the $i$'s to $v$ so no two $i$'s lie in the same column and the ensuing figure has the shape of a proper diagram. Continue through all of $\lambda$.
+
+(2) For each resulting diagram, read the added entries from right to left in successive rows. If the resulting sequence is not an $S(\lambda', \lambda)$ sequence, scratch out the result.
+
+(3) Replace all the added integers in each term by X's and sum up the resulting diagrams.
+
+\emph{Example} Suppose $\mu = (2, 1)$ and take $(\lambda', \lambda) = ((2, 1), (2, 1))$. Then step (1) gives
+\[\begin{array}{ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\]
+% Source PDF 355
+\origpage{341}%
+and we have crossed out the diagrams which are no good according to rule (2). Then rule (3) says that we end up with
+\[\begin{aligned}
+ & \begin{array}{ccccccc}
+ X & X & X & X & & X & X & X \\
+ X & X & & + & X & & + & X & X & X & + \\
+ & & & & X & & & & & & \\
+ X & X & X & & X & X & X & & X & X & \\
+ X & X & & + & X & X & & + & X & X & \\
+ X & & & X & & X & & X & X & X & \\
+ & & & & X & & X & & X & X & \\
+ & & & & & X & & X & X & X & \\
+ & & & & & & X & & X & X & \\
+ & & & & & & & X & X & X & \\
+ & & & & & & & & X & X & \\
+ & & & & & & & & & X & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ & & & & & & & & & & X \\
+ &amp\]
+% Source PDF 356
+\origpage{342}%
+We now set out to prove (C.10). We have $\lambda'_j = \lambda_j$ for $j < c$, where $c$ is the integer entering into the definition of $a$ and $r$. Thus any sequence in $S(\lambda', \lambda)$ has all the $\lambda_{c-1}$'s good. Now let us see what happens when we try to change a bad $c$ to a $c-1$. There are two problems which might occur with rule (1). We might worry that in adding the $c$'s a bad $c$ might be to the right of a good $c$ in the same row. This cannot happen because a $c$ immediately following a bad $c$ must itself be bad. Thus we may change all the bad $c$'s to $(c-1)$'s in any term of $O_{\lambda', \lambda}$ provided that we do not worry about the second part of rule (1) which says that no two $(c-1)$'s can lie in the same column. We must show that this causes no trouble either. That is, we must show that no bad $c$ can lie directly below a $c-1$. Suppose that a $c$ lies below a $c-1$. So we have a situation like
+\[\begin{array}{ccccccc} c-1 & 0 & 0 & 0 & 0 & 0 & 0 \\ c & 0 & 0 & 0 & 0 & 0 & 0 \end{array}\]
+at some position. We wish to prove that the $c$ is good. Moving to the right along the row with the $c$, we will encounter a certain number of $c$'s, followed by either an empty space or some number larger than $c$. On the row immediately above, the numbers must be non-decreasing, so $\geq c-1$ and $< c$ as long as they lie above a $c$. So the picture looks like
+\[\begin{array}{ccccccc} c-1 & c-1 \cdots c-1 & 0 & 0 & 0 & 0 \\ c & c & c & 0 & 0 & 0 \\ & & \uparrow & & & \end{array}\]
+Now from the definition of good and bad it follows that at any position in any sequence, the number of preceding good $(c-1)$'s is always $\geq$ the number of preceding good $c$'s. Let us apply this to the position of the rightmost $c-1$ sitting above the $c$, marked by an arrow. Since all the $c-1$'s are good, and we are reading from right to left and down rows, all the $(c-1)$'s are excess good $(c-1)$'s over good $c$'s, hence all the $c$'s occurring immediately below in the next row must be good. Hence any $c$ which lies below a $c-1$ must be good. Thus, in the diagrams which occur in $O_{\lambda', \lambda}\mu$, we may change all bad $c$'s to $(c-1)$'s and rules (1) and (2) will still be satisfied. But changing bad $c$'s to $(c-1)$'s is precisely the bijection we described between $S(\lambda', \lambda) - S(a(\lambda', \lambda))$ and $S(r(\lambda', \lambda))$. Grouping together all the diagrams whose sequence belongs to $S(a(\lambda', \lambda))$ and changing the bad $c$'s in the remaining diagrams to $(c-1)$'s proves (C.10).
+
+If $\lambda' \neq \lambda$ then $a(\lambda', \lambda)$ (is either empty or) has more good entries, and repeated application of $r$ also increases the number of good entries since all the 1's are good. Hence repeated application of $r$ and $a$ always ends up with some $(\mu, \mu)$ as was illustrated on p. 331. Hence, repeated application of (C.10) shows that
+\[O_{\lambda', \lambda} = \sum a_\mu O_\mu, \text{ where each } \mu \text{ is a proper partition of } m \text{ and the } a_\mu \text{ are integers. The } a_\mu = 0 \text{ unless } \mu \geq \lambda. \text{ If } \lambda \text{ is proper then } a_\lambda = 1. \text{ Otherwise } a_\lambda = 0.\]
+We may solve for $O_{(0, \lambda)}$ (with $\lambda$ proper) in terms of $O_\mu$ with resulting coefficient $\alpha_\lambda = 1$. Thus solving (C.11)
+\[\text{we can write } O_\mu = \sum b_\mu^\alpha O_{(0, \beta)} \text{ with integer coefficients } b_\mu^\alpha \quad (C.12)\]
+% Source PDF 357
+\origpage{343}%
+We next claim that
+\[O_\mu(0) = \mu \text{ for any proper partition } \mu. \quad (\text{C.13})\]
+Indeed, let $v$ be any diagram that appears in the expression for $O_\mu(0)$. This means that we can fill out all the partitions of $v$ with $\mu_1$ 1's, $\mu_2$ 2's etc., so that rules (1) and (2) hold. We must show that all the 1's occur in the first row of $v$, all the 2's in the second, etc. Indeed, since the numbers must be strictly increasing down columns, no $i$ can appear in the $k$th row, where $k > i$. Suppose an $i$ appeared in some $j$th row with $j < i$. Choose $i$ to be the smallest integer for which this happens. No $i - 1$ can occur in a higher row than this $j$, by the minimality of $i$. Also no $i - 1$ can occur to the right of this $i$ since the rows are not decreasing from left to right. But this means that reading from right to left and down rows, this $i$ is not preceded by any $i - 1$ so it must be bad, contradicting rule (2) which requires, for $O_\mu = O_{\mu, \mu}$, that all the entries be good.
+
+Notice that (C.13) is the special case of (C.9) when $\lambda' = \lambda$. We can now use the exact sequence (C.1) and induction to prove (C.9) in general. Indeed we may assume it is true for all $(\mu', \mu)$ with $\mu > \lambda$, and hence in particular for $r(\lambda', \lambda)$ and we may assume that it is true for $a(\lambda', \lambda)$. But in the ring $E_n$ the exact sequence (C.1) says that $F_{\lambda', \lambda} = F_{a(\lambda', \lambda)} + F_{r(\lambda', \lambda)}$ and, by (C.10), $O_{\lambda', \lambda}(0) = O_{a(\lambda', \lambda)}(0) + O_{r(\lambda', \lambda)}(0)$. So (C.9), and, in particular, Young's rule, (C.8) are true.
+
+Now to the Littlewood--Richardson rule. By (C.13)
+\[\begin{aligned} O_\mu(v) &= O_\mu O_v(0) \\ &= \sum b_\beta^\mu O_{(0, \beta)} b_\gamma^\nu O_{(0, \gamma)}(0) \text{ by (C.12)} \\ &= \sum b_\beta^\mu b_\gamma^\nu O_{\beta k} O_{\beta k - 1} \cdots O_{\beta 1} O_{\gamma 1} \dot{O}_{\gamma 1 - 1} \cdots O_{\gamma 1}(0) \end{aligned}\]
+By Young's rule, (C.8), applied to $S_{m+n}$,
+\[O_{\beta k} \cdots O_{\beta 1} O_{\gamma 1} \cdots O_{\gamma 1}(0) = \mathcal{F}(M_{\beta \times \gamma})\]
+(where $\beta \times \gamma$ is the corresponding partition of $m + n$) which is the representation of $S_{m+n}$ induced from the trivial representation of the subgroup $S_\beta \times S_\gamma \subset S_m \times S_n$ of $S_{m+n}$. By the transitivity of induction, this then implies that
+\[O_{(0, \beta)} O_{(0, \gamma)}(0) = \mathcal{F}(M_\beta) \times \mathcal{F}(M_\gamma) \uparrow S_{m+n}\]
+where we have used the symbol $\uparrow$ for induction from $S_m \times S_n$ to $S_{m+n}$. Then
+\[\begin{aligned} O_\mu(v) &= \sum b_\beta^\mu b_\gamma^\nu F_{(0, \beta)} \times F_{(0, \gamma)} \uparrow S_{m+n} \\ &= [(\sum b_\beta^\mu F_{(0, \beta)}) \times (\sum b_\gamma^\nu F_{(0, \gamma)})] \uparrow S_{m+n} \\ &= [(\sum b_\beta^\mu O_{(0, \beta)}(0)) \times (\sum b_\gamma^\nu O_{(0, \gamma)}(0))] \uparrow S_{m+n} \\ &= [O_\mu(0) \times O_\gamma(0)] \uparrow S_{m+n} \\ &= [F_\mu \times F_\gamma] \uparrow S_{m+n} \end{aligned}\]
+which is the Littlewood--Richardson rule.
+% Source PDF 358
+\origpage{344}%
+\section{The ring of virtual representation of all the $S_n$}
+
+In the preceding section we introduced the space $E_n$ of virtual representations of the group $S_n$. We recall its definition. For any group $G$ we can introduce the semigroup $R(G)$ where elements of $R(G)$ are equivalence classes of representations of $G$, and if
+\[0 \rightarrow r_1 \rightarrow r \rightarrow r_2 \rightarrow 0\]
+is an exact sequence of representations (in other words $r_1$ is a representation on an invariant subspace of $r$ and $r_2$ is the corresponding quotient representation) we identify the equivalence class
+\[(r) \text{ with } (r_1) + (r_2).\]
+It is routine to check that this does indeed define an addition on the space of equivalence classes of representations. (In the case that all representations of $G$ are completely reducible, for example if $G$ is finite, such an exact sequence is the same as asserting that $r$ is equivalent to the direct sum of $r_1$ and $r_2$. Thus, in the case of finite groups, the addition in $R(G)$ is just the transcription to equivalence classes of the notion of the direct sum of two representations.) Addition is commutative and associative, with the zero being the equivalence class of the zero-dimensional representation. From the semigroup $R(G)$ we construct the corresponding group $E(G)$ in the usual way by introducing negative elements. Thus $E(G)$ is the group (or $\mathbb{Z}$ module) of 'virtual representations' of $G$. In the preceding section we defined $E_n$ as $E(S_n)$. Now for any group we could make $E(G)$ into a ring by using the tensor product to define a multiplication on $E(G)$. This is \emph{not} what we are going to do, however. Instead, we are going to introduce a multiplication on the direct sum
+\[E = \bigoplus_1^{\infty} E_n.\]
+The multiplication is the one that we studied in the preceding section: given a representation $r_1$ of $S_m$ and $r_2$ of $S_n$ we form the representation $r_1 \otimes r_2$ of $S_m \times S_n$ which we then induce up to get a representation of $S_{m+n}$. Passing to equivalence classes, this defines a map of $R(S_m) \times R(S_n) \rightarrow R(S_{m+n})$ which is associative relative to sums, and hence extends to a multiplication $E_m \times E_n \rightarrow E_{m+n}$. It is routine to check that this makes $E$ into a graded commutative ring. Let $\lambda$ be a proper partition of $m$. We shall let $[\lambda]$ denote the element of $E_n$ corresponding to the irreducible representation $F_\lambda$. Thus the $[\lambda]$ form a basis of $E_m$. The Littlewood--Richardson rule can thus be regarded as providing the multiplication table of $E_m \times E_n \rightarrow E_{m+n}$ relative to the bases given by the proper partitions.
+
+Let $\lambda$ be a proper partition of $m$. Then $[\lambda_1]$ is the element of $E_{\lambda_1}$ corresponding to the trivial representation of $S_{\lambda_1}$ and similarly for all the $\lambda_i$ occurring in $\lambda$. Thus
+\[[\lambda_1][\lambda_2] \cdots [\lambda_m]\]
+% Source PDF 359
+\origpage{345}%
+is the element of $E_m$ corresponding to the representation induced from the trivial representation of $S_{\lambda_1} \times \cdots \times S_{\lambda_m}$, which is just the representation of $S_m$ on $\mathcal{F}(M_\lambda)$. Thus Young's rule tells us how to write this element in terms of our generators. In other words, it tells us how to compute the (integer) entries of the matrix $(m_{\lambda\mu})$, where
+\[[\lambda_1][\lambda_2]\cdots[\lambda_m] = \sum_\mu m_{\lambda\mu}[\mu].\]
+For example, for the group $S_3$ we have
+\[\begin{aligned} [3] &= [3] \\ [2][1] &= [3] + [(2, 1)] \\ [1]^3 &= [3] + 2[(2, 1)] + [1] \end{aligned}\]
+where, as usual, we have written $[1]^3$ for $[1][1][1]$. So the matrix $(m_{\lambda\mu})$ for $S_3$ is
+\[\begin{array}{ccc} 1 & 0 & 0 \\ 1 & 1 & 0 \\ 1 & 2 & 1 \end{array}\]
+For general $m$, let us order the proper Young diagrams lexicographically: let us say that $\mu$ is lexically earlier than $\lambda$ if $\mu_1 > \lambda_1$, or, if they are equal, then $\mu_2 > \lambda_2$, or, if they are equal as well, then $\mu_3 > \lambda_3$, etc. This is a total ordering on the set of diagrams, and it is consistent with the partial order introduced in Chapter~2 in the sense that if $\mu < \lambda$ in the Chapter~2 partial order it is certainly earlier than $\lambda$ in the lexical order. Now recall from Chapter~2 that in the decomposition of $\mathcal{F}(M_\lambda)$ into irreducibles, the representation $F_\lambda$ occurs once, and the only $F_\mu$ that can occur are those for which $\mu < \lambda$ in the sense of Chapter~2. This means that if we use the lexical order to arrange the $\lambda$, the matrix $(m_{\lambda\mu})$ is lower triangular with 1's along the diagonal. (As we said, the individual entries below the diagonal are to be computed by Young's rule.) But this means that the matrix $(m_{\lambda\mu})$ is invertible over the integers. This inverse matrix can, of course, be readily computed recursively from $(m_{\lambda\mu})$, but this involves actually computing the $m_{\lambda\mu}$. In fact, there is a remarkable formula which computes this inverse directly which we will now explain.
+
+First let us introduce a bit of notation. For any negative integer, $j$, we will let the symbol $[j]$ denote the value 0. We will also let the symbol $[0]$ denote the integer 1. We have now assigned a meaning to $[k]$ for all integers, $k$. For any proper partition $\lambda$ consider the following matrix, whose entries are in the ring $E$:
+\[([\lambda_i - i + j]).\]
+In other words, the diagonal entries of this matrix are the elements $[\lambda_i]$ at the $i$th diagonal position. Then along each row the integer inside the $[ \ ]$ increases by 1 as we move one step to the right (or decreases by 1 as we move one step to the left). Thus, for the partition $(2, 1)$ we would get the matrix
+\[\begin{pmatrix} [2] & [3] & [4] \\ [0] & [1] & [2] \\ [-2] & [-1] & [0] \end{pmatrix}\]
+% Source PDF 360
+\origpage{346}%
+which according to our conventions is the same as the matrix
+\[\begin{pmatrix} [2] & [3] & [4] \\ 1 & [1] & [2] \\ 0 & 0 & 1 \end{pmatrix}.\]
+Since the ring $E$ is commutative, it makes perfectly good sense to talk of the determinant of any matrix with entries in $E$, the value of this determinant will then be an element of $E$. The assertion of the formula of 'determinental form' is that
+\[[\lambda] = \det([\lambda_i - i + j]). \quad (\text{C.14})\]
+(Notice that in computing this determinant, the rows corresponding to $\lambda_p = 0$ make only a trivial contribution of multiplying by 1. That is, in evaluating the determinant we need only consider the top left $k \times k$ matrix, where $k$ is the largest integer such that $\lambda_k \neq 0$, i.e. the number of rows in the Young diagram.) Thus (C.14) asserts that
+\[[(2, 1)] = \det \begin{pmatrix} [2] & [3] \\ 1 & [1] \end{pmatrix} = [2][1] - [3].\]
+The proof of (C.14) involves applying the Littlewood--Richardson rule. Before embarking on the proof we make a number of remarks and definitions. First of all observe that the integers occurring in the $[ \ ]$ of the \emph{last} column of the matrix are precisely the hook lengths, $h_i$, of the \emph{first} column of the Young diagram. (Recall the definition of hook length from Chapter~2.)
+
+Now we are going to prove (C.14) by induction on $k$, the number of non-zero rows in the Young diagram. It is obviously true for $k = 0$ and $k = 1$. So we assume that the formula is true for diagrams having fewer than $k$ rows, and consider the assertion for a diagram with $k$ rows. We will expand the determinant in (C.14) by the last column. Omitting the last column and the $i$th row gives a matrix $M_i$ whose diagonal entries are
+\[[\lambda_1], \dots, [\lambda_{i-1}], [\lambda_{i+1} - 1][\lambda_{i+2} - 1] \cdots [\lambda_k - 1]\]
+and the expansion formula for determinants says that the right-hand side of (C.14) is equal to
+\[(\det M_k)[h_{k1}] - (\det M_{k-1})[h_{k-1}] + \cdots \pm (\det M_1)[h_{11}]. \quad (\text{C.15})\]
+Each of the matrices $M_i$ corresponds to a Young diagram, and it is instructive to visualize what this diagram is in terms of our original diagram $\lambda$. Thus $M_k$ corresponds to the diagram obtained from $\lambda$ by eliminating the last row. We can think of the diagram associated to $M_{k-1}$ as follows: do not touch the first $k - 2$ rows of $\lambda$. On the $(k - 1)$st row eliminate all positions starting from the right up to and including the position over the $k$th row and eliminate the entire $k$th row.
+\[\begin{array}{cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\]
+% Source PDF 361
+\origpage{347}%
+This has the effect of giving a diagram with $k - 1$ rows, whose first $k - 2$ rows are the same as those of $\lambda$ and whose $(k - 1)$st row is the $k$th row of $\lambda$ reduced by 1. For $M_{k-2}$ start with the extreme right-hand position of the $(k - 2)$nd row, eliminate all entries up to and including the position immediately above the end of the $(k - 1)$st row and continue eliminating as before:
+\[\begin{array}{ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\]
+% Source PDF 362
+\origpage{348}%
+occur in terms of the total ordering). We claim that all the other terms cancel. Let us illustrate a piece of this cancellation by looking at the terms coming from $\lambda^4$ and $\lambda^3$ in the above example. From $\lambda^4$ we get $\lambda$ and various other diagrams obtained by adding two 1's to $\lambda^4$. To $\lambda^3$ we must add five 1's in all ways so that no two 1's lie in the same column. Among the various possibilities, we could use up three of the 1's to get $\lambda^4$:
+\[\begin{array}{ccccccc} X & X & X & X & X & X & X \\ X & X & X & X & X & X & \\ X & 1 & 1 & 1 & & & \end{array}\]
+and the remaining two 1's to obtain all the diagrams we got from $\lambda^4$ with the exception of $\lambda$, since this would involve two 1's in the same column. As these diagrams coming from $\lambda^3$ all have a minus sign in front of them, we have cancelled all the diagrams coming from $\lambda^4$ except $\lambda$. We still have some left over diagrams coming from $\lambda^3$, those for which we did not use the 1's to fill up the third row of $\lambda$. But these will all be cancelled by those diagrams coming from $\lambda^2$ where we have used some (three) of the $h_{2,1} = 8$ 1's to fill up the second row of $\lambda$. The general situation should now be clear. Divide the collection of diagrams coming from $\lambda^i$ into two sets, $A(i)$ and $B(i)$, where $A(i)$ consists of those diagrams whose $i$th row is at least as long as the $i$th row of $\lambda$ and $B(i)$ are the others. Then $A(i) = B(i+1)$, but their elements occur with opposite signs (C.15). Thus all the terms cancel except for $A(k)$ which consists only of $\lambda$, and which appears with a plus sign. This completes the proof of the determinental form (C.14).
+
+\section{Dimension formulas}
+
+The dimension of the direct sum of two representations is the sum of their dimensions. Thus the dimension function extends to define an additive function, call it $d$, on $E_n$ and hence on $E$,
+\[d: E \rightarrow \mathbb{Z}.\]
+We can thus apply $d$ to (C.14) to compute $d([\lambda]) = \dim F_\lambda$. On the right-hand side of (C.14) we get a sum of products $[\mu_1] \cdots [\mu_k]$ (with a plus or minus sign in front). A non-zero such product corresponds to the representation of $S_n$ on $\mathcal{F}(M_\mu)$, and $\dim \mathcal{F}(M_\mu) = \#M_\mu = n!/(\mu_1! \cdots \mu_k!)$. A zero product will arise if one of the entries has some $\mu_j$ negative. So let us make the convention that $1/r! = 0$ if $r < 0$. It then follows immediately from (C.14) that
+\[\dim F_\lambda = n! \det \left( \frac{1}{(\lambda_i - i + j)!} \right). \quad (\text{C.16})\]
+We have already remarked that the integers occurring in the last column of the matrix in (C.14) are precisely the hook lengths of the first column in the diagram.
+% Source PDF 363
+\origpage{349}%
+Thus we can rewrite (C.16) as
+\[\begin{aligned}
+ (1/n!) \dim F_\lambda &= \det \left( \begin{array}{ccc|c} 1 & & 1 & 1 \\ \hline (h_{11} - k + 1)! & \cdots & (h_{11} - 1)! & h_{11}! \\ \vdots & & \vdots & \vdots \\ 1 & \cdots & 1 & 1 \\ \hline (h_{k1} - k + 1)! & \cdots & (h_{k1} - 1)! & h_{k1}! \end{array} \right) \\
+ &= \frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} h_{11}(h_{11} - 1) \cdots (h_{11} - k + 2) \cdots h_{11} & 1 & \\ \vdots & & \vdots \\ h_{k1}(h_{k1} - 1) \cdots (h_{k1} - k + 2) \cdots h_{k1} & 1 & \end{array} \right). \quad (\text{C.17})
+ \end{aligned}\]
+Now, we can manipulate this determinant in several ways. By adding columns successively from right to left we get the Vendermonde determinant
+\[\det \left( \begin{array}{ccc|c} h_{11}^{k-1} & \cdots & h_{11} & 1 \\ \vdots & & \vdots & \vdots \\ h_{k1}^{k-1} & \cdots & h_{k1} & 1 \end{array} \right) = \prod_{i < j} (h_{i1} - h_{j1}) \quad (\text{C.18})\]
+so
+\[\dim F_\lambda = \frac{n! \prod_{i < j} (h_{i1} - h_{j1})}{\prod h_{i1}!}. \quad (\text{C.19})\]
+This expresses $\dim F_\lambda$ in terms of the first column hook lengths. We claim that further manipulation of the determinant in (C.17) will prove that
+\[\dim F_\lambda = \frac{n!}{\prod (\text{hook lengths})}. \quad (\text{C.20})\]
+We will prove this by induction on the size of the diagram. Pulling out a factor of $(1/h_{c1})$ from each row, we can rewrite the middle expression in (C.17) as
+\[\begin{aligned}
+ &\frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} (h_{11} - 1) \cdots (h_{11} - k + 1) \cdots & h_{11} - 1 & 1 \\ (h_{k1} - 1) \cdots (h_{i1} - k + 1) \cdots & h_{k1} - 1 & 1 \end{array} \right) \\
+ &= \frac{1}{h_{11}! \cdots h_{k1}!} \det \left( \begin{array}{ccc|c} 1 & \cdots & 1 & \\ \hline (h_{11} - k)! & \cdots & (h_{11} - 1)! & \\ 1 & \cdots & 1 & \\ \hline (h_{k1} - k)! & \cdots & (h_{k1} - k)! & \end{array} \right).
+ \end{aligned}\]
+By our induction hypothesis this last determinant is the reciprocal of the product of the hook lengths of the diagram obtained from $\lambda$ by removing all the entries in the first column, in other words, it is the reciprocal of the product of all the hook lengths except those of the first column. Taking into account the factor in front of the determinant, which is the reciprocal of the product of the first column hook lengths, we complete the proof of (C.19).
+% Source PDF 364
+\origpage{350}%
+\section{The Murnaghan--Nakayama rule}
+
+In this section we show how the determinantal form (C.14) implies the skew hook rule for computing characters that we described in Chapter~2. We begin with a lemma. Let $\rho$ be a cycle of length $r$ and let $\pi$ be any permutation of the remaining $n - r$ numbers. Let $\lambda$ be any partition of $n$. Then $\chi^{M_\lambda}(\pi\rho) = \#(\text{of fixed points of } \pi\rho \text{ acting on } M_\lambda)$. Now since $\pi$ and $\rho$ act on different sets of numbers, a tabloid $x$ in $M_\lambda$ is fixed by $\pi\rho$ if and only if it is fixed both by $\pi$ and by $\rho$. Since $\rho$ is a cycle, the only way it can leave $x$ fixed is for all the numbers occurring in $\rho$ to lie in the same row of $x$. Thus we can divide the set of fixed points of $\rho$ into $k$ subsets according to which of the $k$ rows of $\lambda$ contains all the numbers in $\rho$. For each of these subsets we need to count the number of fixed points of $\pi$, and each of these numbers is the character of $\pi$, relative to the representation on an $M_\mu$, where $\mu$ is obtained from $\lambda$ by replacing $\lambda_i$ by $\lambda_i - r$. Thus
+\[\chi^{[\lambda_1]\cdots[\lambda_k]}(\pi\rho) = \sum \chi^{[\lambda_1]\cdots[\lambda_{i-1}][\lambda_i-r][\lambda_{i+1}]\cdots[\lambda_k]}(\pi). \quad (\text{C.22})\]
+We can now substitute (C.21) into (C.14). The result is the following rule: to compute $\chi^{F_\lambda}(\pi\rho)$ consider the sum of the $k$ determinants obtained from the right-hand side of (C.14) by subtracting $r$ from each of the rows of the matrix, and evaluate the character of the resulting element on $\pi$ and sum. We claim that this is entirely equivalent to the Murnaghan--Nakayama rule. Indeed, we claim that subtracting $r$ from the $i$th row will yield a zero determinant if no skew hook can be removed from the $i$th row of the diagram, and will yield the diagram with the skew hook removed, multiplied by $(-1)^{\text{legength}}$ if a skew hook of length $r$ can be removed. To see this it is clearly sufficient to understand the computation for the first row. Let us consider several alternatives. Suppose that $r \leq \lambda_1 - \lambda_2$. The determinant obtained from that of $\lambda$ by subtracting $r$ from each of the entries of the first row is that of a proper diagram, with $r$ entries removed from the top row of the diagram, and the diagram with the top $r$ skew hook removed in this case is
+\[\begin{array}{cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\]
+% Source PDF 365
+\origpage{351}%
+removed from the first row. Suppose that $r = \lambda_1 - \lambda_p + p$ and $r \leq \lambda_1 + k$, where $k$ is the number of rows in the diagram. The first column entries of the resulting matrix will now be $[\lambda_1 - r]$, $[\lambda_2] \cdots [\lambda_p][\lambda_{p+1}] \cdots [\lambda_k]$. These are not in decreasing order, but can be made into decreasing order by moving the first row past the $p$th. This has the effect of multiplying the determinants by $(-1)^{p-1}$. On the diagrammatic level, this is precisely the effect of removing an $r$ hook from the first row (and multiplying by the appropriate sign):
+\[\begin{array}{ccccccc} X & X & X & X & X & X & X \\ X & X & X & X & & & \\ X & X & X & X & & & \\ X & X & X & X & & & \\ X & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & & & \\ & & & & &\]
+% Source PDF 366
+\origpage{352}%
+infinite unitary group, where no diagram would get sent to zero. In any event we can now use the determinantal form to evaluate the characters of $U_\lambda$ in terms of the characters of the representations on spaces corresponding to single row diagrams, which after all are just the representations of $Gl(V)$ on symmetric powers. Indeed, let us introduce the following notation: for each integer $k$, let $\langle k \rangle$ be the function defined on $Gl(V)$ by
+\[\langle k \rangle(A) = 0 \quad \text{if} \quad k < 0,\]
+\[\langle 0 \rangle(A) = 1\]
+\[\langle 1 \rangle(A) = \alpha_1 + \cdots + \alpha_d, \text{ where the } \alpha_i \text{ are the eigenvalues of } A\]
+\[\langle 2 \rangle(A) = \alpha_1^2 + \cdots + \alpha_d^2 + \alpha_1 \alpha_2 + \alpha_1 \alpha_3 + \cdots + \alpha_{d-1} \alpha_d\]
+and, in general for $k$ positive
+\[\langle k \rangle(A) = \sum_{ki_1 \leq i_2 \leq \cdots \leq i_k \leq d} \alpha_{i_1} \cdots \alpha_{i_k}.\]
+By introducing a basis on $V$ relative to which $A$ is in lower triangular form, and the corresponding bases on $S^k(V)$ it is easy to see that
+\[\langle k \rangle = \chi_{S^k(V)}.\]
+It now follows from our homomorphism of $E$ into $R(Gl(V))$ and the determinantal form, (C.14), that
+\[\chi_{U_\lambda} = \det(\langle \lambda_i - i + j \rangle). \quad (\text{C.25})\]
+In particular
+\[\chi_{S^k(V)}(I) = \dim S^k(V) = \binom{d+k-1}{d-1}\]
+so
+\[\dim U_\lambda = \det \left( \binom{d+\lambda_i - i + j - 1}{d-1} \right). \quad (\text{C.26})\]
+We claim that a study of the determinant on the right will prove that
+\[\dim U_\lambda = \frac{\prod(d+j-i)}{\prod(\text{hook lengths})}. \quad (\text{C.27})\]
+Indeed, writing out the binomial coefficients, the determinant becomes
+\[\det \left( \frac{d(d+1) \cdots (d+\lambda_i - 1 + j - i)}{(\lambda_i + j - i)!} \right). \quad (\text{C.28})\]
+This is some polynomial in $d$, call it $P(d)$. The degree of this polynomial is $\lambda_1 + \cdots + \lambda_k$ and the leading coefficient is
+\[\det \left( \frac{1}{(\lambda_i + j - i)!} \right)\]
+% Source PDF 367
+\origpage{353}%
+which we have already evaluated in our proof of (C.20) as being equal to
+\[\frac{1}{\prod(\text{hook lengths})}.\]
+We must check that the numerator in (C.27) divides $P(d)$, or, what is the same, that if a power of $(d + r)$ divides the numerator in (C.27) then it also divides $P(d)$. So let us examine what powers of $(d + r)$ divide the numerator in (C.27).
+
+Let us distinguish between the cases $r \geq 0$ and $r < 0$. For $r \geq 0$, the entries in the numerator of (C.27) giving rise to factors of $(d + r)$ come from positions in the diagram which are on the diagonal $r$ units to the right (or above) the main diagonal of the diagram. The number of such factors which occur is equal to the number of rows which contain this diagonal term. If the first $p$ rows contain entries from this diagonal, then an examination of (C.28) shows that the first $p$ rows of the matrix contains common factors of $(d + r)$. This proves that the appropriate power of $(d + r)$ divides $P(d)$ for $r \geq 0$. The proof for $r < 0$ is a bit more tricky, and we follow James (1978). Let us first check what power of $(d + r)$ divides the numerator in (C.27). Again, it is the number of rows in the diagram that contain the entries from the diagonal $j - i = r$. This diagonal now lies to the left (and below) the main diagonal, so the first $-r$ rows do not contribute. Let $q$ be the largest integer such that $\lambda_q \geq q + r$, then the entries giving $(d + r)$ will occur in the rows from $-r + 1$ through $q$, so the power of $(d + r)$ that divides the numerator of (C.27) is $p = q + r$. We must show that the determinant on the right-hand side of (C.26) has a zero of order at least $p$ at the value $d = r$, or, what amounts to the same thing, that the rank of the matrix occurring on the right is at most $k + r$, when we set $d = r$. To prove this, we prove the following fact inductively. For any integer $0 < s \leq k$ we may replace the columns $j = s, s + 1, \dots, k$ by the entries
+\[\binom{d + \lambda_i + j - i - s}{d - s}\]
+by performing elementary column operations. Indeed, for $s = 1$, we have our original matrix. So we may assume it true for $s$. But for any column to the right of $s$, subtracting the $(j - 1)$st column from the $j$th gives, by identity of binomial coefficients,
+\[\binom{\lambda_i + d + j - i - s}{d - s} - \binom{\lambda_i + d + j - 1 - s}{d - s} = \binom{\lambda_i + d + j - i - s - 1}{d - s - 1}\]
+proving our assertion. Now take $s = r$ and $d = -r$. Then
+\[\binom{\lambda_i - r + j - i - r}{r - r} = \binom{\lambda_i + j - i}{0} = \frac{1}{0} \text{ if } \lambda_i + j - i \geq 0 \text{ if } \lambda_i + j - i < 0\]
+so the matrix in (C.26) (with $d = r$) (is column equivalent to) a matrix with a block of all 1's in the upper right-hand corner, the block having $q$ rows and $k + 1 + r$ columns. Thus the rank of the matrix is at most $-r - 1 + (k - q + 1) = k - q - r$ so the nullity is $p = q + r$ at least, which is what we had to prove. This completes the proof of (C.27)

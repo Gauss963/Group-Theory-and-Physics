@@ -1,0 +1,3 @@
+for n in pages:
+ pages[n]=pages[n].replace(r"{d^2",r"{\dd^2").replace(r"{dt",r"{\dd t").replace(r"\frac{d ",r"\frac{\dd ").replace(r"\mathcal{F}",r"\mathscr{F}")
+save()
